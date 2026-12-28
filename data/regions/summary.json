@@ -313,9 +313,9 @@
  },
  "AF": {
   "region": "AF",
-  "n": 30,
+  "n": 31,
   "countries": 1,
-  "avg_imp": 1.2,
+  "avg_imp": 1.1935483870967742,
   "top_events": [
    {
     "event_id": 1557,
@@ -352,6 +352,18 @@
     "category": "military"
    },
    {
+    "event_id": 1809,
+    "title": "Somalia: Trump Says He Is Preparing Order to Ban Money Transfers From Us to Somalia",
+    "importance": 1,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SO",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
     "event_id": 1558,
     "title": "Africa: 12 Reasons to Be Optimistic About Global Health in 2026",
     "importance": 1,
@@ -372,25 +384,14 @@
      "SO"
     ],
     "category": "politics"
-   },
-   {
-    "event_id": 1560,
-    "title": "Somalia: Somali President Appoints Mohamed Tahliil Bihi As New Army Ground Forces Commander",
-    "importance": 1,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SO"
-    ],
-    "category": "politics"
    }
   ]
  },
  "ME": {
   "region": "ME",
-  "n": 29,
+  "n": 30,
   "countries": 1,
-  "avg_imp": 2.6206896551724137,
+  "avg_imp": 2.6,
   "top_events": [
    {
     "event_id": 1335,

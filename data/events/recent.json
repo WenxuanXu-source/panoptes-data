@@ -1,5 +1,58 @@
 [
  {
+  "event_id": 1808,
+  "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+  "description": "Trump: Cuba was ‘a direct threat to our homeland’（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T01:52:55+08:00",
+  "updated_at": "2026-12-29T02:28:32.820730+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+    "fact": "Trump: Cuba was ‘a direct threat to our homeland’",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1809,
+  "title": "Somalia: Trump Says He Is Preparing Order to Ban Money Transfers From Us to Somalia",
+  "description": "Somalia: Trump Says He Is Preparing Order to Ban Money Transfers From Us to Somalia（來源：AllAfrica，原文語言：en）",
+  "started_at": "2026-12-28T18:23:18+08:00",
+  "updated_at": "2026-12-29T02:28:32.820730+08:00",
+  "region": "AF",
+  "countries": [
+   "SO",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://allafrica.com/stories/202612280188.html",
+    "fact": "Somalia: Trump Says He Is Preparing Order to Ban Money Transfers From Us to Somalia",
+    "lang": "en",
+    "source": "AllAfrica",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 1801,
   "title": "Downing Kh-101 over Finland by Russian military would have had worse consequences — Putin",
   "description": "Downing Kh-101 over Finland by Russian military would have had worse consequences — Putin（來源：TASS，原文語言：en）",
@@ -1514,58 +1567,6 @@
    {
     "url": "https://tass.com/economy/2242201",
     "fact": "Russia enters new level of energy infrastructure security — Deputy PM Novak",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1241,
-  "title": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
-  "description": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:23:25+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242197",
-    "fact": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1242,
-  "title": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
-  "description": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:14:55+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242179",
-    "fact": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
