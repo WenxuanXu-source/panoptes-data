@@ -2424,6 +2424,426 @@
    "llm_used": false
   },
   {
+   "agent_id": "topic_economics",
+   "task": "經濟專題研究",
+   "status": "ok",
+   "started_at": "2026-12-29T01:45:51.565943+08:00",
+   "finished_at": "2026-12-29T01:45:51.566780+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "topic": "經濟",
+    "articles": [
+     {
+      "title": "Joint statement by WTO Director-General Roberto Azevêdo and WHO Director-General Tedros Adhanom Ghebreyesus",
+      "source": "WHO",
+      "published": "2020-04-20 21:20:54+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
+      "source": "WHO",
+      "published": "2020-09-09 08:01:05+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "source": "UN News",
+      "published": "2026-12-23 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "source": "Deutsche Welle",
+      "published": "2026-12-17 22:54:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "source": "The Guardian",
+      "published": "2026-12-28 22:15:21+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Why Cuba's economy is collapsing",
+      "source": "Deutsche Welle",
+      "published": "2026-12-29 00:33:00+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Why South Korea's students have lost faith in another leader",
+      "source": "Deutsche Welle",
+      "published": "2026-12-28 21:34:00+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "US strikes on Cuba: The situation on the ground",
+      "source": "France 24",
+      "published": "2026-12-28 20:05:32+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "source": "The Guardian",
+      "published": "2026-12-26 18:00:18+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+      "source": "The Guardian",
+      "published": "2026-12-27 19:27:19+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "source": "Science Daily",
+      "published": "2026-12-22 23:37:12+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "source": "Science Daily",
+      "published": "2026-12-27 19:04:16+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "source": "European Central Bank",
+      "published": "2026-12-04 21:00:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "source": "Federal Reserve (Press)",
+      "published": "2026-12-10 03:00:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in ",
+      "source": "Federal Reserve (Press)",
+      "published": "2026-12-18 04:30:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "NA"
+     }
+    ],
+    "events": [
+     {
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     },
+     {
+      "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "RU",
+       "UA"
+      ]
+     },
+     {
+      "title": "How China's WTO membership changed global trade forever",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CN"
+      ]
+     },
+     {
+      "title": "Soaring prices: Can central banks bring inflation under control?",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     },
+     {
+      "title": "AI and economic stagnation reshape employment prospects for youths",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "DE"
+      ]
+     },
+     {
+      "title": "Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "DE"
+      ]
+     },
+     {
+      "title": "AI to create and destroy millions of jobs by 2032, says WEF",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "DE"
+      ]
+     },
+     {
+      "title": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CN",
+       "RU"
+      ]
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "topic_finance",
+   "task": "金融專題研究",
+   "status": "ok",
+   "started_at": "2026-12-29T01:47:55.552717+08:00",
+   "finished_at": "2026-12-29T01:47:55.553535+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "topic": "金融",
+    "articles": [
+     {
+      "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
+      "source": "WHO",
+      "published": "2020-07-06 22:00:26+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Iran says it will continue nuclear activities 'stronger than before'",
+      "source": "The Hindu",
+      "published": "2026-12-27 22:42:35+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "SA"
+     },
+     {
+      "title": "ECB raises interest rates again amid Iran war energy inflation",
+      "source": "Deutsche Welle",
+      "published": "2026-12-17 22:54:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Warren Buffett: Oracle of Omaha dies",
+      "source": "Deutsche Welle",
+      "published": "2026-12-02 08:26:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
+      "source": "Deutsche Welle",
+      "published": "2026-12-03 21:45:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "African leaders push to end reliance on outside money",
+      "source": "Deutsche Welle",
+      "published": "2026-12-04 00:08:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "source": "The Guardian",
+      "published": "2026-12-28 22:15:21+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "US green energy booms, defying Trump rollbacks",
+      "source": "Deutsche Welle",
+      "published": "2026-12-01 18:41:00+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "source": "Al Jazeera",
+      "published": "2026-12-29 00:35:06+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "ME"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171059.htm\" target=\"_blank\">DPRK slams U.S. for orchestrating efforts to tighten financial ",
+      "source": "Xinhua",
+      "published": "2017-03-30 08:00:00+08:00",
+      "importance": 3,
+      "verification": "reported",
+      "region": "EA"
+     },
+     {
+      "title": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "source": "European Central Bank",
+      "published": "2026-12-10 01:30:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "source": "European Central Bank",
+      "published": "2026-12-18 22:00:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "source": "European Central Bank",
+      "published": "2026-12-21 19:00:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service,",
+      "source": "Federal Reserve (Press)",
+      "published": "2026-12-02 05:00:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "source": "Federal Reserve (Press)",
+      "published": "2026-12-11 00:45:00+08:00",
+      "importance": 2,
+      "verification": "reported",
+      "region": "NA"
+     }
+    ],
+    "events": [
+     {
+      "title": "US green energy booms, defying Trump rollbacks",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "DE"
+      ]
+     },
+     {
+      "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IN"
+      ]
+     },
+     {
+      "title": "How AI is raising cybersecurity risks for digital banking",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "DE"
+      ]
+     },
+     {
+      "title": "Are Serbia and the EU turning a new page?",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "RS"
+      ]
+     },
+     {
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     },
+     {
+      "title": "Federal Reserve Board releases results from survey of senior financial officers at banks about their strategies and practices for managing reserve bal",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     },
+     {
+      "title": "Federal Reserve Board announces pricing, effective January 1, 2027, for payment services the Federal Reserve Banks provide to banks and credit unions,",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     },
+     {
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
    "agent_id": "topic_military",
    "task": "軍事與安全專題研究",
    "status": "ok",

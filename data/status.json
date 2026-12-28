@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-28T17:46:58.596718+00:00",
+ "generated_at": "2026-12-28T17:50:30.498690+00:00",
  "system": "PANOPTES Core",
  "row_counts": {
   "articles": 665,
   "events": 606,
   "alerts": 3,
-  "agent_runs": 13,
+  "agent_runs": 15,
   "reports": 24,
   "forecasts": 30,
   "sources": 0,
@@ -120,6 +120,36 @@
    "finished_at": null
   },
   {
+   "kind": "intel.alerts",
+   "status": "ok",
+   "finished_at": "2026-12-29T01:50:30.418739+08:00"
+  },
+  {
+   "kind": "process.events",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.rss",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.gdelt_topics",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.gdelt_core",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2026-12-29T01:47:04.559280+08:00"
+  },
+  {
    "kind": "forecast.cycle",
    "status": "ok",
    "finished_at": "2026-12-29T01:46:58.586194+08:00"
@@ -133,36 +163,6 @@
    "kind": "intel.alerts",
    "status": "ok",
    "finished_at": "2026-12-29T01:46:36.067127+08:00"
-  },
-  {
-   "kind": "process.events",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:46:36.045956+08:00"
-  },
-  {
-   "kind": "collect.rss",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:46:34.935722+08:00"
-  },
-  {
-   "kind": "process.events",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:35:31.488944+08:00"
-  },
-  {
-   "kind": "intel.alerts",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:35:30.381667+08:00"
-  },
-  {
-   "kind": "collect.gdelt_core",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:45:43.954289+08:00"
-  },
-  {
-   "kind": "report.daily",
-   "status": "ok",
-   "finished_at": "2026-12-29T01:34:07.052016+08:00"
   }
  ]
 }
