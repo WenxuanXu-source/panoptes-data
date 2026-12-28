@@ -21,14 +21,15 @@
   "importance": 5,
   "status": "developing",
   "countries": [
+   "BR",
    "CU",
    "GB",
    "US"
   ],
   "category": "military",
-  "article_count": 8,
-  "lat": 37.8,
-  "lon": -53.2,
+  "article_count": 9,
+  "lat": 24.4,
+  "lon": -51.9,
   "approx": true
  },
  {
@@ -73,6 +74,20 @@
   "article_count": 1,
   "lat": 31.8,
   "lon": 35.2,
+  "approx": true
+ },
+ {
+  "event_id": 1802,
+  "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
   "approx": true
  },
  {
@@ -1125,20 +1140,6 @@
    "CH"
   ],
   "category": "diplomacy",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1639,
-  "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
   "article_count": 1,
   "lat": 46.9,
   "lon": 7.4,

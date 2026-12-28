@@ -1,17 +1,18 @@
 {
  "EU": {
   "region": "EU",
-  "n": 288,
+  "n": 293,
   "countries": 4,
-  "avg_imp": 2.673611111111111,
+  "avg_imp": 2.675767918088737,
   "top_events": [
    {
     "event_id": 1298,
     "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
     "importance": 5,
     "status": "developing",
-    "article_count": 8,
+    "article_count": 9,
     "countries": [
+     "BR",
      "CU",
      "GB",
      "US"
@@ -28,6 +29,17 @@
      "GE",
      "RU",
      "UA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1802,
+    "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
     ],
     "category": "politics"
    },
@@ -64,17 +76,6 @@
      "AU"
     ],
     "category": "military"
-   },
-   {
-    "event_id": 1312,
-    "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IE"
-    ],
-    "category": "politics"
    }
   ]
  },
@@ -154,9 +155,9 @@
  },
  "RC": {
   "region": "RC",
-  "n": 102,
+  "n": 105,
   "countries": 1,
-  "avg_imp": 1.5196078431372548,
+  "avg_imp": 1.5333333333333332,
   "top_events": [
    {
     "event_id": 1227,
@@ -210,6 +211,19 @@
     "category": "military"
    },
    {
+    "event_id": 1220,
+    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "CN",
+     "CU",
+     "RU"
+    ],
+    "category": "diplomacy"
+   },
+   {
     "event_id": 1218,
     "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
     "importance": 3,
@@ -217,17 +231,6 @@
     "article_count": 1,
     "countries": [
      "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1226,
-    "title": "Supercam drones talk to each other using AI — Rostec CEO",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "RU"
     ],
     "category": "military"
    }
@@ -385,9 +388,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 28,
+  "n": 29,
   "countries": 1,
-  "avg_imp": 2.607142857142857,
+  "avg_imp": 2.6206896551724137,
   "top_events": [
    {
     "event_id": 1335,
@@ -534,10 +537,22 @@
  },
  "OC": {
   "region": "OC",
-  "n": 19,
+  "n": 20,
   "countries": 1,
-  "avg_imp": 2.8947368421052633,
+  "avg_imp": 2.85,
   "top_events": [
+   {
+    "event_id": 1549,
+    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN",
+     "IR"
+    ],
+    "category": "military"
+   },
    {
     "event_id": 1556,
     "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
@@ -572,31 +587,19 @@
     "category": "military"
    },
    {
-    "event_id": 1549,
-    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN",
-     "IR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1544,
-    "title": "US launches strikes on Cuba in a major escalation",
+    "event_id": 1545,
+    "title": "What we know about the US strikes on Cuba",
     "importance": 3,
     "status": "developing",
     "article_count": 1,
     "countries": [
      "CU"
     ],
-    "category": "military"
+    "category": "politics"
    },
    {
-    "event_id": 1545,
-    "title": "What we know about the US strikes on Cuba",
+    "event_id": 1542,
+    "title": "US attacks Cuba LIVE updates: Trump claims Cuba posed ‘direct threat’ to US and threatens ‘overwhelming attack’ if it retaliates; UN chief says strike ‘is in violation of international law’",
     "importance": 3,
     "status": "developing",
     "article_count": 1,

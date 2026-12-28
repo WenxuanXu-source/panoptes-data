@@ -1,5 +1,42 @@
 [
  {
+  "event_id": 1298,
+  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "description": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T23:49:51+08:00",
+  "updated_at": "2026-12-29T02:18:35.435193+08:00",
+  "region": "EU",
+  "countries": [
+   "BR",
+   "CU",
+   "GB",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+    "fact": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9
+ },
+ {
   "event_id": 1313,
   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
   "description": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
@@ -34,42 +71,6 @@
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 9
- },
- {
-  "event_id": 1298,
-  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-  "description": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T23:49:51+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "CU",
-   "GB",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-    "fact": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 8
  },
  {
   "event_id": 1227,
@@ -108,6 +109,40 @@
   "article_count": 9
  },
  {
+  "event_id": 1802,
+  "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+  "description": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T01:40:38+08:00",
+  "updated_at": "2026-12-29T02:18:35.435193+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
+    "fact": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 1800,
   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
   "description": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry（來源：The Hindu，原文語言：en）",
@@ -128,112 +163,6 @@
     "fact": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
     "lang": "en",
     "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:24:37+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "RC",
-  "countries": [
-   "IQ",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242225",
-    "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 4
- },
- {
-  "event_id": 1234,
-  "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
-  "description": "US attack on Cuba could be precursor to new strikes against Iran, expert says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:04:26+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "RC",
-  "countries": [
-   "CU",
-   "IR",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242219",
-    "fact": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 4
- },
- {
-  "event_id": 1347,
-  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-  "description": "How months of oil blockades, rhetoric preceded the US strikes on Cuba（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:33:25+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-    "fact": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "lang": "en",
-    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -282,15 +211,14 @@
   "article_count": 1
  },
  {
-  "event_id": 1307,
-  "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-  "description": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T20:18:18+08:00",
+  "event_id": 1206,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
+  "region": "EA",
   "countries": [
-   "AU",
-   "CU"
+   "KR"
   ],
   "organizations": [],
   "individuals": [],
@@ -299,8 +227,112 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-    "fact": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1234,
+  "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+  "description": "US attack on Cuba could be precursor to new strikes against Iran, expert says（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:04:26+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "CU",
+   "IR",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242219",
+    "fact": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 4
+ },
+ {
+  "event_id": 1338,
+  "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+  "description": "A happy memory turned into an obituary: The wedding photos of Gaza（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T00:53:12+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "ME",
+  "countries": [
+   "QA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+    "fact": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1310,
+  "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+  "description": "Cyclone threat passes as heavy rain lashes far north Queensland（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T13:03:56+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
+    "fact": "Cyclone threat passes as heavy rain lashes far north Queensland",
     "lang": "en",
     "source": "The Guardian",
     "status": "reported"
@@ -317,14 +349,49 @@
   "article_count": 1
  },
  {
-  "event_id": 1365,
-  "title": "Cuba: Trump issues stark warning after US airstrikes",
-  "description": "Cuba: Trump issues stark warning after US airstrikes（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T00:38:37+08:00",
+  "event_id": 1347,
+  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+  "description": "How months of oil blockades, rhetoric preceded the US strikes on Cuba（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:33:25+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
+    "fact": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T23:02:35+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EU",
   "countries": [
-   "CU"
+   "CU",
+   "FR"
   ],
   "organizations": [],
   "individuals": [],
@@ -333,44 +400,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
-    "fact": "Cuba: Trump issues stark warning after US airstrikes",
+    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+    "fact": "US launches long-threatened attack on Cuban military targets",
     "lang": "en",
     "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1312,
-  "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-  "description": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-27T23:25:24+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "IE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
-    "fact": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-    "lang": "en",
-    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -419,27 +452,28 @@
   "article_count": 1
  },
  {
-  "event_id": 1319,
-  "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-  "description": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T02:18:58+08:00",
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:24:37+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
+  "region": "RC",
   "countries": [
-   "IL",
-   "LB"
+   "IQ",
+   "RU",
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-    "fact": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+    "url": "https://tass.com/politics/2242225",
+    "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -451,7 +485,7 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1
+  "article_count": 4
  },
  {
   "event_id": 1335,
@@ -557,26 +591,27 @@
   "article_count": 3
  },
  {
-  "event_id": 1338,
-  "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-  "description": "A happy memory turned into an obituary: The wedding photos of Gaza（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T00:53:12+08:00",
+  "event_id": 1319,
+  "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+  "description": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T02:18:58+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "ME",
+  "region": "EU",
   "countries": [
-   "QA"
+   "IL",
+   "LB"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
-    "fact": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+    "fact": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -591,26 +626,26 @@
   "article_count": 1
  },
  {
-  "event_id": 1206,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
+  "event_id": 1360,
+  "title": "Seen and heard in Havana after US strikes on Cuba",
+  "description": "Seen and heard in Havana after US strikes on Cuba（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T21:47:40+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EA",
+  "region": "EU",
   "countries": [
-   "KR"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+    "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
+    "fact": "Seen and heard in Havana after US strikes on Cuba",
     "lang": "en",
-    "source": "Xinhua",
+    "source": "France 24",
     "status": "reported"
    }
   ],
@@ -693,40 +728,6 @@
   "article_count": 1
  },
  {
-  "event_id": 1360,
-  "title": "Seen and heard in Havana after US strikes on Cuba",
-  "description": "Seen and heard in Havana after US strikes on Cuba（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T21:47:40+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
-    "fact": "Seen and heard in Havana after US strikes on Cuba",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
   "event_id": 1236,
   "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
   "description": "Cuba won’t give up on its sovereign right to self-defense after US strike — president（來源：TASS，原文語言：en）",
@@ -760,6 +761,40 @@
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 6
+ },
+ {
+  "event_id": 1365,
+  "title": "Cuba: Trump issues stark warning after US airstrikes",
+  "description": "Cuba: Trump issues stark warning after US airstrikes（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T00:38:37+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+    "fact": "Cuba: Trump issues stark warning after US airstrikes",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
  },
  {
   "event_id": 1367,
@@ -830,15 +865,15 @@
   "article_count": 1
  },
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
+  "event_id": 1307,
+  "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+  "description": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T20:18:18+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EU",
   "countries": [
-   "CU",
-   "FR"
+   "AU",
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -847,10 +882,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
+    "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
+    "fact": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
     "lang": "en",
-    "source": "France 24",
+    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -933,42 +968,6 @@
   "article_count": 1
  },
  {
-  "event_id": 1411,
-  "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-  "description": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars（來源：Deutsche Welle，原文語言：en）",
-  "started_at": "2026-12-19T01:33:00+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "DE",
-   "IR",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf",
-    "fact": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-    "lang": "en",
-    "source": "Deutsche Welle",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
   "event_id": 1196,
   "title": "U.S. nuke-powered submarine makes port call in S. Korea",
   "description": "U.S. nuke-powered submarine makes port call in S. Korea（來源：Xinhua，原文語言：en）",
@@ -1003,24 +1002,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1310,
-  "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-  "description": "Cyclone threat passes as heavy rain lashes far north Queensland（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T13:03:56+08:00",
+  "event_id": 1312,
+  "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+  "description": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-27T23:25:24+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EU",
   "countries": [
-   "AU"
+   "IE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/28/queensland-tropical-low-downgraded-cyclone-unlikely-weather",
-    "fact": "Cyclone threat passes as heavy rain lashes far north Queensland",
+    "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
+    "fact": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
     "lang": "en",
     "source": "The Guardian",
     "status": "reported"

@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 258,
+  "n": 260,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,15 +57,16 @@
  },
  "military": {
   "topic": "military",
-  "n": 218,
+  "n": 222,
   "top_events": [
    {
     "event_id": 1298,
     "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
     "importance": 5,
     "status": "developing",
-    "article_count": 8,
+    "article_count": 9,
     "countries": [
+     "BR",
      "CU",
      "GB",
      "US"
@@ -119,7 +120,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 171,
+  "n": 177,
   "top_events": [
    {
     "event_id": 1227,
@@ -156,6 +157,16 @@
     ]
    },
    {
+    "event_id": 1802,
+    "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ]
+   },
+   {
     "event_id": 1206,
     "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
     "importance": 4,
@@ -164,23 +175,12 @@
     "countries": [
      "KR"
     ]
-   },
-   {
-    "event_id": 1236,
-    "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 6,
-    "countries": [
-     "CU",
-     "US"
-    ]
    }
   ]
  },
  "science": {
   "topic": "science",
-  "n": 89,
+  "n": 90,
   "top_events": [
    {
     "event_id": 1624,
@@ -236,7 +236,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 62,
+  "n": 63,
   "top_events": [
    {
     "event_id": 1368,
@@ -294,7 +294,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 56,
+  "n": 57,
   "top_events": [
    {
     "event_id": 1243,
@@ -466,8 +466,18 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 31,
+  "n": 32,
   "top_events": [
+   {
+    "event_id": 1311,
+    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
    {
     "event_id": 1348,
     "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
@@ -500,18 +510,8 @@
     ]
    },
    {
-    "event_id": 1457,
-    "title": "AI and economic stagnation reshape employment prospects for youths",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "event_id": 1311,
-    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+    "event_id": 1804,
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
@@ -523,7 +523,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 27,
+  "n": 28,
   "top_events": [
    {
     "event_id": 1475,
@@ -579,8 +579,18 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 17,
+  "n": 18,
   "top_events": [
+   {
+    "event_id": 1803,
+    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
    {
     "event_id": 1500,
     "title": "13 dead in Bolivia in El Nino-linked heat wave",
@@ -620,16 +630,6 @@
     "article_count": 1,
     "countries": [
      "DE"
-    ]
-   },
-   {
-    "event_id": 1629,
-    "title": "WHO statement on heated tobacco products and the US FDA decision regarding IQOS",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
     ]
    }
   ]
