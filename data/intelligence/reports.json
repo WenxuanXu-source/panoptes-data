@@ -1,5 +1,1849 @@
 {
- "list": [],
- "latest_daily": null,
- "joint": []
+ "list": [
+  {
+   "report_id": 24,
+   "kind": "daily",
+   "title": "每日全球情報報告 2026-12-28",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:34:07.041497+08:00",
+   "status": "ok",
+   "file_ref": "H:\\PANOPTES\\data\\reports\\DAILY_2026-12-28.json"
+  },
+  {
+   "report_id": 23,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:23:43.168283+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 22,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Joint statement by WTO Director-General Roberto Azevêdo and WHO Director-General Tedros Adhanom Ghebreyesus",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:19:48.621597+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 21,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：These 3 common sleep habits may be quietly aging your brain",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:19:47.531688+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 20,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Iran: Repression intensifies a year after protest crackdown",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:22.034949+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 19,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Iran says it will continue nuclear activities 'stronger than before'",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:21.003087+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 18,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：ECB raises interest rates again amid Iran war energy inflation",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:19.824236+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 17,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：WHO launches new report on the global tobacco epidemic",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:18.737860+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 16,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Can Sudan’s war finally end in 2027?",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:17.637198+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 15,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:16.596531+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 14,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:15.523999+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 13,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:14.442861+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 12,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Bitcoin, crypto shares tumble after AI giants' encryption warning",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:13.362871+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 11,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:12.267682+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 10,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Countries failing to stop harmful marketing of breast-milk substitutes, warn WHO and UNICEF",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:11.194301+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 9,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：US strikes Cuba, warns against retaliation",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:10.153691+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 8,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Ensuring continuity of TB services during the COVID-19 pandemic",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:08.974760+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 7,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：COVID-19 Emergency Committee highlights need for response efforts over long term",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:07.882827+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 6,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：China warns of countermeasures over proposed US AI chip restrictions",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:06.769862+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 5,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：African leaders push to end reliance on outside money",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:05.627536+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 4,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Warren Buffett: Oracle of Omaha dies",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:04.556074+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 3,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：U.S. nuke-powered submarine makes port call in S. Korea",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:03.476014+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 2,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:02.321787+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
+   "report_id": 1,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：How much power does Germany's first AfD state premier have?",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:01.125434+08:00",
+   "status": "ok",
+   "file_ref": null
+  }
+ ],
+ "latest_daily": {
+  "kind": "daily",
+  "evidence": {
+   "top_events": [
+    {
+     "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+     "region": "RC",
+     "status": "developing",
+     "category": "politics",
+     "event_id": 1227,
+     "countries": [
+      "CU",
+      "RU",
+      "US"
+     ],
+     "confidence": 0.4,
+     "importance": 5,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 9,
+     "verified_facts": [
+      {
+       "url": "https://tass.com/politics/2242243",
+       "fact": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+       "lang": "en",
+       "source": "TASS",
+       "status": "reported"
+      }
+     ]
+    },
+    {
+     "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+     "region": "EU",
+     "status": "developing",
+     "category": "military",
+     "event_id": 1298,
+     "countries": [
+      "CU",
+      "GB",
+      "US"
+     ],
+     "confidence": 0.4,
+     "importance": 5,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 8,
+     "verified_facts": [
+      {
+       "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+       "fact": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+       "lang": "en",
+       "source": "The Guardian",
+       "status": "reported"
+      }
+     ]
+    },
+    {
+     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+     "region": "EU",
+     "status": "developing",
+     "category": "politics",
+     "event_id": 1313,
+     "countries": [
+      "GE",
+      "RU",
+      "UA"
+     ],
+     "confidence": 0.4,
+     "importance": 5,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 8,
+     "verified_facts": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+       "fact": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+       "lang": "en",
+       "source": "The Guardian",
+       "status": "reported"
+      }
+     ]
+    },
+    {
+     "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+     "region": "RC",
+     "status": "developing",
+     "category": "politics",
+     "event_id": 1236,
+     "countries": [
+      "CU",
+      "US"
+     ],
+     "confidence": 0.4,
+     "importance": 4,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 6,
+     "verified_facts": [
+      {
+       "url": "https://tass.com/world/2242213",
+       "fact": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+       "lang": "en",
+       "source": "TASS",
+       "status": "reported"
+      }
+     ]
+    },
+    {
+     "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+     "region": "SA",
+     "status": "developing",
+     "category": "politics",
+     "event_id": 1490,
+     "countries": [
+      "BD",
+      "IN"
+     ],
+     "confidence": 0.4,
+     "importance": 4,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 5,
+     "verified_facts": [
+      {
+       "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+       "fact": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+       "lang": "en",
+       "source": "The Hindu",
+       "status": "reported"
+      }
+     ]
+    },
+    {
+     "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+     "region": "RC",
+     "status": "developing",
+     "category": "military",
+     "event_id": 1231,
+     "countries": [
+      "IQ",
+      "RU",
+      "UA"
+     ],
+     "confidence": 0.4,
+     "importance": 4,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 4,
+     "verified_facts": [
+      {
+       "url": "https://tass.com/politics/2242225",
+       "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+       "lang": "en",
+       "source": "TASS",
+       "status": "reported"
+      }
+     ]
+    },
+    {
+     "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+     "region": "RC",
+     "status": "developing",
+     "category": "military",
+     "event_id": 1234,
+     "countries": [
+      "CU",
+      "IR",
+      "US"
+     ],
+     "confidence": 0.4,
+     "importance": 4,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 4,
+     "verified_facts": [
+      {
+       "url": "https://tass.com/world/2242219",
+       "fact": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+       "lang": "en",
+       "source": "TASS",
+       "status": "reported"
+      }
+     ]
+    },
+    {
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "region": "EU",
+     "status": "developing",
+     "category": "politics",
+     "event_id": 1321,
+     "countries": [
+      "BD",
+      "IN"
+     ],
+     "confidence": 0.4,
+     "importance": 4,
+     "updated_at": "2026-12-29T01:19:50.961605+08:00",
+     "article_count": 3,
+     "verified_facts": [
+      {
+       "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+       "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+       "lang": "en",
+       "source": "The Guardian",
+       "status": "reported"
+      }
+     ]
+    }
+   ],
+   "agent_status": {
+    "region_eu": "ok",
+    "region_la": "ok",
+    "region_na": "ok",
+    "region_rc": "ok",
+    "chief_intelligence": "ok"
+   },
+   "topic_summary": {
+    "trade": 33,
+    "energy": 55,
+    "finance": 27,
+    "history": 15,
+    "science": 88,
+    "society": 254,
+    "military": 214,
+    "politics": 166,
+    "diplomacy": 61,
+    "economics": 30,
+    "technology": 47,
+    "environment": 17
+   },
+   "regional_summary": {
+    "AF": {
+     "articles": 30,
+     "countries": 1,
+     "avg_importance": 1.2
+    },
+    "EA": {
+     "articles": 27,
+     "countries": 2,
+     "avg_importance": 2.22
+    },
+    "EU": {
+     "articles": 286,
+     "countries": 4,
+     "avg_importance": 2.67
+    },
+    "ME": {
+     "articles": 25,
+     "countries": 1,
+     "avg_importance": 2.64
+    },
+    "NA": {
+     "articles": 110,
+     "countries": 1,
+     "avg_importance": 2.3
+    },
+    "OC": {
+     "articles": 19,
+     "countries": 1,
+     "avg_importance": 2.89
+    },
+    "RC": {
+     "articles": 100,
+     "countries": 1,
+     "avg_importance": 1.53
+    },
+    "SA": {
+     "articles": 60,
+     "countries": 1,
+     "avg_importance": 2.48
+    }
+   }
+  },
+  "language": "zh-Hant",
+  "generated_at": "2026-12-28T17:34:06.709913+00:00",
+  "PART_XI_forecasts": [
+   {
+    "horizon": "7d",
+    "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 7d 後仍處於進行中（developing）狀態",
+    "confidence": "low",
+    "probability": "1",
+    "target_date": "2027-01-05"
+   },
+   {
+    "horizon": "30d",
+    "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 30d 後仍處於進行中（developing）狀態",
+    "confidence": "insufficient_data",
+    "probability": null,
+    "target_date": "2027-01-28"
+   },
+   {
+    "horizon": "90d",
+    "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 90d 後仍處於進行中（developing）狀態",
+    "confidence": "insufficient_data",
+    "probability": null,
+    "target_date": "2027-03-29"
+   },
+   {
+    "horizon": "7d",
+    "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 7d 後仍處於進行中（developing）狀態",
+    "confidence": "low",
+    "probability": "1",
+    "target_date": "2027-01-05"
+   },
+   {
+    "horizon": "30d",
+    "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 30d 後仍處於進行中（developing）狀態",
+    "confidence": "insufficient_data",
+    "probability": null,
+    "target_date": "2027-01-28"
+   },
+   {
+    "horizon": "90d",
+    "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 90d 後仍處於進行中（developing）狀態",
+    "confidence": "insufficient_data",
+    "probability": null,
+    "target_date": "2027-03-29"
+   },
+   {
+    "horizon": "7d",
+    "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 7d 後仍處於進行中（developing）狀態",
+    "confidence": "low",
+    "probability": "1",
+    "target_date": "2027-01-05"
+   },
+   {
+    "horizon": "30d",
+    "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 30d 後仍處於進行中（developing）狀態",
+    "confidence": "insufficient_data",
+    "probability": null,
+    "target_date": "2027-01-28"
+   }
+  ],
+  "PART_IV_global_economy": "資料不足",
+  "PART_XII_uncertainties": [
+   {
+    "note": "驗證 Agent 未產出；不確定性清單待下一驗證週期"
+   }
+  ],
+  "PART_I_executive_summary": "（LLM 不可用：以下各部分為資料庫事實匯總）",
+  "PART_VII_society_culture": "資料不足",
+  "PART_V_military_security": "資料不足",
+  "PART_X_strategic_analysis": "資料不足",
+  "PART_VI_science_technology": "資料不足",
+  "PART_III_politics_diplomacy": "資料不足",
+  "PART_VIII_historical_context": "資料不足",
+  "PART_II_regional_developments": {
+   "region_eu": {
+    "_empty": false,
+    "events": [
+     {
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "status": "developing",
+      "articles": 8,
+      "category": "military",
+      "countries": [
+       "CU",
+       "GB",
+       "US"
+      ],
+      "importance": 5
+     },
+     {
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "status": "developing",
+      "articles": 8,
+      "category": "politics",
+      "countries": [
+       "GE",
+       "RU",
+       "UA"
+      ],
+      "importance": 5
+     },
+     {
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "status": "developing",
+      "articles": 1,
+      "category": "politics",
+      "countries": [
+       "IE"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "AU"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "status": "developing",
+      "articles": 1,
+      "category": "politics",
+      "countries": [
+       "IL",
+       "LB"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "IL"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "status": "developing",
+      "articles": 1,
+      "category": "politics",
+      "countries": [
+       "AU",
+       "CU"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "status": "developing",
+      "articles": 3,
+      "category": "politics",
+      "countries": [
+       "BD",
+       "IN"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "status": "developing",
+      "articles": 1,
+      "category": "politics",
+      "countries": [
+       "GB"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "status": "developing",
+      "articles": 1,
+      "category": "politics",
+      "countries": [
+       "CU"
+      ],
+      "importance": 4
+     }
+    ],
+    "region": "歐洲",
+    "headlines": [
+     {
+      "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+      "source": "WHO",
+      "published": "2020-08-19 15:55:05+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN Public Service Day",
+      "source": "WHO",
+      "published": "2020-07-08 12:19:37+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+      "source": "WHO",
+      "published": "2020-09-23 21:51:01+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+      "source": "WHO",
+      "published": "2020-08-25 00:44:16+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
+      "source": "WHO",
+      "published": "2020-07-15 22:39:21+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Independent evaluation of global COVID-19 response announced",
+      "source": "WHO",
+      "published": "2020-07-09 21:40:54+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+      "source": "WHO",
+      "published": "2026-10-10 15:49:45+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+      "source": "WHO",
+      "published": "2020-10-07 00:42:38+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
+      "source": "WHO",
+      "published": "2020-09-09 08:01:05+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
+      "source": "WHO",
+      "published": "2020-08-31 18:00:25+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+      "source": "WHO",
+      "published": "2020-08-01 22:47:25+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
+      "source": "WHO",
+      "published": "2020-07-22 22:01:26+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
+      "source": "WHO",
+      "published": "2020-07-15 20:00:12+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+      "source": "WHO",
+      "published": "2020-07-13 22:00:59+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
+      "source": "WHO",
+      "published": "2020-07-06 22:00:26+08:00",
+      "importance": 4,
+      "verification": "reported"
+     }
+    ]
+   },
+   "region_la": {
+    "_empty": true,
+    "events": [],
+    "region": "拉丁美洲",
+    "headlines": []
+   },
+   "region_na": {
+    "_empty": false,
+    "events": [
+     {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "US"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "UA"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "status": "developing",
+      "articles": 1,
+      "category": "diplomacy",
+      "countries": [
+       "US"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "UA"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "SD"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "status": "developing",
+      "articles": 1,
+      "category": "diplomacy",
+      "countries": [
+       "US"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "US"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "status": "developing",
+      "articles": 1,
+      "category": "politics",
+      "countries": [
+       "IR"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "status": "developing",
+      "articles": 2,
+      "category": "military",
+      "countries": [
+       "SD",
+       "SS"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "US"
+      ],
+      "importance": 4
+     }
+    ],
+    "region": "北美",
+    "headlines": [
+     {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "source": "Science Daily",
+      "published": "2026-12-20 22:22:17+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "source": "Science Daily",
+      "published": "2026-12-24 18:24:55+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "source": "Science Daily",
+      "published": "2026-12-20 21:44:02+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "These 3 common sleep habits may be quietly aging your brain",
+      "source": "Science Daily",
+      "published": "2026-12-21 09:24:24+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "source": "Science Daily",
+      "published": "2026-12-25 01:40:53+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "source": "UN News",
+      "published": "2026-12-21 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "source": "UN News",
+      "published": "2026-12-22 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "source": "UN News",
+      "published": "2026-12-24 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "source": "UN News",
+      "published": "2026-12-23 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "source": "UN News",
+      "published": "2026-12-28 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "source": "UN News",
+      "published": "2026-12-23 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "source": "UN News",
+      "published": "2026-12-27 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "source": "UN News",
+      "published": "2026-12-24 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "source": "UN News",
+      "published": "2026-12-24 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "source": "UN News",
+      "published": "2026-12-22 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     }
+    ]
+   },
+   "region_rc": {
+    "_empty": false,
+    "events": [
+     {
+      "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+      "status": "developing",
+      "articles": 9,
+      "category": "politics",
+      "countries": [
+       "CU",
+       "RU",
+       "US"
+      ],
+      "importance": 5
+     },
+     {
+      "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+      "status": "developing",
+      "articles": 4,
+      "category": "military",
+      "countries": [
+       "IQ",
+       "RU",
+       "UA"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+      "status": "developing",
+      "articles": 6,
+      "category": "politics",
+      "countries": [
+       "CU",
+       "US"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+      "status": "developing",
+      "articles": 4,
+      "category": "military",
+      "countries": [
+       "CU",
+       "IR",
+       "US"
+      ],
+      "importance": 4
+     },
+     {
+      "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "CU"
+      ],
+      "importance": 3
+     },
+     {
+      "title": "Supercam drones talk to each other using AI — Rostec CEO",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "RU"
+      ],
+      "importance": 3
+     },
+     {
+      "title": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "RU"
+      ],
+      "importance": 3
+     },
+     {
+      "title": "US warplanes strike Cuban military facility, injure one person — president",
+      "status": "developing",
+      "articles": 1,
+      "category": "politics",
+      "countries": [
+       "RU"
+      ],
+      "importance": 3
+     },
+     {
+      "title": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+      "status": "developing",
+      "articles": 1,
+      "category": "military",
+      "countries": [
+       "UA"
+      ],
+      "importance": 3
+     },
+     {
+      "title": "Rosatom offers layout plan to Turkey for four-unit nuclear plant",
+      "status": "developing",
+      "articles": 1,
+      "category": "diplomacy",
+      "countries": [
+       "TR"
+      ],
+      "importance": 3
+     }
+    ],
+    "region": "俄羅斯與中亞",
+    "headlines": [
+     {
+      "title": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+      "source": "TASS",
+      "published": "2026-12-28 19:23:25+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US nuclear submarine base could become target for Cuban retaliatory strike, expert says",
+      "source": "TASS",
+      "published": "2026-12-28 17:34:53+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Supercam drones talk to each other using AI — Rostec CEO",
+      "source": "TASS",
+      "published": "2026-12-28 20:57:27+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US warplanes strike Cuban military facility, injure one person — president",
+      "source": "TASS",
+      "published": "2026-12-28 19:35:44+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US warned Cuba in advance about planned strikes, says President Trump",
+      "source": "TASS",
+      "published": "2026-12-28 17:34:52+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
+      "source": "TASS",
+      "published": "2026-12-28 21:46:10+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Trademark registration applications up 5% in 11M 2026",
+      "source": "TASS",
+      "published": "2026-12-28 22:36:42+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Molniya drone can down any Ukrainian UAV, including Hornet — UAV operator",
+      "source": "TASS",
+      "published": "2026-12-28 23:12:32+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
+      "source": "TASS",
+      "published": "2026-12-28 20:37:29+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+      "source": "TASS",
+      "published": "2026-12-28 19:53:19+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Rosatom offers layout plan to Turkey for four-unit nuclear plant",
+      "source": "TASS",
+      "published": "2026-12-28 18:51:17+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
+      "source": "TASS",
+      "published": "2026-12-28 21:35:15+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "Russia to retain status as key energy supplier to India — ambassador",
+      "source": "TASS",
+      "published": "2026-12-28 22:48:40+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+      "source": "TASS",
+      "published": "2026-12-28 21:45:43+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "US market opens in the red after strike on Cuba",
+      "source": "TASS",
+      "published": "2026-12-28 23:52:07+08:00",
+      "importance": 2,
+      "verification": "reported"
+     }
+    ]
+   }
+  },
+  "PART_IX_media_narrative_comparison": "資料不足"
+ },
+ "joint": [
+  {
+   "report_id": 23,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:23:43.168283+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+     "summary": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:23:43.170336+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "general_markets"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 22,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Joint statement by WTO Director-General Roberto Azevêdo and WHO Director-General Tedros Adhanom Ghebreyesus",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:19:48.621597+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "Joint statement by WTO Director-General Roberto Azevêdo and WHO Director-General Tedros Adhanom Ghebreyesus",
+     "summary": "<p>COVID-19 has rapidly progressed to become a global pandemic, causing unprecedented, far-reaching impact on the health, social and economic well-being of communities around the world. The World Health Organization (WHO) and World Trade Organization (WTO) are committed to responding effectively to the situation, working together with other&nbsp;international organizations and our respective memberships. Global, coordinated action is required to deal with the extraordinary challenges the pandemic poses to people&rsquo;s health as well as their livelihoods.&nbsp;</p> <p>Protecting lives is our top priority, and these efforts can be impeded by unnecessary disruptions to global trade and supply chains. Governments&rsquo; trade policy decisions significantly influence both getting medical equi",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:19:48.623257+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "technology",
+      "transport"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 21,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：These 3 common sleep habits may be quietly aging your brain",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:19:47.531688+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "These 3 common sleep habits may be quietly aging your brain",
+     "summary": "Scientists have linked three common sleep habits to brain damage associated with aging and an increased risk of dementia. Getting too little sleep, frequently napping during the day, and struggling to sleep may be important warning signs for long-term brain health.",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:19:47.532579+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "defense",
+      "technology",
+      "transport"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 20,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Iran: Repression intensifies a year after protest crackdown",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:22.034949+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "Iran: Repression intensifies a year after protest crackdown",
+     "summary": "Nearly a year after Iran’s brutal crackdown on nationwide protests over economic hardship, a UN&nbsp;Independent International Fact-Finding Mission warned on Wednesday that the violent repression has continued and intensified.",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:15:22.035448+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "defense"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 19,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Iran says it will continue nuclear activities 'stronger than before'",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:21.003087+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "Iran says it will continue nuclear activities 'stronger than before'",
+     "summary": "Tehran has ‌not ⁠disclosed what happened to its stock ⁠of highly enriched uranium, which included material close to weapons grade that remains unaccounted for",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:15:21.003638+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "technology"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 18,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：ECB raises interest rates again amid Iran war energy inflation",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:19.824236+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "ECB raises interest rates again amid Iran war energy inflation",
+     "summary": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between Iran and the US.",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:15:19.824867+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "energy",
+      "defense",
+      "technology",
+      "financials"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 17,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：WHO launches new report on the global tobacco epidemic",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:18.737860+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "WHO launches new report on the global tobacco epidemic",
+     "summary": "<p>Many governments are making progress in the fight against tobacco, with 5 billion people today living in countries that have introduced smoking bans, graphic warnings on packaging and other effective tobacco control measures - four times more people than a decade ago. But a new WHO report shows many countries are still not adequately implementing policies, including helping people quit tobacco, that can save lives from tobacco. </p>\n<p>The seventh WHO Report on the global tobacco epidemic analyses national efforts to implement the most effective measures from the WHO Framework Convention on Tobacco Control (WHO FCTC) that are proven to reduce demand for tobacco.</p>\n<p>These measures, like the &ldquo;MPOWER&rdquo; interventions, have been shown to save lives and reduce costs from averte",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:15:18.738437+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "energy",
+      "defense",
+      "technology",
+      "transport"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 16,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Can Sudan’s war finally end in 2027?",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:17.637198+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "Can Sudan’s war finally end in 2027?",
+     "summary": "Military calculations, foreign involvement and the struggle over post-war power will shape Sudan’s search for peace.",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:15:17.637643+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "energy",
+      "defense"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 15,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:16.596531+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+     "summary": "Trump warned Cuba repeatedly in 2026, calling it a &#039;failed state&#039; and hinting at military action throughout the year.",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:15:16.597277+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "energy",
+      "defense",
+      "technology"
+     ]
+    }
+   }
+  },
+  {
+   "report_id": 14,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+   "period": "2026-12-28",
+   "generated_at": "2026-12-29T01:15:15.523999+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+     "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-28T17:15:15.524451+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "defense",
+      "technology",
+      "financials"
+     ]
+    }
+   }
+  }
+ ]
 }

@@ -4,499 +4,1685 @@
    "dossier_id": "D-20261228-ecfde599",
    "event_id": 494,
    "title": "Joint statement by WTO Director-General Roberto Azevêdo and WHO Director-General Tedros Adhanom Ghebreyesus",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "economics",
     "trade"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:19:46.430260+08:00",
+   "argus_acked_at": "2026-12-29T01:19:48.080018+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-ecfde599",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=22"
   },
   {
    "dossier_id": "D-20261228-e8b7f359",
    "event_id": 543,
    "title": "These 3 common sleep habits may be quietly aging your brain",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "trade"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:19:46.430260+08:00",
+   "argus_acked_at": "2026-12-29T01:19:46.976556+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-e8b7f359",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=21"
   },
   {
    "dossier_id": "D-20261228-e0632fad",
    "event_id": 403,
    "title": "Iran: Repression intensifies a year after protest crackdown",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "economics"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:21.525442+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-e0632fad",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense"
+    ]
+   },
+   "joint_report": "report_id=20"
   },
   {
    "dossier_id": "D-20261228-ddb15cae",
    "event_id": 326,
    "title": "Iran says it will continue nuclear activities 'stronger than before'",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "finance"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:20.469165+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-ddb15cae",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "technology"
+    ]
+   },
+   "joint_report": "report_id=19"
   },
   {
    "dossier_id": "D-20261228-da644bac",
    "event_id": 183,
    "title": "ECB raises interest rates again amid Iran war energy inflation",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "economics",
     "finance",
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:19.275754+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-da644bac",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "defense",
+     "technology",
+     "financials"
+    ]
+   },
+   "joint_report": "report_id=18"
   },
   {
    "dossier_id": "D-20261228-d5282468",
    "event_id": 501,
    "title": "WHO launches new report on the global tobacco epidemic",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:18.194466+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-d5282468",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "defense",
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=17"
   },
   {
    "dossier_id": "D-20261228-d5137537",
    "event_id": 145,
    "title": "Can Sudan’s war finally end in 2027?",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:17.105948+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-d5137537",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "defense"
+    ]
+   },
+   "joint_report": "report_id=16"
   },
   {
    "dossier_id": "D-20261228-bab5d026",
    "event_id": 143,
    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:16.074975+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-bab5d026",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "defense",
+     "technology"
+    ]
+   },
+   "joint_report": "report_id=15"
   },
   {
    "dossier_id": "D-20261228-b8b0c5dd",
    "event_id": 406,
    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:14.983930+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-b8b0c5dd",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology",
+     "financials"
+    ]
+   },
+   "joint_report": "report_id=14"
   },
   {
    "dossier_id": "D-20261228-abf57126",
    "event_id": 449,
    "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "finance"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:13.911651+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-abf57126",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=13"
   },
   {
    "dossier_id": "D-20261228-9dc8daf4",
    "event_id": 218,
    "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "finance"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:12.824116+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-9dc8daf4",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology",
+     "financials"
+    ]
+   },
+   "joint_report": "report_id=12"
   },
   {
    "dossier_id": "D-20261228-88c50568",
    "event_id": 480,
    "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "economics"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:11.717188+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-88c50568",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology",
+     "financials"
+    ]
+   },
+   "joint_report": "report_id=11"
+  },
+  {
+   "dossier_id": "D-20261228-7b9c0613",
+   "event_id": 1313,
+   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+   "status": "joint",
+   "financial_relevance": false,
+   "financial_angles": [],
+   "sent_to_argus_at": "2026-12-29T01:23:40.387749+08:00",
+   "argus_acked_at": "2026-12-29T01:23:41.902810+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-7b9c0613",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "general_markets"
+    ]
+   },
+   "joint_report": "report_id=23"
   },
   {
    "dossier_id": "D-20261228-710a9b1d",
    "event_id": 475,
    "title": "Countries failing to stop harmful marketing of breast-milk substitutes, warn WHO and UNICEF",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:10.670520+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-710a9b1d",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=10"
   },
   {
    "dossier_id": "D-20261228-6c7f6f48",
    "event_id": 117,
    "title": "US strikes Cuba, warns against retaliation",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:09.626055+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-6c7f6f48",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "defense",
+     "technology"
+    ]
+   },
+   "joint_report": "report_id=9"
   },
   {
    "dossier_id": "D-20261228-5bc1eea6",
    "event_id": 469,
    "title": "Ensuring continuity of TB services during the COVID-19 pandemic",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "trade"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:08.412523+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-5bc1eea6",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=8"
   },
   {
    "dossier_id": "D-20261228-562c1514",
    "event_id": 498,
    "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "trade"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:07.334625+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-562c1514",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=7"
   },
   {
    "dossier_id": "D-20261228-55b08790",
    "event_id": 147,
    "title": "China warns of countermeasures over proposed US AI chip restrictions",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "trade"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:06.183360+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-55b08790",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=6"
   },
   {
    "dossier_id": "D-20261228-4eef6380",
    "event_id": 249,
    "title": "African leaders push to end reliance on outside money",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "finance"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:05.087237+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-4eef6380",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense",
+     "technology"
+    ]
+   },
+   "joint_report": "report_id=5"
   },
   {
    "dossier_id": "D-20261228-40b79445",
    "event_id": 277,
    "title": "Warren Buffett: Oracle of Omaha dies",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "finance"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:04.015652+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-40b79445",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "defense"
+    ]
+   },
+   "joint_report": "report_id=4"
   },
   {
    "dossier_id": "D-20261228-3b125e4b",
    "event_id": 12,
    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:02.882137+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-3b125e4b",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "transport"
+    ]
+   },
+   "joint_report": "report_id=3"
   },
   {
    "dossier_id": "D-20261228-39633afb",
    "event_id": 134,
    "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "economics",
     "finance",
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:01.744276+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-39633afb",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "defense",
+     "technology",
+     "financials"
+    ]
+   },
+   "joint_report": "report_id=2"
   },
   {
    "dossier_id": "D-20261228-0a8ba4bf",
    "event_id": 206,
    "title": "How much power does Germany's first AfD state premier have?",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T01:14:26.266262+08:00",
+   "argus_acked_at": "2026-12-29T01:15:00.468041+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261228-0a8ba4bf",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy",
+     "defense"
+    ]
+   },
+   "joint_report": "report_id=1"
   }
  ],
  "exchanges": [
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.281447+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.272823+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.248938+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.245499+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.241282+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.233103+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.229169+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.224405+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.219208+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.211293+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.207364+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.201060+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.196756+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.174286+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.166784+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.162827+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.152452+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.147191+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.141619+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.133426+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.129136+08:00",
-   "error": null
-  },
-  {
-   "direction": "out",
-   "kind": "dossier",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:09:49.119905+08:00",
-   "error": null
-  },
   {
    "direction": "in",
    "kind": "market_signal",
    "counterparty": "ARGUS",
    "status": "ok",
-   "created_at": "2026-12-29T01:09:23.049409+08:00",
+   "created_at": "2026-12-29T01:46:58.541279+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:23:43.165896+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:23:41.907465+08:00",
+   "error": null
+  },
+  {
+   "direction": "out",
+   "kind": "dossier_delivery",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:23:40.381704+08:00",
+   "error": null
+  },
+  {
+   "direction": "out",
+   "kind": "dossier",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:20:49.224290+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:19:48.620357+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:19:48.081532+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:19:47.530470+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:19:46.978118+08:00",
+   "error": null
+  },
+  {
+   "direction": "out",
+   "kind": "dossier_delivery",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:19:46.429296+08:00",
+   "error": null
+  },
+  {
+   "direction": "out",
+   "kind": "dossier_delivery",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:19:46.426385+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:22.034069+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:21.526590+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:21.002108+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:20.470400+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:19.823169+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:19.276820+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:18.736845+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:18.195454+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:17.636264+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:17.107231+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:16.595258+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:16.076095+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:15.523153+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:14.985149+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:14.441988+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:13.912991+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:13.362128+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:12.825486+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:12.266957+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:11.718519+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:11.193338+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:10.671916+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:10.152571+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:09.627410+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:08.973653+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:08.413858+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:07.881892+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:07.336067+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T01:15:06.768795+08:00",
    "error": null
   }
  ],
  "market_signals": [
+  {
+   "ts": "2026-12-29T01:46:58.536868+08:00",
+   "kind": "market_context",
+   "source": "ARGUS",
+   "payload": {
+    "macro": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     }
+    },
+    "crypto": [
+     {
+      "last": 457.6,
+      "symbol": "BNBUSDT",
+      "chg_1d_pct": -1.443
+     },
+     {
+      "last": 48534.29,
+      "symbol": "BTCUSDT",
+      "chg_1d_pct": -1.5176
+     },
+     {
+      "last": 1539.01,
+      "symbol": "ETHUSDT",
+      "chg_1d_pct": -2.5308
+     },
+     {
+      "last": 58.93,
+      "symbol": "SOLUSDT",
+      "chg_1d_pct": -1.4384
+     },
+     {
+      "last": 0.7631,
+      "symbol": "XRPUSDT",
+      "chg_1d_pct": -3.3439
+     }
+    ],
+    "equity": [
+     {
+      "last": 267.4700012207031,
+      "symbol": "IWM",
+      "chg_1d_pct": -0.2238
+     },
+     {
+      "last": 674.4749755859375,
+      "symbol": "QQQ",
+      "chg_1d_pct": -0.9349
+     },
+     {
+      "last": 735.9000244140625,
+      "symbol": "SPY",
+      "chg_1d_pct": -0.5849
+     },
+     {
+      "last": 50374.53125,
+      "symbol": "^DJI",
+      "chg_1d_pct": -0.3257
+     },
+     {
+      "last": 7389.5400390625,
+      "symbol": "^GSPC",
+      "chg_1d_pct": -0.557
+     },
+     {
+      "last": 24943.24609375,
+      "symbol": "^IXIC",
+      "chg_1d_pct": -0.9684
+     },
+     {
+      "last": 2694.65087890625,
+      "symbol": "^RUT",
+      "chg_1d_pct": -0.2498
+     },
+     {
+      "last": 16.989999771118164,
+      "symbol": "^VIX",
+      "chg_1d_pct": 14.6424
+     }
+    ],
+    "argus_health": {
+     "status": "ok",
+     "checked_at": "2026-12-28T17:46:58.535572+00:00"
+    }
+   }
+  },
   {
    "ts": "2026-12-29T01:09:23.047265+08:00",
    "kind": "market_context",

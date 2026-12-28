@@ -1,20 +1,54 @@
 [
  {
-  "event_id": 5,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-  "importance": 4,
+  "event_id": 1227,
+  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+  "importance": 5,
   "status": "developing",
   "countries": [
-   "KR"
+   "CU",
+   "RU",
+   "US"
   ],
   "category": "politics",
-  "article_count": 1,
-  "lat": 37.6,
-  "lon": 127.0,
+  "article_count": 9,
+  "lat": 39.3,
+  "lon": -40.6,
   "approx": true
  },
  {
-  "event_id": 12,
+  "event_id": 1298,
+  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CU",
+   "GB",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 8,
+  "lat": 37.8,
+  "lon": -53.2,
+  "approx": true
+ },
+ {
+  "event_id": 1313,
+  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "GE",
+   "RU",
+   "UA"
+  ],
+  "category": "politics",
+  "article_count": 9,
+  "lat": 49.3,
+  "lon": 37.6,
+  "approx": true
+ },
+ {
+  "event_id": 1196,
   "title": "U.S. nuke-powered submarine makes port call in S. Korea",
   "importance": 4,
   "status": "developing",
@@ -28,7 +62,96 @@
   "approx": true
  },
  {
-  "event_id": 108,
+  "event_id": 1800,
+  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IL"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 31.8,
+  "lon": 35.2,
+  "approx": true
+ },
+ {
+  "event_id": 1206,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IQ",
+   "RU",
+   "UA"
+  ],
+  "category": "military",
+  "article_count": 4,
+  "lat": 46.5,
+  "lon": 37.5,
+  "approx": true
+ },
+ {
+  "event_id": 1236,
+  "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 6,
+  "lat": 31.0,
+  "lon": -79.7,
+  "approx": true
+ },
+ {
+  "event_id": 1234,
+  "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU",
+   "IR",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 4,
+  "lat": 32.6,
+  "lon": -36.0,
+  "approx": true
+ },
+ {
+  "event_id": 1296,
+  "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1307,
   "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
   "importance": 4,
   "status": "developing",
@@ -43,21 +166,35 @@
   "approx": true
  },
  {
-  "event_id": 109,
-  "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+  "event_id": 1310,
+  "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "CU"
+   "AU"
   ],
-  "category": "politics",
+  "category": "military",
   "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
+  "lat": -35.3,
+  "lon": 149.1,
   "approx": true
  },
  {
-  "event_id": 112,
+  "event_id": 1312,
+  "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IE"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 53.3,
+  "lon": -6.3,
+  "approx": true
+ },
+ {
+  "event_id": 1318,
   "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
   "importance": 4,
   "status": "developing",
@@ -71,7 +208,7 @@
   "approx": true
  },
  {
-  "event_id": 114,
+  "event_id": 1319,
   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
   "importance": 4,
   "status": "developing",
@@ -86,7 +223,7 @@
   "approx": true
  },
  {
-  "event_id": 95,
+  "event_id": 1321,
   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
   "importance": 4,
   "status": "developing",
@@ -101,35 +238,7 @@
   "approx": true
  },
  {
-  "event_id": 130,
-  "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": -35.3,
-  "lon": 149.1,
-  "approx": true
- },
- {
-  "event_id": 132,
-  "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 53.3,
-  "lon": -6.3,
-  "approx": true
- },
- {
-  "event_id": 134,
+  "event_id": 1328,
   "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
   "importance": 4,
   "status": "developing",
@@ -143,63 +252,7 @@
   "approx": true
  },
  {
-  "event_id": 143,
-  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 145,
-  "title": "Can Sudan’s war finally end in 2027?",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "SD"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 15.6,
-  "lon": 32.5,
-  "approx": true
- },
- {
-  "event_id": 147,
-  "title": "China warns of countermeasures over proposed US AI chip restrictions",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CN"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 39.9,
-  "lon": 116.4,
-  "approx": true
- },
- {
-  "event_id": 148,
-  "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "QA"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 25.3,
-  "lon": 51.5,
-  "approx": true
- },
- {
-  "event_id": 160,
+  "event_id": 1335,
   "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
   "importance": 4,
   "status": "developing",
@@ -213,21 +266,91 @@
   "approx": true
  },
  {
-  "event_id": 166,
-  "title": "US-Cuba: A history of tensions between two neighbours",
+  "event_id": 1338,
+  "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "QA"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 25.3,
+  "lon": 51.5,
+  "approx": true
+ },
+ {
+  "event_id": 1347,
+  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
   "importance": 4,
   "status": "developing",
   "countries": [
    "CU"
   ],
-  "category": "diplomacy",
+  "category": "military",
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
   "approx": true
  },
  {
-  "event_id": 169,
+  "event_id": 1346,
+  "title": "Can Sudan’s war finally end in 2027?",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "SD"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 15.6,
+  "lon": 32.5,
+  "approx": true
+ },
+ {
+  "event_id": 1355,
+  "title": "China warns of countermeasures over proposed US AI chip restrictions",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CN"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 39.9,
+  "lon": 116.4,
+  "approx": true
+ },
+ {
+  "event_id": 1360,
+  "title": "Seen and heard in Havana after US strikes on Cuba",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1365,
+  "title": "Cuba: Trump issues stark warning after US airstrikes",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1367,
   "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
   "importance": 4,
   "status": "developing",
@@ -241,7 +364,21 @@
   "approx": true
  },
  {
-  "event_id": 170,
+  "event_id": 1368,
+  "title": "US-Cuba: A history of tensions between two neighbours",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 4,
   "status": "developing",
@@ -256,77 +393,7 @@
   "approx": true
  },
  {
-  "event_id": 173,
-  "title": "Seen and heard in Havana after US strikes on Cuba",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 174,
-  "title": "Cuba: Trump issues stark warning after US airstrikes",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 183,
-  "title": "ECB raises interest rates again amid Iran war energy inflation",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IR"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 35.7,
-  "lon": 51.4,
-  "approx": true
- },
- {
-  "event_id": 206,
-  "title": "How much power does Germany's first AfD state premier have?",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 211,
-  "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 213,
+  "event_id": 1393,
   "title": "Why the AfD wants to unravel the COVID debate again",
   "importance": 4,
   "status": "developing",
@@ -340,79 +407,7 @@
   "approx": true
  },
  {
-  "event_id": 218,
-  "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 219,
-  "title": "AfD control of eastern state tests postwar consensus in Germany",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 230,
-  "title": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 249,
-  "title": "African leaders push to end reliance on outside money",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 105,
-  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "GE",
-   "RU",
-   "UA"
-  ],
-  "category": "politics",
-  "article_count": 8,
-  "lat": 49.3,
-  "lon": 37.6,
-  "approx": true
- },
- {
-  "event_id": 261,
+  "event_id": 1402,
   "title": "Buying salmon? Here's what the label doesn't tell you",
   "importance": 4,
   "status": "developing",
@@ -426,35 +421,7 @@
   "approx": true
  },
  {
-  "event_id": 267,
-  "title": "Ukraine wants to boost mobilization despite war fatigue",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "UA"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 50.5,
-  "lon": 30.5,
-  "approx": true
- },
- {
-  "event_id": 274,
-  "title": "International Criminal Court receives EU's Sakharov Prize",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 275,
+  "event_id": 1411,
   "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
   "importance": 4,
   "status": "developing",
@@ -470,8 +437,92 @@
   "approx": true
  },
  {
-  "event_id": 276,
-  "title": "What is looksmaxxing? Risks, bonesmashing and warning signs",
+  "event_id": 1414,
+  "title": "How much power does Germany's first AfD state premier have?",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "DE"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 1418,
+  "title": "ECB raises interest rates again amid Iran war energy inflation",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 35.7,
+  "lon": 51.4,
+  "approx": true
+ },
+ {
+  "event_id": 1423,
+  "title": "Ukraine wants to boost mobilization despite war fatigue",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "UA"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 50.5,
+  "lon": 30.5,
+  "approx": true
+ },
+ {
+  "event_id": 1427,
+  "title": "AfD control of eastern state tests postwar consensus in Germany",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "DE"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 1433,
+  "title": "International Criminal Court receives EU's Sakharov Prize",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "DE"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 1462,
+  "title": "African leaders push to end reliance on outside money",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "DE"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 1464,
+  "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
   "importance": 4,
   "status": "developing",
   "countries": [
@@ -484,8 +535,8 @@
   "approx": true
  },
  {
-  "event_id": 277,
-  "title": "Warren Buffett: Oracle of Omaha dies",
+  "event_id": 1468,
+  "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
   "importance": 4,
   "status": "developing",
   "countries": [
@@ -498,7 +549,7 @@
   "approx": true
  },
  {
-  "event_id": 229,
+  "event_id": 1434,
   "title": "EU sanctions bar Russia's flag and anthem at sports events",
   "importance": 4,
   "status": "developing",
@@ -513,80 +564,49 @@
   "approx": true
  },
  {
-  "event_id": 117,
-  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "event_id": 1470,
+  "title": "What is looksmaxxing? Risks, bonesmashing and warning signs",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "CU",
-   "GB",
-   "US"
-  ],
-  "category": "military",
-  "article_count": 8,
-  "lat": 37.8,
-  "lon": -53.2,
-  "approx": true
- },
- {
-  "event_id": 315,
-  "title": "Six injured in shooting at gurdwara in California; one arrested",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "FR"
+   "DE"
   ],
   "category": "military",
   "article_count": 1,
-  "lat": 48.9,
-  "lon": 2.4,
+  "lat": 52.5,
+  "lon": 13.4,
   "approx": true
  },
  {
-  "event_id": 325,
-  "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+  "event_id": 1473,
+  "title": "Warren Buffett: Oracle of Omaha dies",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 326,
-  "title": "Iran says it will continue nuclear activities 'stronger than before'",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IR"
+   "DE"
   ],
   "category": "military",
   "article_count": 1,
-  "lat": 35.7,
-  "lon": 51.4,
+  "lat": 52.5,
+  "lon": 13.4,
   "approx": true
  },
  {
-  "event_id": 328,
-  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+  "event_id": 1474,
+  "title": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "IQ",
-   "IR"
+   "DE"
   ],
-  "category": "diplomacy",
+  "category": "military",
   "article_count": 1,
-  "lat": 34.5,
-  "lon": 47.9,
+  "lat": 52.5,
+  "lon": 13.4,
   "approx": true
  },
  {
-  "event_id": 333,
+  "event_id": 1489,
   "title": "U.S. launches military strike on Cuba, warns against retaliation",
   "importance": 4,
   "status": "developing",
@@ -600,35 +620,7 @@
   "approx": true
  },
  {
-  "event_id": 334,
-  "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 337,
-  "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IN"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 28.6,
-  "lon": 77.2,
-  "approx": true
- },
- {
-  "event_id": 339,
+  "event_id": 1501,
   "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
   "importance": 4,
   "status": "developing",
@@ -643,7 +635,49 @@
   "approx": true
  },
  {
-  "event_id": 307,
+  "event_id": 1504,
+  "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 28.6,
+  "lon": 77.2,
+  "approx": true
+ },
+ {
+  "event_id": 1506,
+  "title": "Six injured in shooting at gurdwara in California; one arrested",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "FR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 48.9,
+  "lon": 2.4,
+  "approx": true
+ },
+ {
+  "event_id": 1518,
+  "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1497,
   "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
   "importance": 4,
   "status": "developing",
@@ -658,7 +692,93 @@
   "approx": true
  },
  {
-  "event_id": 344,
+  "event_id": 1531,
+  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IQ",
+   "IR"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 34.5,
+  "lon": 47.9,
+  "approx": true
+ },
+ {
+  "event_id": 1533,
+  "title": "Iran says it will continue nuclear activities 'stronger than before'",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 35.7,
+  "lon": 51.4,
+  "approx": true
+ },
+ {
+  "event_id": 1490,
+  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 5,
+  "lat": 26.2,
+  "lon": 83.8,
+  "approx": true
+ },
+ {
+  "event_id": 1537,
+  "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1547,
+  "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "AU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": -35.3,
+  "lon": 149.1,
+  "approx": true
+ },
+ {
+  "event_id": 1546,
+  "title": "Fears of Middle East escalation",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IL"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 31.8,
+  "lon": 35.2,
+  "approx": true
+ },
+ {
+  "event_id": 1549,
   "title": "US needs up to a decade to rearm for any war against China, secret report warns",
   "importance": 4,
   "status": "developing",
@@ -673,7 +793,7 @@
   "approx": true
  },
  {
-  "event_id": 354,
+  "event_id": 1556,
   "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
   "importance": 4,
   "status": "developing",
@@ -687,106 +807,7 @@
   "approx": true
  },
  {
-  "event_id": 356,
-  "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": -35.3,
-  "lon": 149.1,
-  "approx": true
- },
- {
-  "event_id": 358,
-  "title": "Fears of Middle East escalation",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IL"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 31.8,
-  "lon": 35.2,
-  "approx": true
- },
- {
-  "event_id": 400,
-  "title": "UN urges ratification of cybercrime treaty as threat grows",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "US"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 38.9,
-  "lon": -77.0,
-  "approx": true
- },
- {
-  "event_id": 401,
-  "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "SD"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 15.6,
-  "lon": 32.5,
-  "approx": true
- },
- {
-  "event_id": 403,
-  "title": "Iran: Repression intensifies a year after protest crackdown",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IR"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 35.7,
-  "lon": 51.4,
-  "approx": true
- },
- {
-  "event_id": 390,
-  "title": "Famine projected in three areas of South Sudan by March",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "SD",
-   "SS"
-  ],
-  "category": "military",
-  "article_count": 2,
-  "lat": 10.2,
-  "lon": 32.0,
-  "approx": true
- },
- {
-  "event_id": 405,
-  "title": "UN envoy urges stronger protection for children caught in armed conflict",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "US"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 38.9,
-  "lon": -77.0,
-  "approx": true
- },
- {
-  "event_id": 406,
+  "event_id": 1588,
   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
   "importance": 4,
   "status": "developing",
@@ -800,7 +821,7 @@
   "approx": true
  },
  {
-  "event_id": 408,
+  "event_id": 1587,
   "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
   "importance": 4,
   "status": "developing",
@@ -814,21 +835,21 @@
   "approx": true
  },
  {
-  "event_id": 417,
-  "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+  "event_id": 1593,
+  "title": "UN envoy urges stronger protection for children caught in armed conflict",
   "importance": 4,
   "status": "developing",
   "countries": [
    "US"
   ],
-  "category": "military",
+  "category": "diplomacy",
   "article_count": 1,
   "lat": 38.9,
   "lon": -77.0,
   "approx": true
  },
  {
-  "event_id": 418,
+  "event_id": 1600,
   "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
   "importance": 4,
   "status": "developing",
@@ -842,35 +863,78 @@
   "approx": true
  },
  {
-  "event_id": 419,
-  "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+  "event_id": 1602,
+  "title": "War-torn Sudan launches polio vaccine drive in 12 states",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "CH"
+   "SD"
   ],
-  "category": "science",
+  "category": "military",
   "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
+  "lat": 15.6,
+  "lon": 32.5,
   "approx": true
  },
  {
-  "event_id": 420,
-  "title": "Countries failing to prevent violence against children, agencies warn",
+  "event_id": 1603,
+  "title": "UN urges ratification of cybercrime treaty as threat grows",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "CH"
+   "US"
   ],
   "category": "diplomacy",
   "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
+  "lat": 38.9,
+  "lon": -77.0,
   "approx": true
  },
  {
-  "event_id": 421,
+  "event_id": 1607,
+  "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
+  "event_id": 1610,
+  "title": "Iran: Repression intensifies a year after protest crackdown",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 35.7,
+  "lon": 51.4,
+  "approx": true
+ },
+ {
+  "event_id": 1597,
+  "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "SD",
+   "SS"
+  ],
+  "category": "military",
+  "article_count": 2,
+  "lat": 10.2,
+  "lon": 32.0,
+  "approx": true
+ },
+ {
+  "event_id": 1618,
   "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
   "importance": 4,
   "status": "developing",
@@ -884,8 +948,8 @@
   "approx": true
  },
  {
-  "event_id": 422,
-  "title": "Landmark agreement improves global preparedness for influenza pandemics",
+  "event_id": 1622,
+  "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
   "importance": 4,
   "status": "developing",
   "countries": [
@@ -898,147 +962,7 @@
   "approx": true
  },
  {
-  "event_id": 423,
-  "title": "Shortage of personal protective equipment endangering health workers worldwide",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 424,
-  "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 425,
-  "title": "WHO and Global Citizen announce: 'One World: Together at home' Global Special to support healthcare workers in the fight against the COVID-19 pandemic",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "society",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 426,
-  "title": "Billions worldwide living with herpes",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 427,
-  "title": "Stop tobacco industry exploitation of children and young people",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 436,
-  "title": "IPA, WHO and UNICEF launch Read the World on International Children’s Book Day to support children and young people in isolation",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "society",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 439,
-  "title": "UN agencies issue urgent call to fund the global emergency supply system to fight COVID-19",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 440,
-  "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "society",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 441,
-  "title": "Key step forward on International Health Rules",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 442,
-  "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 444,
+  "event_id": 1619,
   "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
   "importance": 4,
   "status": "developing",
@@ -1052,36 +976,64 @@
   "approx": true
  },
  {
-  "event_id": 449,
-  "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
+  "event_id": 1621,
+  "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
   "importance": 4,
   "status": "developing",
   "countries": [
    "CH"
   ],
-  "category": "military",
+  "category": "technology",
   "article_count": 1,
   "lat": 46.9,
   "lon": 7.4,
   "approx": true
  },
  {
-  "event_id": 450,
-  "title": "Major milestone for WHO-supported Ebola vaccine",
+  "event_id": 1623,
+  "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
   "importance": 4,
   "status": "developing",
   "countries": [
    "CH"
   ],
-  "category": "military",
+  "category": "society",
   "article_count": 1,
   "lat": 46.9,
   "lon": 7.4,
   "approx": true
  },
  {
-  "event_id": 452,
-  "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+  "event_id": 1624,
+  "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CH"
+  ],
+  "category": "science",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 1626,
+  "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CH"
+  ],
+  "category": "society",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 1631,
+  "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
   "importance": 4,
   "status": "developing",
   "countries": [
@@ -1094,7 +1046,21 @@
   "approx": true
  },
  {
-  "event_id": 454,
+  "event_id": 1628,
+  "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CH"
+  ],
+  "category": "trade",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 1636,
   "title": "Independent evaluation of global COVID-19 response announced",
   "importance": 4,
   "status": "developing",
@@ -1109,22 +1075,64 @@
   "approx": true
  },
  {
-  "event_id": 459,
-  "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+  "event_id": 1633,
+  "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 51.5,
+  "lon": -0.1,
+  "approx": true
+ },
+ {
+  "event_id": 1634,
+  "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
   "importance": 4,
   "status": "developing",
   "countries": [
    "CH"
   ],
-  "category": "society",
+  "category": "military",
   "article_count": 1,
   "lat": 46.9,
   "lon": 7.4,
   "approx": true
  },
  {
-  "event_id": 460,
-  "title": "WHO releases guidelines to help countries maintain essential health services during the COVID-19 pandemic",
+  "event_id": 1635,
+  "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CH"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 1637,
+  "title": "UN Public Service Day",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CH"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 1639,
+  "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
   "importance": 4,
   "status": "developing",
   "countries": [

@@ -1,4 +1,2858 @@
 {
- "registry": [],
- "reports": []
+ "registry": [
+  {
+   "agent_id": "chief_intelligence",
+   "name": "chief_intelligence",
+   "kind": "chief",
+   "region": null,
+   "topic": null,
+   "responsibility": "全球情報綜合督導",
+   "status": "idle"
+  },
+  {
+   "agent_id": "forecasting",
+   "name": "forecasting",
+   "kind": "forecast",
+   "region": null,
+   "topic": null,
+   "responsibility": "戰略預測",
+   "status": "idle"
+  },
+  {
+   "agent_id": "history",
+   "name": "history",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "歷史脈絡與比較",
+   "status": "idle"
+  },
+  {
+   "agent_id": "media_analysis",
+   "name": "media_analysis",
+   "kind": "media",
+   "region": null,
+   "topic": null,
+   "responsibility": "媒體敘事比較",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_af",
+   "name": "region_af",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "非洲區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_ea",
+   "name": "region_ea",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "東亞區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_eu",
+   "name": "region_eu",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "歐洲區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_la",
+   "name": "region_la",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "拉丁美洲區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_me",
+   "name": "region_me",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "中東區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_na",
+   "name": "region_na",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "北美區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_oc",
+   "name": "region_oc",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "大洋洲區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_rc",
+   "name": "region_rc",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "俄羅斯與中亞區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "region_sa",
+   "name": "region_sa",
+   "kind": "regional",
+   "region": null,
+   "topic": null,
+   "responsibility": "南亞區域情報",
+   "status": "idle"
+  },
+  {
+   "agent_id": "research_evaluation",
+   "name": "research_evaluation",
+   "kind": "eval",
+   "region": null,
+   "topic": null,
+   "responsibility": "智能體績效評估",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_diplomacy",
+   "name": "topic_diplomacy",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "外交專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_economics",
+   "name": "topic_economics",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "經濟專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_energy",
+   "name": "topic_energy",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "能源專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_environment",
+   "name": "topic_environment",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "環境專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_finance",
+   "name": "topic_finance",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "金融專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_history",
+   "name": "topic_history",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "歷史專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_military",
+   "name": "topic_military",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "軍事與安全專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_politics",
+   "name": "topic_politics",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "政治專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_science",
+   "name": "topic_science",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "科學專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_society",
+   "name": "topic_society",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "社會與文化專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_technology",
+   "name": "topic_technology",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "科技專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "topic_trade",
+   "name": "topic_trade",
+   "kind": "topical",
+   "region": null,
+   "topic": null,
+   "responsibility": "貿易專題研究",
+   "status": "idle"
+  },
+  {
+   "agent_id": "verification",
+   "name": "verification",
+   "kind": "verification",
+   "region": null,
+   "topic": null,
+   "responsibility": "獨立事實驗證",
+   "status": "idle"
+  }
+ ],
+ "reports": [
+  {
+   "agent_id": "chief_intelligence",
+   "task": "全球情報綜合督導",
+   "status": "ok",
+   "started_at": "2026-12-29T01:21:20.110123+08:00",
+   "finished_at": "2026-12-29T01:21:20.111177+08:00",
+   "narrative": "<think>\n好，我现在需要分析用户提供的事实数据，并撰写一个简短的分析报告。首先，我要仔细阅读这些数据，了解每个事件的基本情况。\n\n第一个事件是俄罗斯议员谴责美国对古巴的袭击，这个事件的重要性评分很高，属于正在发展的状态。接下来，有两起与古巴美国人庆祝特朗普打击古巴有关的活动，其中第二起已经被证实。然后是关于俄罗斯资产被 Kyiv 手续的问题，同样重要性高且在发展中。\n\n再往下看，美国对乌克兰的袭击导致人员伤亡和电力中断，这个事件的影响范围可能更广。还有关于俄罗斯对乌克兰的军事行动引发的国际反应，以及欧洲制裁俄罗斯的相关信息。\n\n最后，用户的关注点是确保分析基于事实数据，避免编造信息，并且使用学术风格的繁体中文，控制在300字以内。因此，我需要将这些事件按重要性和影响进行分类，突出关键点，同时保持客观和简洁。\n</think>\n\n根據提供的事實數據， Russian lawmakers condemnation of US strikes on Cuba、Cuban Americans' celebration of Trump's actions、以及Sheikh Hasina's official statement regarding Bangladesh government's request for her visit等事件均被列为重要性5且处于發展中狀態。這些事件主要涉及 RC（俄罗斯）、EU（歐盟）和SA（南美洲）的國家，並涉及到多個國家之间的互動與對峙。\n\n其中， Russian troops liberating two communities in Ukraine operation over past day — top brass 也被列为重要性4且在 developing 独態。此外， US attack on Cuba could be precursor to new strikes against Iran expert's statement 也被列为重要性4且在 developing 独態。這些事件顯示出國際事務的複雜性和敏感性，各國家之间的互動對事态發展产生了重要影响。\n\n整体而言，這些事件反映出當前國際事務的多樣性和 mutating situation，需要督導團隊基於事實數據進行深入分析，并考慮各團隊的產出，以識別重大事態與事件關聯。",
+   "facts": {
+    "_empty": false,
+    "team_digest": {},
+    "top_events": [
+     {
+      "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+      "importance": 5,
+      "status": "developing",
+      "region": "RC",
+      "articles": 9,
+      "countries": [
+       "CU",
+       "RU",
+       "US"
+      ]
+     },
+     {
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "importance": 5,
+      "status": "developing",
+      "region": "EU",
+      "articles": 8,
+      "countries": [
+       "CU",
+       "GB",
+       "US"
+      ]
+     },
+     {
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "importance": 5,
+      "status": "developing",
+      "region": "EU",
+      "articles": 8,
+      "countries": [
+       "GE",
+       "RU",
+       "UA"
+      ]
+     },
+     {
+      "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+      "importance": 4,
+      "status": "developing",
+      "region": "RC",
+      "articles": 6,
+      "countries": [
+       "CU",
+       "US"
+      ]
+     },
+     {
+      "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+      "importance": 4,
+      "status": "developing",
+      "region": "SA",
+      "articles": 5,
+      "countries": [
+       "BD",
+       "IN"
+      ]
+     },
+     {
+      "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+      "importance": 4,
+      "status": "developing",
+      "region": "RC",
+      "articles": 4,
+      "countries": [
+       "IQ",
+       "RU",
+       "UA"
+      ]
+     },
+     {
+      "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+      "importance": 4,
+      "status": "developing",
+      "region": "RC",
+      "articles": 4,
+      "countries": [
+       "CU",
+       "IR",
+       "US"
+      ]
+     },
+     {
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+      "importance": 4,
+      "status": "developing",
+      "region": "SA",
+      "articles": 3,
+      "countries": [
+       "RU",
+       "UA"
+      ]
+     },
+     {
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "importance": 4,
+      "status": "developing",
+      "region": "EU",
+      "articles": 3,
+      "countries": [
+       "BD",
+       "IN"
+      ]
+     },
+     {
+      "title": "EU sanctions bar Russia's flag and anthem at sports events",
+      "importance": 4,
+      "status": "developing",
+      "region": "EU",
+      "articles": 2,
+      "countries": [
+       "DE",
+       "RU"
+      ]
+     }
+    ],
+    "alerts_24h": [
+     {
+      "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+      "severity": "critical",
+      "confirmed": false
+     },
+     {
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "severity": "critical",
+      "confirmed": true
+     },
+     {
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "severity": "critical",
+      "confirmed": true
+     }
+    ]
+   },
+   "llm_used": true
+  },
+  {
+   "agent_id": "region_af",
+   "task": "非洲區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:35:32.773939+08:00",
+   "finished_at": "2026-12-29T01:35:32.774803+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "非洲",
+    "headlines": [
+     {
+      "title": "Nigeria: In Kwara, Atiku Pledges to Tackle Insecurity, Restore Subsidies If Elected",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:06:27+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:00:09+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+      "source": "AllAfrica",
+      "published": "2026-12-28 20:59:15+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
+      "source": "AllAfrica",
+      "published": "2026-12-01 20:53:16+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "South Africa: Eastern Cape Beaches - Blue Flag Status Offers Hope Amid Pollution Concerns",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:29:31+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "East Africa: Ethiopia Reaffirms Commitment to Peace and Stability in Horn of Africa",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:29:30+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "Africa: A New Architecture For Cross-Border Payments - Opportunities For African Business",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:57:47+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "Sudan: Joint Technical Committees of Ministerial Sectors Recommend Approval of 2027 Fiscal Year Budget",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:29:30+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "South Africa: Sassa Provides Humanitarian Assistance to Shack Fire Victims",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:29:29+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "South Africa: Western Cape Intensifies Pedestrian Enforcement Operations",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:29:29+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "Angola: In Angola, One Candidate Needs a Push, the Other Is Hitching a Ride",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:07:18+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "Nigeria: 2027 - Atiku, ADC Dismiss Claims of Phone Ban At Polling Units",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:06:28+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "Nigeria: Emir of Ilorin Prays for Atiku to Win 2027 Presidential Election",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:06:27+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "Nigeria: No Ban On Video Recording At Polling Units in Lagos - Police",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:06:26+08:00",
+      "importance": 1,
+      "verification": "reported"
+     },
+     {
+      "title": "Sudan: DNHR Calls for Urgent Civilian Protection Amid Reports of Killings and Displacement",
+      "source": "AllAfrica",
+      "published": "2026-12-28 21:03:50+08:00",
+      "importance": 1,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "ET",
+       "SD"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "ZA"
+      ],
+      "category": "diplomacy"
+     },
+     {
+      "title": "Nigeria: In Kwara, Atiku Pledges to Tackle Insecurity, Restore Subsidies If Elected",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "NG"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Somalia: Galmudug Leader Signs Security Laws and Approves 2027 Budget",
+      "importance": 1,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "SO"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "South Sudan: Jubaland Forces Launch Operation Against Al-Shabaab in Lower Juba",
+      "importance": 1,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "SD",
+       "SO",
+       "SS"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Nigeria: Death Toll in Ebonyi, Cross River, Bauchi Stampedes Hits 52",
+      "importance": 1,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "NG"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Southern Africa: SADC Administrative Tribunal Honours Outgoing Justices and Swears in New Members",
+      "importance": 1,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "BW"
+      ],
+      "category": "society"
+     },
+     {
+      "title": "Africa: All of Africa Today - December 28, 2026",
+      "importance": 1,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "ZA"
+      ],
+      "category": "society"
+     },
+     {
+      "title": "South Africa: Eastern Cape Beaches - Blue Flag Status Offers Hope Amid Pollution Concerns",
+      "importance": 1,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "ZA"
+      ],
+      "category": "environment"
+     },
+     {
+      "title": "Somalia: Somali President Appoints Mohamed Tahliil Bihi As New Army Ground Forces Commander",
+      "importance": 1,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "SO"
+      ],
+      "category": "politics"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_ea",
+   "task": "東亞區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:29:21.491636+08:00",
+   "finished_at": "2026-12-29T01:29:21.492063+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "東亞",
+    "headlines": [
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest e",
+      "source": "Xinhua",
+      "published": "2017-03-30 08:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+      "source": "Xinhua",
+      "published": "2017-10-13 08:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171059.htm\" target=\"_blank\">DPRK slams U.S. for orchestrating efforts to tighten financial ",
+      "source": "Xinhua",
+      "published": "2017-03-30 08:00:00+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems",
+      "source": "Xinhua",
+      "published": "2017-10-23 08:00:00+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "熊本地震 10年前の地震と隣り合う領域で発生か 専門家分析",
+      "source": "NHK World",
+      "published": "2026-08-08 19:53:49+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "ラグビーリーグワン フィジー出身選手が死亡 熱中症疑いで搬送",
+      "source": "NHK World",
+      "published": "2026-08-08 19:29:37+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "「韓国サッカー協会が外国人審判員に性的接待」韓国メディア",
+      "source": "NHK World",
+      "published": "2026-08-08 17:38:23+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "イチローさん マリナーズOBのホームラン競争でファンわかせる",
+      "source": "NHK World",
+      "published": "2026-08-08 19:55:50+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "台風13号 影響は長時間続く 警戒を 台風15号の動きは?",
+      "source": "NHK World",
+      "published": "2026-08-08 20:54:30+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "北日本と東日本中心 9日も大気の状態が非常に不安定の見込み",
+      "source": "NHK World",
+      "published": "2026-08-08 22:17:32+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "愛知県内で水難事故相次ぐ 2人死亡",
+      "source": "NHK World",
+      "published": "2026-08-08 22:06:51+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "Palestinians clash with Israeli soldiers after protest against Pence visit",
+      "source": "Xinhua",
+      "published": "2018-01-24 08:00:00+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm\" target=\"_blank\">Malaysia says to release body of Kim Jong Nam to DPRK</a>",
+      "source": "Xinhua",
+      "published": "2017-03-30 08:00:00+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm\" target=\"_blank\">Federal judge in Hawaii extends order blocking Trump's travel b",
+      "source": "Xinhua",
+      "published": "2017-03-30 08:00:00+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a",
+      "source": "Xinhua",
+      "published": "2017-03-30 08:00:00+08:00",
+      "importance": 2,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest e",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KR"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KR"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "JP"
+      ],
+      "category": "society"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171059.htm\" target=\"_blank\">DPRK slams U.S. for orchestrating efforts to tighten financial ",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KP",
+       "US"
+      ],
+      "category": "diplomacy"
+     },
+     {
+      "title": "Egypt-U.S. joint drill Bright Star simulates real battles",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "EG"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Cambodia arrests Laotian man with 5 kg of illicit drugs",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KH",
+       "LA"
+      ],
+      "category": "society"
+     },
+     {
+      "title": "UN roots for enhanced data collection to fix food security crises in Africa",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CN"
+      ],
+      "category": "diplomacy"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/31/c_136171921.htm\" target=\"_blank\">S. Korea's ex-president Park arrested following impeachment ove",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KR"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm\" target=\"_blank\">Manila Int'l Auto Show kicks off</a>",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "PH"
+      ],
+      "category": "diplomacy"
+     },
+     {
+      "title": "MPs say Brexit referendum led to public mistrust in government",
+      "importance": 2,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "GB"
+      ],
+      "category": "politics"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_eu",
+   "task": "歐洲區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:25:15.447123+08:00",
+   "finished_at": "2026-12-29T01:25:15.447682+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "歐洲",
+    "headlines": [
+     {
+      "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
+      "source": "WHO",
+      "published": "2020-08-19 15:55:05+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN Public Service Day",
+      "source": "WHO",
+      "published": "2020-07-08 12:19:37+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+      "source": "WHO",
+      "published": "2020-09-23 21:51:01+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+      "source": "WHO",
+      "published": "2020-08-25 00:44:16+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
+      "source": "WHO",
+      "published": "2020-07-15 22:39:21+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Independent evaluation of global COVID-19 response announced",
+      "source": "WHO",
+      "published": "2020-07-09 21:40:54+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
+      "source": "WHO",
+      "published": "2026-10-10 15:49:45+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
+      "source": "WHO",
+      "published": "2020-10-07 00:42:38+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
+      "source": "WHO",
+      "published": "2020-09-09 08:01:05+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
+      "source": "WHO",
+      "published": "2020-08-31 18:00:25+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+      "source": "WHO",
+      "published": "2020-08-01 22:47:25+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
+      "source": "WHO",
+      "published": "2020-07-22 22:01:26+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
+      "source": "WHO",
+      "published": "2020-07-15 20:00:12+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+      "source": "WHO",
+      "published": "2020-07-13 22:00:59+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "WHO: access to HIV medicines severely impacted by COVID-19 as AIDS response stalls",
+      "source": "WHO",
+      "published": "2020-07-06 22:00:26+08:00",
+      "importance": 4,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "importance": 5,
+      "status": "developing",
+      "articles": 8,
+      "countries": [
+       "CU",
+       "GB",
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "importance": 5,
+      "status": "developing",
+      "articles": 8,
+      "countries": [
+       "GE",
+       "RU",
+       "UA"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IE"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "AU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL",
+       "LB"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "AU",
+       "CU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "importance": 4,
+      "status": "developing",
+      "articles": 3,
+      "countries": [
+       "BD",
+       "IN"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "GB"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "politics"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_la",
+   "task": "拉丁美洲區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:25:15.438865+08:00",
+   "finished_at": "2026-12-29T01:25:15.439224+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": true,
+    "region": "拉丁美洲",
+    "headlines": [],
+    "events": []
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_me",
+   "task": "中東區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:33:28.575015+08:00",
+   "finished_at": "2026-12-29T01:33:28.575878+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "中東",
+    "headlines": [
+     {
+      "title": "China warns of countermeasures over proposed US AI chip restrictions",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 21:11:35+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 22:33:25+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "source": "Al Jazeera",
+      "published": "2026-12-29 00:53:12+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Can Sudan’s war finally end in 2027?",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 22:37:38+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 19:53:44+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Cubans in Miami celebrate US strikes on Cuba",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 22:45:39+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Did Cuba’s missiles, drones really pose a threat to the US?",
+      "source": "Al Jazeera",
+      "published": "2026-12-29 00:06:56+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US launches strike on Cuba: What we know",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 23:22:57+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Indian students detained during protest against US strike on Cuba",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 23:04:43+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "source": "Al Jazeera",
+      "published": "2026-12-29 00:35:06+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US strikes Cuba: What we know so far",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 20:30:11+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "The slow death of media freedom in Pakistan",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 21:01:22+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "Yemeni government forces advance in Taiz, Lahij: What’s the latest?",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 22:40:10+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "Cuba is forced to fight on two fronts",
+      "source": "Al Jazeera",
+      "published": "2026-12-29 00:47:59+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "Jerusalem Daily: political divisions spill into Israeli classrooms",
+      "source": "Al Jazeera",
+      "published": "2026-12-28 22:55:28+08:00",
+      "importance": 2,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "Can Sudan’s war finally end in 2027?",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "SD"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "China warns of countermeasures over proposed US AI chip restrictions",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CN"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "QA"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Indian students detained during protest against US strike on Cuba",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU",
+       "IN"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "US launches strike on Cuba: What we know",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "US strikes Cuba: What we know so far",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Cubans in Miami celebrate US strikes on Cuba",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "military"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_na",
+   "task": "北美區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:23:12.456068+08:00",
+   "finished_at": "2026-12-29T01:23:12.456471+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "北美",
+    "headlines": [
+     {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "source": "Science Daily",
+      "published": "2026-12-20 22:22:17+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "source": "Science Daily",
+      "published": "2026-12-24 18:24:55+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "source": "Science Daily",
+      "published": "2026-12-20 21:44:02+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "These 3 common sleep habits may be quietly aging your brain",
+      "source": "Science Daily",
+      "published": "2026-12-21 09:24:24+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "source": "Science Daily",
+      "published": "2026-12-25 01:40:53+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "source": "UN News",
+      "published": "2026-12-21 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "source": "UN News",
+      "published": "2026-12-22 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "source": "UN News",
+      "published": "2026-12-24 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "source": "UN News",
+      "published": "2026-12-23 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "source": "UN News",
+      "published": "2026-12-28 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "source": "UN News",
+      "published": "2026-12-23 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "source": "UN News",
+      "published": "2026-12-27 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "source": "UN News",
+      "published": "2026-12-24 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "source": "UN News",
+      "published": "2026-12-24 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "source": "UN News",
+      "published": "2026-12-22 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "UA"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "diplomacy"
+     },
+     {
+      "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "UA"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "SD"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "diplomacy"
+     },
+     {
+      "title": "UN chief: ‘Choose peace’ as millions face war this holiday season",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IR"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "importance": 4,
+      "status": "developing",
+      "articles": 2,
+      "countries": [
+       "SD",
+       "SS"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "military"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_oc",
+   "task": "大洋洲區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:37:36.416466+08:00",
+   "finished_at": "2026-12-29T01:37:36.417268+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "大洋洲",
+    "headlines": [
+     {
+      "title": "Fears of Middle East escalation",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 16:07:43+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "US needs up to a decade to rearm for any war against China, secret report warns",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 10:39:02+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 13:30:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-27 07:03:56+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "US attacks Cuba LIVE updates: Trump claims Cuba posed ‘direct threat’ to US and threatens ‘overwhelming attack’ if it retaliates; UN chief says strike",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-29 00:36:15+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US launches strikes on Cuba in a major escalation",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 17:54:05+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "What we know about the US strikes on Cuba",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 17:10:45+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "‘We have a chance to free Cuba’: Trump declares Havana’s drones and missiles a threat",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 07:05:11+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Lebanese attend funeral of Hezbollah military commander Hajj Abu Issa",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 05:59:42+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 02:51:05+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-27 16:08:51+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Zelensky condemns those ‘standing on sidelines’ during Russian strikes",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-27 07:25:16+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Aftermath of Russian attack on Ukraine after Christmas truce ends",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-27 07:02:32+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Trump calls Taiwan part of China in social media post",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 12:51:38+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "‘Cuba is finished’: What does Trump want with the island nation?",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-28 15:57:34+08:00",
+      "importance": 2,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "US needs up to a decade to rearm for any war against China, secret report warns",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CN",
+       "IR"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Fears of Middle East escalation",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "AU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "US launches strikes on Cuba in a major escalation",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Trump can’t bomb Cuba into becoming a democracy",
+      "importance": 3,
+      "status": "developing",
+      "articles": 2,
+      "countries": [
+       "CU",
+       "US"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL",
+       "LB"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Lebanese attend funeral of Hezbollah military commander Hajj Abu Issa",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "What we know about the US strikes on Cuba",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+      "importance": 3,
+      "status": "developing",
+      "articles": 3,
+      "countries": [
+       "RU",
+       "UA"
+      ],
+      "category": "military"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_rc",
+   "task": "俄羅斯與中亞區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:27:18.440691+08:00",
+   "finished_at": "2026-12-29T01:27:18.440976+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "俄羅斯與中亞",
+    "headlines": [
+     {
+      "title": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+      "source": "TASS",
+      "published": "2026-12-28 19:23:25+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US nuclear submarine base could become target for Cuban retaliatory strike, expert says",
+      "source": "TASS",
+      "published": "2026-12-28 17:34:53+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Supercam drones talk to each other using AI — Rostec CEO",
+      "source": "TASS",
+      "published": "2026-12-28 20:57:27+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US warplanes strike Cuban military facility, injure one person — president",
+      "source": "TASS",
+      "published": "2026-12-28 19:35:44+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US warned Cuba in advance about planned strikes, says President Trump",
+      "source": "TASS",
+      "published": "2026-12-28 17:34:52+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
+      "source": "TASS",
+      "published": "2026-12-28 21:46:10+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Trademark registration applications up 5% in 11M 2026",
+      "source": "TASS",
+      "published": "2026-12-28 22:36:42+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Molniya drone can down any Ukrainian UAV, including Hornet — UAV operator",
+      "source": "TASS",
+      "published": "2026-12-28 23:12:32+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
+      "source": "TASS",
+      "published": "2026-12-28 20:37:29+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+      "source": "TASS",
+      "published": "2026-12-28 19:53:19+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Rosatom offers layout plan to Turkey for four-unit nuclear plant",
+      "source": "TASS",
+      "published": "2026-12-28 18:51:17+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
+      "source": "TASS",
+      "published": "2026-12-28 21:35:15+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "Russia to retain status as key energy supplier to India — ambassador",
+      "source": "TASS",
+      "published": "2026-12-28 22:48:40+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+      "source": "TASS",
+      "published": "2026-12-28 21:45:43+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "US market opens in the red after strike on Cuba",
+      "source": "TASS",
+      "published": "2026-12-28 23:52:07+08:00",
+      "importance": 2,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+      "importance": 5,
+      "status": "developing",
+      "articles": 9,
+      "countries": [
+       "CU",
+       "RU",
+       "US"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+      "importance": 4,
+      "status": "developing",
+      "articles": 4,
+      "countries": [
+       "IQ",
+       "RU",
+       "UA"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+      "importance": 4,
+      "status": "developing",
+      "articles": 6,
+      "countries": [
+       "CU",
+       "US"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+      "importance": 4,
+      "status": "developing",
+      "articles": 4,
+      "countries": [
+       "CU",
+       "IR",
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Supercam drones talk to each other using AI — Rostec CEO",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "RU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "RU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "US warplanes strike Cuban military facility, injure one person — president",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "RU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "UA"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Rosatom offers layout plan to Turkey for four-unit nuclear plant",
+      "importance": 3,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "TR"
+      ],
+      "category": "diplomacy"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "region_sa",
+   "task": "南亞區域情報",
+   "status": "ok",
+   "started_at": "2026-12-29T01:31:24.906505+08:00",
+   "finished_at": "2026-12-29T01:31:24.907184+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "region": "南亞",
+    "headlines": [
+     {
+      "title": "Six injured in shooting at gurdwara in California; one arrested",
+      "source": "The Hindu",
+      "published": "2026-12-28 14:07:36+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+      "source": "The Hindu",
+      "published": "2026-12-28 17:10:28+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Russian attacks kill 12 in Ukraine as European nations report drone crashes, incursions",
+      "source": "The Hindu",
+      "published": "2026-12-28 01:51:39+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Iran says it will continue nuclear activities 'stronger than before'",
+      "source": "The Hindu",
+      "published": "2026-12-27 22:42:35+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+      "source": "The Hindu",
+      "published": "2026-12-28 09:52:25+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+      "source": "The Hindu",
+      "published": "2026-12-29 00:48:03+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "U.S. launches military strike on Cuba, warns against retaliation",
+      "source": "The Hindu",
+      "published": "2026-12-29 00:18:20+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+      "source": "The Hindu",
+      "published": "2026-12-28 14:18:09+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "source": "The Hindu",
+      "published": "2026-12-28 00:01:33+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Iran says no talks with U.S. unless sanctions lifted, naval blockade ended",
+      "source": "The Hindu",
+      "published": "2026-12-29 00:28:46+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+      "source": "The Hindu",
+      "published": "2026-12-28 23:53:23+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "From siege to open attack: Trump’s actions against Cuba",
+      "source": "The Hindu",
+      "published": "2026-12-29 00:05:44+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Cuban President rejects U.S. justification for strike, says military ready to respond",
+      "source": "The Hindu",
+      "published": "2026-12-28 20:34:29+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "U.S.-Cuba tensions escalate: Timeline of key events from 1950s revolution to 2026 strikes",
+      "source": "The Hindu",
+      "published": "2026-12-28 20:07:19+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Ukrainian drone strikes injure nine in southern Russia, officials say",
+      "source": "The Hindu",
+      "published": "2026-12-28 14:45:45+08:00",
+      "importance": 3,
+      "verification": "reported"
+     }
+    ],
+    "events": [
+     {
+      "title": "Iran says it will continue nuclear activities 'stronger than before'",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IR"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+      "importance": 4,
+      "status": "developing",
+      "articles": 5,
+      "countries": [
+       "BD",
+       "IN"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IN"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IQ",
+       "IR"
+      ],
+      "category": "diplomacy"
+     },
+     {
+      "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Six injured in shooting at gurdwara in California; one arrested",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "FR"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "U.S. launches military strike on Cuba, warns against retaliation",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CN",
+       "TW"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+      "importance": 4,
+      "status": "developing",
+      "articles": 3,
+      "countries": [
+       "RU",
+       "UA"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "politics"
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "topic_diplomacy",
+   "task": "外交專題研究",
+   "status": "ok",
+   "started_at": "2026-12-29T01:41:43.978847+08:00",
+   "finished_at": "2026-12-29T01:41:43.979822+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "topic": "外交",
+    "articles": [
+     {
+      "title": "UN agencies issue urgent call to fund the global emergency supply system to fight COVID-19",
+      "source": "WHO",
+      "published": "2020-04-21 20:44:30+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Countries failing to prevent violence against children, agencies warn",
+      "source": "WHO",
+      "published": "2020-06-18 21:00:57+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Multilateral agencies launch a joint plan to boost global health goals",
+      "source": "WHO",
+      "published": "2019-09-23 23:23:37+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "At least 80 million children under one at risk of diseases such as diphtheria, measles and polio as COVID-19 disrupts routine vaccination efforts, war",
+      "source": "WHO",
+      "published": "2020-05-22 22:59:57+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Landmark agreement improves global preparedness for influenza pandemics",
+      "source": "WHO",
+      "published": "2020-01-09 15:03:36+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
+      "source": "WHO",
+      "published": "2020-09-09 08:01:05+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+      "source": "WHO",
+      "published": "2020-07-13 22:00:59+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "UN Public Service Day",
+      "source": "WHO",
+      "published": "2020-07-08 12:19:37+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Independent evaluation of global COVID-19 response announced",
+      "source": "WHO",
+      "published": "2020-07-09 21:40:54+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
+      "source": "WHO",
+      "published": "2020-07-22 22:01:26+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "WHO Director-General calls on G20 to Fight, Unite, and Ignite against COVID-19",
+      "source": "WHO",
+      "published": "2020-03-27 00:42:03+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "source": "UN News",
+      "published": "2026-12-24 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "source": "UN News",
+      "published": "2026-12-28 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "source": "The Hindu",
+      "published": "2026-12-28 00:01:33+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "SA"
+     },
+     {
+      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "source": "Deutsche Welle",
+      "published": "2026-12-19 01:33:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     }
+    ],
+    "events": [
+     {
+      "title": "US-Cuba: A history of tensions between two neighbours",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ]
+     },
+     {
+      "title": "EU sanctions bar Russia's flag and anthem at sports events",
+      "importance": 4,
+      "status": "developing",
+      "articles": 2,
+      "countries": [
+       "DE",
+       "RU"
+      ]
+     },
+     {
+      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IQ",
+       "IR"
+      ]
+     },
+     {
+      "title": "UN envoy urges stronger protection for children caught in armed conflict",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     },
+     {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ]
+     },
+     {
+      "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CH"
+      ]
+     },
+     {
+      "title": "New COVID-19 Law Lab to provide vital legal information and support for the global COVID-19 response",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CH"
+      ]
+     },
+     {
+      "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CH"
+      ]
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "topic_military",
+   "task": "軍事與安全專題研究",
+   "status": "ok",
+   "started_at": "2026-12-29T01:43:47.911237+08:00",
+   "finished_at": "2026-12-29T01:43:47.912065+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "topic": "軍事與安全",
+    "articles": [
+     {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "source": "Science Daily",
+      "published": "2026-12-20 22:22:17+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "source": "Science Daily",
+      "published": "2026-12-24 18:24:55+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "These 3 common sleep habits may be quietly aging your brain",
+      "source": "Science Daily",
+      "published": "2026-12-21 09:24:24+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "source": "Science Daily",
+      "published": "2026-12-20 21:44:02+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "source": "Science Daily",
+      "published": "2026-12-25 01:40:53+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "UN agencies issue urgent call to fund the global emergency supply system to fight COVID-19",
+      "source": "WHO",
+      "published": "2020-04-21 20:44:30+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "WHO: People living longer and healthier lives but COVID-19 threatens to throw progress off track",
+      "source": "WHO",
+      "published": "2020-05-13 19:10:54+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "WHO releases guidelines to help countries maintain essential health services during the COVID-19 pandemic",
+      "source": "WHO",
+      "published": "2020-03-30 23:17:53+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Stop tobacco industry exploitation of children and young people",
+      "source": "WHO",
+      "published": "2020-05-29 12:00:52+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
+      "source": "WHO",
+      "published": "2020-07-15 20:00:12+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
+      "source": "WHO",
+      "published": "2020-07-15 22:39:21+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
+      "source": "WHO",
+      "published": "2020-07-13 22:00:59+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Billions worldwide living with herpes",
+      "source": "WHO",
+      "published": "2020-05-01 15:55:04+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Hard fought gains in immunization coverage at risk without critical health services, warns WHO",
+      "source": "WHO",
+      "published": "2020-04-23 06:01:47+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Countries failing to stop harmful marketing of breast-milk substitutes, warn WHO and UNICEF",
+      "source": "WHO",
+      "published": "2020-05-27 08:01:22+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     }
+    ],
+    "events": [
+     {
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "importance": 5,
+      "status": "developing",
+      "articles": 8,
+      "countries": [
+       "CU",
+       "GB",
+       "US"
+      ]
+     },
+     {
+      "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KR"
+      ]
+     },
+     {
+      "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+      "importance": 4,
+      "status": "developing",
+      "articles": 4,
+      "countries": [
+       "IQ",
+       "RU",
+       "UA"
+      ]
+     },
+     {
+      "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+      "importance": 4,
+      "status": "developing",
+      "articles": 4,
+      "countries": [
+       "CU",
+       "IR",
+       "US"
+      ]
+     },
+     {
+      "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "AU"
+      ]
+     },
+     {
+      "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL"
+      ]
+     },
+     {
+      "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL"
+      ]
+     },
+     {
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "QA"
+      ]
+     }
+    ]
+   },
+   "llm_used": false
+  },
+  {
+   "agent_id": "topic_politics",
+   "task": "政治專題研究",
+   "status": "ok",
+   "started_at": "2026-12-29T01:39:39.915188+08:00",
+   "finished_at": "2026-12-29T01:39:39.916255+08:00",
+   "narrative": null,
+   "facts": {
+    "_empty": false,
+    "topic": "政治",
+    "articles": [
+     {
+      "title": "Shortage of personal protective equipment endangering health workers worldwide",
+      "source": "WHO",
+      "published": "2020-03-04 03:51:43+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Independent evaluation of global COVID-19 response announced",
+      "source": "WHO",
+      "published": "2020-07-09 21:40:54+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "WHO Statement on false allegations in Der Spiegel",
+      "source": "WHO",
+      "published": "2020-05-10 18:01:47+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "WHO launches new report on the global tobacco epidemic",
+      "source": "WHO",
+      "published": "2019-07-25 21:30:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Joint statement by WTO Director-General Roberto Azevêdo and WHO Director-General Tedros Adhanom Ghebreyesus",
+      "source": "WHO",
+      "published": "2020-04-20 21:20:54+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
+      "source": "WHO",
+      "published": "2020-07-15 22:39:21+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Iran: Repression intensifies a year after protest crackdown",
+      "source": "UN News",
+      "published": "2026-12-23 20:00:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "NA"
+     },
+     {
+      "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+      "source": "The Sydney Morning Herald",
+      "published": "2026-12-27 07:03:56+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "OC"
+     },
+     {
+      "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+      "source": "The Hindu",
+      "published": "2026-12-29 00:48:03+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "SA"
+     },
+     {
+      "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+      "source": "The Hindu",
+      "published": "2026-12-28 09:52:25+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "SA"
+     },
+     {
+      "title": "U.S. launches military strike on Cuba, warns against retaliation",
+      "source": "The Hindu",
+      "published": "2026-12-29 00:18:20+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "SA"
+     },
+     {
+      "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+      "source": "The Hindu",
+      "published": "2026-12-28 17:10:28+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "SA"
+     },
+     {
+      "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+      "source": "The Hindu",
+      "published": "2026-12-28 14:18:09+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "SA"
+     },
+     {
+      "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+      "source": "Deutsche Welle",
+      "published": "2026-12-19 01:33:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     },
+     {
+      "title": "Why the AfD wants to unravel the COVID debate again",
+      "source": "Deutsche Welle",
+      "published": "2026-12-25 00:05:00+08:00",
+      "importance": 4,
+      "verification": "reported",
+      "region": "EU"
+     }
+    ],
+    "events": [
+     {
+      "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+      "importance": 5,
+      "status": "developing",
+      "articles": 9,
+      "countries": [
+       "CU",
+       "RU",
+       "US"
+      ]
+     },
+     {
+      "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+      "importance": 5,
+      "status": "developing",
+      "articles": 8,
+      "countries": [
+       "GE",
+       "RU",
+       "UA"
+      ]
+     },
+     {
+      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest e",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KR"
+      ]
+     },
+     {
+      "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+      "importance": 4,
+      "status": "developing",
+      "articles": 6,
+      "countries": [
+       "CU",
+       "US"
+      ]
+     },
+     {
+      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ]
+     },
+     {
+      "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "AU",
+       "CU"
+      ]
+     },
+     {
+      "title": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IE"
+      ]
+     },
+     {
+      "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IL",
+       "LB"
+      ]
+     }
+    ]
+   },
+   "llm_used": false
+  }
+ ]
 }

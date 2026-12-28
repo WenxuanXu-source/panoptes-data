@@ -1,23 +1,24 @@
 [
  {
-  "event_id": 1,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
+  "event_id": 1794,
+  "title": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation",
+  "description": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T01:33:39+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "RC",
   "countries": [
-   "UA"
+   "AZ",
+   "RU"
   ],
-  "category": "military",
-  "importance": 2,
+  "category": "politics",
+  "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a>",
+    "url": "https://tass.com/politics/2242443",
+    "fact": "Prime Ministers of Russia, Azerbaijan discussed trade and economic cooperation",
     "lang": "en",
-    "source": "Xinhua",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -26,24 +27,76 @@
   "article_count": 1
  },
  {
-  "event_id": 2,
-  "title": "Speaker of Hungarian Parliament addresses in Budapest",
-  "description": "Speaker of Hungarian Parliament addresses in Budapest（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-10-28T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
+  "event_id": 1795,
+  "title": "IN BRIEF: Global outcry over US attack on Cuba",
+  "description": "IN BRIEF: Global outcry over US attack on Cuba（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T01:17:13+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "RC",
   "countries": [
-   "HU"
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242429",
+    "fact": "IN BRIEF: Global outcry over US attack on Cuba",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1796,
+  "title": "Major airlines halt flights to Cuba after US air strikes",
+  "description": "Major airlines halt flights to Cuba after US air strikes（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T01:12:17+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+    "fact": "Major airlines halt flights to Cuba after US air strikes",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1797,
+  "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+  "description": "Greek Migration Minister makes no apologies for ‘protecting its borders’（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T01:00:00+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "ME",
+  "countries": [
+   "GR"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://www.xinhuanet.com/english/2017-10/28/c_136711043.htm",
-    "fact": "Speaker of Hungarian Parliament addresses in Budapest",
+    "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+    "fact": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
     "lang": "en",
-    "source": "Xinhua",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -52,22 +105,128 @@
   "article_count": 1
  },
  {
-  "event_id": 3,
-  "title": "<a href=\"http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm\" target=\"_blank\">Manila Int'l Auto Show kicks off</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm\" target=\"_blank\">Manila Int'l Auto Show kicks off</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
+  "event_id": 1798,
+  "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+  "description": "Displaced Darfur mothers sell children’s food paste to cover family needs（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T00:58:49+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "ME",
   "countries": [
-   "PH"
+   "QA"
   ],
-  "category": "diplomacy",
+  "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm\" target=\"_blank\">Manila Int'l Auto Show kicks off</a>",
+    "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+    "fact": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1799,
+  "title": "Egypt: Mada Masr case highlights press freedom crackdown",
+  "description": "Egypt: Mada Masr case highlights press freedom crackdown（來源：Deutsche Welle，原文語言：en）",
+  "started_at": "2026-12-28T18:07:00+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "EU",
+  "countries": [
+   "EG"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dw.com/en/egypt-mada-masr-case-highlights-press-freedom-crackdown/a-80285705?maca=en-rss-en-all-1573-rdf",
+    "fact": "Egypt: Mada Masr case highlights press freedom crackdown",
+    "lang": "en",
+    "source": "Deutsche Welle",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1800,
+  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "description": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T01:05:27+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "SA",
+  "countries": [
+   "IL"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-says-gazas-health-ministry/article71866242.ece",
+    "fact": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1313,
+  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+  "description": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-27T20:44:01+08:00",
+  "updated_at": "2026-12-29T01:46:34.942187+08:00",
+  "region": "EU",
+  "countries": [
+   "GE",
+   "RU",
+   "UA"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "fact": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 9
+ },
+ {
+  "event_id": 1195,
+  "title": "Spotlight: U.S. decision to withdraw from UNESCO triggers calls for multilateralism",
+  "description": "Spotlight: U.S. decision to withdraw from UNESCO triggers calls for multilateralism（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-10-13T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677613.htm",
+    "fact": "Spotlight: U.S. decision to withdraw from UNESCO triggers calls for multilateralism",
     "lang": "en",
     "source": "Xinhua",
     "status": "reported"
@@ -78,11 +237,11 @@
   "article_count": 1
  },
  {
-  "event_id": 4,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm\" target=\"_blank\">Federal judge in Hawaii extends order blocking Trump's travel ban</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm\" target=\"_blank\">Federal judge in Hawaii extends order blocking Trump's travel ban</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1198,
+  "title": "Spotlight: What's behind abrupt U.S. withdrawal from UNESCO?",
+  "description": "Spotlight: What's behind abrupt U.S. withdrawal from UNESCO?（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-10-13T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
    "CN"
@@ -92,8 +251,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm\" target=\"_blank\">Federal judge in Hawaii extends order blocking Trump's travel ban</a>",
+    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677360.htm",
+    "fact": "Spotlight: What's behind abrupt U.S. withdrawal from UNESCO?",
     "lang": "en",
     "source": "Xinhua",
     "status": "reported"
@@ -104,22 +263,48 @@
   "article_count": 1
  },
  {
-  "event_id": 5,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1196,
+  "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+  "description": "U.S. nuke-powered submarine makes port call in S. Korea（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-10-13T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677591.htm",
+    "fact": "U.S. nuke-powered submarine makes port call in S. Korea",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1197,
+  "title": "S.Korean court extends detention of ex-president Park over corruption charges",
+  "description": "S.Korean court extends detention of ex-president Park over corruption charges（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-10-13T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
    "KR"
   ],
   "category": "politics",
-  "importance": 4,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677533.htm",
+    "fact": "S.Korean court extends detention of ex-president Park over corruption charges",
     "lang": "en",
     "source": "Xinhua",
     "status": "reported"
@@ -130,11 +315,63 @@
   "article_count": 1
  },
  {
-  "event_id": 6,
+  "event_id": 1199,
+  "title": "UN roots for enhanced data collection to fix food security crises in Africa",
+  "description": "UN roots for enhanced data collection to fix food security crises in Africa（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-09-18T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "category": "diplomacy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://www.xinhuanet.com/english/2017-09/18/c_136618940.htm",
+    "fact": "UN roots for enhanced data collection to fix food security crises in Africa",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1200,
+  "title": "Egypt-U.S. joint drill Bright Star simulates real battles",
+  "description": "Egypt-U.S. joint drill Bright Star simulates real battles（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-09-18T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "EG"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://www.xinhuanet.com/english/2017-09/18/c_136618525.htm",
+    "fact": "Egypt-U.S. joint drill Bright Star simulates real battles",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1201,
   "title": "Cambodia arrests Laotian man with 5 kg of illicit drugs",
   "description": "Cambodia arrests Laotian man with 5 kg of illicit drugs（來源：Xinhua，原文語言：en）",
   "started_at": "2017-07-22T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
    "KH",
@@ -157,178 +394,22 @@
   "article_count": 1
  },
  {
-  "event_id": 7,
-  "title": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems",
-  "description": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-10-23T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "JP"
-  ],
-  "category": "society",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://www.xinhuanet.com/english/2017-10/23/c_136699146.htm",
-    "fact": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 8,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm\" target=\"_blank\">Malaysia says to release body of Kim Jong Nam to DPRK</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm\" target=\"_blank\">Malaysia says to release body of Kim Jong Nam to DPRK</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "MY"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm\" target=\"_blank\">Malaysia says to release body of Kim Jong Nam to DPRK</a>",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 9,
-  "title": "S.Korean court extends detention of ex-president Park over corruption charges",
-  "description": "S.Korean court extends detention of ex-president Park over corruption charges（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-10-13T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677533.htm",
-    "fact": "S.Korean court extends detention of ex-president Park over corruption charges",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 10,
-  "title": "UN roots for enhanced data collection to fix food security crises in Africa",
-  "description": "UN roots for enhanced data collection to fix food security crises in Africa（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-09-18T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "CN"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://www.xinhuanet.com/english/2017-09/18/c_136618940.htm",
-    "fact": "UN roots for enhanced data collection to fix food security crises in Africa",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 11,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm\" target=\"_blank\">Mixed reaction on London streets to British triggering Article 50</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm\" target=\"_blank\">Mixed reaction on London streets to British triggering Article 50</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1202,
+  "title": "MPs say Brexit referendum led to public mistrust in government",
+  "description": "MPs say Brexit referendum led to public mistrust in government（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-04-12T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
    "GB"
   ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm\" target=\"_blank\">Mixed reaction on London streets to British triggering Article 50</a>",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 12,
-  "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-  "description": "U.S. nuke-powered submarine makes port call in S. Korea（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-10-13T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677591.htm",
-    "fact": "U.S. nuke-powered submarine makes port call in S. Korea",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 13,
-  "title": "Spotlight: What's behind abrupt U.S. withdrawal from UNESCO?",
-  "description": "Spotlight: What's behind abrupt U.S. withdrawal from UNESCO?（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-10-13T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "CN"
-  ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677360.htm",
-    "fact": "Spotlight: What's behind abrupt U.S. withdrawal from UNESCO?",
+    "url": "http://www.xinhuanet.com/english/2017-04/12/c_136203242.htm",
+    "fact": "MPs say Brexit referendum led to public mistrust in government",
     "lang": "en",
     "source": "Xinhua",
     "status": "reported"
@@ -339,89 +420,11 @@
   "article_count": 1
  },
  {
-  "event_id": 14,
-  "title": "Spotlight: U.S. decision to withdraw from UNESCO triggers calls for multilateralism",
-  "description": "Spotlight: U.S. decision to withdraw from UNESCO triggers calls for multilateralism（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-10-13T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "CN"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://www.xinhuanet.com/english/2017-10/13/c_136677613.htm",
-    "fact": "Spotlight: U.S. decision to withdraw from UNESCO triggers calls for multilateralism",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 15,
-  "title": "Palestinians clash with Israeli soldiers after protest against Pence visit",
-  "description": "Palestinians clash with Israeli soldiers after protest against Pence visit（來源：Xinhua，原文語言：en）",
-  "started_at": "2018-01-24T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "IL"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://www.xinhuanet.com/english/world/2018-01/24/c_136919909.htm",
-    "fact": "Palestinians clash with Israeli soldiers after protest against Pence visit",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 16,
-  "title": "U.S. failure to appoint Australian ambassador \"diplomatic insult\": former deputy PM",
-  "description": "U.S. failure to appoint Australian ambassador \"diplomatic insult\": former deputy PM（來源：Xinhua，原文語言：en）",
-  "started_at": "2018-01-03T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "EA",
-  "countries": [
-   "AU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://www.xinhuanet.com/english/2018-01/03/c_136868968.htm",
-    "fact": "U.S. failure to appoint Australian ambassador \"diplomatic insult\": former deputy PM",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 17,
+  "event_id": 1203,
   "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/31/c_136171921.htm\" target=\"_blank\">S. Korea's ex-president Park arrested following impeachment over corruption scandal</a>",
   "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/31/c_136171921.htm\" target=\"_blank\">S. Korea's ex-president Park arrested following impeachment over corruption scandal</a>（來源：Xinhua，原文語言：en）",
   "started_at": "2017-03-31T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
    "KR"
@@ -443,11 +446,141 @@
   "article_count": 1
  },
  {
-  "event_id": 18,
+  "event_id": 1204,
+  "title": "<a href=\"http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm\" target=\"_blank\">Manila Int'l Auto Show kicks off</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm\" target=\"_blank\">Manila Int'l Auto Show kicks off</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "PH"
+  ],
+  "category": "diplomacy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/photo/2017-03/30/c_136171338.htm\" target=\"_blank\">Manila Int'l Auto Show kicks off</a>",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1205,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm\" target=\"_blank\">Malaysia says to release body of Kim Jong Nam to DPRK</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm\" target=\"_blank\">Malaysia says to release body of Kim Jong Nam to DPRK</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "MY"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171630.htm\" target=\"_blank\">Malaysia says to release body of Kim Jong Nam to DPRK</a>",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1207,
+  "title": "U.S. failure to appoint Australian ambassador \"diplomatic insult\": former deputy PM",
+  "description": "U.S. failure to appoint Australian ambassador \"diplomatic insult\": former deputy PM（來源：Xinhua，原文語言：en）",
+  "started_at": "2018-01-03T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "AU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://www.xinhuanet.com/english/2018-01/03/c_136868968.htm",
+    "fact": "U.S. failure to appoint Australian ambassador \"diplomatic insult\": former deputy PM",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1206,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1208,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm\" target=\"_blank\">Federal judge in Hawaii extends order blocking Trump's travel ban</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm\" target=\"_blank\">Federal judge in Hawaii extends order blocking Trump's travel ban</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171240.htm\" target=\"_blank\">Federal judge in Hawaii extends order blocking Trump's travel ban</a>",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1209,
   "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171059.htm\" target=\"_blank\">DPRK slams U.S. for orchestrating efforts to tighten financial sanctions against \nPyongyang</a>",
   "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171059.htm\" target=\"_blank\">DPRK slams U.S. for orchestrating efforts to tighten financial sanctions against \nPyongyang</a>（來源：Xinhua，原文語言：en）",
   "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
    "KP",
@@ -470,22 +603,22 @@
   "article_count": 1
  },
  {
-  "event_id": 19,
-  "title": "Egypt-U.S. joint drill Bright Star simulates real battles",
-  "description": "Egypt-U.S. joint drill Bright Star simulates real battles（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-09-18T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1210,
+  "title": "Palestinians clash with Israeli soldiers after protest against Pence visit",
+  "description": "Palestinians clash with Israeli soldiers after protest against Pence visit（來源：Xinhua，原文語言：en）",
+  "started_at": "2018-01-24T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
-   "EG"
+   "IL"
   ],
-  "category": "military",
+  "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://www.xinhuanet.com/english/2017-09/18/c_136618525.htm",
-    "fact": "Egypt-U.S. joint drill Bright Star simulates real battles",
+    "url": "http://www.xinhuanet.com/english/world/2018-01/24/c_136919909.htm",
+    "fact": "Palestinians clash with Israeli soldiers after protest against Pence visit",
     "lang": "en",
     "source": "Xinhua",
     "status": "reported"
@@ -496,22 +629,48 @@
   "article_count": 1
  },
  {
-  "event_id": 20,
-  "title": "MPs say Brexit referendum led to public mistrust in government",
-  "description": "MPs say Brexit referendum led to public mistrust in government（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-04-12T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1211,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "UA"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a>",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1212,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm\" target=\"_blank\">Mixed reaction on London streets to British triggering Article 50</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm\" target=\"_blank\">Mixed reaction on London streets to British triggering Article 50</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EA",
   "countries": [
    "GB"
   ],
-  "category": "politics",
+  "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "http://www.xinhuanet.com/english/2017-04/12/c_136203242.htm",
-    "fact": "MPs say Brexit referendum led to public mistrust in government",
+    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136168987.htm\" target=\"_blank\">Mixed reaction on London streets to British triggering Article 50</a>",
     "lang": "en",
     "source": "Xinhua",
     "status": "reported"
@@ -522,102 +681,24 @@
   "article_count": 1
  },
  {
-  "event_id": 22,
-  "title": "Rosatom begins startup of first power unit at Akkuyu plant in Turkey",
-  "description": "Rosatom begins startup of first power unit at Akkuyu plant in Turkey（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:22:15+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
+  "event_id": 1213,
+  "title": "Speaker of Hungarian Parliament addresses in Budapest",
+  "description": "Speaker of Hungarian Parliament addresses in Budapest（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-10-28T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
   "countries": [
-   "TR"
+   "HU"
   ],
-  "category": "energy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242019",
-    "fact": "Rosatom begins startup of first power unit at Akkuyu plant in Turkey",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 23,
-  "title": "Ukraine attacks Energodar one hour after city got heat running again — governor",
-  "description": "Ukraine attacks Energodar one hour after city got heat running again — governor（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T21:08:57+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242249",
-    "fact": "Ukraine attacks Energodar one hour after city got heat running again — governor",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 24,
-  "title": "Senior Cuban diplomat says Havana ready to win prevail over US following attack",
-  "description": "Senior Cuban diplomat says Havana ready to win prevail over US following attack（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:44:10+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242051",
-    "fact": "Senior Cuban diplomat says Havana ready to win prevail over US following attack",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 25,
-  "title": "Death toll from conflict in Gaza rises to 75,000 — Health Ministry",
-  "description": "Death toll from conflict in Gaza rises to 75,000 — Health Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T23:06:39+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
+  "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242345",
-    "fact": "Death toll from conflict in Gaza rises to 75,000 — Health Ministry",
+    "url": "http://www.xinhuanet.com/english/2017-10/28/c_136711043.htm",
+    "fact": "Speaker of Hungarian Parliament addresses in Budapest",
     "lang": "en",
-    "source": "TASS",
+    "source": "Xinhua",
     "status": "reported"
    }
   ],
@@ -626,24 +707,24 @@
   "article_count": 1
  },
  {
-  "event_id": 26,
-  "title": "US nuclear submarine base could become target for Cuban retaliatory strike, expert says",
-  "description": "US nuclear submarine base could become target for Cuban retaliatory strike, expert says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:34:53+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
+  "event_id": 1214,
+  "title": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems",
+  "description": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-10-23T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
   "countries": [
-   "RU"
+   "JP"
   ],
-  "category": "military",
+  "category": "society",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242039",
-    "fact": "US nuclear submarine base could become target for Cuban retaliatory strike, expert says",
+    "url": "http://www.xinhuanet.com/english/2017-10/23/c_136699146.htm",
+    "fact": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems",
     "lang": "en",
-    "source": "TASS",
+    "source": "Xinhua",
     "status": "reported"
    }
   ],
@@ -652,167 +733,11 @@
   "article_count": 1
  },
  {
-  "event_id": 27,
-  "title": "US launched precision strike against Cuba, Trump says",
-  "description": "US launched precision strike against Cuba, Trump says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T15:20:44+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2241879",
-    "fact": "US launched precision strike against Cuba, Trump says",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 28,
-  "title": "Cuban troops on full combat readiness after US strike — Diaz-Canel",
-  "description": "Cuban troops on full combat readiness after US strike — Diaz-Canel（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:50:23+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242211",
-    "fact": "Cuban troops on full combat readiness after US strike — Diaz-Canel",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 29,
-  "title": "Su-57D twin-seat fighter is currently undergoing testing — Rostec CEO",
-  "description": "Su-57D twin-seat fighter is currently undergoing testing — Rostec CEO（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T14:44:37+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2241853",
-    "fact": "Su-57D twin-seat fighter is currently undergoing testing — Rostec CEO",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 30,
-  "title": "Malva, Giatsint-K self-propelled guns receive enhanced protection — Rostec CEO",
-  "description": "Malva, Giatsint-K self-propelled guns receive enhanced protection — Rostec CEO（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:15:05+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242003",
-    "fact": "Malva, Giatsint-K self-propelled guns receive enhanced protection — Rostec CEO",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 31,
-  "title": "US lies about offensive weapons on Cuba to justify aggression — minister",
-  "description": "US lies about offensive weapons on Cuba to justify aggression — minister（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T23:53:18+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242373",
-    "fact": "US lies about offensive weapons on Cuba to justify aggression — minister",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 32,
-  "title": "US market opens in the red after strike on Cuba",
-  "description": "US market opens in the red after strike on Cuba（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T23:52:07+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242377",
-    "fact": "US market opens in the red after strike on Cuba",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 33,
-  "title": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
-  "description": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T23:25:33+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1215,
+  "title": "Kalashnikov Group delivers in full on 2026 contracts for Skat drone",
+  "description": "Kalashnikov Group delivers in full on 2026 contracts for Skat drone（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T22:26:04+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "RU"
@@ -822,8 +747,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/defense/2242361",
-    "fact": "Deliveries under state defense order grew to $100 bln in 2026 — Russia’s First Deputy PM",
+    "url": "https://tass.com/defense/2242287",
+    "fact": "Kalashnikov Group delivers in full on 2026 contracts for Skat drone",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -834,245 +759,11 @@
   "article_count": 1
  },
  {
-  "event_id": 34,
-  "title": "US warplanes strike Cuban military facility, injure one person — president",
-  "description": "US warplanes strike Cuban military facility, injure one person — president（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:35:44+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242205",
-    "fact": "US warplanes strike Cuban military facility, injure one person — president",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 37,
-  "title": "Lufthansa Group suspends flights in Havana’s airspace",
-  "description": "Lufthansa Group suspends flights in Havana’s airspace（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T22:43:55+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "science",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242325",
-    "fact": "Lufthansa Group suspends flights in Havana’s airspace",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 38,
-  "title": "Restoration of Russia-EU ties depends on Europe — Putin",
-  "description": "Restoration of Russia-EU ties depends on Europe — Putin（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:57:16+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242073",
-    "fact": "Restoration of Russia-EU ties depends on Europe — Putin",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 40,
-  "title": "IN BRIEF: What we know about US strike against Cuba",
-  "description": "IN BRIEF: What we know about US strike against Cuba（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T16:07:52+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2241931",
-    "fact": "IN BRIEF: What we know about US strike against Cuba",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 41,
-  "title": "New guided projectile developed for Russian artillery — Rostec CEO",
-  "description": "New guided projectile developed for Russian artillery — Rostec CEO（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:13:14+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242221",
-    "fact": "New guided projectile developed for Russian artillery — Rostec CEO",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 42,
-  "title": "SPK-64150 self-propelled floating crane commissioned into Russian Navy",
-  "description": "SPK-64150 self-propelled floating crane commissioned into Russian Navy（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T22:59:11+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242335",
-    "fact": "SPK-64150 self-propelled floating crane commissioned into Russian Navy",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 43,
-  "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
-  "description": "Trump administration warned Congress about impending attack on Cuba — newspaper（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T21:46:10+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242265",
-    "fact": "Trump administration warned Congress about impending attack on Cuba — newspaper",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 44,
-  "title": "Havana International Airport operating normally, air traffic controllers say",
-  "description": "Havana International Airport operating normally, air traffic controllers say（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T16:37:35+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "PA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2241951",
-    "fact": "Havana International Airport operating normally, air traffic controllers say",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 45,
-  "title": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
-  "description": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:31:16+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242203",
-    "fact": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 46,
-  "title": "Minsk, Moscow discuss reliability of oil and gas supplies",
-  "description": "Minsk, Moscow discuss reliability of oil and gas supplies（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:54:34+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1216,
+  "title": "Gas reserves in European UGS to decline even faster after Russian LNG phase-out — Novak",
+  "description": "Gas reserves in European UGS to decline even faster after Russian LNG phase-out — Novak（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T22:22:17+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "RU"
@@ -1082,8 +773,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242215",
-    "fact": "Minsk, Moscow discuss reliability of oil and gas supplies",
+    "url": "https://tass.com/economy/2242277",
+    "fact": "Gas reserves in European UGS to decline even faster after Russian LNG phase-out — Novak",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -1094,220 +785,11 @@
   "article_count": 1
  },
  {
-  "event_id": 47,
-  "title": "Shipping via Northern Sea Route to grow 20% to 44 million tonnes in 2026 — Novak",
-  "description": "Shipping via Northern Sea Route to grow 20% to 44 million tonnes in 2026 — Novak（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T16:43:03+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "trade",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2241957",
-    "fact": "Shipping via Northern Sea Route to grow 20% to 44 million tonnes in 2026 — Novak",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 48,
-  "title": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
-  "description": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T21:35:15+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242261",
-    "fact": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 50,
-  "title": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
-  "description": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:14:55+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242179",
-    "fact": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 51,
-  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-  "description": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:10:40+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CN",
-   "RU"
-  ],
-  "category": "energy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242173",
-    "fact": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 52,
-  "title": "Situation with utility outage in Dudinka is obvious negligence, Putin says",
-  "description": "Situation with utility outage in Dudinka is obvious negligence, Putin says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T01:00:10+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/society/2242421",
-    "fact": "Situation with utility outage in Dudinka is obvious negligence, Putin says",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 53,
-  "title": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM",
-  "description": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:06:21+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242169",
-    "fact": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 54,
-  "title": "US release of drone photos was merely pretext for strikes on Cuba — expert",
-  "description": "US release of drone photos was merely pretext for strikes on Cuba — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:59:55+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242247",
-    "fact": "US release of drone photos was merely pretext for strikes on Cuba — expert",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 55,
-  "title": "US strike hits densely populated area in Havana — Cuban authorities",
-  "description": "US strike hits densely populated area in Havana — Cuban authorities（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:11:50+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242223",
-    "fact": "US strike hits densely populated area in Havana — Cuban authorities",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 56,
+  "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "description": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry（來源：TASS，原文語言：en）",
   "started_at": "2026-12-28T21:45:43+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "CN",
@@ -1330,22 +812,22 @@
   "article_count": 1
  },
  {
-  "event_id": 57,
-  "title": "Number of Kiev’s strikes on LPR drops sharply during ceasefire — expert",
-  "description": "Number of Kiev’s strikes on LPR drops sharply during ceasefire — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:51:21+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1217,
+  "title": "Situation in Havana remains fully under control following US strike — Russian ambassador",
+  "description": "Situation in Havana remains fully under control following US strike — Russian ambassador（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T22:11:23+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
-   "UA"
+   "RU"
   ],
-  "category": "military",
+  "category": "diplomacy",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242067",
-    "fact": "Number of Kiev’s strikes on LPR drops sharply during ceasefire — expert",
+    "url": "https://tass.com/politics/2242269",
+    "fact": "Situation in Havana remains fully under control following US strike — Russian ambassador",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -1356,11 +838,89 @@
   "article_count": 1
  },
  {
-  "event_id": 58,
+  "event_id": 1218,
+  "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
+  "description": "Trump administration warned Congress about impending attack on Cuba — newspaper（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T21:46:10+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242265",
+    "fact": "Trump administration warned Congress about impending attack on Cuba — newspaper",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1221,
+  "title": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
+  "description": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T21:35:15+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "diplomacy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242261",
+    "fact": "Cuba posed threat to two US NPPs, oil refinery — US envoy to UN",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1222,
+  "title": "Putin tasked government to ensure transport accessibility of Kaliningrad — PM",
+  "description": "Putin tasked government to ensure transport accessibility of Kaliningrad — PM（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T21:28:51+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242253",
+    "fact": "Putin tasked government to ensure transport accessibility of Kaliningrad — PM",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1223,
   "title": "UK authorities say they did not participate in US attack on Cuba",
   "description": "UK authorities say they did not participate in US attack on Cuba（來源：TASS，原文語言：en）",
   "started_at": "2026-12-28T21:24:08+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "CU",
@@ -1383,22 +943,22 @@
   "article_count": 1
  },
  {
-  "event_id": 59,
-  "title": "Putin tasked government to ensure transport accessibility of Kaliningrad — PM",
-  "description": "Putin tasked government to ensure transport accessibility of Kaliningrad — PM（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T21:28:51+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1225,
+  "title": "US release of drone photos was merely pretext for strikes on Cuba — expert",
+  "description": "US release of drone photos was merely pretext for strikes on Cuba — expert（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:59:55+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
-   "RU"
+   "CU"
   ],
-  "category": "politics",
-  "importance": 1,
+  "category": "military",
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242253",
-    "fact": "Putin tasked government to ensure transport accessibility of Kaliningrad — PM",
+    "url": "https://tass.com/world/2242247",
+    "fact": "US release of drone photos was merely pretext for strikes on Cuba — expert",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -1409,53 +969,22 @@
   "article_count": 1
  },
  {
-  "event_id": 49,
-  "title": "Germany using Poland, Romania as shield to protect itself — SVR",
-  "description": "Germany using Poland, Romania as shield to protect itself — SVR（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:06:37+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1224,
+  "title": "Ukraine attacks Energodar one hour after city got heat running again — governor",
+  "description": "Ukraine attacks Energodar one hour after city got heat running again — governor（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T21:08:57+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
-   "DE",
-   "IL",
-   "PL",
-   "RO",
-   "RU"
+   "UA"
   ],
   "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2241989",
-    "fact": "Germany using Poland, Romania as shield to protect itself — SVR",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 35,
-  "title": "Putin admits problems facing Russia-Slovakia relations",
-  "description": "Putin admits problems facing Russia-Slovakia relations（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T17:45:32+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
-  "region": "RC",
-  "countries": [
-   "RU",
-   "SK"
-  ],
-  "category": "politics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2242061",
-    "fact": "Putin admits problems facing Russia-Slovakia relations",
+    "url": "https://tass.com/politics/2242249",
+    "fact": "Ukraine attacks Energodar one hour after city got heat running again — governor",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -1463,14 +992,40 @@
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 2
+  "article_count": 1
  },
  {
-  "event_id": 60,
+  "event_id": 1226,
+  "title": "Supercam drones talk to each other using AI — Rostec CEO",
+  "description": "Supercam drones talk to each other using AI — Rostec CEO（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:57:27+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/defense/2242245",
+    "fact": "Supercam drones talk to each other using AI — Rostec CEO",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1228,
   "title": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
   "description": "Rostec’s self-homing warheads are AI-driven — Rostec CEO（來源：TASS，原文語言：en）",
   "started_at": "2026-12-28T20:37:29+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "RU"
@@ -1492,11 +1047,37 @@
   "article_count": 1
  },
  {
-  "event_id": 61,
-  "title": "Kalashnikov Group delivers in full on 2026 contracts for Skat drone",
-  "description": "Kalashnikov Group delivers in full on 2026 contracts for Skat drone（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T22:26:04+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1229,
+  "title": "IN BRIEF: Key statements by Deputy Prime Minister Novak in an interview with media",
+  "description": "IN BRIEF: Key statements by Deputy Prime Minister Novak in an interview with media（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:37:18+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242233",
+    "fact": "IN BRIEF: Key statements by Deputy Prime Minister Novak in an interview with media",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1232,
+  "title": "New guided projectile developed for Russian artillery — Rostec CEO",
+  "description": "New guided projectile developed for Russian artillery — Rostec CEO（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:13:14+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "RU"
@@ -1506,8 +1087,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/defense/2242287",
-    "fact": "Kalashnikov Group delivers in full on 2026 contracts for Skat drone",
+    "url": "https://tass.com/defense/2242221",
+    "fact": "New guided projectile developed for Russian artillery — Rostec CEO",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -1518,22 +1099,387 @@
   "article_count": 1
  },
  {
-  "event_id": 62,
-  "title": "Number of injured in Ukrainian attack on Rostov-on-Don rises to nine",
-  "description": "Number of injured in Ukrainian attack on Rostov-on-Don rises to nine（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T15:33:17+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1230,
+  "title": "Rubio notified Cuban government about impending US strikes — NBC",
+  "description": "Rubio notified Cuban government about impending US strikes — NBC（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:33:57+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242229",
+    "fact": "Rubio notified Cuban government about impending US strikes — NBC",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1233,
+  "title": "US strike hits densely populated area in Havana — Cuban authorities",
+  "description": "US strike hits densely populated area in Havana — Cuban authorities（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:11:50+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242223",
+    "fact": "US strike hits densely populated area in Havana — Cuban authorities",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1237,
+  "title": "Cuban troops on full combat readiness after US strike — Diaz-Canel",
+  "description": "Cuban troops on full combat readiness after US strike — Diaz-Canel（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:50:23+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242211",
+    "fact": "Cuban troops on full combat readiness after US strike — Diaz-Canel",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1235,
+  "title": "Minsk, Moscow discuss reliability of oil and gas supplies",
+  "description": "Minsk, Moscow discuss reliability of oil and gas supplies（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:54:34+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242215",
+    "fact": "Minsk, Moscow discuss reliability of oil and gas supplies",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1238,
+  "title": "US warplanes strike Cuban military facility, injure one person — president",
+  "description": "US warplanes strike Cuban military facility, injure one person — president（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:35:44+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242205",
+    "fact": "US warplanes strike Cuban military facility, injure one person — president",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1239,
+  "title": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
+  "description": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:31:16+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "diplomacy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242203",
+    "fact": "Ruble’s share in Russian export settlements reaches 64% — Deputy PM Novak",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1240,
+  "title": "Russia enters new level of energy infrastructure security — Deputy PM Novak",
+  "description": "Russia enters new level of energy infrastructure security — Deputy PM Novak（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:29:50+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "energy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242201",
+    "fact": "Russia enters new level of energy infrastructure security — Deputy PM Novak",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1241,
+  "title": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+  "description": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:23:25+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "UA"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242197",
+    "fact": "Kiev conducts troop rotation, recovers dead soldiers during ceasefire — expert",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1242,
+  "title": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
+  "description": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:14:55+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "UA"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242179",
+    "fact": "Geran drones hit Ukrainian drone maintenance facility in Dnepropetrovsk Region",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1244,
+  "title": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM",
+  "description": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:06:21+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242169",
+    "fact": "Putin discusses prospects of reviving Russia-EU relations at Moscow talks with Slovak PM",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1245,
+  "title": "Rosatom offers layout plan to Turkey for four-unit nuclear plant",
+  "description": "Rosatom offers layout plan to Turkey for four-unit nuclear plant（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T18:51:17+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "TR"
+  ],
+  "category": "diplomacy",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242149",
+    "fact": "Rosatom offers layout plan to Turkey for four-unit nuclear plant",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1219,
+  "title": "Putin admits problems facing Russia-Slovakia relations",
+  "description": "Putin admits problems facing Russia-Slovakia relations（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T17:45:32+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU",
+   "SK"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242061",
+    "fact": "Putin admits problems facing Russia-Slovakia relations",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 1246,
+  "title": "US strike on Havana first direct confrontation between two countries in Cuba — media",
+  "description": "US strike on Havana first direct confrontation between two countries in Cuba — media（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T18:41:09+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242139",
+    "fact": "US strike on Havana first direct confrontation between two countries in Cuba — media",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1250,
+  "title": "Putin, Fico to discuss conflict in Ukraine in all details — Kremlin aide",
+  "description": "Putin, Fico to discuss conflict in Ukraine in all details — Kremlin aide（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T18:03:46+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "UA"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242109",
+    "fact": "Putin, Fico to discuss conflict in Ukraine in all details — Kremlin aide",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1249,
+  "title": "Putin, Fico to discuss Russia-EU relations — Kremlin aide",
+  "description": "Putin, Fico to discuss Russia-EU relations — Kremlin aide（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T18:05:06+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
   ],
   "category": "society",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/politics/2241889",
-    "fact": "Number of injured in Ukrainian attack on Rostov-on-Don rises to nine",
+    "url": "https://tass.com/politics/2242115",
+    "fact": "Putin, Fico to discuss Russia-EU relations — Kremlin aide",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -1544,22 +1490,76 @@
   "article_count": 1
  },
  {
-  "event_id": 63,
-  "title": "Russia continues to export diesel — deputy PM Novak",
-  "description": "Russia continues to export diesel — deputy PM Novak（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T16:48:46+08:00",
-  "updated_at": "2026-12-29T01:09:45.480906+08:00",
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:24:37+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "IQ",
+   "RU",
+   "UA"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242225",
+    "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 4
+ },
+ {
+  "event_id": 1251,
+  "title": "Restoration of Russia-EU ties depends on Europe — Putin",
+  "description": "Restoration of Russia-EU ties depends on Europe — Putin（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T17:57:16+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "RC",
   "countries": [
    "RU"
   ],
-  "category": "trade",
+  "category": "society",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/economy/2241963",
-    "fact": "Russia continues to export diesel — deputy PM Novak",
+    "url": "https://tass.com/politics/2242073",
+    "fact": "Restoration of Russia-EU ties depends on Europe — Putin",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1252,
+  "title": "Russian Deputy PM Novak calls Europe’s rejection of Russian LNG ‘energy suicide’",
+  "description": "Russian Deputy PM Novak calls Europe’s rejection of Russian LNG ‘energy suicide’（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T17:53:59+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "energy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242063",
+    "fact": "Russian Deputy PM Novak calls Europe’s rejection of Russian LNG ‘energy suicide’",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
