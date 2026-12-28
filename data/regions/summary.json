@@ -1,0 +1,602 @@
+{
+ "EU": {
+  "region": "EU",
+  "n": 286,
+  "countries": 4,
+  "avg_imp": 2.6713286713286712,
+  "top_events": [
+   {
+    "event_id": 108,
+    "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU",
+     "CU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 109,
+    "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 112,
+    "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 114,
+    "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL",
+     "LB"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 95,
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "BD",
+     "IN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 130,
+    "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ],
+    "category": "military"
+   }
+  ]
+ },
+ "NA": {
+  "region": "NA",
+  "n": 110,
+  "countries": 1,
+  "avg_imp": 2.3,
+  "top_events": [
+   {
+    "event_id": 400,
+    "title": "UN urges ratification of cybercrime treaty as threat grows",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 401,
+    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 403,
+    "title": "Iran: Repression intensifies a year after protest crackdown",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IR"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 390,
+    "title": "Famine projected in three areas of South Sudan by March",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "SD",
+     "SS"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 405,
+    "title": "UN envoy urges stronger protection for children caught in armed conflict",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 406,
+    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ],
+    "category": "military"
+   }
+  ]
+ },
+ "RC": {
+  "region": "RC",
+  "n": 100,
+  "countries": 1,
+  "avg_imp": 1.53,
+  "top_events": [
+   {
+    "event_id": 26,
+    "title": "US nuclear submarine base could become target for Cuban retaliatory strike, expert says",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "RU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 34,
+    "title": "US warplanes strike Cuban military facility, injure one person — president",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "RU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 43,
+    "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 60,
+    "title": "Rostec’s self-homing warheads are AI-driven — Rostec CEO",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "RU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 68,
+    "title": "Molniya drone can down any Ukrainian UAV, including Hornet — UAV operator",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 73,
+    "title": "US warned Cuba in advance about planned strikes, says President Trump",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
+ "SA": {
+  "region": "SA",
+  "n": 60,
+  "countries": 1,
+  "avg_imp": 2.4833333333333334,
+  "top_events": [
+   {
+    "event_id": 315,
+    "title": "Six injured in shooting at gurdwara in California; one arrested",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "FR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 325,
+    "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 326,
+    "title": "Iran says it will continue nuclear activities 'stronger than before'",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 328,
+    "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IQ",
+     "IR"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 333,
+    "title": "U.S. launches military strike on Cuba, warns against retaliation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 334,
+    "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
+ "AF": {
+  "region": "AF",
+  "n": 30,
+  "countries": 1,
+  "avg_imp": 1.2,
+  "top_events": [
+   {
+    "event_id": 374,
+    "title": "Nigeria: In Kwara, Atiku Pledges to Tackle Insecurity, Restore Subsidies If Elected",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "NG"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 379,
+    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ZA"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 383,
+    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ET",
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 360,
+    "title": "Africa: All of Africa Today - December 28, 2026",
+    "importance": 1,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ZA"
+    ],
+    "category": "society"
+   },
+   {
+    "event_id": 361,
+    "title": "Angola: In Angola, One Candidate Needs a Push, the Other Is Hitching a Ride",
+    "importance": 1,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AO"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 362,
+    "title": "Ghana: Citizen Engagement in Ghana: Who Contacts Elected Officials and Why?",
+    "importance": 1,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GH"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
+ "EA": {
+  "region": "EA",
+  "n": 27,
+  "countries": 2,
+  "avg_imp": 2.2222222222222223,
+  "top_events": [
+   {
+    "event_id": 5,
+    "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 12,
+    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 7,
+    "title": "Typhoon Lan lashes central Japan, killing 2 and disrupting transport systems",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "JP"
+    ],
+    "category": "society"
+   },
+   {
+    "event_id": 18,
+    "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171059.htm\" target=\"_blank\">DPRK slams U.S. for orchestrating efforts to tighten financial sanctions against \nPyongyang</a>",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KP",
+     "US"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 1,
+    "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171628.htm\" target=\"_blank\">Kiev says ready for new truce with rebels in eastern Ukraine</a>",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2,
+    "title": "Speaker of Hungarian Parliament addresses in Budapest",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "HU"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
+ "ME": {
+  "region": "ME",
+  "n": 25,
+  "countries": 1,
+  "avg_imp": 2.64,
+  "top_events": [
+   {
+    "event_id": 143,
+    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 145,
+    "title": "Can Sudan’s war finally end in 2027?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 147,
+    "title": "China warns of countermeasures over proposed US AI chip restrictions",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 148,
+    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "QA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 160,
+    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 137,
+    "title": "US markets dip amid geopolitical tensions and Cuba military strike",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
+ "OC": {
+  "region": "OC",
+  "n": 19,
+  "countries": 1,
+  "avg_imp": 2.8947368421052633,
+  "top_events": [
+   {
+    "event_id": 356,
+    "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 358,
+    "title": "Fears of Middle East escalation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 344,
+    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN",
+     "IR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 354,
+    "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 350,
+    "title": "US launches strikes on Cuba in a major escalation",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 346,
+    "title": "What we know about the US strikes on Cuba",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   }
+  ]
+ }
+}

@@ -1,0 +1,592 @@
+{
+ "active": [
+  {
+   "forecast_id": 1,
+   "agent": "forecasting",
+   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 1.0,
+   "horizon": "7d",
+   "target_date": "2027-01-05",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 1.0
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 2,
+   "agent": "forecasting",
+   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 3,
+   "agent": "forecasting",
+   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 4,
+   "agent": "forecasting",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 1.0,
+   "horizon": "7d",
+   "target_date": "2027-01-05",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 1.0
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 5,
+   "agent": "forecasting",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 6,
+   "agent": "forecasting",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 7,
+   "agent": "forecasting",
+   "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 1.0,
+   "horizon": "7d",
+   "target_date": "2027-01-05",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 1.0
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 8,
+   "agent": "forecasting",
+   "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 9,
+   "agent": "forecasting",
+   "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 10,
+   "agent": "forecasting",
+   "statement": "事件「Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 1.0,
+   "horizon": "7d",
+   "target_date": "2027-01-05",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 1.0
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 11,
+   "agent": "forecasting",
+   "statement": "事件「Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 12,
+   "agent": "forecasting",
+   "statement": "事件「Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 13,
+   "agent": "forecasting",
+   "statement": "事件「EU sanctions bar Russia's flag and anthem at sports events」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 1.0,
+   "horizon": "7d",
+   "target_date": "2027-01-05",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 1.0
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 14,
+   "agent": "forecasting",
+   "statement": "事件「EU sanctions bar Russia's flag and anthem at sports events」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  },
+  {
+   "forecast_id": 15,
+   "agent": "forecasting",
+   "statement": "事件「EU sanctions bar Russia's flag and anthem at sports events」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:09:54.613600+08:00"
+  }
+ ],
+ "evaluated": [],
+ "accuracy": {
+  "total": 15,
+  "evaluated": 0,
+  "correct": 0,
+  "hit_rate": null,
+  "overdue_unjudged": 0
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "daily_strategic": null,
+ "daily_executive": null,
+ "trends_7d": [
+  {
+   "d": "2026-12-29",
+   "n": 657
+  }
+ ],
+ "by_topic_7d": [
+  {
+   "topic": "society",
+   "n": 254
+  },
+  {
+   "topic": "military",
+   "n": 214
+  },
+  {
+   "topic": "politics",
+   "n": 166
+  },
+  {
+   "topic": "science",
+   "n": 88
+  },
+  {
+   "topic": "diplomacy",
+   "n": 61
+  },
+  {
+   "topic": "energy",
+   "n": 55
+  },
+  {
+   "topic": "technology",
+   "n": 47
+  },
+  {
+   "topic": "trade",
+   "n": 33
+  },
+  {
+   "topic": "economics",
+   "n": 30
+  },
+  {
+   "topic": "finance",
+   "n": 27
+  },
+  {
+   "topic": "environment",
+   "n": 17
+  },
+  {
+   "topic": "history",
+   "n": 15
+  }
+ ]
+}
