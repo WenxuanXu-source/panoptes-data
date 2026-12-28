@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T18:28:33.364204+00:00",
+ "generated_at": "2026-12-28T18:55:03.617649+00:00",
  "system": "PANOPTES Core",
  "row_counts": {
   "articles": 677,
@@ -8,7 +8,7 @@
   "agent_runs": 28,
   "reports": 24,
   "forecasts": 30,
-  "sources": 0,
+  "sources": 65,
   "knowledge_entities": 98,
   "knowledge_edges": 181,
   "integration_events": 136,
@@ -46,11 +46,11 @@
   },
   "gdelt": {
    "status": "degraded",
-   "checked_at": "2026-12-29T02:28:15.989532+08:00"
+   "checked_at": "2026-12-29T02:55:03.578096+08:00"
   },
   "gdelt_topics": {
    "status": "degraded",
-   "checked_at": "2026-12-29T02:28:15.995113+08:00"
+   "checked_at": "2026-12-29T02:55:03.574666+08:00"
   },
   "guardian": {
    "status": "ok",
@@ -120,6 +120,41 @@
    "finished_at": null
   },
   {
+   "kind": "collect.rss",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "collect.gdelt_core",
+   "status": "ok",
+   "finished_at": "2026-12-29T02:55:03.621196+08:00"
+  },
+  {
+   "kind": "collect.gdelt_topics",
+   "status": "ok",
+   "finished_at": "2026-12-29T02:55:03.606840+08:00"
+  },
+  {
+   "kind": "intel.alerts",
+   "status": "ok",
+   "finished_at": "2026-12-29T02:40:03.680559+08:00"
+  },
+  {
+   "kind": "process.events",
+   "status": "ok",
+   "finished_at": "2026-12-29T02:40:04.094368+08:00"
+  },
+  {
+   "kind": "collect.gdelt_core",
+   "status": "ok",
+   "finished_at": "2026-12-29T02:40:03.566813+08:00"
+  },
+  {
+   "kind": "system.publish",
+   "status": "ok",
+   "finished_at": "2026-12-29T02:28:37.251337+08:00"
+  },
+  {
    "kind": "intel.alerts",
    "status": "ok",
    "finished_at": "2026-12-29T02:28:33.356484+08:00"
@@ -128,41 +163,6 @@
    "kind": "process.events",
    "status": "ok",
    "finished_at": "2026-12-29T02:28:33.347715+08:00"
-  },
-  {
-   "kind": "collect.rss",
-   "status": "ok",
-   "finished_at": "2026-12-29T02:28:32.815261+08:00"
-  },
-  {
-   "kind": "collect.gdelt_topics",
-   "status": "ok",
-   "finished_at": "2026-12-29T02:28:15.997474+08:00"
-  },
-  {
-   "kind": "collect.gdelt_core",
-   "status": "ok",
-   "finished_at": "2026-12-29T02:28:15.992432+08:00"
-  },
-  {
-   "kind": "collect.gdelt_core",
-   "status": "error",
-   "finished_at": "2026-12-29T02:25:03.479015+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2026-12-29T02:18:55.302165+08:00"
-  },
-  {
-   "kind": "integration.pull_argus",
-   "status": "ok",
-   "finished_at": "2026-12-29T02:18:47.262020+08:00"
-  },
-  {
-   "kind": "intel.alerts",
-   "status": "ok",
-   "finished_at": "2026-12-29T02:18:36.318017+08:00"
   }
  ]
 }
