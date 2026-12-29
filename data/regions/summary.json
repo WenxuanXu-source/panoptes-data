@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1699,
+  "n": 1709,
   "countries": 3,
-  "avg_imp": 2.1400824014125956,
+  "avg_imp": 2.1369221767115274,
   "top_events": [
    {
     "event_id": 1298,
@@ -111,9 +111,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 603,
+  "n": 612,
   "countries": 1,
-  "avg_imp": 2.2338308457711444,
+  "avg_imp": 2.2336601307189543,
   "top_events": [
    {
     "event_id": 2058,
@@ -162,7 +162,7 @@
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 19,
+    "article_count": 23,
     "countries": [
      "BY",
      "CN",
@@ -204,9 +204,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 502,
+  "n": 505,
   "countries": 3,
-  "avg_imp": 2.0657370517928286,
+  "avg_imp": 2.0693069306930694,
   "top_events": [
    {
     "event_id": 2220,
@@ -410,9 +410,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 100,
+  "n": 102,
   "countries": 1,
-  "avg_imp": 2.39,
+  "avg_imp": 2.4019607843137254,
   "top_events": [
    {
     "event_id": 1547,

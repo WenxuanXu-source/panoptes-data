@@ -1,5 +1,34 @@
 [
  {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "by_country": {
+   "US": [
+    {
+     "source": "The New York Times (World)",
+     "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Washington Post (World)",
+     "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
@@ -29,7 +58,7 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "川普夜襲古巴決策內幕 華爾街日報：海湖俱樂部臨時戰情室下令",
+     "title": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低",
      "lang": "zh",
      "verification": "reported"
     },
@@ -41,37 +70,8 @@
     },
     {
      "source": "自由時報",
-     "title": "美股收盤》AI資安危機、地緣政治緊張！費半跌近2％ 台積電ADR走低",
+     "title": "川普夜襲古巴決策內幕 華爾街日報：海湖俱樂部臨時戰情室下令",
      "lang": "zh",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "by_country": {
-   "US": [
-    {
-     "source": "The Washington Post (World)",
-     "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "ABC News",
-     "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Washington Post (World)",
-     "title": "Taiwan admonishes Trump for reference to island as part of China",
-     "lang": "en",
      "verification": "reported"
     }
    ]
@@ -99,7 +99,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "A UN vote on Palestine underlines America’s weakening clout",
+     "title": "Cold war deterrence doesn’t work any more",
      "lang": "en",
      "verification": "reported"
     }
@@ -119,7 +119,7 @@
     },
     {
      "source": "France 24",
-     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -239,7 +239,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -290,13 +290,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "title": "Australia prepares for a lonelier, harsher world",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "Australia prepares for a lonelier, harsher world",
+     "title": "China’s stunning new campaign to turn the world against Taiwan",
      "lang": "en",
      "verification": "reported"
     }
@@ -390,13 +390,13 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Georgia's surrogacy industry is booming but at what cost?",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Deutsche Welle",
-     "title": "Georgia's surrogacy industry is booming but at what cost?",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     },
@@ -456,6 +456,12 @@
    "KR": [
     {
      "source": "Yonhap News",
+     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
      "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
@@ -463,12 +469,6 @@
     {
      "source": "Yonhap News",
      "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
      "lang": "en",
      "verification": "reported"
     }
@@ -531,13 +531,13 @@
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "title": "Leaders around the globe criticize US attack on Cuba",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
      "lang": "en",
      "verification": "reported"
     }
@@ -551,13 +551,13 @@
     },
     {
      "source": "自由時報",
-     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
      "lang": "zh",
      "verification": "reported"
     }
@@ -574,19 +574,19 @@
    "US": [
     {
      "source": "The New York Times (World)",
-     "title": "Here’s the latest.",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The New York Times (World)",
      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The New York Times (World)",
-     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The New York Times (World)",
+     "title": "Here’s the latest.",
      "lang": "en",
      "verification": "reported"
     }

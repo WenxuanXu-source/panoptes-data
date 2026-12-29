@@ -303,30 +303,6 @@
   "approx": true
  },
  {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 19,
-  "lat": 40.5,
-  "lon": 31.1,
-  "approx": true
- },
- {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
@@ -359,6 +335,30 @@
   "article_count": 48,
   "lat": 31.3,
   "lon": 47.7,
+  "approx": true
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 23,
+  "lat": 40.5,
+  "lon": 31.1,
   "approx": true
  },
  {

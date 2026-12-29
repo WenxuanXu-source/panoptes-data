@@ -1,5 +1,62 @@
 [
  {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n特朗普將聯準會視為對美國最大的敵人，而非中國和俄國。此事件在美國媒體中有所報導，顯示了特朗普對於聯準會政策的強烈反感。\n\n### ②各方共識：\n特朗普均認為聯準會是對美國的最大威脅之一，未有爭議點。\n\n### ③各方分歧：\n其他國家和地區的媒體並未提及此事件。例如，在英國、德國、法國、澳洲、日本、韓國以及台灣的媒體中，均未找到相關報導。\n\n### ④缺席觀點：\n在美國之外的國家或地區，包括英國、德國、法國、澳洲、日本、韓國以及台灣等，均無提及此事件。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 17,
+   "source_countries": {
+    "US": 17
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 23,
+  "source_countries": {
+   "US": 23
+  }
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
@@ -67,63 +124,6 @@
   "source_countries": {
    "KR": 16,
    "TW": 32
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n特朗普將聯準會視為對美國最大的敵人，而非中國和俄國。此事件在美國媒體中有所報導，顯示了特朗普對於聯準會政策的強烈反感。\n\n### ②各方共識：\n特朗普均認為聯準會是對美國的最大威脅之一，未有爭議點。\n\n### ③各方分歧：\n其他國家和地區的媒體並未提及此事件。例如，在英國、德國、法國、澳洲、日本、韓國以及台灣的媒體中，均未找到相關報導。\n\n### ④缺席觀點：\n在美國之外的國家或地區，包括英國、德國、法國、澳洲、日本、韓國以及台灣等，均無提及此事件。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
-   "article_count": 17,
-   "source_countries": {
-    "US": 17
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 19,
-  "source_countries": {
-   "US": 19
   }
  },
  {
@@ -915,6 +915,80 @@
   }
  },
  {
+  "event_id": 4557,
+  "title": "Sophisticated hacking tool found on Grazia website",
+  "description": "Sophisticated hacking tool found on Grazia website（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T06:33:11+08:00",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "diplomacy",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
+    "fact": "Sophisticated hacking tool found on Grazia website",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "AU": 1
+  }
+ },
+ {
+  "event_id": 4541,
+  "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
+  "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-30T07:00:00+08:00",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983350",
+    "fact": "[Graphic News] South Korea’s top 10 sports stars of 2026",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
   "event_id": 4503,
   "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
   "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
@@ -949,43 +1023,6 @@
   "article_count": 1,
   "source_countries": {
    "GB": 1
-  }
- },
- {
-  "event_id": 4505,
-  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T05:44:57+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
   }
  },
  {
@@ -1026,14 +1063,14 @@
   }
  },
  {
-  "event_id": 4487,
-  "title": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
-  "description": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-23T17:49:12+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
+  "event_id": 4505,
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:44:57+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "ME",
   "countries": [
-   "DE"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -1042,10 +1079,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/das-sind-die-10-besten-theater-stuecke-2026-accg-201730238.html",
-    "fact": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "lang": "en",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1059,7 +1096,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "DE": 1
+   "QA": 1
   }
  },
  {
@@ -1100,6 +1137,43 @@
   }
  },
  {
+  "event_id": 4487,
+  "title": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
+  "description": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-23T17:49:12+08:00",
+  "updated_at": "2026-12-30T06:16:32.157976+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/das-sind-die-10-besten-theater-stuecke-2026-accg-201730238.html",
+    "fact": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
   "event_id": 4453,
   "title": "J&J moves ahead with $5.5 billion talc settlement",
   "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
@@ -1137,43 +1211,6 @@
   }
  },
  {
-  "event_id": 4462,
-  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T04:58:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
-    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
   "event_id": 4465,
   "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
   "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
@@ -1194,6 +1231,43 @@
     "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
     "lang": "de",
     "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4462,
+  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T04:58:00+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
+    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
     "status": "reported"
    }
   ],
@@ -1282,82 +1356,6 @@
   "article_count": 1,
   "source_countries": {
    "US": 1
-  }
- },
- {
-  "event_id": 4443,
-  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T04:38:08+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
-    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-    "lang": "fr",
-    "source": "Le Monde",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 1543,
-  "title": "Trump can’t bomb Cuba into becoming a democracy",
-  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-28T19:10:00+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "OC",
-  "countries": [
-   "CU",
-   "GB",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Trump can’t bomb Cuba into becoming a democracy",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 5,
-  "source_countries": {
-   "AU": 5
   }
  }
 ]
