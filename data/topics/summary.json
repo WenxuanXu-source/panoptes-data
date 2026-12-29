@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1407,
+  "n": 1216,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 995,
+  "n": 799,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 759,
+  "n": 609,
   "top_events": [
    {
     "event_id": 1227,
@@ -156,17 +156,6 @@
      "RU",
      "SE",
      "UA"
-    ]
-   },
-   {
-    "event_id": 1321,
-    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "BD",
-     "IN"
     ]
    },
    {
@@ -206,12 +195,30 @@
      "RU",
      "US"
     ]
+   },
+   {
+    "event_id": 2092,
+    "title": "Trump says Fed a bigger enemy to US than China, Russia",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "BY",
+     "CN",
+     "CU",
+     "HK",
+     "IR",
+     "RU",
+     "TW",
+     "UA",
+     "US"
+    ]
    }
   ]
  },
  "technology": {
   "topic": "technology",
-  "n": 252,
+  "n": 217,
   "top_events": [
    {
     "event_id": 1618,
@@ -267,65 +274,9 @@
    }
   ]
  },
- "science": {
-  "topic": "science",
-  "n": 209,
-  "top_events": [
-   {
-    "event_id": 1624,
-    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 3979,
-    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MM"
-    ]
-   },
-   {
-    "event_id": 1638,
-    "title": "WHO experts to travel to China",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   },
-   {
-    "event_id": 1852,
-    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CA"
-    ]
-   },
-   {
-    "event_id": 2323,
-    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   }
-  ]
- },
  "energy": {
   "topic": "energy",
-  "n": 207,
+  "n": 157,
   "top_events": [
    {
     "event_id": 1243,
@@ -383,7 +334,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 198,
+  "n": 140,
   "top_events": [
    {
     "event_id": 1220,
@@ -404,8 +355,9 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 27,
+    "article_count": 32,
     "countries": [
+     "BY",
      "CN",
      "CU",
      "FR",
@@ -462,9 +414,65 @@
    }
   ]
  },
+ "science": {
+  "topic": "science",
+  "n": 121,
+  "top_events": [
+   {
+    "event_id": 1624,
+    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 3979,
+    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MM"
+    ]
+   },
+   {
+    "event_id": 1638,
+    "title": "WHO experts to travel to China",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CA"
+    ]
+   },
+   {
+    "event_id": 2323,
+    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   }
+  ]
+ },
  "trade": {
   "topic": "trade",
-  "n": 141,
+  "n": 112,
   "top_events": [
    {
     "event_id": 1628,
@@ -521,14 +529,14 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 124,
+  "n": 96,
   "top_events": [
    {
     "event_id": 1348,
     "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "importance": 4,
     "status": "developing",
-    "article_count": 4,
+    "article_count": 5,
     "countries": [
      "FI",
      "RU",
@@ -579,7 +587,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 120,
+  "n": 94,
   "top_events": [
    {
     "event_id": 1475,
@@ -635,7 +643,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 64,
+  "n": 53,
   "top_events": [
    {
     "event_id": 2234,
@@ -695,7 +703,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 63,
+  "n": 46,
   "top_events": [
    {
     "event_id": 1803,

@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1639,
-  "countries": 4,
-  "avg_imp": 2.25869432580842,
+  "n": 1399,
+  "countries": 3,
+  "avg_imp": 2.1522516082916368,
   "top_events": [
    {
     "event_id": 1298,
@@ -37,18 +37,6 @@
     "category": "politics"
    },
    {
-    "event_id": 1321,
-    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "BD",
-     "IN"
-    ],
-    "category": "politics"
-   },
-   {
     "event_id": 1371,
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
@@ -76,20 +64,6 @@
     "category": "politics"
    },
    {
-    "event_id": 1366,
-    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "FI",
-     "PL",
-     "RU",
-     "UA"
-    ],
-    "category": "politics"
-   },
-   {
     "event_id": 1679,
     "title": "SARS outbreak contained worldwide",
     "importance": 5,
@@ -102,14 +76,40 @@
      "US"
     ],
     "category": "military"
+   },
+   {
+    "event_id": 1366,
+    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "FI",
+     "PL",
+     "RU",
+     "UA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1321,
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "BD",
+     "IN"
+    ],
+    "category": "politics"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 607,
+  "n": 504,
   "countries": 1,
-  "avg_imp": 2.2207578253706757,
+  "avg_imp": 2.2083333333333335,
   "top_events": [
    {
     "event_id": 2058,
@@ -198,17 +198,18 @@
  },
  "EA": {
   "region": "EA",
-  "n": 421,
-  "countries": 4,
-  "avg_imp": 2.0736342042755345,
+  "n": 448,
+  "countries": 3,
+  "avg_imp": 2.0625,
   "top_events": [
    {
     "event_id": 1949,
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 27,
+    "article_count": 32,
     "countries": [
+     "BY",
      "CN",
      "CU",
      "FR",
@@ -316,9 +317,9 @@
  },
  "RC": {
   "region": "RC",
-  "n": 216,
+  "n": 116,
   "countries": 1,
-  "avg_imp": 1.4675925925925926,
+  "avg_imp": 1.4137931034482758,
   "top_events": [
    {
     "event_id": 1227,
@@ -403,9 +404,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 88,
+  "n": 69,
   "countries": 1,
-  "avg_imp": 2.5227272727272725,
+  "avg_imp": 2.4057971014492754,
   "top_events": [
    {
     "event_id": 1547,
@@ -476,38 +477,70 @@
    }
   ]
  },
- "SA": {
-  "region": "SA",
-  "n": 87,
+ "ME": {
+  "region": "ME",
+  "n": 44,
   "countries": 1,
-  "avg_imp": 2.574712643678161,
+  "avg_imp": 2.6136363636363638,
   "top_events": [
    {
-    "event_id": 3675,
-    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+    "event_id": 3668,
+    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CU",
-     "IR"
+     "CU"
     ],
-    "category": "politics"
+    "category": "military"
    },
    {
-    "event_id": 3676,
-    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "event_id": 1335,
+    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CN"
+     "IL"
     ],
-    "category": "politics"
+    "category": "military"
    },
    {
-    "event_id": 3677,
-    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "event_id": 1338,
+    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "QA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1347,
+    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1346,
+    "title": "Can Sudan’s war finally end in 2027?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2335,
+    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
@@ -515,50 +548,14 @@
      "MY"
     ],
     "category": "politics"
-   },
-   {
-    "event_id": 3679,
-    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1493,
-    "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 5,
-    "countries": [
-     "CU",
-     "FR",
-     "IN",
-     "US"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1489,
-    "title": "U.S. launches military strike on Cuba, warns against retaliation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
    }
   ]
  },
  "AF": {
   "region": "AF",
-  "n": 71,
+  "n": 41,
   "countries": 1,
-  "avg_imp": 1.1971830985915493,
+  "avg_imp": 1.1951219512195121,
   "top_events": [
    {
     "event_id": 1845,
@@ -631,75 +628,79 @@
    }
   ]
  },
- "ME": {
-  "region": "ME",
-  "n": 65,
+ "SA": {
+  "region": "SA",
+  "n": 27,
   "countries": 1,
-  "avg_imp": 2.646153846153846,
+  "avg_imp": 2.7777777777777777,
   "top_events": [
    {
-    "event_id": 3668,
-    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "event_id": 3675,
+    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CU"
+     "CU",
+     "IR"
     ],
-    "category": "military"
+    "category": "politics"
    },
    {
-    "event_id": 1335,
-    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "event_id": 3676,
+    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "IL"
+     "CN"
     ],
-    "category": "military"
+    "category": "politics"
    },
    {
-    "event_id": 1338,
-    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1347,
-    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1346,
-    "title": "Can Sudan’s war finally end in 2027?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SD"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2335,
-    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "event_id": 3677,
+    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
      "MY"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3679,
+    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1493,
+    "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 5,
+    "countries": [
+     "CU",
+     "FR",
+     "IN",
+     "US"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1489,
+    "title": "U.S. launches military strike on Cuba, warns against retaliation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
     ],
     "category": "politics"
    }

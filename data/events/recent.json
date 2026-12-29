@@ -1,142 +1,37 @@
 [
  {
-  "event_id": 2082,
-  "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
-  "description": "McEntee: Cuba attack ‘makes more sense than Iran’（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T05:23:17+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
+  "event_id": 1978,
+  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+  "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T12:51:34+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EA",
   "countries": [
-   "CU",
-   "IR",
-   "OM"
+   "FI",
+   "RU"
   ],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
-    "fact": "McEntee: Cuba attack ‘makes more sense than Iran’",
+    "url": "https://www.koreaherald.com/article/10983005",
+    "fact": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
     "lang": "en",
-    "source": "The Hill",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 5
- },
- {
-  "event_id": 3926,
-  "title": "How the rivalry between the US and Cuba began",
-  "description": "How the rivalry between the US and Cuba began（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T23:02:48+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-    "fact": "How the rivalry between the US and Cuba began",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3927,
-  "title": "US strike on Havana in maps and images",
-  "description": "US strike on Havana in maps and images（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T21:34:52+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o?at_medium=RSS&at_campaign=rss",
-    "fact": "US strike on Havana in maps and images",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3928,
-  "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-  "description": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T00:00:02+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "finance",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/uk-news/2026/dec/29/nottingham-council-city-bankruptcy-cuts",
-    "fact": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3929,
-  "title": "More than 18,000 cases of children attacking parents recorded by police in England last year",
-  "description": "More than 18,000 cases of children attacking parents recorded by police in England last year（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T00:00:01+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
-    "fact": "More than 18,000 cases of children attacking parents recorded by police in England last year",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
+  "article_count": 4
  },
  {
   "event_id": 1348,
   "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
   "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
   "started_at": "2026-12-28T22:25:55+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "ME",
   "countries": [
    "FI",
@@ -157,379 +52,56 @@
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 4
+  "article_count": 5
  },
  {
-  "event_id": 3930,
-  "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-  "description": "Chile orders Anglo American to clear spill residue at Los Bronces mine（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T23:52:50+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "ME",
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T00:27:24+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
   "countries": [
-   "CL",
-   "US"
-  ],
-  "category": "environment",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-    "fact": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3932,
-  "title": "Hacker stole code from two of Google's Gemini AI models",
-  "description": "Hacker stole code from two of Google's Gemini AI models（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T00:15:51+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/alphabet-gemini-code-stolen-cloud-breach/",
-    "fact": "Hacker stole code from two of Google's Gemini AI models",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3931,
-  "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-  "description": "Gaza photographer: Wedding photos become reminders of life cut short（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T23:50:54+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "ME",
-  "countries": [
-   "QA"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-    "fact": "Gaza photographer: Wedding photos become reminders of life cut short",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3933,
-  "title": "34 men beheaded after attack on church, aid group says",
-  "description": "34 men beheaded after attack on church, aid group says（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T00:12:50+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/men-beheaded-kidnapped-catholic-church-mozambique/",
-    "fact": "34 men beheaded after attack on church, aid group says",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3934,
-  "title": "Markets eye Trump's comments on Cuba, possible increase on Canada auto tariffs",
-  "description": "Markets eye Trump's comments on Cuba, possible increase on Canada auto tariffs（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T00:04:49+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "CA",
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/markets-eye-trumps-comments-on-cuba-possible-increase-on-canada-auto-tariffs/",
-    "fact": "Markets eye Trump's comments on Cuba, possible increase on Canada auto tariffs",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3935,
-  "title": "Nor'easter causes flooding, power outages and major damage",
-  "description": "Nor'easter causes flooding, power outages and major damage（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T00:03:52+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "energy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/noreaster-causes-flooding-power-outages-and-major-damage/",
-    "fact": "Nor'easter causes flooding, power outages and major damage",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3936,
-  "title": "Teen narrowly survives after nor’easter sent tree crashing onto his bed",
-  "description": "Teen narrowly survives after nor’easter sent tree crashing onto his bed（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T23:59:48+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/teen-narrowly-survives-after-noreaster-sent-tree-crashing-onto-his-bed/",
-    "fact": "Teen narrowly survives after nor’easter sent tree crashing onto his bed",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3937,
-  "title": "Timeline of recent U.S.-Cuba relationship leading up to strikes",
-  "description": "Timeline of recent U.S.-Cuba relationship leading up to strikes（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T23:56:30+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/timeline-of-recent-us-cuba-relationship-leading-up-to-strikes/",
-    "fact": "Timeline of recent U.S.-Cuba relationship leading up to strikes",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3938,
-  "title": "Justice for Jacky Liang doesn’t mean adult prison for children",
-  "description": "Justice for Jacky Liang doesn’t mean adult prison for children（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T00:00:00+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/opinion/criminal-justice/6304547-prosecuting-minors-as-adults/",
-    "fact": "Justice for Jacky Liang doesn’t mean adult prison for children",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3939,
-  "title": "Max Miller suggests Trump Epstein cover-up: ‘Maybe he really is in there’",
-  "description": "Max Miller suggests Trump Epstein cover-up: ‘Maybe he really is in there’（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T00:05:32+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6305858-miller-suggests-trump-hiding-something/",
-    "fact": "Max Miller suggests Trump Epstein cover-up: ‘Maybe he really is in there’",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3940,
-  "title": "Fidel Castro’s exiled daughter tells Cuba’s leaders: ‘Realize you have lost’",
-  "description": "Fidel Castro’s exiled daughter tells Cuba’s leaders: ‘Realize you have lost’（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T23:58:08+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/policy/international/6305852-castro-daughter-havana-strikes/",
-    "fact": "Fidel Castro’s exiled daughter tells Cuba’s leaders: ‘Realize you have lost’",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "HK",
-   "IR",
+   "FI",
+   "PL",
    "RU",
-   "TW",
-   "UA",
-   "US"
+   "UA"
   ],
   "category": "politics",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
     "lang": "en",
-    "source": "The Hill",
+    "source": "France 24",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 9
+  "article_count": 11
  },
  {
-  "event_id": 2127,
-  "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-  "description": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-28T04:04:57+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
+  "event_id": 3984,
+  "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+  "description": "Rival leaders manoeuvre for power as Libya unity talks falter（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T00:15:34+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "ME",
   "countries": [
-   "CN",
-   "CU",
-   "IR",
-   "TW",
-   "US"
+   "LY"
   ],
   "category": "military",
-  "importance": 4,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-    "fact": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+    "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+    "fact": "Rival leaders manoeuvre for power as Libya unity talks falter",
     "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 6
- },
- {
-  "event_id": 3941,
-  "title": "Altman, Musk, Zuckerberg to appear before House panel",
-  "description": "Altman, Musk, Zuckerberg to appear before House panel（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T00:05:53+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "trade",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/policy/technology/6305857-ai-ceos-to-testify-congress/",
-    "fact": "Altman, Musk, Zuckerberg to appear before House panel",
-    "lang": "en",
-    "source": "The Hill",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -538,48 +110,178 @@
   "article_count": 1
  },
  {
-  "event_id": 3942,
-  "title": "Seven things I loved and hated about football in 2026",
-  "description": "Seven things I loved and hated about football in 2026（來源：The i Paper，原文語言：en）",
-  "started_at": "2026-12-30T00:00:00+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
+  "event_id": 3985,
+  "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+  "description": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T00:39:01+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "ME",
   "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://inews.co.uk/sport/football/football-loved-hated-2026-4907907",
-    "fact": "Seven things I loved and hated about football in 2026",
-    "lang": "en",
-    "source": "The i Paper",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3943,
-  "title": "Karibik: Elfenbeinküste entsendet 750 Soldaten nach Haiti",
-  "description": "Karibik: Elfenbeinküste entsendet 750 Soldaten nach Haiti（來源：Zeit Online (Politik)，原文語言：de）",
-  "started_at": "2026-12-30T00:00:21+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "HT"
+   "IL"
   ],
   "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.zeit.de/politik/ausland/2026-12/elfenbeinkueste-soldaten-haiti-un-mission-banden",
-    "fact": "Karibik: Elfenbeinküste entsendet 750 Soldaten nach Haiti",
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+    "fact": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3986,
+  "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+  "description": "Why is Trump doubling down on the Monroe Doctrine now?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T00:47:17+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+    "fact": "Why is Trump doubling down on the Monroe Doctrine now?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3987,
+  "title": "US-Cuba: UN chief warns against further escalation",
+  "description": "US-Cuba: UN chief warns against further escalation（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-30T00:34:54+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "diplomacy",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/us-cuba-un-chief-warns-against-further-escalation",
+    "fact": "US-Cuba: UN chief warns against further escalation",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3988,
+  "title": "Ro Khanna calls for Democrats to impeach Trump over U.S. strikes on Cuba",
+  "description": "Ro Khanna calls for Democrats to impeach Trump over U.S. strikes on Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T00:41:00+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/ro-khanna-calls-for-democrats-to-impeach-trump-over-u-s-strikes-on-cuba/",
+    "fact": "Ro Khanna calls for Democrats to impeach Trump over U.S. strikes on Cuba",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3989,
+  "title": "AI CEOs to testify before Congress in February",
+  "description": "AI CEOs to testify before Congress in February（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T00:40:19+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "trade",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/ai-ceos-to-testify-before-congress-in-february/",
+    "fact": "AI CEOs to testify before Congress in February",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3990,
+  "title": "Netanyahu refusing to leave prime minister's residence citing security",
+  "description": "Netanyahu refusing to leave prime minister's residence citing security（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T00:51:45+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "NA",
+  "countries": [
+   "IL"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/netanyahu-israel-prime-minister-residence-eisenkot/",
+    "fact": "Netanyahu refusing to leave prime minister's residence citing security",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3991,
+  "title": "Bali Time Chamber: »Wenn hier Frauen säßen, hätte ich die Hälfte nicht gesagt«",
+  "description": "Bali Time Chamber: »Wenn hier Frauen säßen, hätte ich die Hälfte nicht gesagt«（來源：Zeit Online (Politik)，原文語言：de）",
+  "started_at": "2026-12-29T23:51:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.zeit.de/2027/01/bali-time-chamber-maennlichkeit-retreat-manosphere-frauen",
+    "fact": "Bali Time Chamber: »Wenn hier Frauen säßen, hätte ich die Hälfte nicht gesagt«",
     "lang": "de",
     "source": "Zeit Online (Politik)",
     "status": "reported"
@@ -590,76 +292,26 @@
   "article_count": 1
  },
  {
-  "event_id": 3944,
-  "title": "Cuba : le chef de l'ONU appelle à la retenue",
-  "description": "Cuba : le chef de l'ONU appelle à la retenue（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T00:26:59+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-le-chef-de-l-onu-appelle-%C3%A0-la-retenue",
-    "fact": "Cuba : le chef de l'ONU appelle à la retenue",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3945,
-  "title": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
-  "description": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T00:09:50+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-afrique-du-sud-le-documentaire-wirecar-grand-prix-prim%C3%A9-au-emmy-awards",
-    "fact": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3946,
-  "title": "4 Predictions for China in 2027",
-  "description": "4 Predictions for China in 2027（來源：Foreign Policy，原文語言：en）",
-  "started_at": "2026-12-29T23:27:39+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 3992,
+  "title": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
+  "description": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say（來源：The New York Times (World)，原文語言：en）",
+  "started_at": "2026-12-30T00:47:42+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "NA",
   "countries": [
-   "CN"
+   "IR",
+   "SA",
+   "YE"
   ],
   "category": "politics",
-  "importance": 2,
+  "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/",
-    "fact": "4 Predictions for China in 2027",
+    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/saudi-strikes-mokha-yemen-houthis.html",
+    "fact": "Dozens Killed in Saudi Strikes on Red Sea Port City in Yemen, Houthis Say",
     "lang": "en",
-    "source": "Foreign Policy",
+    "source": "The New York Times (World)",
     "status": "reported"
    }
   ],
@@ -668,37 +320,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3947,
-  "title": "From Shock and Awe to Loot and Pillage",
-  "description": "From Shock and Awe to Loot and Pillage（來源：The Atlantic，原文語言：en）",
-  "started_at": "2026-12-30T00:12:15+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theatlantic.com/ideas/2026/12/trump-war-cuba-strikes-justification/689987/?utm_source=feed",
-    "fact": "From Shock and Awe to Loot and Pillage",
-    "lang": "en",
-    "source": "The Atlantic",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3948,
-  "title": "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying",
-  "description": "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying（來源：TIME，原文語言：en）",
-  "started_at": "2026-12-30T00:19:59+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 3993,
+  "title": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
+  "description": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress（來源：NBC News，原文語言：en）",
+  "started_at": "2026-12-30T00:50:33+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "NA",
   "countries": [
    "US"
@@ -708,10 +334,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
-    "fact": "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei, Zuckerberg Testifying",
+    "url": "https://www.nbcnews.com/business/corporations/musk-altman-zuckerberg-amodei-testify-house-ai-hearing-rcna616915",
+    "fact": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress",
     "lang": "en",
-    "source": "TIME",
+    "source": "NBC News",
     "status": "reported"
    }
   ],
@@ -720,11 +346,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3949,
-  "title": "Why Is It So Hard for Americans to Take Time Off?",
-  "description": "Why Is It So Hard for Americans to Take Time Off?（來源：TIME，原文語言：en）",
-  "started_at": "2026-12-30T00:05:36+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 3994,
+  "title": "Vatican releases photos of the new papal pup, Max",
+  "description": "Vatican releases photos of the new papal pup, Max（來源：The Washington Post (World)，原文語言：en）",
+  "started_at": "2026-12-30T00:30:00+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "NA",
   "countries": [
    "US"
@@ -734,10 +360,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://time.com/article/2026/12/29/why-is-it-so-hard-for-americans-to-take-time-off-/",
-    "fact": "Why Is It So Hard for Americans to Take Time Off?",
+    "url": "https://www.washingtonpost.com/world/2026/12/29/photos-released-max-new-papal-chow-chow/",
+    "fact": "Vatican releases photos of the new papal pup, Max",
     "lang": "en",
-    "source": "TIME",
+    "source": "The Washington Post (World)",
     "status": "reported"
    }
   ],
@@ -746,11 +372,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3950,
-  "title": "Podcaster Jennifer Welch launches vile new attack on Erika Kirk on CNN when asked why she joked about digging Charlie up to kill him again",
-  "description": "Podcaster Jennifer Welch launches vile new attack on Erika Kirk on CNN when asked why she joked about digging Charlie up to kill him again（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T00:07:41+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 3995,
+  "title": "Greek tragedy reigns supreme in this week's Literary Fiction: GJAK by Dimosthenis Papamarkos, PARADISE BURNS by Pol Guasch, AFTER CARE by Divya Maniar",
+  "description": "Greek tragedy reigns supreme in this week's Literary Fiction: GJAK by Dimosthenis Papamarkos, PARADISE BURNS by Pol Guasch, AFTER CARE by Divya Maniar（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-23T16:40:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EU",
   "countries": [
    "GB"
@@ -760,8 +386,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.dailymail.com/media/article-16399537/jennifer-welch-interview-cnn-erika-kirk-charlie-joke.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Podcaster Jennifer Welch launches vile new attack on Erika Kirk on CNN when asked why she joked about digging Charlie up to kill him again",
+    "url": "https://www.dailymail.com/home/books/article-16230645/book-review-Literary-Fiction-GJAK-Dimosthenis-Papamarkos-PARADISE-BURNS-Pol-Guasch-CARE-Divya-Maniar.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Greek tragedy reigns supreme in this week's Literary Fiction: GJAK by Dimosthenis Papamarkos, PARADISE BURNS by Pol Guasch, AFTER CARE by Divya Maniar",
     "lang": "en",
     "source": "Daily Mail",
     "status": "reported"
@@ -772,11 +398,245 @@
   "article_count": 1
  },
  {
-  "event_id": 3951,
-  "title": "Syrian women reveal rape and torture ordeals since fall of dictator Assad including victims passed around as sex slaves by new Islamist regime guards",
-  "description": "Syrian women reveal rape and torture ordeals since fall of dictator Assad including victims passed around as sex slaves by new Islamist regime guards（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T00:20:44+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 3996,
+  "title": "How Hitler was emboldened by Oxford students who voted no to war",
+  "description": "How Hitler was emboldened by Oxford students who voted no to war（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-23T01:00:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16230661/How-Hitler-emboldened-Oxford-students-voted-no-war-KING-COUNTRY-David-Vaiani-book-review.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "How Hitler was emboldened by Oxford students who voted no to war",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3997,
+  "title": "Victorian ferryman's cottage that was once Britain's most expensive council house goes up for sale for £1million",
+  "description": "Victorian ferryman's cottage that was once Britain's most expensive council house goes up for sale for £1million（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-22T07:10:05+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/property/article-16226975/Victorian-ferrymans-Britains-expensive-council-house.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Victorian ferryman's cottage that was once Britain's most expensive council house goes up for sale for £1million",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3998,
+  "title": "Mary Berry's daughter sells her hideaway Oxfordshire mansion for £3.95million",
+  "description": "Mary Berry's daughter sells her hideaway Oxfordshire mansion for £3.95million（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-20T14:33:59+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/property/article-16220939/Mary-Berrys-daughter-sells-hideaway-Oxfordshire-mansion.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Mary Berry's daughter sells her hideaway Oxfordshire mansion for £3.95million",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3999,
+  "title": "Lorry driver who raped and murdered 19-year-old French hitchhiker and kept her body over Christmas will remain behind bars after being denied parole",
+  "description": "Lorry driver who raped and murdered 19-year-old French hitchhiker and kept her body over Christmas will remain behind bars after being denied parole（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T00:56:18+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/crime-desk/article-16399771/Lorry-driver-raped-murdered-French-hitchhiker-denied-parole.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Lorry driver who raped and murdered 19-year-old French hitchhiker and kept her body over Christmas will remain behind bars after being denied parole",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4000,
+  "title": "What can Penguins teach us about love?",
+  "description": "What can Penguins teach us about love?（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-19T17:43:57+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16215137/Book-review-Counting-Penguins-Peter-Watson.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "What can Penguins teach us about love?",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4001,
+  "title": "Churchill's secret army of farmers who were ready to fight the Nazis on British soil",
+  "description": "Churchill's secret army of farmers who were ready to fight the Nazis on British soil（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-19T00:24:05+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16215139/Book-review-assassins-secret-listeners-alistair-moffat-histoyr-churchill-nazi.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Churchill's secret army of farmers who were ready to fight the Nazis on British soil",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4002,
+  "title": "From medicinal champagne to George Washington's nightly pint of madeira… Wine has always been Man's best friend",
+  "description": "From medicinal champagne to George Washington's nightly pint of madeira… Wine has always been Man's best friend（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-17T23:30:49+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "history",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16215135/Book-review-wine-kathleen-burk.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "From medicinal champagne to George Washington's nightly pint of madeira… Wine has always been Man's best friend",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4003,
+  "title": "Wonderful Elif Shafak returns in this month's historical fiction: The Puffin by Michelle Lovric, In One Brief Moment All Eternity by Elif Shafak, Royal Witch by Philippa Gregory",
+  "description": "Wonderful Elif Shafak returns in this month's historical fiction: The Puffin by Michelle Lovric, In One Brief Moment All Eternity by Elif Shafak, Royal Witch by Philippa Gregory（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-16T17:05:55+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "history",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16208513/Wonderful-Elif-Shafak-returns-months-historical-fiction-Puffin-Michelle-Lovric-One-Brief-Moment-Eternity-Elif-Shafak-Royal-Witch-Philippa-Gregory-book-review.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Wonderful Elif Shafak returns in this month's historical fiction: The Puffin by Michelle Lovric, In One Brief Moment All Eternity by Elif Shafak, Royal Witch by Philippa Gregory",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4004,
+  "title": "'Penniless' pensioner, 75, who built Cheshire farmhouse illegally on green belt land is living in a chicken shed after he was forced to knock property down",
+  "description": "'Penniless' pensioner, 75, who built Cheshire farmhouse illegally on green belt land is living in a chicken shed after he was forced to knock property down（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T00:53:36+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/news/article-16399337/Penniless-pensioner-built-farmhouse-green-belt-living-chicken-shed.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "'Penniless' pensioner, 75, who built Cheshire farmhouse illegally on green belt land is living in a chicken shed after he was forced to knock property down",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4005,
+  "title": "Melania's private fury revealed after Trump demolished her personal office for his $660 million gold ballroom",
+  "description": "Melania's private fury revealed after Trump demolished her personal office for his $660 million gold ballroom（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T00:50:17+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EU",
   "countries": [
    "GB"
@@ -786,8 +646,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.dailymail.com/news/article-16399503/Syrian-women-rape-torture-Islamist-regime-guards.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Syrian women reveal rape and torture ordeals since fall of dictator Assad including victims passed around as sex slaves by new Islamist regime guards",
+    "url": "https://www.dailymail.com/news/article-16399597/melania-trump-fury-ballroom-east-wing-demolition.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Melania's private fury revealed after Trump demolished her personal office for his $660 million gold ballroom",
     "lang": "en",
     "source": "Daily Mail",
     "status": "reported"
@@ -798,89 +658,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3952,
-  "title": "Grandmother 'murdered by woman celebrating her birthday' in seaside town died from blunt force head and neck trauma, post-mortem reveals",
-  "description": "Grandmother 'murdered by woman celebrating her birthday' in seaside town died from blunt force head and neck trauma, post-mortem reveals（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T00:17:56+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16399895/Grandmother-murdered-woman-seaside-town-died-blunt-force.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Grandmother 'murdered by woman celebrating her birthday' in seaside town died from blunt force head and neck trauma, post-mortem reveals",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3953,
-  "title": "Man arrested on suspicion of murder of tennis club chairwoman",
-  "description": "Man arrested on suspicion of murder of tennis club chairwoman（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T00:09:58+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/news/uk/london-dulwich-village-police-b1310540.html",
-    "fact": "Man arrested on suspicion of murder of tennis club chairwoman",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3954,
-  "title": "Katie Alexander shares Christmas tribute to Eamonn Holmes whilst making heartbreaking confession",
-  "description": "Katie Alexander shares Christmas tribute to Eamonn Holmes whilst making heartbreaking confession（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T00:01:31+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/showbiz/eamonn-holmes-katie-alexander-death-christmas-tribute-b1310534.html",
-    "fact": "Katie Alexander shares Christmas tribute to Eamonn Holmes whilst making heartbreaking confession",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3955,
-  "title": "14 best women’s ski jackets, expert-tested for warmth on the slopes",
-  "description": "14 best women’s ski jackets, expert-tested for warmth on the slopes（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T00:30:33+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 4006,
+  "title": "New book reveals the monks who invented modern warfare and the darker side of one of Britain's greatest war heroes",
+  "description": "New book reveals the monks who invented modern warfare and the darker side of one of Britain's greatest war heroes（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-25T17:30:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EU",
   "countries": [
    "GB"
@@ -890,10 +672,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.standard.co.uk/shopping/esbest/fashion/best-ski-jackets-womens-b1308575.html",
-    "fact": "14 best women’s ski jackets, expert-tested for warmth on the slopes",
+    "url": "https://www.dailymail.com/home/books/article-16233879/Book-review-Terry-Deary-History-Churchill.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "New book reveals the monks who invented modern warfare and the darker side of one of Britain's greatest war heroes",
     "lang": "en",
-    "source": "Evening Standard",
+    "source": "Daily Mail",
     "status": "reported"
    }
   ],
@@ -902,11 +684,63 @@
   "article_count": 1
  },
  {
-  "event_id": 3956,
-  "title": "Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’",
-  "description": "Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T00:24:16+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 4007,
+  "title": "Labour's special needs reforms dealt blow as minister admits expert support is 'patchy'",
+  "description": "Labour's special needs reforms dealt blow as minister admits expert support is 'patchy'（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T00:41:31+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GE"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/news/article-16399165/Labour-special-needs-reforms-minister-experts-patchy.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Labour's special needs reforms dealt blow as minister admits expert support is 'patchy'",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4008,
+  "title": "Power grid emergency declared across five US states in urgent bid to prevent blackouts",
+  "description": "Power grid emergency declared across five US states in urgent bid to prevent blackouts（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T00:34:08+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "energy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/sciencetech/article-16399681/power-grid-emergency-colorado-indiana-minnesota-tennessee-washington.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Power grid emergency declared across five US states in urgent bid to prevent blackouts",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4009,
+  "title": "Mark Wahlberg, 55, flaunts muscular frame while wife Rhea Durham, 48, wows in thong bikini as Hollywood stars flaunt beach bodies in Barbados",
+  "description": "Mark Wahlberg, 55, flaunts muscular frame while wife Rhea Durham, 48, wows in thong bikini as Hollywood stars flaunt beach bodies in Barbados（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T00:28:56+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EU",
   "countries": [
    "GB"
@@ -916,8 +750,346 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.standard.co.uk/sport/football/alonso-rogers-chelsea-fc-b1310541.html",
-    "fact": "Xabi Alonso responds as Chelsea fans criticise Morgan Rogers: ‘No doubt about it’",
+    "url": "https://www.dailymail.com/tvshowbiz/article-16399847/Mark-Wahlberg-muscular-frame-wife-Rhea-Durham-bikini-barbados.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Mark Wahlberg, 55, flaunts muscular frame while wife Rhea Durham, 48, wows in thong bikini as Hollywood stars flaunt beach bodies in Barbados",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4010,
+  "title": "Stephen Glover's latest tense and gripping thriller: Levin's War by Stephen Glover, The Shadows of Kensington Gore by Ross Montgomery, The Fresh Cut by Antti Tuomainen, Revenge Plot by Stephanie Wrobel",
+  "description": "Stephen Glover's latest tense and gripping thriller: Levin's War by Stephen Glover, The Shadows of Kensington Gore by Ross Montgomery, The Fresh Cut by Antti Tuomainen, Revenge Plot by Stephanie Wrobel（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-30T20:13:50+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16252303/Stephen-Glovers-latest-tense-gripping-thriller-Levins-War-Stephen-Glover-Shadows-Kensington-Gore-Ross-Montgomery-Fresh-Cut-Antti-Tuomainen-Revenge-Plot-Stephanie-Wrobel.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Stephen Glover's latest tense and gripping thriller: Levin's War by Stephen Glover, The Shadows of Kensington Gore by Ross Montgomery, The Fresh Cut by Antti Tuomainen, Revenge Plot by Stephanie Wrobel",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4011,
+  "title": "The debut everyone's talking about - this week's literary fiction: THE HILL by Harriet Clark, HOPE HOUSE by Joe Bond, DAMS by Irene Solà",
+  "description": "The debut everyone's talking about - this week's literary fiction: THE HILL by Harriet Clark, HOPE HOUSE by Joe Bond, DAMS by Irene Solà（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-30T19:36:50+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "finance",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16252257/The-debut-everyones-talking-weeks-literary-fiction-HILL-Harriet-Clark-HOPE-HOUSE-Joe-Bond-DAMS-Irene-Sol.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "The debut everyone's talking about - this week's literary fiction: THE HILL by Harriet Clark, HOPE HOUSE by Joe Bond, DAMS by Irene Solà",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4012,
+  "title": "Gromit finally speaks his truth!",
+  "description": "Gromit finally speaks his truth!（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-30T01:30:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16250093/Gromit-finally-speaks-truth-GRAND-AUTOBIOGRAPHY-GROMIT-told-Nick-Park-BOOK-REVIEW.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Gromit finally speaks his truth!",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4013,
+  "title": "Why the British Empire really was GREAT",
+  "description": "Why the British Empire really was GREAT（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-30T01:00:53+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "history",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16250087/Why-British-Empire-really-GREAT-Islands-Story-Nigel-Biggar-Robert-Tombs.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Why the British Empire really was GREAT",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4014,
+  "title": "Seller of luxury Chelsea flat once owned by Agatha Christie will make a killing when someone snaps it up for nearly £2million",
+  "description": "Seller of luxury Chelsea flat once owned by Agatha Christie will make a killing when someone snaps it up for nearly £2million（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-28T20:52:35+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/property/article-16245493/Seller-luxury-Chelsea-flat-Agatha-Christie-2million.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Seller of luxury Chelsea flat once owned by Agatha Christie will make a killing when someone snaps it up for nearly £2million",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4015,
+  "title": "The Morning Poll: Is a second Brexit referendum a good idea?",
+  "description": "The Morning Poll: Is a second Brexit referendum a good idea?（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-27T07:42:17+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/article-16239541/The-Morning-Poll-second-Brexit-referendum-good-idea.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "The Morning Poll: Is a second Brexit referendum a good idea?",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4016,
+  "title": "Big tech is taking our minds and our planet",
+  "description": "Big tech is taking our minds and our planet（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-25T17:59:41+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "technology",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16233883/Book-review-AI-Data.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Big tech is taking our minds and our planet",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4017,
+  "title": "Behind every great man is an even greater woman...meet the woman who raised Elon Musk",
+  "description": "Behind every great man is an even greater woman...meet the woman who raised Elon Musk（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-25T00:07:33+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16233877/Book-revie-maye-musk-Timeless-Elon.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Behind every great man is an even greater woman...meet the woman who raised Elon Musk",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4018,
+  "title": "Capital punishment! London is hit by house price plunge - but how are property prices doing in YOUR area?",
+  "description": "Capital punishment! London is hit by house price plunge - but how are property prices doing in YOUR area?（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-24T18:25:20+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "economics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/property/article-16235093/Capital-punishment-London-hit-house-price-plunge-property-prices-doing-area.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Capital punishment! London is hit by house price plunge - but how are property prices doing in YOUR area?",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4019,
+  "title": "Trainspotting with Celia Imrie (and other adventures)",
+  "description": "Trainspotting with Celia Imrie (and other adventures)（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-23T17:00:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16230773/Trainspotting-Celia-Imrie-adventures-The-Elegant-Hustler.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Trainspotting with Celia Imrie (and other adventures)",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4020,
+  "title": "Missionaries, revolutionaries and hacks abound in the best books to reread this autumn: Death Comes for the Archbishop by Willa Cather, A Tale of Two Cities by Charles Dickens, Scoop by Evelyn Waugh",
+  "description": "Missionaries, revolutionaries and hacks abound in the best books to reread this autumn: Death Comes for the Archbishop by Willa Cather, A Tale of Two Cities by Charles Dickens, Scoop by Evelyn Waugh（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-23T16:50:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16230643/Missionaries-revolutionaries-hacks-abound-best-books-reread-autumn-Death-Comes-Archbishop-Willa-Cather-Tale-Two-Cities-Charles-Dickens-Scoop-Evelyn-Waugh.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Missionaries, revolutionaries and hacks abound in the best books to reread this autumn: Death Comes for the Archbishop by Willa Cather, A Tale of Two Cities by Charles Dickens, Scoop by Evelyn Waugh",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4021,
+  "title": "Stephen King's latest novel is stirring, horrifying and heartbreaking... and features in our best Sci-Fi and Horror of the month: Other Worlds than These by Stephen King and Peter Straub, Crone by Keith Rosson, The Eye of Goliath by Diego Muzzio",
+  "description": "Stephen King's latest novel is stirring, horrifying and heartbreaking... and features in our best Sci-Fi and Horror of the month: Other Worlds than These by Stephen King and Peter Straub, Crone by Keith Rosson, The Eye of Goliath by Diego Muzzio（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-23T16:30:46+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16230641/Book-review-best-Sci-Fi-Horror-month-Worlds-Stephen-King-Peter-Straub-Crone-Keith-Rosson-Eye-Goliath-Diego-Muzzio.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Stephen King's latest novel is stirring, horrifying and heartbreaking... and features in our best Sci-Fi and Horror of the month: Other Worlds than These by Stephen King and Peter Straub, Crone by Keith Rosson, The Eye of Goliath by Diego Muzzio",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4022,
+  "title": "E-bike firms threatened with ban after cycles dumped in London foot tunnel under the Thames",
+  "description": "E-bike firms threatened with ban after cycles dumped in London foot tunnel under the Thames（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T00:56:02+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/news/transport/greenwich-foot-tunnel-lift-breaks-e-bikes-b1310446.html",
+    "fact": "E-bike firms threatened with ban after cycles dumped in London foot tunnel under the Thames",
     "lang": "en",
     "source": "Evening Standard",
     "status": "reported"
@@ -928,11 +1100,193 @@
   "article_count": 1
  },
  {
-  "event_id": 3957,
-  "title": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
-  "description": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T00:17:00+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 4023,
+  "title": "ORF-Boss Clemens Pig: Der neue Chef will, dass ihn alle duzen",
+  "description": "ORF-Boss Clemens Pig: Der neue Chef will, dass ihn alle duzen（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:51:58+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/neuer-orf-chef-clemens-pig-will-dass-ihn-alle-duzen-201812663.html",
+    "fact": "ORF-Boss Clemens Pig: Der neue Chef will, dass ihn alle duzen",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4024,
+  "title": "Analysen des IAB: Nach 42 Monaten hatte jeder zweite Ukrainer einen festen Job",
+  "description": "Analysen des IAB: Nach 42 Monaten hatte jeder zweite Ukrainer einen festen Job（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:51:27+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ukrainer-am-deutschen-arbeitsmarkt-jeder-zweite-hat-einen-festen-job-201812272.html",
+    "fact": "Analysen des IAB: Nach 42 Monaten hatte jeder zweite Ukrainer einen festen Job",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4025,
+  "title": "Tanzpädagogin Knorr: „Tanzen macht die Welt besser“",
+  "description": "Tanzpädagogin Knorr: „Tanzen macht die Welt besser“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:51:03+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/rhein-main/kultur/johanna-knorr-50-jahre-tanz-fuer-generationen-in-frankfurt-201811917.html",
+    "fact": "Tanzpädagogin Knorr: „Tanzen macht die Welt besser“",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4026,
+  "title": "Peter Gabriels „o\\i“: Aus der neuen Welt",
+  "description": "Peter Gabriels „o\\i“: Aus der neuen Welt（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:54:27+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/album/aus-der-neuen-welt-peter-gabriels-album-oi-201809187.html",
+    "fact": "Peter Gabriels „o\\i“: Aus der neuen Welt",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4027,
+  "title": "Liveblog Nahost: Netanjahu will seine Residenz vorerst nicht räumen",
+  "description": "Liveblog Nahost: Netanjahu will seine Residenz vorerst nicht räumen（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:49:55+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-netanjahu-will-seine-residenz-vorerst-nicht-raeumen-faz-200583539.html",
+    "fact": "Liveblog Nahost: Netanjahu will seine Residenz vorerst nicht räumen",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4028,
+  "title": "PRinz-Alfred-Hirsch: Seltenster Hirsch der Welt im Kölner Zoo geboren",
+  "description": "PRinz-Alfred-Hirsch: Seltenster Hirsch der Welt im Kölner Zoo geboren（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:31:27+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/gesellschaft/tiere/seltenster-hirsch-der-welt-koelner-zoo-begruesst-jungtier-amara-201813712.html",
+    "fact": "PRinz-Alfred-Hirsch: Seltenster Hirsch der Welt im Kölner Zoo geboren",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4029,
+  "title": "USA unter Trump: China wirft den USA bei UN-Sitzung vor, den Frieden zu untergraben",
+  "description": "USA unter Trump: China wirft den USA bei UN-Sitzung vor, den Frieden zu untergraben（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:48:57+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "CN"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-china-wirft-den-usa-bei-un-sitzung-vor-den-frieden-zu-untergraben-faz-19444916.html",
+    "fact": "USA unter Trump: China wirft den USA bei UN-Sitzung vor, den Frieden zu untergraben",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4030,
+  "title": "Rückführung aus München: Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?",
+  "description": "Rückführung aus München: Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T21:17:55+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EU",
   "countries": [
    "DE"
@@ -942,141 +1296,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.spiegel.de/kultur/literaturagentin-lianne-kolf-warum-sie-ihre-agentur-verkauft-hat-a-f7540172-73ad-4c4c-ad96-328e522be4fd#ref=rss",
-    "fact": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
-  "started_at": "2020-03-18T15:47:43+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "AU",
-   "CN",
-   "TW",
-   "US"
-  ],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
-    "fact": "SARS outbreak contained worldwide",
-    "lang": "en",
-    "source": "WHO",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 11
- },
- {
-  "event_id": 3958,
-  "title": "Wirtschaftspodcast: Alles, was Sie schon immer über Geld wissen wollten",
-  "description": "Wirtschaftspodcast: Alles, was Sie schon immer über Geld wissen wollten（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T00:05:00+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/podcasts/wirtschaftspodcast/f-a-z-wirtschaftspodcast-alles-was-sie-schon-immer-ueber-geld-wissen-wollten-201812062.html",
-    "fact": "Wirtschaftspodcast: Alles, was Sie schon immer über Geld wissen wollten",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3959,
-  "title": "Turnier in London: Hopp verpasst Achtelfinale bei Darts-WM",
-  "description": "Turnier in London: Hopp verpasst Achtelfinale bei Darts-WM（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T00:16:30+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/sport/mehr-sport/max-hopp-scheitert-bei-der-darts-wm-schindler-traegt-deutsche-hoffnungen-201813703.html",
-    "fact": "Turnier in London: Hopp verpasst Achtelfinale bei Darts-WM",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3960,
-  "title": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt",
-  "description": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T00:21:18+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html",
-    "fact": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3961,
-  "title": "USA: UN-Sicherheitsrat berät nach Angriff der USA auf Kuba",
-  "description": "USA: UN-Sicherheitsrat berät nach Angriff der USA auf Kuba（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T23:57:18+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-guterres-li.3593852",
-    "fact": "USA: UN-Sicherheitsrat berät nach Angriff der USA auf Kuba",
+    "url": "https://www.sueddeutsche.de/meinung/flughafen-muenchen-rueckfuehrung-syrien-vierjaehrige-geisel-kommentar-li.3602217",
+    "fact": "Rückführung aus München: Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?",
     "lang": "de",
     "source": "Süddeutsche Zeitung",
     "status": "reported"
@@ -1087,100 +1308,22 @@
   "article_count": 1
  },
  {
-  "event_id": 3962,
-  "title": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
-  "description": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab（來源：n-tv.de，原文語言：de）",
-  "started_at": "2026-12-30T00:21:09+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 4031,
+  "title": "Angriffe auf arabische Bürger: Israelischer Minister nennt Gewalt durch Netanjahu-Lager \"Terror\"",
+  "description": "Angriffe auf arabische Bürger: Israelischer Minister nennt Gewalt durch Netanjahu-Lager \"Terror\"（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-30T00:45:38+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EU",
   "countries": [
    "DE"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.n-tv.de/politik/Union-lehnt-Abschaffung-geheimer-Kanzlerwahl-ab-id31687322.html",
-    "fact": "SPD will mehr Transparenz: Union lehnt Abschaffung geheimer Kanzlerwahl ab",
-    "lang": "de",
-    "source": "n-tv.de",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3963,
-  "title": "ZDF-\"heute-show\"-Reporter: Komiker Köster bekommt \"nur nach Interviews mit AfD-Politikern\" Morddrohungen",
-  "description": "ZDF-\"heute-show\"-Reporter: Komiker Köster bekommt \"nur nach Interviews mit AfD-Politikern\" Morddrohungen（來源：n-tv.de，原文語言：de）",
-  "started_at": "2026-12-30T00:16:56+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.n-tv.de/leute/Komiker-Koester-bekommt-nur-nach-Interviews-mit-AfD-Politikern-Morddrohungen-id31687380.html",
-    "fact": "ZDF-\"heute-show\"-Reporter: Komiker Köster bekommt \"nur nach Interviews mit AfD-Politikern\" Morddrohungen",
-    "lang": "de",
-    "source": "n-tv.de",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3964,
-  "title": "Doppelmoral zum Jahreswechsel : Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas",
-  "description": "Doppelmoral zum Jahreswechsel : Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas（來源：n-tv.de，原文語言：de）",
-  "started_at": "2026-12-30T00:26:56+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "trade",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.n-tv.de/wirtschaft/Kurz-vor-dem-eigenen-Verbot-kauft-die-EU-massiv-russisches-Fluessiggas-id31660059.html",
-    "fact": "Doppelmoral zum Jahreswechsel : Kurz vor dem eigenen Verbot kauft die EU massiv russisches Flüssiggas",
-    "lang": "de",
-    "source": "n-tv.de",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3965,
-  "title": "Kiew reagiert schlagfertig: Lawrow will die Nato halbieren - 16 Staaten müssten raus",
-  "description": "Kiew reagiert schlagfertig: Lawrow will die Nato halbieren - 16 Staaten müssten raus（來源：n-tv.de，原文語言：de）",
-  "started_at": "2026-12-30T00:12:24+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "UA"
   ],
   "category": "politics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.n-tv.de/politik/Lawrow-will-die-Nato-halbieren-16-Staaten-muessten-raus-id31687361.html",
-    "fact": "Kiew reagiert schlagfertig: Lawrow will die Nato halbieren - 16 Staaten müssten raus",
+    "url": "https://www.n-tv.de/politik/Israelischer-Minister-nennt-Gewalt-durch-Netanjahu-Lager-Terror-id31687501.html",
+    "fact": "Angriffe auf arabische Bürger: Israelischer Minister nennt Gewalt durch Netanjahu-Lager \"Terror\"",
     "lang": "de",
     "source": "n-tv.de",
     "status": "reported"
@@ -1191,128 +1334,101 @@
   "article_count": 1
  },
  {
-  "event_id": 3966,
-  "title": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
-  "description": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T00:15:10+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 4032,
+  "title": "Landtagswahl im April: Vorsprung der CDU auf die AfD schrumpft in NRW",
+  "description": "Landtagswahl im April: Vorsprung der CDU auf die AfD schrumpft in NRW（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-30T00:51:24+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EU",
   "countries": [
-   "FR"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/economie/article/2026/12/29/huawei-le-geant-chinois-des-telecoms-a-mis-en-vente-son-usine-flambant-neuve-en-alsace_6826280_3234.html",
-    "fact": "Huawei, le géant chinois des télécoms, a mis en vente son usine flambant neuve en Alsace",
-    "lang": "fr",
-    "source": "Le Monde",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3967,
-  "title": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
-  "description": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T00:10:39+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/afrique/article/2026/12/29/la-cote-d-ivoire-envoie-a-son-tour-des-militaires-pour-la-lutte-contre-les-gangs-en-haiti_6826279_3212.html",
-    "fact": "La Côte d’Ivoire envoie des militaires pour la lutte contre les gangs en Haïti",
-    "lang": "fr",
-    "source": "Le Monde",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3968,
-  "title": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques",
-  "description": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T00:08:00+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-birmanie-la-junte-lance-des-consultations-locales-de-paix-mais-exclut-d-importants-groupes-arm%C3%A9s-ethniques",
-    "fact": "Birmanie: la junte lance des consultations locales de paix, mais exclut d'importants groupes armés ethniques",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3969,
-  "title": "La médiation entre l'Iran et les États-Unis peine à produire des résultats",
-  "description": "La médiation entre l'Iran et les États-Unis peine à produire des résultats（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T00:20:47+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "IR",
-   "PK",
-   "QA"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/moyen-orient/20261229-la-m%C3%A9diation-entre-l-iran-et-les-%C3%A9tats-unis-peine-%C3%A0-produire-des-r%C3%A9sultats",
-    "fact": "La médiation entre l'Iran et les États-Unis peine à produire des résultats",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3970,
-  "title": "«Un monde entre nous», Kohei Kadowaki fait ami-ennemi",
-  "description": "«Un monde entre nous», Kohei Kadowaki fait ami-ennemi（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-30T00:17:00+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
+   "DE"
   ],
   "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/politik/Vorsprung-der-CDU-auf-die-AfD-schrumpft-in-NRW-id31687519.html",
+    "fact": "Landtagswahl im April: Vorsprung der CDU auf die AfD schrumpft in NRW",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4033,
+  "title": "Dritte Leiche geborgen: Ermittlungen gegen Bewohner nach Hauseinsturz in Leverkusen",
+  "description": "Dritte Leiche geborgen: Ermittlungen gegen Bewohner nach Hauseinsturz in Leverkusen（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-29T23:24:27+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/panorama/Ermittlungen-gegen-Bewohner-nach-Hauseinsturz-in-Leverkusen-id31687399.html",
+    "fact": "Dritte Leiche geborgen: Ermittlungen gegen Bewohner nach Hauseinsturz in Leverkusen",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 10
+ },
+ {
+  "event_id": 4034,
+  "title": "SNCF : Inoui augmente ses prix de 1,5 %, Ouigo reste stable",
+  "description": "SNCF : Inoui augmente ses prix de 1,5 %, Ouigo reste stable（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T00:51:22+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "energy",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.liberation.fr/culture/cinema/un-monde-entre-nous-kohei-kadowaki-fait-ami-ennemi-20261229_QNNLD2HHDZACRE5AXSYG57RCYM/",
-    "fact": "«Un monde entre nous», Kohei Kadowaki fait ami-ennemi",
+    "url": "https://www.liberation.fr/economie/sncf-inoui-augmente-ses-prix-de-15-ouigo-reste-stable-20261229_OPOFOW4UUNC73DSII7VDOACBYE/",
+    "fact": "SNCF : Inoui augmente ses prix de 1,5 %, Ouigo reste stable",
     "lang": "fr",
     "source": "Libération",
     "status": "reported"
@@ -1323,24 +1439,24 @@
   "article_count": 1
  },
  {
-  "event_id": 3971,
-  "title": "與黃仁勳私交取得優惠？馬斯克：SpaceX買輝達晶片沒打折",
-  "description": "與黃仁勳私交取得優惠？馬斯克：SpaceX買輝達晶片沒打折（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-29T23:59:47+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EA",
+  "event_id": 4035,
+  "title": "Records de douceur en altitude, températures au-dessus des normales de saison… Un passage en 2027 sous inquiétante chaleur hivernale",
+  "description": "Records de douceur en altitude, températures au-dessus des normales de saison… Un passage en 2027 sous inquiétante chaleur hivernale（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T00:40:23+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
   "countries": [
-   "TW"
+   "FR"
   ],
-  "category": "science",
+  "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://ec.ltn.com.tw/article/breakingnews/5687385",
-    "fact": "與黃仁勳私交取得優惠？馬斯克：SpaceX買輝達晶片沒打折",
-    "lang": "zh",
-    "source": "自由時報",
+    "url": "https://www.liberation.fr/environnement/climat/records-de-douceur-en-altitude-temperatures-au-dessus-des-normales-de-saison-un-passage-en-2027-sous-inquietante-chaleur-hivernale-20261229_577TZR4I6NFA5DQ2WLZASQXDIU/",
+    "fact": "Records de douceur en altitude, températures au-dessus des normales de saison… Un passage en 2027 sous inquiétante chaleur hivernale",
+    "lang": "fr",
+    "source": "Libération",
     "status": "reported"
    }
   ],
@@ -1349,24 +1465,24 @@
   "article_count": 1
  },
  {
-  "event_id": 3972,
-  "title": "上緊發條！彰化縣長陳素月上任首次主管會報  盤點預算要讓政見成真",
-  "description": "上緊發條！彰化縣長陳素月上任首次主管會報  盤點預算要讓政見成真（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T00:03:14+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EA",
+  "event_id": 4036,
+  "title": "Réunion de l’ONU sur Cuba, mort de Joy Valentine, patron du BHV… L’actu de ce mardi 29 décembre",
+  "description": "Réunion de l’ONU sur Cuba, mort de Joy Valentine, patron du BHV… L’actu de ce mardi 29 décembre（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T00:55:36+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
   "countries": [
-   "TW"
+   "CU"
   ],
-  "category": "politics",
+  "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687382",
-    "fact": "上緊發條！彰化縣長陳素月上任首次主管會報  盤點預算要讓政見成真",
-    "lang": "zh",
-    "source": "自由時報",
+    "url": "https://www.liberation.fr/international/europe/reunion-de-lonu-sur-cuba-mort-de-joy-valentine-patron-du-bhv-lactu-de-ce-mardi-29-decembre-20261229_ZZ2PALMIQBCCXM4QXR7V5TDSVY/",
+    "fact": "Réunion de l’ONU sur Cuba, mort de Joy Valentine, patron du BHV… L’actu de ce mardi 29 décembre",
+    "lang": "fr",
+    "source": "Libération",
     "status": "reported"
    }
   ],
@@ -1375,11 +1491,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3973,
-  "title": "台灣東部海域00:09規模3.7地震 宜蘭頭城最大震度2級",
-  "description": "台灣東部海域00:09規模3.7地震 宜蘭頭城最大震度2級（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T00:18:54+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 4037,
+  "title": "1月開局一鳴驚人！ 2星座財事雙收、 2星座先蹲後跳別硬衝",
+  "description": "1月開局一鳴驚人！ 2星座財事雙收、 2星座先蹲後跳別硬衝（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T00:36:00+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EA",
   "countries": [
    "TW"
@@ -1389,8 +1505,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://news.ltn.com.tw/news/life/breakingnews/5687391",
-    "fact": "台灣東部海域00:09規模3.7地震 宜蘭頭城最大震度2級",
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5687383",
+    "fact": "1月開局一鳴驚人！ 2星座財事雙收、 2星座先蹲後跳別硬衝",
     "lang": "zh",
     "source": "自由時報",
     "status": "reported"
@@ -1405,9 +1521,10 @@
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
   "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EA",
   "countries": [
+   "BY",
    "CN",
    "CU",
    "FR",
@@ -1444,14 +1561,14 @@
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 27
+  "article_count": 32
  },
  {
-  "event_id": 3974,
-  "title": "姚淑文轉任市政顧問爽領錢！他轟：蔣萬安身邊越亂搞越能升官？",
-  "description": "姚淑文轉任市政顧問爽領錢！他轟：蔣萬安身邊越亂搞越能升官？（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T00:22:53+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "event_id": 4038,
+  "title": "ENGLISH DIGEST 實用美語(空中美語)",
+  "description": "ENGLISH DIGEST 實用美語(空中美語)（來源：Taipei Times，原文語言：zh）",
+  "started_at": "2026-12-30T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
   "region": "EA",
   "countries": [
    "TW"
@@ -1461,140 +1578,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687306",
-    "fact": "姚淑文轉任市政顧問爽領錢！他轟：蔣萬安身邊越亂搞越能升官？",
+    "url": "https://www.taipeitimes.com/News/lang/archives/2026/12/30/2003870294",
+    "fact": "ENGLISH DIGEST 實用美語(空中美語)",
     "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3975,
-  "title": "桃機行李提領延遲逾2小時！轉盤不動大塞車  機場公司：地勤人力不足",
-  "description": "桃機行李提領延遲逾2小時！轉盤不動大塞車  機場公司：地勤人力不足（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-29T23:57:47+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/life/breakingnews/5687377",
-    "fact": "桃機行李提領延遲逾2小時！轉盤不動大塞車  機場公司：地勤人力不足",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3976,
-  "title": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-  "description": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans（來源：Science Daily，原文語言：en）",
-  "started_at": "2026-12-29T23:52:13+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "science",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261217201322.htm",
-    "fact": "Decades-old Apollo Moon rocks are rewriting the story of Earth’s oceans",
-    "lang": "en",
-    "source": "Science Daily",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3977,
-  "title": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-  "description": "Scientists discover a hidden weakness in drug-resistant breast cancer（來源：Science Daily，原文語言：en）",
-  "started_at": "2026-12-29T17:46:34+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "economics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261229020631.htm",
-    "fact": "Scientists discover a hidden weakness in drug-resistant breast cancer",
-    "lang": "en",
-    "source": "Science Daily",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3978,
-  "title": "Even a broken link can trigger a dangerous AI “meltdown”",
-  "description": "Even a broken link can trigger a dangerous AI “meltdown”（來源：Science Daily，原文語言：en）",
-  "started_at": "2026-12-29T16:02:30+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
-    "fact": "Even a broken link can trigger a dangerous AI “meltdown”",
-    "lang": "en",
-    "source": "Science Daily",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3979,
-  "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-  "description": "The Earth didn’t just crack, it curved. And it was caught on camera（來源：Science Daily，原文語言：en）",
-  "started_at": "2026-12-29T20:31:37+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "MM"
-  ],
-  "category": "science",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
-    "fact": "The Earth didn’t just crack, it curved. And it was caught on camera",
-    "lang": "en",
-    "source": "Science Daily",
+    "source": "Taipei Times",
     "status": "reported"
    }
   ],

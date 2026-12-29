@@ -138,21 +138,6 @@
   "approx": true
  },
  {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "category": "politics",
-  "article_count": 9,
-  "lat": 26.2,
-  "lon": 83.8,
-  "approx": true
- },
- {
   "event_id": 2456,
   "title": "Unclear What Comes Next For Cuba’s Leaders",
   "importance": 5,
@@ -221,23 +206,6 @@
   "approx": true
  },
  {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "FI",
-   "PL",
-   "RU",
-   "UA"
-  ],
-  "category": "politics",
-  "article_count": 10,
-  "lat": 54.7,
-  "lon": 28.5,
-  "approx": true
- },
- {
   "event_id": 1679,
   "title": "SARS outbreak contained worldwide",
   "importance": 5,
@@ -255,11 +223,44 @@
   "approx": true
  },
  {
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "FI",
+   "PL",
+   "RU",
+   "UA"
+  ],
+  "category": "politics",
+  "article_count": 11,
+  "lat": 54.7,
+  "lon": 28.5,
+  "approx": true
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 10,
+  "lat": 26.2,
+  "lon": 83.8,
+  "approx": true
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
   "status": "developing",
   "countries": [
+   "BY",
    "CN",
    "CU",
    "FR",
@@ -283,9 +284,9 @@
    "VN"
   ],
   "category": "diplomacy",
-  "article_count": 27,
-  "lat": 30.2,
-  "lon": 48.7,
+  "article_count": 32,
+  "lat": 31.3,
+  "lon": 47.7,
   "approx": true
  },
  {
