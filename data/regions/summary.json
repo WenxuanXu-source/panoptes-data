@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1665,
+  "n": 1675,
   "countries": 3,
-  "avg_imp": 2.1417417417417415,
+  "avg_imp": 2.142089552238806,
   "top_events": [
    {
     "event_id": 1298,
@@ -37,20 +37,6 @@
     "category": "politics"
    },
    {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "AU",
-     "CN",
-     "TW",
-     "US"
-    ],
-    "category": "military"
-   },
-   {
     "event_id": 1366,
     "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
     "importance": 5,
@@ -65,23 +51,11 @@
     "category": "politics"
    },
    {
-    "event_id": 1321,
-    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "BD",
-     "IN"
-    ],
-    "category": "politics"
-   },
-   {
     "event_id": 1371,
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 79,
+    "article_count": 80,
     "countries": [
      "AR",
      "BR",
@@ -104,14 +78,40 @@
      "US"
     ],
     "category": "politics"
+   },
+   {
+    "event_id": 1321,
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "BD",
+     "IN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ],
+    "category": "military"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 576,
+  "n": 582,
   "countries": 1,
-  "avg_imp": 2.243055555555556,
+  "avg_imp": 2.2353951890034365,
   "top_events": [
    {
     "event_id": 2058,
@@ -202,9 +202,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 466,
+  "n": 467,
   "countries": 3,
-  "avg_imp": 2.0665236051502145,
+  "avg_imp": 2.068522483940043,
   "top_events": [
    {
     "event_id": 2220,
@@ -268,7 +268,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 37,
+    "article_count": 38,
     "countries": [
      "BY",
      "CN",
@@ -408,9 +408,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 94,
+  "n": 97,
   "countries": 1,
-  "avg_imp": 2.404255319148936,
+  "avg_imp": 2.3917525773195876,
   "top_events": [
    {
     "event_id": 1547,
@@ -483,9 +483,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 49,
+  "n": 52,
   "countries": 1,
-  "avg_imp": 2.6530612244897958,
+  "avg_imp": 2.6346153846153846,
   "top_events": [
    {
     "event_id": 3668,
@@ -634,9 +634,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 31,
+  "n": 32,
   "countries": 1,
-  "avg_imp": 2.7096774193548385,
+  "avg_imp": 2.75,
   "top_events": [
    {
     "event_id": 3675,

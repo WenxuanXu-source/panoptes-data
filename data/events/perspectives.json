@@ -4,7 +4,7 @@
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
   "by_country": {
    "KR": [
     {
@@ -14,14 +14,14 @@
      "verification": "reported"
     },
     {
-     "source": "The Korea Times",
-     "title": "Did Korea's authoritarian governments really contribute to hallyu's success?",
+     "source": "Yonhap News",
+     "title": "(URGENT) N. Korean leader denounces U.S. strike on Cuba as 'crossing red line' again",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "WEDNESDAY, Dec. 30, 2026",
+     "title": "Did Korea's authoritarian governments really contribute to hallyu's success?",
      "lang": "en",
      "verification": "reported"
     }
@@ -43,6 +43,69 @@
      "source": "自由時報",
      "title": "美國空襲古巴　基輔憂轉移注意力、削弱國際援烏力道",
      "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "by_country": {
+   "GB": [
+    {
+     "source": "The Guardian",
+     "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Financial Times",
+     "title": "Trump’s reckless trifecta of wars of choice",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "FR": [
+    {
+     "source": "Libération",
+     "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
+     "lang": "fr",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "World leaders condemn US strike on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "lang": "en",
      "verification": "reported"
     }
    ]
@@ -78,69 +141,6 @@
   }
  },
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "by_country": {
-   "GB": [
-    {
-     "source": "The Guardian",
-     "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Financial Times",
-     "title": "Trump’s reckless trifecta of wars of choice",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "America’s new plan to fight a war with China",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "FR": [
-    {
-     "source": "Libération",
-     "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
-     "lang": "fr",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "World leaders condemn US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
   "event_id": 1321,
   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
   "importance": 5,
@@ -150,13 +150,13 @@
    "GB": [
     {
      "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
      "lang": "en",
      "verification": "reported"
     },
@@ -239,7 +239,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
      "lang": "en",
      "verification": "reported"
     }
@@ -290,13 +290,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Taiwan thinks the unthinkable: resisting China without America",
+     "title": "Australia prepares for a lonelier, harsher world",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "title": "Taiwan thinks the unthinkable: resisting China without America",
      "lang": "en",
      "verification": "reported"
     }
@@ -376,13 +376,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
+     "title": "The Ukraine war is intensifying, expanding and stuck",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "The Ukraine war is intensifying, expanding and stuck",
+     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
      "lang": "en",
      "verification": "reported"
     }
@@ -390,13 +390,13 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Georgia's surrogacy industry is booming but at what cost?",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Deutsche Welle",
-     "title": "Georgia's surrogacy industry is booming but at what cost?",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     },
@@ -468,6 +468,12 @@
    "KR": [
     {
      "source": "The Korea Times",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
      "title": "Leaders around the globe criticize US attack on Cuba",
      "lang": "en",
      "verification": "reported"
@@ -475,12 +481,6 @@
     {
      "source": "The Korea Times",
      "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
      "lang": "en",
      "verification": "reported"
     }
@@ -525,19 +525,19 @@
    "KR": [
     {
      "source": "Yonhap News",
+     "title": "Seoul shares open higher despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
      "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "Seoul shares open higher despite chip curbs, Cuba strikes",
+     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -545,13 +545,13 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
      "lang": "zh",
      "verification": "reported"
     },
@@ -580,13 +580,13 @@
     },
     {
      "source": "The New York Times (World)",
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+     "title": "Here’s the latest.",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The New York Times (World)",
-     "title": "Here’s the latest.",
+     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
      "lang": "en",
      "verification": "reported"
     }

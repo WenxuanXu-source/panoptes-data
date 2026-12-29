@@ -1,5 +1,668 @@
 [
  {
+  "event_id": 4450,
+  "title": "Why has Trump attacked Cuba now?",
+  "description": "Why has Trump attacked Cuba now?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T04:42:46+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+    "fact": "Why has Trump attacked Cuba now?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4451,
+  "title": "Nigeria: ADC appeals ruling against presidential candidate",
+  "description": "Nigeria: ADC appeals ruling against presidential candidate（來源：Deutsche Welle，原文語言：en）",
+  "started_at": "2026-12-30T05:22:00+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "NG"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
+    "fact": "Nigeria: ADC appeals ruling against presidential candidate",
+    "lang": "en",
+    "source": "Deutsche Welle",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4452,
+  "title": "By attacking Cuba, what is Trump trying to achieve?",
+  "description": "By attacking Cuba, what is Trump trying to achieve?（來源：Deutsche Welle，原文語言：en）",
+  "started_at": "2026-12-30T05:04:00+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
+    "fact": "By attacking Cuba, what is Trump trying to achieve?",
+    "lang": "en",
+    "source": "Deutsche Welle",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4453,
+  "title": "J&J moves ahead with $5.5 billion talc settlement",
+  "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T03:05:04+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
+    "fact": "J&J moves ahead with $5.5 billion talc settlement",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4457,
+  "title": "Coons says focus should be affordability, not Trump impeachment, ahead of next Congress",
+  "description": "Coons says focus should be affordability, not Trump impeachment, ahead of next Congress（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T05:10:00+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/senate/6306648-coons-affordability-next-congress/",
+    "fact": "Coons says focus should be affordability, not Trump impeachment, ahead of next Congress",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4458,
+  "title": "Former Trump defense secretary calls claims of imminent Cuba threat ‘dubious’",
+  "description": "Former Trump defense secretary calls claims of imminent Cuba threat ‘dubious’（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T05:23:09+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/defense/6306734-esper-dubious-cuba-drone-threat/",
+    "fact": "Former Trump defense secretary calls claims of imminent Cuba threat ‘dubious’",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4459,
+  "title": "Sanders invites AI CEOs to testify before Senate Health panel",
+  "description": "Sanders invites AI CEOs to testify before Senate Health panel（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T04:56:52+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "technology",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
+    "fact": "Sanders invites AI CEOs to testify before Senate Health panel",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4460,
+  "title": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+  "description": "Crise cubaine : l'ONU prisonnière du droit de veto ?（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T04:52:58+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
+    "fact": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
+    "lang": "fr",
+    "source": "France 24 (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4461,
+  "title": "Tottenham 1-1 Brighton: Omar Marmoush on target as Spurs held in entertaining draw",
+  "description": "Tottenham 1-1 Brighton: Omar Marmoush on target as Spurs held in entertaining draw（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T05:20:18+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/tottenham-brighton-result-premier-league-marmoush-b1310553.html",
+    "fact": "Tottenham 1-1 Brighton: Omar Marmoush on target as Spurs held in entertaining draw",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T23:02:35+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KP",
+   "MN",
+   "MX",
+   "PS",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+    "fact": "US launches long-threatened attack on Cuban military targets",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 80
+ },
+ {
+  "event_id": 4462,
+  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T04:58:00+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
+    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4463,
+  "title": "Fleischersatz von Planted: „Wir wollen das Tier auf dem Teller ersetzen“",
+  "description": "Fleischersatz von Planted: „Wir wollen das Tier auf dem Teller ersetzen“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:04:13+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/planted-20-millionen-euro-fuer-fleischersatz-aus-einer-frueheren-brauerei-201795088.html",
+    "fact": "Fleischersatz von Planted: „Wir wollen das Tier auf dem Teller ersetzen“",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4464,
+  "title": "Darts-WM: Dreimaliger Weltmeister Van Gerwen verpasst Einzug ins Achtelfinale",
+  "description": "Darts-WM: Dreimaliger Weltmeister Van Gerwen verpasst Einzug ins Achtelfinale（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:13:45+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/sport/mehr-sport/michael-van-gerwen-scheitert-bei-der-darts-wm-an-ryan-joyce-201813987.html",
+    "fact": "Darts-WM: Dreimaliger Weltmeister Van Gerwen verpasst Einzug ins Achtelfinale",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4448,
+  "title": "Why a white man is fighting to keep a Caribbean island Black",
+  "description": "Why a white man is fighting to keep a Caribbean island Black（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T04:45:22+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "ME",
+  "countries": [
+   "QA"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+    "fact": "Why a white man is fighting to keep a Caribbean island Black",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4449,
+  "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+  "description": "Over 5,700 people died trying to reach Spain this year, aid group says（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:06:31+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "ME",
+  "countries": [
+   "ES"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+    "fact": "Over 5,700 people died trying to reach Spain this year, aid group says",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 38
+ },
+ {
+  "event_id": 4454,
+  "title": "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard base: Officials",
+  "description": "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard base: Officials（來源：ABC News，原文語言：en）",
+  "started_at": "2026-12-30T05:10:20+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "science",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://abcnews.com/US/2-16-fighter-jets-collide-tarmac-arizona-air/story?id=139244460",
+    "fact": "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard base: Officials",
+    "lang": "en",
+    "source": "ABC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4455,
+  "title": "Hyundai and Kia to pay $80 million in engine fire settlement",
+  "description": "Hyundai and Kia to pay $80 million in engine fire settlement（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T05:16:49+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/",
+    "fact": "Hyundai and Kia to pay $80 million in engine fire settlement",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4456,
+  "title": "Trump's ex-aide John McEntee raises far-right hopes for 2028 bid",
+  "description": "Trump's ex-aide John McEntee raises far-right hopes for 2028 bid（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T05:25:18+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/john-mcentee-trump-aide-far-right-maga-white-house-ambitions/",
+    "fact": "Trump's ex-aide John McEntee raises far-right hopes for 2028 bid",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4465,
+  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:09:20+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "UA"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
+    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4466,
+  "title": "Trotz Plädoyer des Kapitäns: Zweitliga-Vorletzter Fürth wirft Trainer nach Weihnachten raus",
+  "description": "Trotz Plädoyer des Kapitäns: Zweitliga-Vorletzter Fürth wirft Trainer nach Weihnachten raus（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-28T23:51:21+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/sport/fussball/2-Bundesliga-Greuther-Fuerth-trennt-sich-von-Trainer-Heiko-Vogel-id31684133.html",
+    "fact": "Trotz Plädoyer des Kapitäns: Zweitliga-Vorletzter Fürth wirft Trainer nach Weihnachten raus",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4467,
+  "title": "Proteas star fined after bat hits spectator during Test win over England",
+  "description": "Proteas star fined after bat hits spectator during Test win over England（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T05:12:42+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "OC",
+  "countries": [
+   "ZA"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470",
+    "fact": "Proteas star fined after bat hits spectator during Test win over England",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4468,
+  "title": "Sharks make oil rigs home, complicating infrastructure removal plans",
+  "description": "Sharks make oil rigs home, complicating infrastructure removal plans（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T05:01:40+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "category": "trade",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
+    "fact": "Sharks make oil rigs home, complicating infrastructure removal plans",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4469,
+  "title": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader",
+  "description": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader（來源：The Age (World)，原文語言：en）",
+  "started_at": "2026-12-30T03:28:22+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "OC",
+  "countries": [
+   "CN"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theage.com.au/world/asia/mongolia-enthrones-11-year-old-boy-as-its-new-spiritual-leader-20261230-p61p9n.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader",
+    "lang": "en",
+    "source": "The Age (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 4428,
   "title": "No female Democratic senators to serve on Foreign Relations panel",
   "description": "No female Democratic senators to serve on Foreign Relations panel（來源：The Hill，原文語言：en）",
@@ -740,53 +1403,6 @@
   "article_count": 1
  },
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 37
- },
- {
   "event_id": 4419,
   "title": "Timber town ponders future as logging ban looms",
   "description": "Timber town ponders future as logging ban looms（來源：ABC News (Australia, World)，原文語言：en）",
@@ -987,627 +1603,6 @@
     "fact": "Jobsworth Labour council bans more than 2,500 drivers from using key connection to major road",
     "lang": "en",
     "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 79
- },
- {
-  "event_id": 4392,
-  "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-  "description": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T04:16:21+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-    "fact": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4393,
-  "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-  "description": "Heavy snow and ice across Scotland forecast to cause travel disruption（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T04:07:37+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "CA"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-    "fact": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2336,
-  "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-  "description": "Salva Kiir seeks to extend 15-year rule in South Sudan election（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:05:38+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "ME",
-  "countries": [
-   "SD",
-   "SS"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-    "fact": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 4240,
-  "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-  "description": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T02:01:22+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "ME",
-  "countries": [
-   "BR",
-   "CA",
-   "CU",
-   "JP",
-   "MX"
-  ],
-  "category": "diplomacy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
-    "fact": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 4394,
-  "title": "After sweeping victories, Serbia's Student List must now get to work",
-  "description": "After sweeping victories, Serbia's Student List must now get to work（來源：Deutsche Welle，原文語言：en）",
-  "started_at": "2026-12-30T04:04:00+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "RS"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dw.com/en/after-sweeping-victories-serbia-s-student-list-must-now-get-to-work/a-80317128?maca=en-rss-en-all-1573-rdf",
-    "fact": "After sweeping victories, Serbia's Student List must now get to work",
-    "lang": "en",
-    "source": "Deutsche Welle",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4395,
-  "title": "[Allison Schrager] Harms of $25 minimum wage",
-  "description": "[Allison Schrager] Harms of $25 minimum wage（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T04:30:01+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "category": "economics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983296",
-    "fact": "[Allison Schrager] Harms of $25 minimum wage",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4396,
-  "title": "8,000-year-old cave art under threat from mining boom in Turkey",
-  "description": "8,000-year-old cave art under threat from mining boom in Turkey（來源：NPR (World)，原文語言：en）",
-  "started_at": "2026-12-30T04:01:21+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "NA",
-  "countries": [
-   "TR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
-    "fact": "8,000-year-old cave art under threat from mining boom in Turkey",
-    "lang": "en",
-    "source": "NPR (World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4397,
-  "title": "WATCH:  Examining the US strikes on Cuba and their global implications",
-  "description": "WATCH:  Examining the US strikes on Cuba and their global implications（來源：ABC News，原文語言：en）",
-  "started_at": "2026-12-30T04:02:14+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://abcnews.com/video/139243453/",
-    "fact": "WATCH:  Examining the US strikes on Cuba and their global implications",
-    "lang": "en",
-    "source": "ABC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4398,
-  "title": "J&J moves forward with $5.5 billion talc settlement",
-  "description": "J&J moves forward with $5.5 billion talc settlement（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T04:16:12+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
-    "fact": "J&J moves forward with $5.5 billion talc settlement",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4399,
-  "title": "Elizabeth Holmes' lawyers seek to have fraud conviction tossed",
-  "description": "Elizabeth Holmes' lawyers seek to have fraud conviction tossed（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T04:15:53+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/elizabeth-holmes-lawyers-seek-to-have-fraud-conviction-tossed/",
-    "fact": "Elizabeth Holmes' lawyers seek to have fraud conviction tossed",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4405,
-  "title": "Taxidermied puffer fish, 2,654 passports and two sets of false teeth: Inside TfL's lost and found",
-  "description": "Taxidermied puffer fish, 2,654 passports and two sets of false teeth: Inside TfL's lost and found（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T04:25:32+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16400189/Taxidermied-puffer-fish-2-654-passports-two-sets-false-teeth-Inside-TfLs-lost-found.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Taxidermied puffer fish, 2,654 passports and two sets of false teeth: Inside TfL's lost and found",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4406,
-  "title": "Barry Cutler dead at 79: Days of Our Lives and Seinfeld actor dies from sepsis as heartbroken family pay tribute",
-  "description": "Barry Cutler dead at 79: Days of Our Lives and Seinfeld actor dies from sepsis as heartbroken family pay tribute（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T04:11:24+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/tvshowbiz/article-16400237/Barry-Cutler-dead-days-lives-parrot-man.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Barry Cutler dead at 79: Days of Our Lives and Seinfeld actor dies from sepsis as heartbroken family pay tribute",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4407,
-  "title": "Revealed: Less than half of tenants feel Labour's Renters' Rights Act has given them 'more security and stability' - as landlords sell up, making it harder for them to find somewhere to live",
-  "description": "Revealed: Less than half of tenants feel Labour's Renters' Rights Act has given them 'more security and stability' - as landlords sell up, making it harder for them to find somewhere to live（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T03:59:10+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "energy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16399245/Labours-Renters-Rights-Act-tenants-security-stability.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Revealed: Less than half of tenants feel Labour's Renters' Rights Act has given them 'more security and stability' - as landlords sell up, making it harder for them to find somewhere to live",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4408,
-  "title": "Tess Daly, 57, sizzles in a leopard print kaftan before slipping into a floral swimsuit as she shares snaps from her Barbados getaway",
-  "description": "Tess Daly, 57, sizzles in a leopard print kaftan before slipping into a floral swimsuit as she shares snaps from her Barbados getaway（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T03:50:28+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/tvshowbiz/article-16400201/Tess-Daly-57-sizzles-leopard-print-kaftan-sipping-floral-swimsuit-shares-snaps-Barbados-getaway.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Tess Daly, 57, sizzles in a leopard print kaftan before slipping into a floral swimsuit as she shares snaps from her Barbados getaway",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4409,
-  "title": "Ex-Chelsea flop explains why dream transfer failed as new target set",
-  "description": "Ex-Chelsea flop explains why dream transfer failed as new target set（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T04:22:05+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-latest-moreira-b1310552.html",
-    "fact": "Ex-Chelsea flop explains why dream transfer failed as new target set",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4410,
-  "title": "Traitors hosts Claudia Winkleman and Alan Cumming ‘leave each other notes’",
-  "description": "Traitors hosts Claudia Winkleman and Alan Cumming ‘leave each other notes’（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T04:00:00+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/showbiz/celebrity-news/claudia-winkleman-alan-cumming-scottish-highlands-scottish-romesh-ranganathan-b1310551.html",
-    "fact": "Traitors hosts Claudia Winkleman and Alan Cumming ‘leave each other notes’",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4411,
-  "title": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
-  "description": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-22T20:45:31+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/das-sind-die-romane-des-jahres-2026-accg-201786835.html",
-    "fact": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4412,
-  "title": "F.A.Z. Jahresrückblick: Das sind die besten Kunst-Ausstellungen des Jahres 2026",
-  "description": "F.A.Z. Jahresrückblick: Das sind die besten Kunst-Ausstellungen des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-18T22:07:42+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/die-besten-ausstellungen-2026-von-jan-van-eyck-bis-bjoerk-accg-201783656.html",
-    "fact": "F.A.Z. Jahresrückblick: Das sind die besten Kunst-Ausstellungen des Jahres 2026",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4413,
-  "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
-  "description": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T03:59:07+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
-    "fact": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4414,
-  "title": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
-  "description": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T21:04:56+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/bayern/ministerpraesidenten-wahl-bayern-1946-josef-mueller-ochsensepp-hans-ehard-verfassung-li.3602163",
-    "fact": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4415,
-  "title": "Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz auf dem Mond installieren",
-  "description": "Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz auf dem Mond installieren（來源：n-tv.de，原文語言：de）",
-  "started_at": "2026-12-30T04:29:36+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
-  ],
-  "category": "science",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.n-tv.de/wirtschaft/SpaceX-will-Satellitennetz-auf-dem-Mond-installieren-id31687875.html",
-    "fact": "Für \"selbstwachsende Stadt\": SpaceX will Satellitennetz auf dem Mond installieren",
-    "lang": "de",
-    "source": "n-tv.de",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4416,
-  "title": "Congo-Brazzaville: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
-  "description": "Congo-Brazzaville: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T04:22:45+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/afrique/20261229-congo-brazzaville-les-opposants-jean-marie-michel-mokoko-et-andr%C3%A9-okombi-salissa-lib%C3%A9r%C3%A9s-de-prison",
-    "fact": "Congo-Brazzaville: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
-    "lang": "fr",
-    "source": "RFI (Français)",
     "status": "reported"
    }
   ],

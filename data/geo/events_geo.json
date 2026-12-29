@@ -154,23 +154,6 @@
   "approx": true
  },
  {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "AU",
-   "CN",
-   "TW",
-   "US"
-  ],
-  "category": "military",
-  "article_count": 11,
-  "lat": 17.1,
-  "lon": 77.5,
-  "approx": true
- },
- {
   "event_id": 1366,
   "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
   "importance": 5,
@@ -185,21 +168,6 @@
   "article_count": 11,
   "lat": 54.7,
   "lon": 28.5,
-  "approx": true
- },
- {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "category": "politics",
-  "article_count": 11,
-  "lat": 26.2,
-  "lon": 83.8,
   "approx": true
  },
  {
@@ -295,7 +263,7 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 79,
+  "article_count": 80,
   "lat": 30.4,
   "lon": 12.8,
   "approx": true
@@ -322,6 +290,38 @@
   "article_count": 17,
   "lat": 40.5,
   "lon": 31.1,
+  "approx": true
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 11,
+  "lat": 26.2,
+  "lon": 83.8,
+  "approx": true
+ },
+ {
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AU",
+   "CN",
+   "TW",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 11,
+  "lat": 17.1,
+  "lon": 77.5,
   "approx": true
  },
  {
@@ -354,7 +354,7 @@
    "VN"
   ],
   "category": "diplomacy",
-  "article_count": 37,
+  "article_count": 38,
   "lat": 31.3,
   "lon": 47.7,
   "approx": true

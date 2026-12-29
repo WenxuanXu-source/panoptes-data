@@ -1,137 +1,10 @@
 [
  {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 17,
-  "source_countries": {
-   "US": 17
-  }
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n在美國對古巴進行空襲後，小規模的韓國社區在古巴受到了影響。韓國媒體報導了無韓國人傷亡的消息，但同時也引發了關於可能升高的通脹率的擔憂。台灣媒體則關注到了這場行動與川普總統對台軍事攻擊的看法，以及歐洲議會議員對於台灣是否是美中交易籌碼的質疑。\n\n### ②各方共識：\n韓國和台灣的媒體都確認了在美國空襲後沒有韓國人或台灣人傷亡的消息。此外，兩邊媒體均關注到這場行動可能對古巴經濟產生影響。\n\n### ③各方分歧（指名來源國或媒體）：\n關於此次事件的經濟影響方面存在分歧。韓國媒體提及了通脹率上升的可能性，而台灣媒體則聚焦於川普總統與歐洲議會議員對於美國軍事行動的看法。\n\n### ④缺席觀點：\n日本、德國、法國以及澳洲均未在提供的資料庫中找到相關的報導，因此無法得知這些國家或地區對此事件的立場和看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 19,
-   "source_countries": {
-    "KR": 11,
-    "TW": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 37,
-  "source_countries": {
-   "KR": 14,
-   "TW": 23
-  }
- },
- {
   "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
   "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
   "region": "EU",
   "countries": [
    "AR",
@@ -188,11 +61,138 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 79,
+  "article_count": 80,
   "source_countries": {
    "DE": 2,
    "FR": 28,
-   "GB": 49
+   "GB": 50
+  }
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n隨著美國對古巴進行空襲的消息傳開，古巴的韓國社區成為焦點。這場事件引起了國際社會的高度關注，特別是對於韓國在古巴社區中的影響和其後果。\n\n### ②各方共識：\n- 多數報導均指出，美國對古巴的空襲行動引發了韓國社區的擔憂。\n- 韓國媒體普遍認為，此次事件可能導致韓國社區內的經濟問題，尤其是食品價格上漲的可能性。\n\n### ③各方分歧：\n- 對於美國空襲後是否會有韓國人受到傷亡的報告尚未得到確認。部分報導稱沒有韓國人在這次行動中受傷。\n- 韩國媒體對此事件的看法存在分歧，有的認為這是轉移國際焦點的手段，而另一些則擔心這可能會削弱國際支援烏克蘭的能力。\n\n### ④缺席觀點：\n- 台灣地區並未提供相關報導。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 37,
+   "source_countries": {
+    "KR": 14,
+    "TW": 23
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 38,
+  "source_countries": {
+   "KR": 15,
+   "TW": 23
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n特朗普將聯準會視為對美國最大的敵人，而非中國和俄國。此事件在美國媒體中有所報導，顯示了特朗普對於聯準會政策的強烈反感。\n\n### ②各方共識：\n特朗普均認為聯準會是對美國的最大威脅之一，未有爭議點。\n\n### ③各方分歧：\n其他國家和地區的媒體並未提及此事件。例如，在英國、德國、法國、澳洲、日本、韓國以及台灣的媒體中，均未找到相關報導。\n\n### ④缺席觀點：\n在美國之外的國家或地區，包括英國、德國、法國、澳洲、日本、韓國以及台灣等，均無提及此事件。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 17,
+   "source_countries": {
+    "US": 17
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 17,
+  "source_countries": {
+   "US": 17
   }
  },
  {
@@ -228,12 +228,13 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
+   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞·哈西娜（Sheikh Hasina）試圖返回孟加拉國遭拒的情況，此消息已由英國《The Guardian》報道。該事件在歐洲地區具有較高的關注度和重要性。\n\n### ②各方共識：\n各方普遍認為，希亞·哈西娜的返回試圖受到了孟加拉國政府的嚴格限制，並引發了與印度之間的緊張關係。此外，孟加拉國國內對此事件的反應也顯示出對其前領導人的支持情緒。\n\n### ③各方分歧：\n德國《Deutsche Welle》報道指出，希亞·哈西娜試圖返回孟加拉國的目的可能旨在影響該國的政治局勢。然而，《RFI (Français)》和《Le Monde》則認為，她重返孟加拉國的行為可能會損害該國與印度之間的關係。\n\n### ④缺席觀點：\n目前尚無台灣、日本或韓國相關媒體報道此事件，因此無法得知其立場。",
    "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 8,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 11,
    "source_countries": {
-    "FR": 3,
+    "DE": 1,
+    "FR": 5,
     "GB": 5
    }
   },
@@ -281,14 +282,14 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
+   "analysis": "### ①綜合研判：\n此事件涉及俄羅斯飛彈進入芬蘭領空，普京歸咎於技術故障。芬蘭總統表示俄方已致歉。該事件在多個西方國家受到關注，尤其是芬蘭、法國和德國的媒體報導均指出俄方對飛彈進入芬蘭領空的責任。\n\n### ②各方共識：\n俄羅斯飛彈進入芬蘭領空一事，普京歸咎於技術故障並向芬蘭總統致歉。芬蘭總統表示已接受俄方的道歉。多國媒體普遍認同此種立場，認為這是一次意外事件。\n\n### ③各方分歧：\n未發現有其他國家或媒體對此事件的歸因方式提出異議或不同見解。法國與德國的報道均支持普京的說法，但芬蘭和英國的報導則更為質疑，指出飛彈進入領空的可能性。\n\n### ④缺席觀點：\n日本、韓國及台灣地區的媒體未對此事件進行報導，無法得知其立場。",
    "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 11,
    "source_countries": {
     "DE": 1,
-    "FR": 2,
-    "GB": 6
+    "FR": 3,
+    "GB": 7
    }
   },
   "forecasts": [],
@@ -335,13 +336,13 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
+   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這是世界衛生組織（WHO）的官方報告。該事件目前處於發展階段，可信度為0.4。\n\n### ②各方共識：\n各國媒體對此事件的報導均表明SARS疫情已在全球范圍內得到有效控制，並得到了世界衛生組織的確認。\n\n### ③各方分歧：\n德國媒體報道中提及了美國對古巴發動攻擊的背景信息，暗示這可能影響到中國與台灣之間的關係。英國媒體則關注到了特朗普總統在AI芯片出口法案上的態度及其對中國和台灣的影響。\n\n### ④缺席觀點：\n日本及韓國的相關報導未見於PANOPTES資料庫中，因此無法評估其對此事件的看法。台湾媒体也未提供相关报道，故无法得知其观点。",
    "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 11,
    "source_countries": {
     "CH": 1,
-    "DE": 2,
+    "DE": 4,
     "GB": 6
    }
   },
@@ -601,6 +602,54 @@
   }
  },
  {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "KR": 7,
+   "TW": 2
+  }
+ },
+ {
   "event_id": 2055,
   "title": "Russia targeting U.K. banks could impact Americans, experts warn",
   "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
@@ -651,54 +700,6 @@
   "article_count": 11,
   "source_countries": {
    "US": 11
-  }
- },
- {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "JP",
-   "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 9,
-  "source_countries": {
-   "KR": 7,
-   "TW": 2
   }
  },
  {
@@ -912,26 +913,26 @@
   }
  },
  {
-  "event_id": 4433,
-  "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
-  "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T04:43:57+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "event_id": 4462,
+  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T04:58:00+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
   "region": "EU",
   "countries": [
-   "CU"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
-    "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
-    "lang": "fr",
-    "source": "France 24 (Français)",
+    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
+    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
     "status": "reported"
    }
   ],
@@ -945,7 +946,81 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "FR": 1
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4465,
+  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:09:20+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
+    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4453,
+  "title": "J&J moves ahead with $5.5 billion talc settlement",
+  "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T03:05:04+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
+    "fact": "J&J moves ahead with $5.5 billion talc settlement",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
   }
  },
  {
@@ -1023,43 +1098,6 @@
   }
  },
  {
-  "event_id": 4443,
-  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T04:38:08+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
-    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-    "lang": "fr",
-    "source": "Le Monde",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
   "event_id": 1543,
   "title": "Trump can’t bomb Cuba into becoming a democracy",
   "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
@@ -1099,11 +1137,11 @@
   }
  },
  {
-  "event_id": 4392,
-  "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-  "description": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T04:16:21+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "event_id": 4433,
+  "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+  "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T04:43:57+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
   "region": "EU",
   "countries": [
    "CU"
@@ -1115,10 +1153,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
-    "fact": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
-    "lang": "en",
-    "source": "The Guardian",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
+    "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+    "lang": "fr",
+    "source": "France 24 (Français)",
     "status": "reported"
    }
   ],
@@ -1132,30 +1170,30 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "FR": 1
   }
  },
  {
-  "event_id": 4398,
-  "title": "J&J moves forward with $5.5 billion talc settlement",
-  "description": "J&J moves forward with $5.5 billion talc settlement（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T04:16:12+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "NA",
+  "event_id": 4443,
+  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-30T04:38:08+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
   "countries": [
-   "US"
+   "FR"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.cbsnews.com/news/johnson-johnson-talc-settlement-ovarian-cancer-claims/",
-    "fact": "J&J moves forward with $5.5 billion talc settlement",
-    "lang": "en",
-    "source": "CBS News",
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+    "lang": "fr",
+    "source": "Le Monde",
     "status": "reported"
    }
   ],
@@ -1169,14 +1207,14 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "US": 1
+   "FR": 1
   }
  },
  {
-  "event_id": 4413,
-  "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
-  "description": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T03:59:07+08:00",
+  "event_id": 4414,
+  "title": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
+  "description": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T21:04:56+08:00",
   "updated_at": "2026-12-30T04:46:32.163745+08:00",
   "region": "EU",
   "countries": [
@@ -1184,15 +1222,15 @@
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
-    "fact": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
+    "url": "https://www.sueddeutsche.de/bayern/ministerpraesidenten-wahl-bayern-1946-josef-mueller-ochsensepp-hans-ehard-verfassung-li.3602163",
+    "fact": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
     "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
+    "source": "Süddeutsche Zeitung",
     "status": "reported"
    }
   ],
@@ -1284,10 +1322,10 @@
   }
  },
  {
-  "event_id": 4414,
-  "title": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
-  "description": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T21:04:56+08:00",
+  "event_id": 4413,
+  "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
+  "description": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T03:59:07+08:00",
   "updated_at": "2026-12-30T04:46:32.163745+08:00",
   "region": "EU",
   "countries": [
@@ -1295,15 +1333,15 @@
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.sueddeutsche.de/bayern/ministerpraesidenten-wahl-bayern-1946-josef-mueller-ochsensepp-hans-ehard-verfassung-li.3602163",
-    "fact": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
+    "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
+    "fact": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
     "lang": "de",
-    "source": "Süddeutsche Zeitung",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -1318,43 +1356,6 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
-  }
- },
- {
-  "event_id": 4361,
-  "title": "Inside a new defense startup as U.S. engages in its own arms race",
-  "description": "Inside a new defense startup as U.S. engages in its own arms race（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T03:41:23+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/",
-    "fact": "Inside a new defense startup as U.S. engages in its own arms race",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
   }
  }
 ]
