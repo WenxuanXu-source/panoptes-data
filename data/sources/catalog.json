@@ -117,7 +117,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.344150+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定"
   },
   {
@@ -132,7 +132,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.339257+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定"
   },
   {
@@ -162,7 +162,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "RSS 穩定"
   },
   {
@@ -177,7 +177,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "RSS 穩定"
   },
   {
@@ -237,7 +237,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.312962+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定"
   },
   {
@@ -252,7 +252,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.319019+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定"
   },
   {
@@ -282,7 +282,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.245608+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -312,7 +312,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "RSS 穩定"
   },
   {
@@ -342,7 +342,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.257324+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -387,7 +387,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.252350+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -417,7 +417,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.237235+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定"
   },
   {
@@ -432,7 +432,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.288782+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -552,7 +552,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.281698+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -582,7 +582,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -597,7 +597,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.349126+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定"
   },
   {
@@ -627,7 +627,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.299575+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -642,7 +642,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "WordPress feed"
   },
   {
@@ -672,7 +672,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "WordPress feed"
   },
   {
@@ -687,7 +687,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "RSS 穩定（部落格聚合）"
   },
   {
@@ -717,7 +717,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:05.393474+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證；GDELT 兜底"
   },
   {
@@ -747,7 +747,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.307036+08:00",
-   "consecutive_failures": 4,
+   "consecutive_failures": 5,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -957,7 +957,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 5,
+   "consecutive_failures": 6,
    "notes": "官方通訊社；RSS 穩定性未驗證"
   },
   {
