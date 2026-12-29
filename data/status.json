@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T12:27:55.652303+00:00",
+ "generated_at": "2026-12-29T12:35:11.998481+00:00",
  "system": "PANOPTES Core",
  "row_counts": {
   "articles": 736,
@@ -116,8 +116,8 @@
  "recent_tasks": [
   {
    "kind": "system.publish",
-   "status": "running",
-   "finished_at": null
+   "status": "ok",
+   "finished_at": "2026-12-29T20:28:11.194972+08:00"
   },
   {
    "kind": "integration.pull_argus",
