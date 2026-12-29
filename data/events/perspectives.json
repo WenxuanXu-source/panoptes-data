@@ -1,10 +1,59 @@
 [
  {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "by_country": {
+   "KR": [
+    {
+     "source": "The Korea Herald",
+     "title": "[Kim Seong-kon] Adieu 2026 and welcome 2027",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "WEDNESDAY, Dec. 30, 2026",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "自由時報",
+     "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "美國空襲古巴　基輔憂轉移注意力、削弱國際援烏力道",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
+     "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
   "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "updated_at": "2026-12-30T04:46:32.163745+08:00",
   "by_country": {
    "GB": [
     {
@@ -21,7 +70,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "America risks a nuclear-arms race with China",
+     "title": "Cold war deterrence doesn’t work any more",
      "lang": "en",
      "verification": "reported"
     }
@@ -35,13 +84,13 @@
     },
     {
      "source": "France 24",
-     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "France 24",
-     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -92,55 +141,6 @@
   }
  },
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T03:46:32.158497+08:00",
-  "by_country": {
-   "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "WEDNESDAY, Dec. 30, 2026",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "自由時報",
-     "title": "SpaceX申請美國核准　部署605枚月球通訊衛星",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "美國空襲古巴　基輔憂轉移注意力、削弱國際援烏力道",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
-     "lang": "zh",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
   "event_id": 1321,
   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
   "importance": 5,
@@ -150,13 +150,13 @@
    "GB": [
     {
      "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
      "lang": "en",
      "verification": "reported"
     },
@@ -239,7 +239,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "lang": "en",
      "verification": "reported"
     }
@@ -290,13 +290,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "title": "Taiwan thinks the unthinkable: resisting China without America",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "Australia prepares for a lonelier, harsher world",
+     "title": "China’s stunning new campaign to turn the world against Taiwan",
      "lang": "en",
      "verification": "reported"
     }
@@ -376,13 +376,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
+     "title": "The Ukraine war is intensifying, expanding and stuck",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "The Ukraine war is intensifying, expanding and stuck",
+     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
      "lang": "en",
      "verification": "reported"
     }
@@ -439,63 +439,6 @@
   }
  },
  {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "JP": [
-    {
-     "source": "The Japan Times",
-     "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "KR": [
-    {
-     "source": "Yonhap News",
-     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "自由時報",
-     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
-     "lang": "zh",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
   "event_id": 2218,
   "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
   "importance": 5,
@@ -525,7 +468,7 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
      "lang": "en",
      "verification": "reported"
     },
@@ -537,7 +480,7 @@
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "title": "Leaders around the globe criticize US attack on Cuba",
      "lang": "en",
      "verification": "reported"
     }
@@ -551,13 +494,70 @@
     },
     {
      "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
+     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "by_country": {
+   "JP": [
+    {
+     "source": "The Japan Times",
+     "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "KR": [
+    {
+     "source": "Yonhap News",
+     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "Seoul shares open higher despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "自由時報",
+     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
      "lang": "zh",
      "verification": "reported"
     }
@@ -580,13 +580,13 @@
     },
     {
      "source": "The New York Times (World)",
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+     "title": "Here’s the latest.",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The New York Times (World)",
-     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
      "lang": "en",
      "verification": "reported"
     }

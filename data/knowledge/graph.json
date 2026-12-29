@@ -7,8 +7,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 17253
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 18442
   },
   {
    "entity_id": 27,
@@ -17,8 +17,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 15456
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 16562
   },
   {
    "entity_id": 119,
@@ -27,8 +27,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 14760
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 15837
   },
   {
    "entity_id": 15,
@@ -37,8 +37,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 14134
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 15456
   },
   {
    "entity_id": 28,
@@ -47,8 +47,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 8823
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 9326
   },
   {
    "entity_id": 6,
@@ -57,8 +57,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 5417
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 5848
   },
   {
    "entity_id": 5,
@@ -67,8 +67,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 5324
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 5710
   },
   {
    "entity_id": 49,
@@ -77,8 +77,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 4432
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 4838
   },
   {
    "entity_id": 24,
@@ -87,8 +87,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 4200
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 4460
   },
   {
    "entity_id": 655,
@@ -97,8 +97,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 3717
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 3851
   },
   {
    "entity_id": 506,
@@ -107,18 +107,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 3452
-  },
-  {
-   "entity_id": 41,
-   "name": "IN",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 2463
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 3800
   },
   {
    "entity_id": 71,
@@ -127,8 +117,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 2448
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 2625
+  },
+  {
+   "entity_id": 41,
+   "name": "IN",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 2605
   },
   {
    "entity_id": 1,
@@ -137,8 +137,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 2261
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 2406
   },
   {
    "entity_id": 627,
@@ -147,8 +147,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 2072
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 2146
   },
   {
    "entity_id": 2,
@@ -157,8 +157,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 1853
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 2011
   },
   {
    "entity_id": 4,
@@ -167,8 +167,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 1598
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 1703
   },
   {
    "entity_id": 169,
@@ -177,8 +177,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 1469
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 1547
   },
   {
    "entity_id": 9,
@@ -187,8 +187,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 1401
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 1471
   },
   {
    "entity_id": 181,
@@ -197,8 +197,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 1371
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 1441
   },
   {
    "entity_id": 123,
@@ -207,8 +207,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 1053
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 1131
   },
   {
    "entity_id": 591,
@@ -217,8 +217,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 947
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 997
   },
   {
    "entity_id": 253,
@@ -227,8 +227,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 927
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 978
   },
   {
    "entity_id": 274,
@@ -237,8 +237,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 669
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 723
   },
   {
    "entity_id": 175,
@@ -247,8 +247,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 663
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 692
   },
   {
    "entity_id": 246,
@@ -257,8 +257,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 559
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 595
   },
   {
    "entity_id": 221,
@@ -267,18 +267,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 460
-  },
-  {
-   "entity_id": 293,
-   "name": "ET",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 421
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 486
   },
   {
    "entity_id": 595,
@@ -287,28 +277,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 417
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 455
   },
   {
-   "entity_id": 252,
-   "name": "YE",
+   "entity_id": 293,
+   "name": "ET",
    "entity_type": "country",
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 399
-  },
-  {
-   "entity_id": 179,
-   "name": "CM",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 399
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 445
   },
   {
    "entity_id": 526,
@@ -317,8 +297,28 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 389
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 419
+  },
+  {
+   "entity_id": 179,
+   "name": "CM",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 419
+  },
+  {
+   "entity_id": 252,
+   "name": "YE",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 417
   },
   {
    "entity_id": 402,
@@ -327,8 +327,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 380
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 404
   },
   {
    "entity_id": 279,
@@ -337,8 +337,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 366
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 398
   },
   {
    "entity_id": 16,
@@ -347,8 +347,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 361
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 375
   },
   {
    "entity_id": 539,
@@ -357,28 +357,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 354
-  },
-  {
-   "entity_id": 106,
-   "name": "TR",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 349
-  },
-  {
-   "entity_id": 209,
-   "name": "PK",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 348
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 370
   },
   {
    "entity_id": 508,
@@ -387,8 +367,28 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 342
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 368
+  },
+  {
+   "entity_id": 209,
+   "name": "PK",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 366
+  },
+  {
+   "entity_id": 106,
+   "name": "TR",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 366
   },
   {
    "entity_id": 31785,
@@ -397,8 +397,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 329
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 363
   },
   {
    "entity_id": 22,
@@ -407,8 +407,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 326
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 348
   },
   {
    "entity_id": 427,
@@ -417,18 +417,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 313
-  },
-  {
-   "entity_id": 120,
-   "name": "PL",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 282
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 329
   },
   {
    "entity_id": 132,
@@ -437,18 +427,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 281
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 297
   },
   {
-   "entity_id": 343,
-   "name": "ES",
+   "entity_id": 120,
+   "name": "PL",
    "entity_type": "country",
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 276
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 296
   },
   {
    "entity_id": 21353,
@@ -457,8 +447,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T20:27:45.438200+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 271
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 293
+  },
+  {
+   "entity_id": 343,
+   "name": "ES",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 292
   },
   {
    "entity_id": 310,
@@ -467,8 +467,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 264
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 278
   },
   {
    "entity_id": 198,
@@ -477,18 +477,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 251
-  },
-  {
-   "entity_id": 12,
-   "name": "EG",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 247
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 267
   },
   {
    "entity_id": 445,
@@ -497,8 +487,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 237
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 264
+  },
+  {
+   "entity_id": 12,
+   "name": "EG",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 259
   },
   {
    "entity_id": 32183,
@@ -507,18 +507,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 222
-  },
-  {
-   "entity_id": 121,
-   "name": "RO",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 210
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 244
   },
   {
    "entity_id": 31784,
@@ -527,8 +517,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 202
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 234
+  },
+  {
+   "entity_id": 121,
+   "name": "RO",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 220
   },
   {
    "entity_id": 260,
@@ -537,8 +537,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 193
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 201
   },
   {
    "entity_id": 632,
@@ -547,8 +547,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 192
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 201
   },
   {
    "entity_id": 650,
@@ -557,8 +557,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 184
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 196
   },
   {
    "entity_id": 13,
@@ -567,8 +567,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 184
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 196
   },
   {
    "entity_id": 538,
@@ -577,8 +577,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 183
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 193
   },
   {
    "entity_id": 31831,
@@ -587,8 +587,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 174
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 188
   },
   {
    "entity_id": 661,
@@ -597,8 +597,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 167
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 177
   },
   {
    "entity_id": 26706,
@@ -607,8 +607,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T21:36:29.948568+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 150
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 162
   },
   {
    "entity_id": 183,
@@ -617,8 +617,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 149
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 157
   },
   {
    "entity_id": 333,
@@ -627,8 +627,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 143
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 153
   },
   {
    "entity_id": 58,
@@ -637,8 +637,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 141
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 147
   },
   {
    "entity_id": 3,
@@ -647,18 +647,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 141
-  },
-  {
-   "entity_id": 419,
-   "name": "G20",
-   "entity_type": "organization",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 136
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 147
   },
   {
    "entity_id": 18,
@@ -667,8 +657,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 136
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 146
+  },
+  {
+   "entity_id": 419,
+   "name": "G20",
+   "entity_type": "organization",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 142
   },
   {
    "entity_id": 26776,
@@ -677,8 +677,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T21:36:29.948568+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 126
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 136
   },
   {
    "entity_id": 31765,
@@ -687,18 +687,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 123
-  },
-  {
-   "entity_id": 271,
-   "name": "Meta",
-   "entity_type": "corporation",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 123
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 133
   },
   {
    "entity_id": 19,
@@ -707,8 +697,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 122
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 130
+  },
+  {
+   "entity_id": 271,
+   "name": "Meta",
+   "entity_type": "corporation",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 129
   },
   {
    "entity_id": 689,
@@ -717,78 +717,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 115
-  },
-  {
-   "entity_id": 375,
-   "name": "ECB",
-   "entity_type": "organization",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 112
-  },
-  {
-   "entity_id": 791,
-   "name": "CG",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 112
-  },
-  {
-   "entity_id": 262,
-   "name": "UG",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 112
-  },
-  {
-   "entity_id": 432,
-   "name": "WEF",
-   "entity_type": "organization",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 112
-  },
-  {
-   "entity_id": 407,
-   "name": "NO",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 112
-  },
-  {
-   "entity_id": 416,
-   "name": "WTO",
-   "entity_type": "organization",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 112
-  },
-  {
-   "entity_id": 549,
-   "name": "Shell",
-   "entity_type": "corporation",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 105
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 121
   },
   {
    "entity_id": 32161,
@@ -797,28 +727,78 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 104
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 118
   },
   {
-   "entity_id": 408,
-   "name": "SE",
+   "entity_id": 262,
+   "name": "UG",
    "entity_type": "country",
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 104
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 116
   },
   {
-   "entity_id": 210,
-   "name": "IE",
+   "entity_id": 432,
+   "name": "WEF",
+   "entity_type": "organization",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 116
+  },
+  {
+   "entity_id": 375,
+   "name": "ECB",
+   "entity_type": "organization",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 116
+  },
+  {
+   "entity_id": 416,
+   "name": "WTO",
+   "entity_type": "organization",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 116
+  },
+  {
+   "entity_id": 407,
+   "name": "NO",
    "entity_type": "country",
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 104
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 116
+  },
+  {
+   "entity_id": 791,
+   "name": "CG",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 116
+  },
+  {
+   "entity_id": 549,
+   "name": "Shell",
+   "entity_type": "corporation",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 113
   },
   {
    "entity_id": 446,
@@ -827,8 +807,28 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 103
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 113
+  },
+  {
+   "entity_id": 408,
+   "name": "SE",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 110
+  },
+  {
+   "entity_id": 210,
+   "name": "IE",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 110
   },
   {
    "entity_id": 466,
@@ -837,8 +837,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 102
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 108
   },
   {
    "entity_id": 741,
@@ -847,28 +847,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 95
-  },
-  {
-   "entity_id": 21396,
-   "name": "MZ",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T20:27:45.438200+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 92
-  },
-  {
-   "entity_id": 5427,
-   "name": "GR",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:46:35.033877+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 92
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 101
   },
   {
    "entity_id": 34214,
@@ -877,8 +857,28 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:35:31.160450+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 91
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 99
+  },
+  {
+   "entity_id": 21396,
+   "name": "MZ",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T20:27:45.438200+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 98
+  },
+  {
+   "entity_id": 5427,
+   "name": "GR",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:46:35.033877+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 98
   },
   {
    "entity_id": 21351,
@@ -887,18 +887,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T20:27:45.438200+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 83
-  },
-  {
-   "entity_id": 14,
-   "name": "LA",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 81
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 89
   },
   {
    "entity_id": 704,
@@ -907,18 +897,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 81
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 87
   },
   {
-   "entity_id": 240,
-   "name": "IMF",
-   "entity_type": "organization",
+   "entity_id": 14,
+   "name": "LA",
+   "entity_type": "country",
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 80
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 85
   },
   {
    "entity_id": 521,
@@ -927,8 +917,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 80
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 84
   },
   {
    "entity_id": 862,
@@ -937,8 +927,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 80
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 84
+  },
+  {
+   "entity_id": 240,
+   "name": "IMF",
+   "entity_type": "organization",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:09:47.469601+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 84
   },
   {
    "entity_id": 503,
@@ -947,8 +947,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 80
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 84
   },
   {
    "entity_id": 703,
@@ -957,8 +957,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 77
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 81
   },
   {
    "entity_id": 185,
@@ -967,18 +967,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T01:09:47.469601+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 77
-  },
-  {
-   "entity_id": 5423,
-   "name": "AZ",
-   "entity_type": "country",
-   "region": null,
-   "aliases": [],
-   "first_seen": "2026-12-29T01:46:35.033877+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 75
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 81
   },
   {
    "entity_id": 32205,
@@ -987,8 +977,18 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 73
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 79
+  },
+  {
+   "entity_id": 5423,
+   "name": "AZ",
+   "entity_type": "country",
+   "region": null,
+   "aliases": [],
+   "first_seen": "2026-12-29T01:46:35.033877+08:00",
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 79
   },
   {
    "entity_id": 31961,
@@ -997,8 +997,8 @@
    "region": null,
    "aliases": [],
    "first_seen": "2026-12-29T22:27:26.786879+08:00",
-   "last_seen": "2026-12-30T04:16:32.347376+08:00",
-   "mentions": 73
+   "last_seen": "2026-12-30T04:46:32.359414+08:00",
+   "mentions": 79
   }
  ],
  "edges": [
@@ -1006,721 +1006,721 @@
    "from_name": "CU",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 3221
+   "weight": 3441
   },
   {
    "from_name": "RU",
    "to_name": "UA",
    "relation": "co_mentioned",
-   "weight": 2253
+   "weight": 2391
   },
   {
    "from_name": "CH",
    "to_name": "WHO",
    "relation": "co_mentioned",
-   "weight": 1456
+   "weight": 1508
   },
   {
    "from_name": "CN",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 1172
+   "weight": 1270
   },
   {
    "from_name": "CU",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 960
+   "weight": 1025
   },
   {
    "from_name": "CN",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 847
+   "weight": 910
   },
   {
    "from_name": "CN",
    "to_name": "TW",
    "relation": "co_mentioned",
-   "weight": 829
+   "weight": 893
+  },
+  {
+   "from_name": "CU",
+   "to_name": "IR",
+   "relation": "co_mentioned",
+   "weight": 817
   },
   {
    "from_name": "BD",
    "to_name": "IN",
    "relation": "co_mentioned",
-   "weight": 764
+   "weight": 808
   },
   {
-   "from_name": "CU",
-   "to_name": "IR",
+   "from_name": "CN",
+   "to_name": "CU",
    "relation": "co_mentioned",
-   "weight": 761
+   "weight": 697
   },
   {
    "from_name": "CH",
    "to_name": "UN",
    "relation": "co_mentioned",
-   "weight": 672
-  },
-  {
-   "from_name": "CN",
-   "to_name": "CU",
-   "relation": "co_mentioned",
-   "weight": 642
+   "weight": 696
   },
   {
    "from_name": "CU",
    "to_name": "FR",
    "relation": "co_mentioned",
-   "weight": 625
+   "weight": 671
   },
   {
    "from_name": "FI",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 586
-  },
-  {
-   "from_name": "RU",
-   "to_name": "US",
-   "relation": "co_mentioned",
-   "weight": 514
+   "weight": 632
   },
   {
    "from_name": "CU",
    "to_name": "KR",
    "relation": "co_mentioned",
-   "weight": 513
+   "weight": 555
+  },
+  {
+   "from_name": "RU",
+   "to_name": "US",
+   "relation": "co_mentioned",
+   "weight": 554
   },
   {
    "from_name": "UN",
    "to_name": "WHO",
    "relation": "co_mentioned",
-   "weight": 504
+   "weight": 522
   },
   {
    "from_name": "RU",
    "to_name": "NATO",
    "relation": "co_mentioned",
-   "weight": 487
+   "weight": 521
   },
   {
    "from_name": "IN",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 445
+   "weight": 467
   },
   {
    "from_name": "CU",
    "to_name": "GB",
    "relation": "co_mentioned",
-   "weight": 365
+   "weight": 393
   },
   {
    "from_name": "IR",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 348
+   "weight": 381
   },
   {
    "from_name": "CU",
    "to_name": "UNSC",
    "relation": "co_mentioned",
-   "weight": 340
+   "weight": 374
   },
   {
    "from_name": "IL",
    "to_name": "IR",
    "relation": "co_mentioned",
-   "weight": 324
+   "weight": 353
   },
   {
    "from_name": "CU",
    "to_name": "VE",
    "relation": "co_mentioned",
-   "weight": 317
+   "weight": 343
   },
   {
    "from_name": "ET",
    "to_name": "SD",
    "relation": "co_mentioned",
-   "weight": 309
+   "weight": 329
   },
   {
    "from_name": "IL",
    "to_name": "LB",
    "relation": "co_mentioned",
-   "weight": 286
+   "weight": 302
   },
   {
    "from_name": "FR",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 266
+   "weight": 290
   },
   {
    "from_name": "PL",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 258
+   "weight": 270
   },
   {
    "from_name": "CN",
    "to_name": "KR",
    "relation": "co_mentioned",
-   "weight": 236
+   "weight": 256
+  },
+  {
+   "from_name": "US",
+   "to_name": "NATO",
+   "relation": "co_mentioned",
+   "weight": 239
   },
   {
    "from_name": "US",
    "to_name": "UN",
    "relation": "co_mentioned",
-   "weight": 224
-  },
-  {
-   "from_name": "DE",
-   "to_name": "RU",
-   "relation": "co_mentioned",
-   "weight": 224
-  },
-  {
-   "from_name": "US",
-   "to_name": "NATO",
-   "relation": "co_mentioned",
-   "weight": 221
-  },
-  {
-   "from_name": "FI",
-   "to_name": "NATO",
-   "relation": "co_mentioned",
-   "weight": 219
+   "weight": 238
   },
   {
    "from_name": "US",
    "to_name": "OpenAI",
    "relation": "co_mentioned",
-   "weight": 216
+   "weight": 238
+  },
+  {
+   "from_name": "FI",
+   "to_name": "NATO",
+   "relation": "co_mentioned",
+   "weight": 235
   },
   {
    "from_name": "GB",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 214
+   "weight": 232
+  },
+  {
+   "from_name": "DE",
+   "to_name": "RU",
+   "relation": "co_mentioned",
+   "weight": 232
   },
   {
    "from_name": "CU",
    "to_name": "MX",
    "relation": "co_mentioned",
-   "weight": 212
+   "weight": 228
   },
   {
    "from_name": "CU",
    "to_name": "IN",
    "relation": "co_mentioned",
-   "weight": 210
-  },
-  {
-   "from_name": "BR",
-   "to_name": "US",
-   "relation": "co_mentioned",
-   "weight": 196
-  },
-  {
-   "from_name": "DE",
-   "to_name": "FR",
-   "relation": "co_mentioned",
-   "weight": 193
+   "weight": 220
   },
   {
    "from_name": "CN",
    "to_name": "Nvidia",
    "relation": "co_mentioned",
-   "weight": 193
+   "weight": 209
   },
   {
-   "from_name": "CM",
-   "to_name": "FR",
+   "from_name": "BR",
+   "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 192
+   "weight": 206
   },
   {
    "from_name": "SD",
    "to_name": "SS",
    "relation": "co_mentioned",
-   "weight": 192
+   "weight": 201
+  },
+  {
+   "from_name": "DE",
+   "to_name": "FR",
+   "relation": "co_mentioned",
+   "weight": 201
+  },
+  {
+   "from_name": "CM",
+   "to_name": "FR",
+   "relation": "co_mentioned",
+   "weight": 200
   },
   {
    "from_name": "CN",
    "to_name": "UN",
    "relation": "co_mentioned",
-   "weight": 187
+   "weight": 197
   },
   {
    "from_name": "KP",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 186
+   "weight": 196
   },
   {
    "from_name": "CN",
    "to_name": "IR",
    "relation": "co_mentioned",
-   "weight": 178
+   "weight": 192
   },
   {
    "from_name": "JP",
    "to_name": "KR",
    "relation": "co_mentioned",
-   "weight": 174
+   "weight": 188
   },
   {
    "from_name": "KR",
    "to_name": "Samsung",
    "relation": "co_mentioned",
-   "weight": 174
-  },
-  {
-   "from_name": "CA",
-   "to_name": "CU",
-   "relation": "co_mentioned",
-   "weight": 170
-  },
-  {
-   "from_name": "RU",
-   "to_name": "EU",
-   "relation": "co_mentioned",
-   "weight": 168
+   "weight": 188
   },
   {
    "from_name": "TW",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 168
+   "weight": 184
   },
   {
-   "from_name": "IL",
-   "to_name": "SY",
+   "from_name": "CA",
+   "to_name": "CU",
    "relation": "co_mentioned",
-   "weight": 160
+   "weight": 183
   },
   {
    "from_name": "CU",
    "to_name": "UN",
    "relation": "co_mentioned",
-   "weight": 157
+   "weight": 175
+  },
+  {
+   "from_name": "RU",
+   "to_name": "EU",
+   "relation": "co_mentioned",
+   "weight": 174
+  },
+  {
+   "from_name": "IL",
+   "to_name": "SY",
+   "relation": "co_mentioned",
+   "weight": 168
   },
   {
    "from_name": "IR",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 154
+   "weight": 166
   },
   {
    "from_name": "CN",
    "to_name": "HK",
    "relation": "co_mentioned",
-   "weight": 150
-  },
-  {
-   "from_name": "IN",
-   "to_name": "US",
-   "relation": "co_mentioned",
-   "weight": 150
-  },
-  {
-   "from_name": "KP",
-   "to_name": "KR",
-   "relation": "co_mentioned",
-   "weight": 149
+   "weight": 162
   },
   {
    "from_name": "KR",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 149
+   "weight": 161
+  },
+  {
+   "from_name": "KP",
+   "to_name": "KR",
+   "relation": "co_mentioned",
+   "weight": 161
+  },
+  {
+   "from_name": "IN",
+   "to_name": "US",
+   "relation": "co_mentioned",
+   "weight": 160
   },
   {
    "from_name": "BR",
    "to_name": "CU",
    "relation": "co_mentioned",
-   "weight": 148
+   "weight": 158
   },
   {
    "from_name": "IL",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 143
+   "weight": 156
   },
   {
    "from_name": "UA",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 140
-  },
-  {
-   "from_name": "CN",
-   "to_name": "UA",
-   "relation": "co_mentioned",
-   "weight": 135
+   "weight": 154
   },
   {
    "from_name": "CN",
    "to_name": "UNSC",
    "relation": "co_mentioned",
-   "weight": 132
+   "weight": 144
   },
   {
    "from_name": "RU",
    "to_name": "UNSC",
    "relation": "co_mentioned",
-   "weight": 132
+   "weight": 144
+  },
+  {
+   "from_name": "CN",
+   "to_name": "UA",
+   "relation": "co_mentioned",
+   "weight": 143
   },
   {
    "from_name": "CU",
    "to_name": "TW",
    "relation": "co_mentioned",
-   "weight": 130
-  },
-  {
-   "from_name": "IR",
-   "to_name": "VE",
-   "relation": "co_mentioned",
-   "weight": 130
+   "weight": 142
   },
   {
    "from_name": "CU",
    "to_name": "UA",
    "relation": "co_mentioned",
-   "weight": 129
+   "weight": 141
+  },
+  {
+   "from_name": "IR",
+   "to_name": "VE",
+   "relation": "co_mentioned",
+   "weight": 138
   },
   {
    "from_name": "DE",
    "to_name": "NATO",
    "relation": "co_mentioned",
-   "weight": 126
+   "weight": 134
   },
   {
    "from_name": "NE",
    "to_name": "NG",
    "relation": "co_mentioned",
-   "weight": 124
+   "weight": 130
   },
   {
    "from_name": "AF",
    "to_name": "PK",
    "relation": "co_mentioned",
-   "weight": 119
+   "weight": 125
   },
   {
    "from_name": "CA",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 116
+   "weight": 124
   },
   {
    "from_name": "IQ",
    "to_name": "IR",
    "relation": "co_mentioned",
-   "weight": 113
+   "weight": 123
+  },
+  {
+   "from_name": "IR",
+   "to_name": "UA",
+   "relation": "co_mentioned",
+   "weight": 118
   },
   {
    "from_name": "DE",
    "to_name": "RO",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "GB",
    "to_name": "EU",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "DE",
    "to_name": "PL",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "RO",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "BR",
    "to_name": "DE",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "PL",
    "to_name": "RO",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "DE",
    "to_name": "IL",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "DE",
    "to_name": "WEF",
    "relation": "co_mentioned",
-   "weight": 112
+   "weight": 116
   },
   {
    "from_name": "RU",
    "to_name": "SK",
    "relation": "co_mentioned",
-   "weight": 112
-  },
-  {
-   "from_name": "IR",
-   "to_name": "UA",
-   "relation": "co_mentioned",
-   "weight": 110
-  },
-  {
-   "from_name": "AU",
-   "to_name": "CU",
-   "relation": "co_mentioned",
-   "weight": 109
+   "weight": 116
   },
   {
    "from_name": "DE",
    "to_name": "SpaceX",
    "relation": "co_mentioned",
-   "weight": 107
+   "weight": 115
+  },
+  {
+   "from_name": "AU",
+   "to_name": "CU",
+   "relation": "co_mentioned",
+   "weight": 115
   },
   {
    "from_name": "DE",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 105
-  },
-  {
-   "from_name": "MX",
-   "to_name": "US",
-   "relation": "co_mentioned",
-   "weight": 102
-  },
-  {
-   "from_name": "SG",
-   "to_name": "Nvidia",
-   "relation": "co_mentioned",
-   "weight": 101
-  },
-  {
-   "from_name": "CN",
-   "to_name": "JP",
-   "relation": "co_mentioned",
-   "weight": 99
+   "weight": 111
   },
   {
    "from_name": "Google",
    "to_name": "OpenAI",
    "relation": "co_mentioned",
-   "weight": 96
+   "weight": 110
+  },
+  {
+   "from_name": "MX",
+   "to_name": "US",
+   "relation": "co_mentioned",
+   "weight": 108
+  },
+  {
+   "from_name": "CN",
+   "to_name": "JP",
+   "relation": "co_mentioned",
+   "weight": 107
+  },
+  {
+   "from_name": "SG",
+   "to_name": "Nvidia",
+   "relation": "co_mentioned",
+   "weight": 107
   },
   {
    "from_name": "FR",
    "to_name": "Vale",
    "relation": "co_mentioned",
-   "weight": 96
+   "weight": 106
+  },
+  {
+   "from_name": "FR",
+   "to_name": "RU",
+   "relation": "co_mentioned",
+   "weight": 103
   },
   {
    "from_name": "SO",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 96
-  },
-  {
-   "from_name": "FR",
-   "to_name": "RU",
-   "relation": "co_mentioned",
-   "weight": 93
+   "weight": 102
   },
   {
    "from_name": "UA",
    "to_name": "NATO",
    "relation": "co_mentioned",
-   "weight": 92
-  },
-  {
-   "from_name": "FI",
-   "to_name": "UA",
-   "relation": "co_mentioned",
-   "weight": 92
+   "weight": 100
   },
   {
    "from_name": "FR",
    "to_name": "UA",
    "relation": "co_mentioned",
-   "weight": 92
+   "weight": 100
+  },
+  {
+   "from_name": "FI",
+   "to_name": "UA",
+   "relation": "co_mentioned",
+   "weight": 98
   },
   {
    "from_name": "GB",
    "to_name": "IN",
    "relation": "co_mentioned",
-   "weight": 89
+   "weight": 97
+  },
+  {
+   "from_name": "IL",
+   "to_name": "UA",
+   "relation": "co_mentioned",
+   "weight": 95
   },
   {
    "from_name": "NG",
    "to_name": "NATO",
    "relation": "co_mentioned",
-   "weight": 87
-  },
-  {
-   "from_name": "IL",
-   "to_name": "UA",
-   "relation": "co_mentioned",
-   "weight": 87
+   "weight": 91
   },
   {
    "from_name": "DE",
    "to_name": "Tesla",
    "relation": "co_mentioned",
-   "weight": 83
+   "weight": 89
   },
   {
    "from_name": "UN",
    "to_name": "UNSC",
    "relation": "co_mentioned",
-   "weight": 83
+   "weight": 89
   },
   {
    "from_name": "IL",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 82
+   "weight": 88
   },
   {
    "from_name": "BR",
    "to_name": "RU",
    "relation": "co_mentioned",
-   "weight": 82
+   "weight": 88
   },
   {
    "from_name": "CN",
    "to_name": "EU",
    "relation": "co_mentioned",
-   "weight": 81
-  },
-  {
-   "from_name": "PK",
-   "to_name": "US",
-   "relation": "co_mentioned",
-   "weight": 81
+   "weight": 85
   },
   {
    "from_name": "KH",
    "to_name": "LA",
    "relation": "co_mentioned",
-   "weight": 81
+   "weight": 85
   },
   {
-   "from_name": "IN",
-   "to_name": "PK",
-   "relation": "co_mentioned",
-   "weight": 81
-  },
-  {
-   "from_name": "IN",
-   "to_name": "JP",
-   "relation": "co_mentioned",
-   "weight": 80
-  },
-  {
-   "from_name": "GE",
-   "to_name": "RU",
-   "relation": "co_mentioned",
-   "weight": 80
-  },
-  {
-   "from_name": "GB",
-   "to_name": "IMF",
-   "relation": "co_mentioned",
-   "weight": 80
-  },
-  {
-   "from_name": "AF",
+   "from_name": "PK",
    "to_name": "US",
    "relation": "co_mentioned",
-   "weight": 80
-  },
-  {
-   "from_name": "CN",
-   "to_name": "IN",
-   "relation": "co_mentioned",
-   "weight": 80
+   "weight": 85
   },
   {
    "from_name": "GB",
    "to_name": "UA",
    "relation": "co_mentioned",
-   "weight": 79
+   "weight": 85
   },
   {
-   "from_name": "SD",
-   "to_name": "UNSC",
+   "from_name": "IN",
+   "to_name": "PK",
    "relation": "co_mentioned",
-   "weight": 77
+   "weight": 85
   },
   {
-   "from_name": "ET",
-   "to_name": "UNSC",
+   "from_name": "GB",
+   "to_name": "IMF",
    "relation": "co_mentioned",
-   "weight": 77
+   "weight": 84
+  },
+  {
+   "from_name": "IN",
+   "to_name": "JP",
+   "relation": "co_mentioned",
+   "weight": 84
+  },
+  {
+   "from_name": "GE",
+   "to_name": "RU",
+   "relation": "co_mentioned",
+   "weight": 84
+  },
+  {
+   "from_name": "AF",
+   "to_name": "US",
+   "relation": "co_mentioned",
+   "weight": 84
+  },
+  {
+   "from_name": "CN",
+   "to_name": "IN",
+   "relation": "co_mentioned",
+   "weight": 84
   },
   {
    "from_name": "BR",
    "to_name": "MX",
    "relation": "co_mentioned",
-   "weight": 75
+   "weight": 81
   },
   {
-   "from_name": "AZ",
-   "to_name": "RU",
+   "from_name": "SD",
+   "to_name": "UNSC",
    "relation": "co_mentioned",
-   "weight": 75
+   "weight": 81
   },
   {
-   "from_name": "SpaceX",
-   "to_name": "Tesla",
+   "from_name": "ET",
+   "to_name": "UNSC",
    "relation": "co_mentioned",
-   "weight": 74
-  },
-  {
-   "from_name": "KH",
-   "to_name": "KR",
-   "relation": "co_mentioned",
-   "weight": 74
-  },
-  {
-   "from_name": "PL",
-   "to_name": "NATO",
-   "relation": "co_mentioned",
-   "weight": 73
-  },
-  {
-   "from_name": "GB",
-   "to_name": "NATO",
-   "relation": "co_mentioned",
-   "weight": 72
+   "weight": 81
   },
   {
    "from_name": "US",
    "to_name": "Google",
    "relation": "co_mentioned",
-   "weight": 70
+   "weight": 80
+  },
+  {
+   "from_name": "SpaceX",
+   "to_name": "Tesla",
+   "relation": "co_mentioned",
+   "weight": 80
+  },
+  {
+   "from_name": "KH",
+   "to_name": "KR",
+   "relation": "co_mentioned",
+   "weight": 80
+  },
+  {
+   "from_name": "AZ",
+   "to_name": "RU",
+   "relation": "co_mentioned",
+   "weight": 79
+  },
+  {
+   "from_name": "GB",
+   "to_name": "NATO",
+   "relation": "co_mentioned",
+   "weight": 78
+  },
+  {
+   "from_name": "PL",
+   "to_name": "NATO",
+   "relation": "co_mentioned",
+   "weight": 77
   },
   {
    "from_name": "IR",
    "to_name": "YE",
    "relation": "co_mentioned",
-   "weight": 69
+   "weight": 73
   }
  ]
 }

@@ -295,9 +295,33 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 78,
+  "article_count": 79,
   "lat": 30.4,
   "lon": 12.8,
+  "approx": true
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 15,
+  "lat": 40.5,
+  "lon": 31.1,
   "approx": true
  },
  {
@@ -330,33 +354,9 @@
    "VN"
   ],
   "category": "diplomacy",
-  "article_count": 34,
+  "article_count": 35,
   "lat": 31.3,
   "lon": 47.7,
-  "approx": true
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 15,
-  "lat": 40.5,
-  "lon": 31.1,
   "approx": true
  },
  {
