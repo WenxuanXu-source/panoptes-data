@@ -83,23 +83,6 @@
   "approx": true
  },
  {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "AU",
-   "CN",
-   "TW",
-   "US"
-  ],
-  "category": "military",
-  "article_count": 10,
-  "lat": 17.1,
-  "lon": 77.5,
-  "approx": true
- },
- {
   "event_id": 1313,
   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
   "importance": 5,
@@ -132,26 +115,6 @@
   "article_count": 20,
   "lat": 31.0,
   "lon": -79.7,
-  "approx": true
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 8,
-  "lat": 34.4,
-  "lon": 40.2,
   "approx": true
  },
  {
@@ -190,40 +153,6 @@
   "approx": true
  },
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "article_count": 25,
-  "lat": 30.2,
-  "lon": 48.7,
-  "approx": true
- },
- {
   "event_id": 2456,
   "title": "Unclear What Comes Next For Cuba’s Leaders",
   "importance": 5,
@@ -237,23 +166,6 @@
   "article_count": 9,
   "lat": 24.2,
   "lon": -75.4,
-  "approx": true
- },
- {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "FI",
-   "PL",
-   "RU",
-   "UA"
-  ],
-  "category": "politics",
-  "article_count": 10,
-  "lat": 54.7,
-  "lon": 28.5,
   "approx": true
  },
  {
@@ -284,6 +196,96 @@
   "article_count": 67,
   "lat": 29.2,
   "lon": 10.5,
+  "approx": true
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 9,
+  "lat": 38.3,
+  "lon": 37.8,
+  "approx": true
+ },
+ {
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "FI",
+   "PL",
+   "RU",
+   "UA"
+  ],
+  "category": "politics",
+  "article_count": 10,
+  "lat": 54.7,
+  "lon": 28.5,
+  "approx": true
+ },
+ {
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AU",
+   "CN",
+   "TW",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 11,
+  "lat": 17.1,
+  "lon": 77.5,
+  "approx": true
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "article_count": 27,
+  "lat": 30.2,
+  "lon": 48.7,
   "approx": true
  },
  {
@@ -877,22 +879,6 @@
   "approx": true
  },
  {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "category": "economics",
-  "article_count": 3,
-  "lat": 55.5,
-  "lon": 31.0,
-  "approx": true
- },
- {
   "event_id": 1393,
   "title": "Why the AfD wants to unravel the COVID debate again",
   "importance": 4,
@@ -1233,6 +1219,21 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1501,
+  "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CN",
+   "TW"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 32.5,
+  "lon": 119.0,
   "approx": true
  }
 ]

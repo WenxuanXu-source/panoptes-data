@@ -1,28 +1,45 @@
 [
  {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T00:27:24+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "EU",
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "EA",
   "countries": [
-   "FI",
-   "PL",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
    "RU",
-   "UA"
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "diplomacy",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "lang": "en",
-    "source": "France 24",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -34,23 +51,130 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
+   "analysis": "### ①綜合研判：\n在美國對古巴進行空襲後，小規模的韓國社區在古巴受到了影響。韓國媒體報導了無韓國人傷亡的消息，但同時也引發了關於可能升高的通脹率的擔憂。台灣媒體則關注到了這場行動與川普總統對台軍事攻擊的看法，以及歐洲議會議員對於台灣是否是美中交易籌碼的質疑。\n\n### ②各方共識：\n韓國和台灣的媒體都確認了在美國空襲後沒有韓國人或台灣人傷亡的消息。此外，兩邊媒體均關注到這場行動可能對古巴經濟產生影響。\n\n### ③各方分歧（指名來源國或媒體）：\n關於此次事件的經濟影響方面存在分歧。韓國媒體提及了通脹率上升的可能性，而台灣媒體則聚焦於川普總統與歐洲議會議員對於美國軍事行動的看法。\n\n### ④缺席觀點：\n日本、德國、法國以及澳洲均未在提供的資料庫中找到相關的報導，因此無法得知這些國家或地區對此事件的立場和看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 19,
+   "source_countries": {
+    "KR": 11,
+    "TW": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 27,
+  "source_countries": {
+   "KR": 11,
+   "TW": 16
+  }
+ },
+ {
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
+  "started_at": "2020-03-18T15:47:43+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "EU",
+  "countries": [
+   "AU",
+   "CN",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
+    "fact": "SARS outbreak contained worldwide",
+    "lang": "en",
+    "source": "WHO",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
    "llm_used": true,
    "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
    "article_count": 9,
    "source_countries": {
-    "DE": 1,
-    "FR": 2,
+    "CH": 1,
+    "DE": 2,
     "GB": 6
    }
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 10,
+  "article_count": 11,
   "source_countries": {
-   "DE": 1,
-   "FR": 3,
+   "CH": 1,
+   "DE": 4,
    "GB": 6
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "US": 9
   }
  },
  {
@@ -84,7 +208,17 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n目前對於Cuba領導人未來走向的問題，各方意見仍處於模糊不清狀態。美國媒體報道指出，特朗普總統警告稱Cuba可能會成為下一個Venezuela，但同時也強調這兩國之間存在著顯著差異。\n\n### ②各方共識：\n美國媒體普遍認為，Cuba領導人未來的走向仍然不明確，且有報導指出其可能成為下一個Venezuela。此外，美國立法者們質疑特朗普總統關於Cuba對美國構成“直接威脅”的論點。\n\n### ③各方分歧：\n英國、德國、法國、澳洲、日本、韓國等國家的媒體並未發表相關報道或意見。因此無法得知其對於Cuba領導人未來走向的看法和立場。\n\n### ④缺席觀點：\n由於缺乏其他國家媒體的報導，無法得知英國、德國、法國、澳洲、日本、韓國以及台灣地區對此事件的看法和立場。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
+   "article_count": 9,
+   "source_countries": {
+    "US": 9
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 9,
@@ -144,46 +278,29 @@
   }
  },
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T00:27:24+08:00",
   "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "EA",
+  "region": "EU",
   "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
+   "FI",
+   "PL",
    "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "diplomacy",
+  "category": "politics",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "France 24",
     "status": "reported"
    }
   ],
@@ -195,21 +312,23 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n在美國對古巴進行空襲後，小規模的韓國社區在古巴受到了影響。韓國媒體報導了無韓國人傷亡的消息，但同時也引發了關於可能升高的通脹率的擔憂。台灣媒體則關注到了這場行動與川普總統對台軍事攻擊的看法，以及歐洲議會議員對於台灣是否是美中交易籌碼的質疑。\n\n### ②各方共識：\n韓國和台灣的媒體都確認了在美國空襲後沒有韓國人或台灣人傷亡的消息。此外，兩邊媒體均關注到這場行動可能對古巴經濟產生影響。\n\n### ③各方分歧（指名來源國或媒體）：\n關於此次事件的經濟影響方面存在分歧。韓國媒體提及了通脹率上升的可能性，而台灣媒體則聚焦於川普總統與歐洲議會議員對於美國軍事行動的看法。\n\n### ④缺席觀點：\n日本、德國、法國以及澳洲均未在提供的資料庫中找到相關的報導，因此無法得知這些國家或地區對此事件的立場和看法。",
+   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
    "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 19,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
    "source_countries": {
-    "KR": 11,
-    "TW": 8
+    "DE": 1,
+    "FR": 2,
+    "GB": 6
    }
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 25,
+  "article_count": 10,
   "source_countries": {
-   "KR": 11,
-   "TW": 14
+   "DE": 1,
+   "FR": 3,
+   "GB": 6
   }
  },
  {
@@ -257,7 +376,19 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n美國對古巴軍事目標發動攻擊的消息已經引起國際社會的高度關注，尤其是對於美古兩國之間的緊張局勢。該事件被視為自1960年代以來最嚴重的一次軍事衝突，引起了多國媒體和政治人物的廣泛討論。\n\n### ②各方共識：\n美國對古巴發動攻擊的消息已經在多數國際媒體中得到確認，並引起了一系列的反應。各國普遍認為這是一場軍事行動，且該事件對全球地緣政治格局可能產生影響。\n\n### ③各方分歧：\n在美國是否應該採取此舉的問題上，不同國家和媒體持有不同的立場。例如，德國媒體表示了對美國行動的支持，稱其為“自1960年代以來最嚴重的一次軍事衝突”，而其他一些媒體則認為這是一種缺乏根據的反應。\n\n### ④缺席觀點：\n台灣地區並未提供相關報導或立場。日本和韓國也沒有提及此事件，因此無法得知其對該事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
+   "article_count": 67,
+   "source_countries": {
+    "DE": 2,
+    "FR": 24,
+    "GB": 41
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 67,
@@ -265,60 +396,6 @@
    "DE": 2,
    "FR": 24,
    "GB": 41
-  }
- },
- {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
-  "started_at": "2020-03-18T15:47:43+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "AU",
-   "CN",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
-    "fact": "SARS outbreak contained worldwide",
-    "lang": "en",
-    "source": "WHO",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
-   "source_countries": {
-    "CH": 1,
-    "DE": 2,
-    "GB": 6
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 10,
-  "source_countries": {
-   "CH": 1,
-   "DE": 3,
-   "GB": 6
   }
  },
  {
@@ -376,6 +453,151 @@
    "DE": 7,
    "FR": 5,
    "GB": 12
+  }
+ },
+ {
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T10:50:05+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "CU",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+    "fact": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n美國對古巴的軍事行動引發了國際社會的高度關注，多國媒體報道稱，美國航空和達美航空已取消前往古巴的航班。此事件在美國國內引起爭議，同時也反映了世界各主要國家之間在古巴政策上的分歧。\n\n### ②各方共識：\n多數報道指出，美國對古巴的軍事行動導致了國際航線的調整，包括美國航空和達美航空已取消前往古巴的航班。這表明美國的決定受到了全球範圍內的關注與影響。\n\n### ③各方分歧：\n在其他國家方面，日本、韓國和台灣等國媒體未對此事件進行報道或提及相關信息。德國、法國、英國和澳洲的媒體則指出，美國航空和達美航空已取消前往古巴的航班，但對於美國軍事行動的原因與影響，這些國家之間存在分歧。\n\n### ④缺席觀點：\n日本、韓國和台灣未對此事件進行報道或提及相關信息。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 20,
+   "source_countries": {
+    "US": 20
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 20,
+  "source_countries": {
+   "US": 20
+  }
+ },
+ {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "KR": 7,
+   "TW": 2
+  }
+ },
+ {
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "HK",
+   "JP",
+   "KP",
+   "KR",
+   "NL",
+   "RU",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
+    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 20,
+  "source_countries": {
+   "JP": 3,
+   "KR": 13,
+   "TW": 4
   }
  },
  {
@@ -472,204 +694,6 @@
   "article_count": 11,
   "source_countries": {
    "US": 11
-  }
- },
- {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "JP",
-   "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 9,
-  "source_countries": {
-   "KR": 7,
-   "TW": 2
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 8,
-  "source_countries": {
-   "US": 8
-  }
- },
- {
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T10:50:05+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-    "fact": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n美國對古巴的軍事行動引發了國際社會的高度關注，多國媒體報道稱，美國航空和達美航空已取消前往古巴的航班。此事件在美國國內引起爭議，同時也反映了世界各主要國家之間在古巴政策上的分歧。\n\n### ②各方共識：\n多數報道指出，美國對古巴的軍事行動導致了國際航線的調整，包括美國航空和達美航空已取消前往古巴的航班。這表明美國的決定受到了全球範圍內的關注與影響。\n\n### ③各方分歧：\n在其他國家方面，日本、韓國和台灣等國媒體未對此事件進行報道或提及相關信息。德國、法國、英國和澳洲的媒體則指出，美國航空和達美航空已取消前往古巴的航班，但對於美國軍事行動的原因與影響，這些國家之間存在分歧。\n\n### ④缺席觀點：\n日本、韓國和台灣未對此事件進行報道或提及相關信息。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 20,
-   "source_countries": {
-    "US": 20
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 20,
-  "source_countries": {
-   "US": 20
-  }
- },
- {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "HK",
-   "JP",
-   "KP",
-   "KR",
-   "NL",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
-    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "lang": "en",
-    "source": "The Korea Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 20,
-  "source_countries": {
-   "JP": 3,
-   "KR": 13,
-   "TW": 4
   }
  },
  {
@@ -883,24 +907,213 @@
   }
  },
  {
-  "event_id": 3890,
-  "title": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
-  "description": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-29T23:47:00+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "EU",
+  "event_id": 3979,
+  "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+  "description": "The Earth didn’t just crack, it curved. And it was caught on camera（來源：Science Daily，原文語言：en）",
+  "started_at": "2026-12-29T20:31:37+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "NA",
   "countries": [
-   "JP"
+   "MM"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "science",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.spiegel.de/panorama/leute/norwegen-koenig-haakons-reisen-in-die-usa-und-nach-japan-kosteten-rund-eine-halbe-millionen-euro-a-6d373f77-a61a-48f7-ac41-e754308743f4#ref=rss",
-    "fact": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
+    "fact": "The Earth didn’t just crack, it curved. And it was caught on camera",
+    "lang": "en",
+    "source": "Science Daily",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 2127,
+  "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+  "description": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T04:04:57+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "NA",
+  "countries": [
+   "CN",
+   "CU",
+   "IR",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+    "fact": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 6,
+  "source_countries": {
+   "US": 6
+  }
+ },
+ {
+  "event_id": 3945,
+  "title": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
+  "description": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T00:09:50+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-afrique-du-sud-le-documentaire-wirecar-grand-prix-prim%C3%A9-au-emmy-awards",
+    "fact": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
+    "lang": "fr",
+    "source": "France 24 (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
+  "event_id": 3960,
+  "title": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt",
+  "description": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T00:21:18+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/der-zorn-der-maga-anhaenger-ueber-den-angriff-auf-kuba-201812673.html",
+    "fact": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 3981,
+  "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+  "description": "After decades of unity, the world’s largest chimpanzee community descends into violence（來源：Science Daily，原文語言：en）",
+  "started_at": "2026-12-29T14:46:46+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
+    "fact": "After decades of unity, the world’s largest chimpanzee community descends into violence",
+    "lang": "en",
+    "source": "Science Daily",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 3957,
+  "title": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
+  "description": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T00:17:00+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/kultur/literaturagentin-lianne-kolf-warum-sie-ihre-agentur-verkauft-hat-a-f7540172-73ad-4c4c-ad96-328e522be4fd#ref=rss",
+    "fact": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
     "lang": "de",
     "source": "Der Spiegel (Schlagzeilen)",
     "status": "reported"
@@ -920,106 +1133,28 @@
   }
  },
  {
-  "event_id": 2749,
-  "title": "How America and Israel built vast military targeting machines",
-  "description": "How America and Israel built vast military targeting machines（來源：The Economist (International)，原文語言：en）",
-  "started_at": "2026-03-12T06:07:41+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "EU",
+  "event_id": 1348,
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:25:55+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "ME",
   "countries": [
-   "IL",
-   "UA",
-   "US"
+   "FI",
+   "RU",
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "economics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.economist.com/international/2026/03/11/how-america-and-israel-built-vast-military-targeting-machines",
-    "fact": "How America and Israel built vast military targeting machines",
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "lang": "en",
-    "source": "The Economist (International)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 3,
-  "source_countries": {
-   "DE": 1,
-   "GB": 2
-  }
- },
- {
-  "event_id": 3877,
-  "title": "Why Trump Would Risk a War to Win a News Cycle",
-  "description": "Why Trump Would Risk a War to Win a News Cycle（來源：TIME，原文語言：en）",
-  "started_at": "2026-12-29T23:50:00+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://time.com/article/2026/12/29/donald-trump-cuba-distraction-epstein-files-democrats-congress/",
-    "fact": "Why Trump Would Risk a War to Win a News Cycle",
-    "lang": "en",
-    "source": "TIME",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 2436,
-  "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-  "description": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria（來源：The New York Times (World)，原文語言：en）",
-  "started_at": "2026-12-29T18:04:29+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "NA",
-  "countries": [
-   "IL",
-   "IR",
-   "LB",
-   "SY"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-    "fact": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-    "lang": "en",
-    "source": "The New York Times (World)",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1033,7 +1168,46 @@
   "confidence": 0.4,
   "article_count": 4,
   "source_countries": {
-   "US": 4
+   "QA": 4
+  }
+ },
+ {
+  "event_id": 2082,
+  "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
+  "description": "McEntee: Cuba attack ‘makes more sense than Iran’（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T05:23:17+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "NA",
+  "countries": [
+   "CU",
+   "IR",
+   "OM"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
+    "fact": "McEntee: Cuba attack ‘makes more sense than Iran’",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 5,
+  "source_countries": {
+   "US": 5
   }
  },
  {
@@ -1055,43 +1229,6 @@
    {
     "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/eine-ads-diagnose-kann-anspornend-sein-201813435.html",
     "fact": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 3899,
-  "title": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
-  "description": "Reise zum Polarkreis: Die Frau, die in die Kälte will（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T23:30:21+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/reise/reise-zum-polarkreis-die-frau-die-in-die-kaelte-will-201795051.html",
-    "fact": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
     "lang": "de",
     "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
@@ -1148,14 +1285,14 @@
   }
  },
  {
-  "event_id": 3847,
-  "title": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
-  "description": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-29T23:05:47+08:00",
-  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "event_id": 3890,
+  "title": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
+  "description": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-29T23:47:00+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
   "region": "EU",
   "countries": [
-   "FR"
+   "JP"
   ],
   "organizations": [],
   "individuals": [],
@@ -1164,47 +1301,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/",
-    "fact": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
-    "lang": "fr",
-    "source": "Libération",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 3835,
-  "title": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
-  "description": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T22:11:48+08:00",
-  "updated_at": "2026-12-29T23:46:32.162488+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-frauen-kommentar-li.3602452",
-    "fact": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
+    "url": "https://www.spiegel.de/panorama/leute/norwegen-koenig-haakons-reisen-in-die-usa-und-nach-japan-kosteten-rund-eine-halbe-millionen-euro-a-6d373f77-a61a-48f7-ac41-e754308743f4#ref=rss",
+    "fact": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
     "lang": "de",
-    "source": "Süddeutsche Zeitung",
+    "source": "Der Spiegel (Schlagzeilen)",
     "status": "reported"
    }
   ],
@@ -1222,48 +1322,11 @@
   }
  },
  {
-  "event_id": 3807,
-  "title": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
-  "description": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-29T23:12:04+08:00",
-  "updated_at": "2026-12-29T23:46:32.162488+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-arr%C3%AAtez-les-guerres-le-message-de-paix-de-cristiano-ronaldo",
-    "fact": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 3836,
-  "title": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
-  "description": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T19:30:24+08:00",
-  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "event_id": 3899,
+  "title": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
+  "description": "Reise zum Polarkreis: Die Frau, die in die Kälte will（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T23:30:21+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
   "region": "EU",
   "countries": [
    "DE"
@@ -1275,10 +1338,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.sueddeutsche.de/wissen/hunde-katzen-verhaltensforschung-li.3600119",
-    "fact": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
+    "url": "https://www.faz.net/aktuell/reise/reise-zum-polarkreis-die-frau-die-in-die-kaelte-will-201795051.html",
+    "fact": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
     "lang": "de",
-    "source": "Süddeutsche Zeitung",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -1293,43 +1356,6 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
-  }
- },
- {
-  "event_id": 3668,
-  "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-  "description": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T22:41:51+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-    "fact": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
   }
  }
 ]

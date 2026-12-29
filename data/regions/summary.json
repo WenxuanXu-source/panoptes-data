@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1609,
+  "n": 1639,
   "countries": 4,
-  "avg_imp": 2.2628962088253575,
+  "avg_imp": 2.25869432580842,
   "top_events": [
    {
     "event_id": 1298,
@@ -15,20 +15,6 @@
      "BR",
      "CU",
      "GB",
-     "US"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "AU",
-     "CN",
-     "TW",
      "US"
     ],
     "category": "military"
@@ -63,20 +49,6 @@
     "category": "politics"
    },
    {
-    "event_id": 1366,
-    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "FI",
-     "PL",
-     "RU",
-     "UA"
-    ],
-    "category": "politics"
-   },
-   {
     "event_id": 1371,
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
@@ -102,14 +74,42 @@
      "US"
     ],
     "category": "politics"
+   },
+   {
+    "event_id": 1366,
+    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "FI",
+     "PL",
+     "RU",
+     "UA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ],
+    "category": "military"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 581,
+  "n": 607,
   "countries": 1,
-  "avg_imp": 2.215146299483649,
+  "avg_imp": 2.2207578253706757,
   "top_events": [
    {
     "event_id": 2058,
@@ -122,23 +122,6 @@
      "US"
     ],
     "category": "military"
-   },
-   {
-    "event_id": 2092,
-    "title": "Trump says Fed a bigger enemy to US than China, Russia",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 8,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "IR",
-     "RU",
-     "TW",
-     "US"
-    ],
-    "category": "politics"
    },
    {
     "event_id": 2055,
@@ -171,6 +154,25 @@
     "category": "politics"
    },
    {
+    "event_id": 2092,
+    "title": "Trump says Fed a bigger enemy to US than China, Russia",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "BY",
+     "CN",
+     "CU",
+     "HK",
+     "IR",
+     "RU",
+     "TW",
+     "UA",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
     "event_id": 1850,
     "title": "Afghanistan faces deepening humanitarian crisis in 2027",
     "importance": 4,
@@ -196,16 +198,16 @@
  },
  "EA": {
   "region": "EA",
-  "n": 414,
+  "n": 421,
   "countries": 4,
-  "avg_imp": 2.07487922705314,
+  "avg_imp": 2.0736342042755345,
   "top_events": [
    {
     "event_id": 1949,
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 25,
+    "article_count": 27,
     "countries": [
      "CN",
      "CU",
@@ -631,9 +633,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 62,
+  "n": 65,
   "countries": 1,
-  "avg_imp": 2.661290322580645,
+  "avg_imp": 2.646153846153846,
   "top_events": [
    {
     "event_id": 3668,

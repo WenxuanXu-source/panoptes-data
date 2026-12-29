@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1381,
+  "n": 1407,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 976,
+  "n": 995,
   "top_events": [
    {
     "event_id": 1298,
@@ -82,19 +82,6 @@
      "IQ",
      "RU",
      "UA"
-    ]
-   },
-   {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "AU",
-     "CN",
-     "TW",
-     "US"
     ]
    },
    {
@@ -123,12 +110,25 @@
      "UA",
      "US"
     ]
+   },
+   {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ]
    }
   ]
  },
  "politics": {
   "topic": "politics",
-  "n": 749,
+  "n": 759,
   "top_events": [
    {
     "event_id": 1227,
@@ -159,22 +159,6 @@
     ]
    },
    {
-    "event_id": 2092,
-    "title": "Trump says Fed a bigger enemy to US than China, Russia",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 8,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "IR",
-     "RU",
-     "TW",
-     "US"
-    ]
-   },
-   {
     "event_id": 1321,
     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
     "importance": 5,
@@ -196,12 +180,38 @@
      "US",
      "VE"
     ]
+   },
+   {
+    "event_id": 1371,
+    "title": "US launches long-threatened attack on Cuban military targets",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 67,
+    "countries": [
+     "AR",
+     "BR",
+     "CA",
+     "CN",
+     "CO",
+     "CU",
+     "FR",
+     "GB",
+     "IN",
+     "IR",
+     "JP",
+     "KP",
+     "MN",
+     "MX",
+     "PS",
+     "RU",
+     "US"
+    ]
    }
   ]
  },
  "technology": {
   "topic": "technology",
-  "n": 246,
+  "n": 252,
   "top_events": [
    {
     "event_id": 1618,
@@ -257,9 +267,65 @@
    }
   ]
  },
+ "science": {
+  "topic": "science",
+  "n": 209,
+  "top_events": [
+   {
+    "event_id": 1624,
+    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 3979,
+    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MM"
+    ]
+   },
+   {
+    "event_id": 1638,
+    "title": "WHO experts to travel to China",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CA"
+    ]
+   },
+   {
+    "event_id": 2323,
+    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   }
+  ]
+ },
  "energy": {
   "topic": "energy",
-  "n": 203,
+  "n": 207,
   "top_events": [
    {
     "event_id": 1243,
@@ -304,76 +370,20 @@
     ]
    },
    {
-    "event_id": 2292,
-    "title": "How Canada is turning its cultural hits into a soft power play",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CA"
-    ]
-   }
-  ]
- },
- "science": {
-  "topic": "science",
-  "n": 200,
-  "top_events": [
-   {
-    "event_id": 1624,
-    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1638,
-    "title": "WHO experts to travel to China",
+    "event_id": 3935,
+    "title": "Nor'easter causes flooding, power outages and major damage",
     "importance": 3,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CN"
-    ]
-   },
-   {
-    "event_id": 1852,
-    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CA"
-    ]
-   },
-   {
-    "event_id": 2323,
-    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1302,
-    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
+     "US"
     ]
    }
   ]
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 195,
+  "n": 198,
   "top_events": [
    {
     "event_id": 1220,
@@ -394,7 +404,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 25,
+    "article_count": 27,
     "countries": [
      "CN",
      "CU",
@@ -454,7 +464,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 137,
+  "n": 141,
   "top_events": [
    {
     "event_id": 1628,
@@ -511,14 +521,14 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 123,
+  "n": 124,
   "top_events": [
    {
     "event_id": 1348,
     "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "importance": 4,
     "status": "developing",
-    "article_count": 3,
+    "article_count": 4,
     "countries": [
      "FI",
      "RU",
@@ -569,7 +579,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 117,
+  "n": 120,
   "top_events": [
    {
     "event_id": 1475,
@@ -602,9 +612,9 @@
     ]
    },
    {
-    "event_id": 2299,
-    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "importance": 2,
+    "event_id": 3928,
+    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+    "importance": 3,
     "status": "developing",
     "article_count": 1,
     "countries": [
@@ -612,13 +622,13 @@
     ]
    },
    {
-    "event_id": 1385,
-    "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+    "event_id": 2299,
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "IN"
+     "GB"
     ]
    }
   ]
@@ -685,7 +695,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 61,
+  "n": 63,
   "top_events": [
    {
     "event_id": 1803,
