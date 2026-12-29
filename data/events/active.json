@@ -4,7 +4,7 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
   "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
   "region": "EU",
   "countries": [
    "AR",
@@ -60,62 +60,11 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 73,
+  "article_count": 74,
   "source_countries": {
    "DE": 2,
    "FR": 28,
-   "GB": 43
-  }
- },
- {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T21:06:30+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "EU",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "FR": 3,
-    "GB": 5
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "DE": 1,
-   "FR": 5,
-   "GB": 5
+   "GB": 44
   }
  },
  {
@@ -171,6 +120,57 @@
   "article_count": 12,
   "source_countries": {
    "US": 12
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "FR": 3,
+    "GB": 5
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "DE": 1,
+   "FR": 5,
+   "GB": 5
   }
  },
  {
@@ -458,17 +458,23 @@
   }
  },
  {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
+   "CN",
    "CU",
-   "KP",
+   "HK",
+   "JP",
    "KR",
-   "MX",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
    "US"
   ],
   "organizations": [],
@@ -478,10 +484,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
-    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
     "lang": "en",
-    "source": "The Korea Times",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -493,11 +499,10 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 21,
+  "article_count": 9,
   "source_countries": {
-   "JP": 1,
-   "KR": 17,
-   "TW": 3
+   "KR": 7,
+   "TW": 2
   }
  },
  {
@@ -598,54 +603,6 @@
   }
  },
  {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "JP",
-   "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 9,
-  "source_countries": {
-   "KR": 7,
-   "TW": 2
-  }
- },
- {
   "event_id": 2055,
   "title": "Russia targeting U.K. banks could impact Americans, experts warn",
   "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
@@ -696,6 +653,49 @@
   "article_count": 11,
   "source_countries": {
    "US": 11
+  }
+ },
+ {
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CU",
+   "KP",
+   "KR",
+   "MX",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
+    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 21,
+  "source_countries": {
+   "JP": 1,
+   "KR": 17,
+   "TW": 3
   }
  },
  {
@@ -909,6 +909,265 @@
   }
  },
  {
+  "event_id": 4282,
+  "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+  "description": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T02:43:30+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "ME",
+  "countries": [
+   "SD"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss",
+    "fact": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
+  }
+ },
+ {
+  "event_id": 4311,
+  "title": "Darts-Oldie Shumway: „Hessen war immer vorn“",
+  "description": "Darts-Oldie Shumway: „Hessen war immer vorn“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:37:09+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/urgestein-gordon-shumway-zur-wm-2027-im-ally-pally-hessen-war-im-darts-immer-vorn-201811938.html",
+    "fact": "Darts-Oldie Shumway: „Hessen war immer vorn“",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4309,
+  "title": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb",
+  "description": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T02:41:00+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/ausland/finnland-nach-vorfall-mit-russischer-rakete-was-bedeutet-wladimir-putins-anruf-bei-alexander-stubb-a-ad9ea93e-510a-42ad-9757-ac7495dd759b#ref=rss",
+    "fact": "Finnland nach Vorfall mit russischer Rakete: Was bedeutet Wladimir Putins Anruf bei Alexander Stubb",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4323,
+  "title": "Was 2026 the year the energy transition went mainstream?",
+  "description": "Was 2026 the year the energy transition went mainstream?（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T02:47:14+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676",
+    "fact": "Was 2026 the year the energy transition went mainstream?",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "AU": 1
+  }
+ },
+ {
+  "event_id": 4320,
+  "title": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
+  "description": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T02:38:28+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/idees-et-debats/editorial/70-ans-du-planning-familial-un-pilier-necessaire-face-a-un-climat-deletere-20261229_IL4MB5EAVNC7ZI5CZP63BX2XHQ/",
+    "fact": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
+  "event_id": 4321,
+  "title": "Mine workers says safety warnings ignored before deadly explosion",
+  "description": "Mine workers says safety warnings ignored before deadly explosion（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T02:55:54+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/west-bengal-coal-mine-disaster-operator-ignored-warnings-india/104104838",
+    "fact": "Mine workers says safety warnings ignored before deadly explosion",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "AU": 1
+  }
+ },
+ {
+  "event_id": 4278,
+  "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+  "description": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T02:05:46+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/societe/police-justice/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-20261229_L2FAJTYHWBDXFIHMQFHACWBIUM/",
+    "fact": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
   "event_id": 4270,
   "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
   "description": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
@@ -943,43 +1202,6 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
-  }
- },
- {
-  "event_id": 4260,
-  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-  "description": "Anthropic disables hidden Claude fraud test after spyware accusations（來源：Financial Times，原文語言：en）",
-  "started_at": "2026-12-30T01:50:04+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
-    "fact": "Anthropic disables hidden Claude fraud test after spyware accusations",
-    "lang": "en",
-    "source": "Financial Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
   }
  },
  {
@@ -1022,26 +1244,26 @@
   }
  },
  {
-  "event_id": 4278,
-  "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
-  "description": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-30T02:05:46+08:00",
+  "event_id": 4260,
+  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+  "description": "Anthropic disables hidden Claude fraud test after spyware accusations（來源：Financial Times，原文語言：en）",
+  "started_at": "2026-12-30T01:50:04+08:00",
   "updated_at": "2026-12-30T02:46:32.154487+08:00",
   "region": "EU",
   "countries": [
-   "FR"
+   "CN"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.liberation.fr/societe/police-justice/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-20261229_L2FAJTYHWBDXFIHMQFHACWBIUM/",
-    "fact": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
-    "lang": "fr",
-    "source": "Libération",
+    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+    "fact": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "lang": "en",
+    "source": "Financial Times",
     "status": "reported"
    }
   ],
@@ -1055,46 +1277,6 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 2745,
-  "title": "The War Room newsletter: The war that shaped modern Iran",
-  "description": "The War Room newsletter: The war that shaped modern Iran（來源：The Economist (International)，原文語言：en）",
-  "started_at": "2026-03-28T00:45:33+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "IQ",
-   "IR",
-   "LB"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.economist.com/international/2026/03/27/the-war-room-newsletter-the-war-that-shaped-modern-iran",
-    "fact": "The War Room newsletter: The war that shaped modern Iran",
-    "lang": "en",
-    "source": "The Economist (International)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 2,
-  "source_countries": {
-   "DE": 1,
    "GB": 1
   }
  },
@@ -1137,204 +1319,16 @@
   }
  },
  {
-  "event_id": 1493,
-  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-28T23:53:23+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "FR",
-   "IN",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
-    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 6,
-  "source_countries": {
-   "IN": 6
-  }
- },
- {
-  "event_id": 4235,
-  "title": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
-  "description": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T22:18:46+08:00",
+  "event_id": 2745,
+  "title": "The War Room newsletter: The war that shaped modern Iran",
+  "description": "The War Room newsletter: The war that shaped modern Iran（來源：The Economist (International)，原文語言：en）",
+  "started_at": "2026-03-28T00:45:33+08:00",
   "updated_at": "2026-12-30T02:16:32.163770+08:00",
   "region": "EU",
   "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/wirtschaft/bertelsmann-thomas-rabe-rtl-konzernchef-uebergabe-li.3589864",
-    "fact": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4101,
-  "title": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
-  "description": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt（來源：Zeit Online (Politik)，原文語言：de）",
-  "started_at": "2026-12-30T00:57:47+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.zeit.de/politik/ausland/2026-12/machtelite-kuba-regierung-usa-donald-trump",
-    "fact": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
-    "lang": "de",
-    "source": "Zeit Online (Politik)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4096,
-  "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-  "description": "Inside Finland's nuclear bunkers that double as gyms and playgrounds（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T01:06:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "FI"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
-    "fact": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 4109,
-  "title": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
-  "description": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies（來源：NBC News，原文語言：en）",
-  "started_at": "2026-12-30T01:21:43+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "MX"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nbcnews.com/news/latino/ana-gabriela-esparza-flores-wife-mexican-soccer-star-julian-quinones-d-rcna616917",
-    "fact": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
-    "lang": "en",
-    "source": "NBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 2082,
-  "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
-  "description": "McEntee: Cuba attack ‘makes more sense than Iran’（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T05:23:17+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
+   "IQ",
    "IR",
-   "OM"
+   "LB"
   ],
   "organizations": [],
   "individuals": [],
@@ -1343,10 +1337,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
-    "fact": "McEntee: Cuba attack ‘makes more sense than Iran’",
+    "url": "https://www.economist.com/international/2026/03/27/the-war-room-newsletter-the-war-that-shaped-modern-iran",
+    "fact": "The War Room newsletter: The war that shaped modern Iran",
     "lang": "en",
-    "source": "The Hill",
+    "source": "The Economist (International)",
     "status": "reported"
    }
   ],
@@ -1358,9 +1352,10 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 6,
+  "article_count": 2,
   "source_countries": {
-   "US": 6
+   "DE": 1,
+   "GB": 1
   }
  }
 ]

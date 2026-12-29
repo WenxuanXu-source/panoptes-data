@@ -4,7 +4,7 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
   "by_country": {
    "GB": [
     {
@@ -15,13 +15,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Hurricane Trump threatens to blow China off course",
+     "title": "America risks a nuclear-arms race with China",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "title": "Hurricane Trump threatens to blow China off course",
      "lang": "en",
      "verification": "reported"
     }
@@ -35,13 +35,13 @@
     },
     {
      "source": "France 24",
-     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "France 24",
-     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
      "lang": "en",
      "verification": "reported"
     }
@@ -101,13 +101,13 @@
    "GB": [
     {
      "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
      "lang": "en",
      "verification": "reported"
     },
@@ -184,13 +184,13 @@
     },
     {
      "source": "自由時報",
-     "title": "台南買早餐遇到「這1事」 日本音樂人超感動：台灣人怎這麼好！",
+     "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
+     "title": "「底線就是照我們說的做！」川普藉空襲古巴重啟砲艦外交",
      "lang": "zh",
      "verification": "reported"
     }
@@ -239,7 +239,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
      "lang": "en",
      "verification": "reported"
     }
@@ -296,7 +296,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Taking Taiwan’s democracy hostage",
+     "title": "Australia prepares for a lonelier, harsher world",
      "lang": "en",
      "verification": "reported"
     }
@@ -376,13 +376,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "The Ukraine war is intensifying, expanding and stuck",
+     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
+     "title": "The Ukraine war is intensifying, expanding and stuck",
      "lang": "en",
      "verification": "reported"
     }
@@ -390,13 +390,13 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     },
@@ -439,6 +439,75 @@
   }
  },
  {
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "by_country": {
+   "JP": [
+    {
+     "source": "The Japan Times",
+     "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "KR": [
+    {
+     "source": "The Korea Times",
+     "title": "Leaders around the globe criticize US attack on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "Taipei Times",
+     "title": "MOFA rejects Trump claim Taiwan is China",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
   "event_id": 2220,
   "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
   "importance": 5,
@@ -462,7 +531,7 @@
     },
     {
      "source": "Yonhap News",
-     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
      "lang": "en",
      "verification": "reported"
     },
@@ -496,75 +565,6 @@
   }
  },
  {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "JP": [
-    {
-     "source": "The Japan Times",
-     "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "Taipei Times",
-     "title": "MOFA rejects Trump claim Taiwan is China",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
-     "lang": "zh",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
   "event_id": 2058,
   "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
   "importance": 5,
@@ -574,19 +574,19 @@
    "US": [
     {
      "source": "The New York Times (World)",
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The New York Times (World)",
      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The New York Times (World)",
-     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The New York Times (World)",
+     "title": "Here’s the latest.",
      "lang": "en",
      "verification": "reported"
     }
