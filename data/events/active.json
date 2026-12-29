@@ -82,7 +82,17 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 8,
@@ -170,7 +180,19 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
+   "source_countries": {
+    "DE": 1,
+    "FR": 2,
+    "GB": 6
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 9,
@@ -214,7 +236,19 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\nBurnham的言論表明，他將加快向烏克蘭轉移凍結俄羅斯資產的努力。此事件涉及多個國家，包括美國、英國、德國、法國、澳洲、日本、韓國以及台灣和當事國媒體。\n\n### ②各方共識：\n各主要來源國的報導均確認了Burnham的言論，即他將加快轉移凍結俄羅斯資產的努力。這些報導強調了烏克蘭政府對俄軍行動的擔憂，以及國際社會在處理凍結資產問題上的合作。\n\n### ③各方分歧：\n目前並未發現與此事件相關的直接爭議或不同觀點。各來源國的報導均為Burnham言論的確認，沒有出現任何異議或質疑。\n\n### ④缺席觀點：\n日本和澳洲的媒體在此次事件中缺席，無相關報導。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 21,
+   "source_countries": {
+    "DE": 7,
+    "FR": 2,
+    "GB": 12
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 21,
@@ -316,7 +350,17 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及俄罗斯对英国银行的攻击可能影响到美国民众，专家警告。CBS News報導了这一消息，并指出该事件与俄乌战争有关。\n\n### ②各方共識：\n所有报道均表明，俄罗斯对英国银行的攻击可能会对美国人产生影响，且有专家对此表示担忧。\n\n### ③各方分歧：\n目前没有发现关于此事件的不同观点或立场。CBS News報導了这一消息，并未提及任何不同意见。\n\n### ④缺席觀點：\n其他国家媒体（如日本、韓國等）未對此事件進行報道，因此無法得知其立場和觀點。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 11,
+   "source_countries": {
+    "US": 11
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 11,
@@ -409,7 +453,17 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n美國對古巴的軍事行動引發了國際社會的高度關注，多國媒體報道稱，美國航空和達美航空已取消前往古巴的航班。此事件在美國國內引起爭議，同時也反映了世界各主要國家之間在古巴政策上的分歧。\n\n### ②各方共識：\n多數報道指出，美國對古巴的軍事行動導致了國際航線的調整，包括美國航空和達美航空已取消前往古巴的航班。這表明美國的決定受到了全球範圍內的關注與影響。\n\n### ③各方分歧：\n在其他國家方面，日本、韓國和台灣等國媒體未對此事件進行報道或提及相關信息。德國、法國、英國和澳洲的媒體則指出，美國航空和達美航空已取消前往古巴的航班，但對於美國軍事行動的原因與影響，這些國家之間存在分歧。\n\n### ④缺席觀點：\n日本、韓國和台灣未對此事件進行報道或提及相關信息。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 20,
+   "source_countries": {
+    "US": 20
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 20,
@@ -492,7 +546,19 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
+   "source_countries": {
+    "CH": 1,
+    "DE": 2,
+    "GB": 6
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 9,
