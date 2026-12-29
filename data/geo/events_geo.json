@@ -269,28 +269,6 @@
   "approx": true
  },
  {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 13,
-  "lat": 38.3,
-  "lon": 37.8,
-  "approx": true
- },
- {
   "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 5,
@@ -304,6 +282,7 @@
    "CU",
    "FR",
    "GB",
+   "IL",
    "IN",
    "IR",
    "JP",
@@ -316,9 +295,9 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 77,
+  "article_count": 78,
   "lat": 30.4,
-  "lon": 11.6,
+  "lon": 12.8,
   "approx": true
  },
  {
@@ -354,6 +333,30 @@
   "article_count": 34,
   "lat": 31.3,
   "lon": 47.7,
+  "approx": true
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 15,
+  "lat": 40.5,
+  "lon": 31.1,
   "approx": true
  },
  {

@@ -1,5 +1,131 @@
 [
  {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 15,
+  "source_countries": {
+   "US": 15
+  }
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T23:02:35+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "region": "EU",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KP",
+   "MN",
+   "MX",
+   "PS",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+    "fact": "US launches long-threatened attack on Cuban military targets",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n美國對古巴軍事目標發動攻擊的消息已經引起國際社會的高度關注，尤其是對於美古兩國之間的緊張局勢。該事件被視為自1960年代以來最嚴重的一次軍事衝突，引起了多國媒體和政治人物的廣泛討論。\n\n### ②各方共識：\n美國對古巴發動攻擊的消息已經在多數國際媒體中得到確認，並引起了一系列的反應。各國普遍認為這是一場軍事行動，且該事件對全球地緣政治格局可能產生影響。\n\n### ③各方分歧：\n在美國是否應該採取此舉的問題上，不同國家和媒體持有不同的立場。例如，德國媒體表示了對美國行動的支持，稱其為“自1960年代以來最嚴重的一次軍事衝突”，而其他一些媒體則認為這是一種缺乏根據的反應。\n\n### ④缺席觀點：\n台灣地區並未提供相關報導或立場。日本和韓國也沒有提及此事件，因此無法得知其對該事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
+   "article_count": 67,
+   "source_countries": {
+    "DE": 2,
+    "FR": 24,
+    "GB": 41
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 78,
+  "source_countries": {
+   "DE": 2,
+   "FR": 28,
+   "GB": 48
+  }
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
@@ -67,129 +193,6 @@
   "source_countries": {
    "KR": 12,
    "TW": 22
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T03:46:32.158497+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 13,
-  "source_countries": {
-   "US": 13
-  }
- },
- {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T03:46:32.158497+08:00",
-  "region": "EU",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n美國對古巴軍事目標發動攻擊的消息已經引起國際社會的高度關注，尤其是對於美古兩國之間的緊張局勢。該事件被視為自1960年代以來最嚴重的一次軍事衝突，引起了多國媒體和政治人物的廣泛討論。\n\n### ②各方共識：\n美國對古巴發動攻擊的消息已經在多數國際媒體中得到確認，並引起了一系列的反應。各國普遍認為這是一場軍事行動，且該事件對全球地緣政治格局可能產生影響。\n\n### ③各方分歧：\n在美國是否應該採取此舉的問題上，不同國家和媒體持有不同的立場。例如，德國媒體表示了對美國行動的支持，稱其為“自1960年代以來最嚴重的一次軍事衝突”，而其他一些媒體則認為這是一種缺乏根據的反應。\n\n### ④缺席觀點：\n台灣地區並未提供相關報導或立場。日本和韓國也沒有提及此事件，因此無法得知其對該事件的看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
-   "article_count": 67,
-   "source_countries": {
-    "DE": 2,
-    "FR": 24,
-    "GB": 41
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 77,
-  "source_countries": {
-   "DE": 2,
-   "FR": 28,
-   "GB": 47
   }
  },
  {
@@ -909,11 +912,48 @@
   }
  },
  {
-  "event_id": 4351,
-  "title": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
-  "description": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T03:21:34+08:00",
-  "updated_at": "2026-12-30T03:46:32.158497+08:00",
+  "event_id": 4360,
+  "title": "How high could the Federal Reserve push interest rates in 2027?",
+  "description": "How high could the Federal Reserve push interest rates in 2027?（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T03:29:14+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
+    "fact": "How high could the Federal Reserve push interest rates in 2027?",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4383,
+  "title": "Ladies & Gentlemen: Stilhelden des Jahres 2026",
+  "description": "Ladies & Gentlemen: Stilhelden des Jahres 2026（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T22:00:00+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
   "region": "EU",
   "countries": [
    "DE"
@@ -925,10 +965,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/joachim-meyerhoff-erzaehlt-in-josse-sein-leben-fuer-kinder-accg-201798746.html",
-    "fact": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
+    "url": "https://www.sueddeutsche.de/leben/celine-dion-david-sedaris-mode-stil-2026-li.3600381",
+    "fact": "Ladies & Gentlemen: Stilhelden des Jahres 2026",
     "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
+    "source": "Süddeutsche Zeitung",
     "status": "reported"
    }
   ],
@@ -943,6 +983,156 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
+  }
+ },
+ {
+  "event_id": 2345,
+  "title": "What ties does Cuba have to Russia and China, and could they act?",
+  "description": "What ties does Cuba have to Russia and China, and could they act?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T20:46:45+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "region": "ME",
+  "countries": [
+   "CN",
+   "CU",
+   "RU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "society",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
+    "fact": "What ties does Cuba have to Russia and China, and could they act?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 3,
+  "source_countries": {
+   "QA": 3
+  }
+ },
+ {
+  "event_id": 4368,
+  "title": "Dirtier Air, Dirtier Water",
+  "description": "Dirtier Air, Dirtier Water（來源：The New York Times (World)，原文語言：en）",
+  "started_at": "2026-12-30T03:53:48+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
+    "fact": "Dirtier Air, Dirtier Water",
+    "lang": "en",
+    "source": "The New York Times (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4388,
+  "title": "School graduation marks milestone in Canberra family's fight for inclusion",
+  "description": "School graduation marks milestone in Canberra family's fight for inclusion（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T03:40:36+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140",
+    "fact": "School graduation marks milestone in Canberra family's fight for inclusion",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "AU": 1
+  }
+ },
+ {
+  "event_id": 4361,
+  "title": "Inside a new defense startup as U.S. engages in its own arms race",
+  "description": "Inside a new defense startup as U.S. engages in its own arms race（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T03:41:23+08:00",
+  "updated_at": "2026-12-30T04:16:32.156328+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/",
+    "fact": "Inside a new defense startup as U.S. engages in its own arms race",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
   }
  },
  {
@@ -981,6 +1171,117 @@
   "article_count": 5,
   "source_countries": {
    "US": 5
+  }
+ },
+ {
+  "event_id": 4351,
+  "title": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
+  "description": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T03:21:34+08:00",
+  "updated_at": "2026-12-30T03:46:32.158497+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/joachim-meyerhoff-erzaehlt-in-josse-sein-leben-fuer-kinder-accg-201798746.html",
+    "fact": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4311,
+  "title": "Darts-Oldie Shumway: „Hessen war immer vorn“",
+  "description": "Darts-Oldie Shumway: „Hessen war immer vorn“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:37:09+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/urgestein-gordon-shumway-zur-wm-2027-im-ally-pally-hessen-war-im-darts-immer-vorn-201811938.html",
+    "fact": "Darts-Oldie Shumway: „Hessen war immer vorn“",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4323,
+  "title": "Was 2026 the year the energy transition went mainstream?",
+  "description": "Was 2026 the year the energy transition went mainstream?（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T02:47:14+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676",
+    "fact": "Was 2026 the year the energy transition went mainstream?",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "AU": 1
   }
  },
  {
@@ -1055,304 +1356,6 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
-  }
- },
- {
-  "event_id": 4311,
-  "title": "Darts-Oldie Shumway: „Hessen war immer vorn“",
-  "description": "Darts-Oldie Shumway: „Hessen war immer vorn“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T02:37:09+08:00",
-  "updated_at": "2026-12-30T03:16:32.151591+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/urgestein-gordon-shumway-zur-wm-2027-im-ally-pally-hessen-war-im-darts-immer-vorn-201811938.html",
-    "fact": "Darts-Oldie Shumway: „Hessen war immer vorn“",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4320,
-  "title": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
-  "description": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-30T02:38:28+08:00",
-  "updated_at": "2026-12-30T03:16:32.151591+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.liberation.fr/idees-et-debats/editorial/70-ans-du-planning-familial-un-pilier-necessaire-face-a-un-climat-deletere-20261229_IL4MB5EAVNC7ZI5CZP63BX2XHQ/",
-    "fact": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
-    "lang": "fr",
-    "source": "Libération",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 4321,
-  "title": "Mine workers says safety warnings ignored before deadly explosion",
-  "description": "Mine workers says safety warnings ignored before deadly explosion（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T02:55:54+08:00",
-  "updated_at": "2026-12-30T03:16:32.151591+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/west-bengal-coal-mine-disaster-operator-ignored-warnings-india/104104838",
-    "fact": "Mine workers says safety warnings ignored before deadly explosion",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "AU": 1
-  }
- },
- {
-  "event_id": 4323,
-  "title": "Was 2026 the year the energy transition went mainstream?",
-  "description": "Was 2026 the year the energy transition went mainstream?（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T02:47:14+08:00",
-  "updated_at": "2026-12-30T03:16:32.151591+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676",
-    "fact": "Was 2026 the year the energy transition went mainstream?",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "AU": 1
-  }
- },
- {
-  "event_id": 4260,
-  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-  "description": "Anthropic disables hidden Claude fraud test after spyware accusations（來源：Financial Times，原文語言：en）",
-  "started_at": "2026-12-30T01:50:04+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
-    "fact": "Anthropic disables hidden Claude fraud test after spyware accusations",
-    "lang": "en",
-    "source": "Financial Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 4278,
-  "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
-  "description": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-30T02:05:46+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.liberation.fr/societe/police-justice/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-20261229_L2FAJTYHWBDXFIHMQFHACWBIUM/",
-    "fact": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
-    "lang": "fr",
-    "source": "Libération",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 4270,
-  "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
-  "description": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T02:16:40+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/sport/fussball/vorsatz-fuer-2027-seien-wir-selbst-oefter-unser-eigener-juergen-klopp-201808101.html",
-    "fact": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 1554,
-  "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
-  "description": "Ukraine fears Russia planning large-scale attack between ceasefires（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-27T16:08:51+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "OC",
-  "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Ukraine fears Russia planning large-scale attack between ceasefires",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 6,
-  "source_countries": {
-   "AU": 6
   }
  }
 ]

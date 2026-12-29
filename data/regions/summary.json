@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1612,
+  "n": 1632,
   "countries": 3,
-  "avg_imp": 2.1457816377171217,
+  "avg_imp": 2.142156862745098,
   "top_events": [
    {
     "event_id": 1298,
@@ -81,7 +81,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 77,
+    "article_count": 78,
     "countries": [
      "AR",
      "BR",
@@ -91,6 +91,7 @@
      "CU",
      "FR",
      "GB",
+     "IL",
      "IN",
      "IR",
      "JP",
@@ -108,9 +109,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 547,
+  "n": 559,
   "countries": 1,
-  "avg_imp": 2.226691042047532,
+  "avg_imp": 2.2379248658318427,
   "top_events": [
    {
     "event_id": 2058,
@@ -159,11 +160,13 @@
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 13,
+    "article_count": 15,
     "countries": [
      "BY",
      "CN",
      "CU",
+     "FR",
+     "GB",
      "HK",
      "IR",
      "RU",
@@ -405,9 +408,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 84,
+  "n": 88,
   "countries": 1,
-  "avg_imp": 2.4166666666666665,
+  "avg_imp": 2.4204545454545454,
   "top_events": [
    {
     "event_id": 1547,
@@ -480,9 +483,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 44,
+  "n": 46,
   "countries": 1,
-  "avg_imp": 2.659090909090909,
+  "avg_imp": 2.6739130434782608,
   "top_events": [
    {
     "event_id": 3668,
