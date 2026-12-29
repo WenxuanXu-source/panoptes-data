@@ -1,184 +1,10 @@
 [
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T03:16:32.151591+08:00",
-  "region": "EU",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n美國對古巴軍事目標發動攻擊的消息已經引起國際社會的高度關注，尤其是對於美古兩國之間的緊張局勢。該事件被視為自1960年代以來最嚴重的一次軍事衝突，引起了多國媒體和政治人物的廣泛討論。\n\n### ②各方共識：\n美國對古巴發動攻擊的消息已經在多數國際媒體中得到確認，並引起了一系列的反應。各國普遍認為這是一場軍事行動，且該事件對全球地緣政治格局可能產生影響。\n\n### ③各方分歧：\n在美國是否應該採取此舉的問題上，不同國家和媒體持有不同的立場。例如，德國媒體表示了對美國行動的支持，稱其為“自1960年代以來最嚴重的一次軍事衝突”，而其他一些媒體則認為這是一種缺乏根據的反應。\n\n### ④缺席觀點：\n台灣地區並未提供相關報導或立場。日本和韓國也沒有提及此事件，因此無法得知其對該事件的看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
-   "article_count": 67,
-   "source_countries": {
-    "DE": 2,
-    "FR": 24,
-    "GB": 41
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 74,
-  "source_countries": {
-   "DE": 2,
-   "FR": 28,
-   "GB": 44
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 12,
-  "source_countries": {
-   "US": 12
-  }
- },
- {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T21:06:30+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "EU",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "FR": 3,
-    "GB": 5
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "DE": 1,
-   "FR": 5,
-   "GB": 5
-  }
- },
- {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
   "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "updated_at": "2026-12-30T03:46:32.158497+08:00",
   "region": "EA",
   "countries": [
    "BY",
@@ -237,10 +63,184 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 33,
+  "article_count": 34,
   "source_countries": {
    "KR": 12,
-   "TW": 21
+   "TW": 22
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T03:46:32.158497+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 13,
+  "source_countries": {
+   "US": 13
+  }
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T23:02:35+08:00",
+  "updated_at": "2026-12-30T03:46:32.158497+08:00",
+  "region": "EU",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "GB",
+   "IN",
+   "IR",
+   "JP",
+   "KP",
+   "MN",
+   "MX",
+   "PS",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+    "fact": "US launches long-threatened attack on Cuban military targets",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n美國對古巴軍事目標發動攻擊的消息已經引起國際社會的高度關注，尤其是對於美古兩國之間的緊張局勢。該事件被視為自1960年代以來最嚴重的一次軍事衝突，引起了多國媒體和政治人物的廣泛討論。\n\n### ②各方共識：\n美國對古巴發動攻擊的消息已經在多數國際媒體中得到確認，並引起了一系列的反應。各國普遍認為這是一場軍事行動，且該事件對全球地緣政治格局可能產生影響。\n\n### ③各方分歧：\n在美國是否應該採取此舉的問題上，不同國家和媒體持有不同的立場。例如，德國媒體表示了對美國行動的支持，稱其為“自1960年代以來最嚴重的一次軍事衝突”，而其他一些媒體則認為這是一種缺乏根據的反應。\n\n### ④缺席觀點：\n台灣地區並未提供相關報導或立場。日本和韓國也沒有提及此事件，因此無法得知其對該事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
+   "article_count": 67,
+   "source_countries": {
+    "DE": 2,
+    "FR": 24,
+    "GB": 41
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 77,
+  "source_countries": {
+   "DE": 2,
+   "FR": 28,
+   "GB": 47
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "FR": 3,
+    "GB": 5
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "DE": 1,
+   "FR": 5,
+   "GB": 5
   }
  },
  {
@@ -458,22 +458,22 @@
   }
  },
  {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
    "CN",
    "CU",
+   "FR",
    "HK",
    "JP",
+   "KP",
    "KR",
    "NL",
-   "PH",
-   "SG",
-   "TH",
+   "RU",
    "TW",
    "US"
   ],
@@ -484,10 +484,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
+    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -499,10 +499,11 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 9,
+  "article_count": 20,
   "source_countries": {
-   "KR": 7,
-   "TW": 2
+   "JP": 3,
+   "KR": 13,
+   "TW": 4
   }
  },
  {
@@ -554,23 +555,17 @@
   }
  },
  {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
   "started_at": "2026-12-29T22:22:03+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
-   "CN",
    "CU",
-   "FR",
-   "HK",
-   "JP",
    "KP",
    "KR",
-   "NL",
-   "RU",
-   "TW",
+   "MX",
    "US"
   ],
   "organizations": [],
@@ -580,8 +575,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
-    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
+    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
     "lang": "en",
     "source": "The Korea Times",
     "status": "reported"
@@ -595,11 +590,11 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 20,
+  "article_count": 21,
   "source_countries": {
-   "JP": 3,
-   "KR": 13,
-   "TW": 4
+   "JP": 1,
+   "KR": 17,
+   "TW": 3
   }
  },
  {
@@ -656,17 +651,23 @@
   }
  },
  {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
+   "CN",
    "CU",
-   "KP",
+   "HK",
+   "JP",
    "KR",
-   "MX",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
    "US"
   ],
   "organizations": [],
@@ -676,10 +677,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
-    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
     "lang": "en",
-    "source": "The Korea Times",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -691,11 +692,10 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 21,
+  "article_count": 9,
   "source_countries": {
-   "JP": 1,
-   "KR": 17,
-   "TW": 3
+   "KR": 7,
+   "TW": 2
   }
  },
  {
@@ -909,6 +909,81 @@
   }
  },
  {
+  "event_id": 4351,
+  "title": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
+  "description": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T03:21:34+08:00",
+  "updated_at": "2026-12-30T03:46:32.158497+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/buecher/kinderbuch/joachim-meyerhoff-erzaehlt-in-josse-sein-leben-fuer-kinder-accg-201798746.html",
+    "fact": "Meyerhoffs Kinderbuch: Die Normalität der Psychiatrie",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 2000,
+  "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+  "description": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident（來源：NPR (World)，原文語言：en）",
+  "started_at": "2026-12-29T14:29:50+08:00",
+  "updated_at": "2026-12-30T03:46:32.158497+08:00",
+  "region": "NA",
+  "countries": [
+   "FI",
+   "RU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile",
+    "fact": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+    "lang": "en",
+    "source": "NPR (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 5,
+  "source_countries": {
+   "US": 5
+  }
+ },
+ {
   "event_id": 4282,
   "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
   "description": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says（來源：Al Jazeera，原文語言：en）",
@@ -943,43 +1018,6 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
-  }
- },
- {
-  "event_id": 4311,
-  "title": "Darts-Oldie Shumway: „Hessen war immer vorn“",
-  "description": "Darts-Oldie Shumway: „Hessen war immer vorn“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T02:37:09+08:00",
-  "updated_at": "2026-12-30T03:16:32.151591+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/urgestein-gordon-shumway-zur-wm-2027-im-ally-pally-hessen-war-im-darts-immer-vorn-201811938.html",
-    "fact": "Darts-Oldie Shumway: „Hessen war immer vorn“",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
   }
  },
  {
@@ -1020,14 +1058,14 @@
   }
  },
  {
-  "event_id": 4323,
-  "title": "Was 2026 the year the energy transition went mainstream?",
-  "description": "Was 2026 the year the energy transition went mainstream?（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T02:47:14+08:00",
+  "event_id": 4311,
+  "title": "Darts-Oldie Shumway: „Hessen war immer vorn“",
+  "description": "Darts-Oldie Shumway: „Hessen war immer vorn“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:37:09+08:00",
   "updated_at": "2026-12-30T03:16:32.151591+08:00",
-  "region": "OC",
+  "region": "EU",
   "countries": [
-   "AU"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
@@ -1036,10 +1074,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676",
-    "fact": "Was 2026 the year the energy transition went mainstream?",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
+    "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/urgestein-gordon-shumway-zur-wm-2027-im-ally-pally-hessen-war-im-darts-immer-vorn-201811938.html",
+    "fact": "Darts-Oldie Shumway: „Hessen war immer vorn“",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -1053,7 +1091,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "AU": 1
+   "DE": 1
   }
  },
  {
@@ -1128,6 +1166,80 @@
   "article_count": 1,
   "source_countries": {
    "AU": 1
+  }
+ },
+ {
+  "event_id": 4323,
+  "title": "Was 2026 the year the energy transition went mainstream?",
+  "description": "Was 2026 the year the energy transition went mainstream?（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T02:47:14+08:00",
+  "updated_at": "2026-12-30T03:16:32.151591+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/extreme-weather-heatwaves-iran-war-evs-batteries-2026/107531676",
+    "fact": "Was 2026 the year the energy transition went mainstream?",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "AU": 1
+  }
+ },
+ {
+  "event_id": 4260,
+  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+  "description": "Anthropic disables hidden Claude fraud test after spyware accusations（來源：Financial Times，原文語言：en）",
+  "started_at": "2026-12-30T01:50:04+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+    "fact": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "lang": "en",
+    "source": "Financial Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
   }
  },
  {
@@ -1241,121 +1353,6 @@
   "article_count": 6,
   "source_countries": {
    "AU": 6
-  }
- },
- {
-  "event_id": 4260,
-  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-  "description": "Anthropic disables hidden Claude fraud test after spyware accusations（來源：Financial Times，原文語言：en）",
-  "started_at": "2026-12-30T01:50:04+08:00",
-  "updated_at": "2026-12-30T02:46:32.154487+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
-    "fact": "Anthropic disables hidden Claude fraud test after spyware accusations",
-    "lang": "en",
-    "source": "Financial Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 1543,
-  "title": "Trump can’t bomb Cuba into becoming a democracy",
-  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-28T19:10:00+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "OC",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Trump can’t bomb Cuba into becoming a democracy",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 4,
-  "source_countries": {
-   "AU": 4
-  }
- },
- {
-  "event_id": 2745,
-  "title": "The War Room newsletter: The war that shaped modern Iran",
-  "description": "The War Room newsletter: The war that shaped modern Iran（來源：The Economist (International)，原文語言：en）",
-  "started_at": "2026-03-28T00:45:33+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "IQ",
-   "IR",
-   "LB"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.economist.com/international/2026/03/27/the-war-room-newsletter-the-war-that-shaped-modern-iran",
-    "fact": "The War Room newsletter: The war that shaped modern Iran",
-    "lang": "en",
-    "source": "The Economist (International)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 2,
-  "source_countries": {
-   "DE": 1,
-   "GB": 1
   }
  }
 ]

@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1594,
+  "n": 1612,
   "countries": 3,
-  "avg_imp": 2.1449184441656213,
+  "avg_imp": 2.1457816377171217,
   "top_events": [
    {
     "event_id": 1298,
@@ -81,7 +81,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 74,
+    "article_count": 77,
     "countries": [
      "AR",
      "BR",
@@ -108,9 +108,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 539,
+  "n": 547,
   "countries": 1,
-  "avg_imp": 2.226345083487941,
+  "avg_imp": 2.226691042047532,
   "top_events": [
    {
     "event_id": 2058,
@@ -142,11 +142,24 @@
     "category": "military"
    },
    {
+    "event_id": 2456,
+    "title": "Unclear What Comes Next For Cuba’s Leaders",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "CU",
+     "US",
+     "VE"
+    ],
+    "category": "politics"
+   },
+   {
     "event_id": 2092,
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 12,
+    "article_count": 13,
     "countries": [
      "BY",
      "CN",
@@ -157,19 +170,6 @@
      "TW",
      "UA",
      "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 2456,
-    "title": "Unclear What Comes Next For Cuba’s Leaders",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "CU",
-     "US",
-     "VE"
     ],
     "category": "politics"
    },
@@ -199,9 +199,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 453,
+  "n": 461,
   "countries": 3,
-  "avg_imp": 2.061810154525386,
+  "avg_imp": 2.0607375271149677,
   "top_events": [
    {
     "event_id": 2220,
@@ -240,11 +240,32 @@
     "category": "politics"
    },
    {
+    "event_id": 2218,
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 20,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "HK",
+     "JP",
+     "KP",
+     "KR",
+     "NL",
+     "RU",
+     "TW",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
     "event_id": 1949,
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 33,
+    "article_count": 34,
     "countries": [
      "BY",
      "CN",
@@ -270,27 +291,6 @@
      "VN"
     ],
     "category": "diplomacy"
-   },
-   {
-    "event_id": 2218,
-    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 20,
-    "countries": [
-     "CN",
-     "CU",
-     "FR",
-     "HK",
-     "JP",
-     "KP",
-     "KR",
-     "NL",
-     "RU",
-     "TW",
-     "US"
-    ],
-    "category": "politics"
    },
    {
     "event_id": 1196,
@@ -405,9 +405,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 81,
+  "n": 84,
   "countries": 1,
-  "avg_imp": 2.432098765432099,
+  "avg_imp": 2.4166666666666665,
   "top_events": [
    {
     "event_id": 1547,
@@ -554,9 +554,9 @@
  },
  "AF": {
   "region": "AF",
-  "n": 40,
+  "n": 41,
   "countries": 1,
-  "avg_imp": 1.2,
+  "avg_imp": 1.1951219512195121,
   "top_events": [
    {
     "event_id": 1845,

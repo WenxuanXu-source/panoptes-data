@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1348,
+  "n": 1365,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 849,
+  "n": 861,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 634,
+  "n": 640,
   "top_events": [
    {
     "event_id": 1227,
@@ -159,24 +159,6 @@
     ]
    },
    {
-    "event_id": 2092,
-    "title": "Trump says Fed a bigger enemy to US than China, Russia",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 12,
-    "countries": [
-     "BY",
-     "CN",
-     "CU",
-     "HK",
-     "IR",
-     "RU",
-     "TW",
-     "UA",
-     "US"
-    ]
-   },
-   {
     "event_id": 2456,
     "title": "Unclear What Comes Next For Cuba’s Leaders",
     "importance": 5,
@@ -200,12 +182,23 @@
      "RU",
      "UA"
     ]
+   },
+   {
+    "event_id": 1321,
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "BD",
+     "IN"
+    ]
    }
   ]
  },
  "technology": {
   "topic": "technology",
-  "n": 247,
+  "n": 252,
   "top_events": [
    {
     "event_id": 1618,
@@ -263,7 +256,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 167,
+  "n": 171,
   "top_events": [
    {
     "event_id": 1243,
@@ -321,7 +314,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 148,
+  "n": 152,
   "top_events": [
    {
     "event_id": 1624,
@@ -377,7 +370,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 146,
+  "n": 147,
   "top_events": [
    {
     "event_id": 1220,
@@ -398,7 +391,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 33,
+    "article_count": 34,
     "countries": [
      "BY",
      "CN",
@@ -459,7 +452,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 115,
+  "n": 118,
   "top_events": [
    {
     "event_id": 1628,
@@ -516,7 +509,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 101,
+  "n": 103,
   "top_events": [
    {
     "event_id": 1348,
@@ -690,7 +683,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 48,
+  "n": 49,
   "top_events": [
    {
     "event_id": 1803,
