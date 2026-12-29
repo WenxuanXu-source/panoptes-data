@@ -1,102 +1,23 @@
 [
  {
-  "event_id": 3668,
-  "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-  "description": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T22:41:51+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
-    "fact": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3669,
-  "title": "South Africa beat England by 191 runs in second Test to level the series",
-  "description": "South Africa beat England by 191 runs in second Test to level the series（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T22:39:27+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "ME",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
-    "fact": "South Africa beat England by 191 runs in second Test to level the series",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2351,
-  "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-  "description": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T19:55:12+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "ME",
-  "countries": [
-   "ET",
-   "SD"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
-    "fact": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 3670,
-  "title": "From wildfires to floods: The growing cost of the climate crisis",
-  "description": "From wildfires to floods: The growing cost of the climate crisis（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T22:49:26+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3798,
+  "title": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
+  "description": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T22:57:05+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
    "GB"
   ],
   "category": "economics",
-  "importance": 3,
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
-    "fact": "From wildfires to floods: The growing cost of the climate crisis",
+    "url": "https://www.theguardian.com/business/2026/dec/29/poundstretcher-puts-administrators-on-notice-with-3000-jobs-at-risk",
+    "fact": "Poundstretcher puts administrators on notice, with 3,000 jobs at risk",
     "lang": "en",
-    "source": "France 24",
+    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -105,449 +26,50 @@
   "article_count": 1
  },
  {
-  "event_id": 3671,
-  "title": "Crans-Montana fire: One year on, survivors struggle to rebuild",
-  "description": "Crans-Montana fire: One year on, survivors struggle to rebuild（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T22:46:42+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3799,
+  "title": "Protests erupt across US against attack on Cuba",
+  "description": "Protests erupt across US against attack on Cuba（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T23:07:20+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/protests-erupt-across-us-against-attack-on-cuba?traffic_source=rss",
+    "fact": "Protests erupt across US against attack on Cuba",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3800,
+  "title": "Spain's King Felipe asks conservative leader Feijoo to form government",
+  "description": "Spain's King Felipe asks conservative leader Feijoo to form government（來源：Deutsche Welle，原文語言：en）",
+  "started_at": "2026-12-29T23:07:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
-   "CH",
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
-    "fact": "Crans-Montana fire: One year on, survivors struggle to rebuild",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3672,
-  "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
-  "description": "Several dead as powerful storm hits U.S. East Coast with rain and snow（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T11:13:37+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "IN"
-  ],
-  "category": "energy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
-    "fact": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3673,
-  "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report",
-  "description": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T13:40:40+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "BD"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-report/article71867579.ece",
-    "fact": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3674,
-  "title": "Three global developments to watch in 2027",
-  "description": "Three global developments to watch in 2027（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T13:36:01+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "IN"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/the-view-from-india-three-global-developments-to-watch-in-2027/article71864855.ece",
-    "fact": "Three global developments to watch in 2027",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3675,
-  "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-  "description": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T13:27:58+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "IR"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-    "fact": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3676,
-  "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-  "description": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T12:36:45+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CN"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
-    "fact": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3677,
-  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-  "description": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T11:59:08+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "MY"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
-    "fact": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3678,
-  "title": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
-  "description": "Flight disruptions ripple across the Americas after U.S. attack on Cuba（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T11:12:19+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece",
-    "fact": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3679,
-  "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-  "description": "One dead in California gurdwara shooting; police say altercation hours before attack（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T10:29:20+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "IN"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
-    "fact": "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3680,
-  "title": "ICJ 2026: verdicts, opinions and pending disputes",
-  "description": "ICJ 2026: verdicts, opinions and pending disputes（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T06:43:43+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "EC",
-   "IL",
-   "IR",
-   "MM",
-   "UA"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece",
-    "fact": "ICJ 2026: verdicts, opinions and pending disputes",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3681,
-  "title": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
-  "description": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T05:41:55+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "NG"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece",
-    "fact": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3682,
-  "title": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
-  "description": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T21:50:05+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "BD"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/sheikh-hasina-condemns-killings-of-awami-league-activists-blames-bangladesh-security-forces/article71868965.ece",
-    "fact": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1493,
-  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-28T23:53:23+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "FR",
-   "IN",
-   "US"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
-    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 5
- },
- {
-  "event_id": 3683,
-  "title": "Truck crash kills at least 41 in Nigeria",
-  "description": "Truck crash kills at least 41 in Nigeria（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T16:27:11+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "NG"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece",
-    "fact": "Truck crash kills at least 41 in Nigeria",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3684,
-  "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
-  "description": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T15:35:56+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "BD"
-  ],
-  "category": "trade",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
-    "fact": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3685,
-  "title": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
-  "description": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T15:33:30+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/videos/trumps-cuba-strikes-a-dangerous-violation-of-sovereignty-the-hindu-editorial/article71867881.ece",
-    "fact": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3686,
-  "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
-  "description": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T15:09:31+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "BD"
+   "ES"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
-    "fact": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+    "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+    "fact": "Spain's King Felipe asks conservative leader Feijoo to form government",
     "lang": "en",
-    "source": "The Hindu",
+    "source": "Deutsche Welle",
     "status": "reported"
    }
   ],
@@ -556,220 +78,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3687,
-  "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
-  "description": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T15:02:51+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
-    "fact": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3688,
-  "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
-  "description": "UN Security Council to hold emergency meeting on Cuba on December 29（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T14:59:49+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
-    "fact": "UN Security Council to hold emergency meeting on Cuba on December 29",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3689,
-  "title": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
-  "description": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T14:59:07+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "US"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece",
-    "fact": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3690,
-  "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
-  "description": "Thousands of Cubans march in Havana to oppose U.S. attack（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T14:58:52+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "IN"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/thousands-of-cubans-march-in-havana-to-oppose-us-attack/article71867181.ece",
-    "fact": "Thousands of Cubans march in Havana to oppose U.S. attack",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3691,
-  "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-  "description": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T14:57:57+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
-    "fact": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3692,
-  "title": "Daily Quiz: On the Cuban revolution",
-  "description": "Daily Quiz: On the Cuban revolution（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T14:52:56+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "IN"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/quiz-on-cuban-revolution-rocky-relationship-with-us/article71867742.ece",
-    "fact": "Daily Quiz: On the Cuban revolution",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1490,
-  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-  "description": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T00:11:47+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-    "fact": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 7
- },
- {
-  "event_id": 3693,
-  "title": "Trump turns into a Cuban heel",
-  "description": "Trump turns into a Cuban heel（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-29T13:20:00+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "OC",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/north-america/trump-turns-into-a-cuban-heel-20261229-p61p6f.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Trump turns into a Cuban heel",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3694,
-  "title": "When does the 2027 Social Security COLA start? See the dates.",
-  "description": "When does the 2027 Social Security COLA start? See the dates.（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T22:36:29+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3801,
+  "title": "1 dead, 5 injured after Sikh temple shooting in Northern California",
+  "description": "1 dead, 5 injured after Sikh temple shooting in Northern California（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T23:06:30+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "NA",
   "countries": [
    "US"
@@ -779,8 +92,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/",
-    "fact": "When does the 2027 Social Security COLA start? See the dates.",
+    "url": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+    "fact": "1 dead, 5 injured after Sikh temple shooting in Northern California",
     "lang": "en",
     "source": "CBS News",
     "status": "reported"
@@ -791,11 +104,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3695,
-  "title": "Tips for caring for your parents from afar",
-  "description": "Tips for caring for your parents from afar（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T22:43:32+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3802,
+  "title": "Rape suspect impersonated brother before family killed in crash, DA says",
+  "description": "Rape suspect impersonated brother before family killed in crash, DA says（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T23:02:58+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "NA",
   "countries": [
    "US"
@@ -805,8 +118,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.cbsnews.com/video/tips-for-caring-for-your-parents-from-afar/",
-    "fact": "Tips for caring for your parents from afar",
+    "url": "https://www.cbsnews.com/news/wrongfully-accused-man-brother-suspect-rape-case-family-killed-car-crash/",
+    "fact": "Rape suspect impersonated brother before family killed in crash, DA says",
     "lang": "en",
     "source": "CBS News",
     "status": "reported"
@@ -817,48 +130,22 @@
   "article_count": 1
  },
  {
-  "event_id": 3696,
-  "title": "Simple ways to set yourself up for nutritional success in 2027",
-  "description": "Simple ways to set yourself up for nutritional success in 2027（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T22:37:06+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/simple-ways-to-set-yourself-up-for-nutritional-success-in-2027/",
-    "fact": "Simple ways to set yourself up for nutritional success in 2027",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3697,
-  "title": "Incoming House Armed Services chair sees ‘no justification’ for Cuba strikes",
-  "description": "Incoming House Armed Services chair sees ‘no justification’ for Cuba strikes（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T22:58:24+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3803,
+  "title": "Over 100 international law experts say US military strikes on Cuba ‘manifestly unlawful’",
+  "description": "Over 100 international law experts say US military strikes on Cuba ‘manifestly unlawful’（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T23:28:43+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "NA",
   "countries": [
    "CU"
   ],
-  "category": "politics",
+  "category": "diplomacy",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://thehill.com/homenews/house/6305692-adam-smith-house-democrats-us-cuba-strikes-criticism/",
-    "fact": "Incoming House Armed Services chair sees ‘no justification’ for Cuba strikes",
+    "url": "https://thehill.com/policy/defense/6305781-law-experts-condemn-us-cuba-strikes/",
+    "fact": "Over 100 international law experts say US military strikes on Cuba ‘manifestly unlawful’",
     "lang": "en",
     "source": "The Hill",
     "status": "reported"
@@ -869,50 +156,24 @@
   "article_count": 1
  },
  {
-  "event_id": 3698,
-  "title": "The overlooked early signs of a heart attack, according to cardiologists",
-  "description": "The overlooked early signs of a heart attack, according to cardiologists（來源：The i Paper，原文語言：en）",
-  "started_at": "2026-12-29T22:52:34+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
+  "event_id": 3804,
+  "title": "‘Festivus’ report exposes wasted money from the rest of us",
+  "description": "‘Festivus’ report exposes wasted money from the rest of us（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T23:00:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "NA",
   "countries": [
-   "GB"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://inews.co.uk/news/overlooked-early-signs-heart-attack-according-to-cardiologists-5014771",
-    "fact": "The overlooked early signs of a heart attack, according to cardiologists",
-    "lang": "en",
-    "source": "The i Paper",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3699,
-  "title": "I met Cuba’s leader – he’s defensive and blames the US for everything",
-  "description": "I met Cuba’s leader – he’s defensive and blames the US for everything（來源：The i Paper，原文語言：en）",
-  "started_at": "2026-12-29T22:55:06+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
+   "US"
   ],
   "category": "politics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://inews.co.uk/news/world/i-met-cubas-leader-hes-defensive-blames-us-for-everything-5012853",
-    "fact": "I met Cuba’s leader – he’s defensive and blames the US for everything",
+    "url": "https://thehill.com/opinion/congress-blog/6304947-festivus-report-government-waste/",
+    "fact": "‘Festivus’ report exposes wasted money from the rest of us",
     "lang": "en",
-    "source": "The i Paper",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -921,24 +182,25 @@
   "article_count": 1
  },
  {
-  "event_id": 3700,
-  "title": "10 ‘grey swans’ for markets in 2027",
-  "description": "10 ‘grey swans’ for markets in 2027（來源：Financial Times，原文語言：en）",
-  "started_at": "2026-12-29T13:00:12+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
+  "event_id": 3805,
+  "title": "Bangladesh turns to China for fighter jets to modernize its Air Force",
+  "description": "Bangladesh turns to China for fighter jets to modernize its Air Force（來源：Defense News，原文語言：en）",
+  "started_at": "2026-12-29T23:30:53+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "NA",
   "countries": [
-   "GB"
+   "BD",
+   "CN"
   ],
-  "category": "finance",
+  "category": "diplomacy",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
-    "fact": "10 ‘grey swans’ for markets in 2027",
+    "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/",
+    "fact": "Bangladesh turns to China for fighter jets to modernize its Air Force",
     "lang": "en",
-    "source": "Financial Times",
+    "source": "Defense News",
     "status": "reported"
    }
   ],
@@ -947,24 +209,24 @@
   "article_count": 1
  },
  {
-  "event_id": 3701,
-  "title": "Al Jazeera network banned from operating in Pakistan",
-  "description": "Al Jazeera network banned from operating in Pakistan（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-26T15:05:51+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3806,
+  "title": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises",
+  "description": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-29T18:20:16+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
-   "PK"
+   "FR"
   ],
   "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
-    "fact": "Al Jazeera network banned from operating in Pakistan",
-    "lang": "en",
-    "source": "BBC News (Asia)",
+    "url": "https://www.france24.com/fr/info-en-continu/20261229-animaux-sauvages-coraux-ivoire-des-trafics-en-expansion-selon-les-douanes-fran%C3%A7aises",
+    "fact": "Animaux sauvages, coraux, ivoire : des trafics en expansion, selon les douanes françaises",
+    "lang": "fr",
+    "source": "France 24 (Français)",
     "status": "reported"
    }
   ],
@@ -973,76 +235,24 @@
   "article_count": 1
  },
  {
-  "event_id": 3702,
-  "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-  "description": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-28T11:37:58+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3807,
+  "title": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
+  "description": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-29T23:12:04+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
-   "SG"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-    "fact": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3703,
-  "title": "Japan's defence minister admits failures over soldier's death",
-  "description": "Japan's defence minister admits failures over soldier's death（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-26T13:10:00+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "JP"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
-    "fact": "Japan's defence minister admits failures over soldier's death",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3704,
-  "title": "China warns of global economic chaos over US chip law",
-  "description": "China warns of global economic chaos over US chip law（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-25T22:01:20+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
+   "FR"
   ],
   "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "fact": "China warns of global economic chaos over US chip law",
-    "lang": "en",
-    "source": "BBC News (Asia)",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-arr%C3%AAtez-les-guerres-le-message-de-paix-de-cristiano-ronaldo",
+    "fact": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
+    "lang": "fr",
+    "source": "France 24 (Français)",
     "status": "reported"
    }
   ],
@@ -1051,102 +261,24 @@
   "article_count": 1
  },
  {
-  "event_id": 3705,
-  "title": "Chinese trail runner stripped of 100km title over missing cable",
-  "description": "Chinese trail runner stripped of 100km title over missing cable（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-29T14:36:14+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo?at_medium=RSS&at_campaign=rss",
-    "fact": "Chinese trail runner stripped of 100km title over missing cable",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3706,
-  "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-  "description": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-28T18:58:53+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "BD"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "fact": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3707,
-  "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-  "description": "Indian-administered Kashmir sees heaviest snowfall in a decade（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-28T18:32:44+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "IN"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
-    "fact": "Indian-administered Kashmir sees heaviest snowfall in a decade",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3708,
-  "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-  "description": "South Korea's 'divorce of the century' closes as court confirms $700m settlement（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-24T11:20:17+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
+  "event_id": 3808,
+  "title": "Koreans' favorite hangover cures: How to recover after year-end drinking",
+  "description": "Koreans' favorite hangover cures: How to recover after year-end drinking（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T23:27:02+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EA",
   "countries": [
    "KR"
   ],
   "category": "society",
-  "importance": 2,
+  "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-    "fact": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "url": "https://www.koreatimes.co.kr/lifestyle/20261230/koreans-favorite-hangover-cures-how-to-recover-after-year-end-drinking?utm_source=rss",
+    "fact": "Koreans' favorite hangover cures: How to recover after year-end drinking",
     "lang": "en",
-    "source": "BBC News (Asia)",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -1155,284 +287,24 @@
   "article_count": 1
  },
  {
-  "event_id": 3709,
-  "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
-  "description": "Singapore bus driver shot dead by police after dramatic expressway chase（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-24T12:06:39+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
+  "event_id": 3809,
+  "title": "Gaza death toll passes 75,000, Health Ministry says",
+  "description": "Gaza death toll passes 75,000, Health Ministry says（來源：The Washington Post (World)，原文語言：en）",
+  "started_at": "2026-12-29T23:00:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "NA",
   "countries": [
-   "SG"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-    "fact": "Singapore bus driver shot dead by police after dramatic expressway chase",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3710,
-  "title": "Indian courts have more than 50 million pending cases - can AI help?",
-  "description": "Indian courts have more than 50 million pending cases - can AI help?（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-28T08:20:31+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "IN"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-    "fact": "Indian courts have more than 50 million pending cases - can AI help?",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3711,
-  "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
-  "description": "Why Sheikh Hasina's attempt to return is dividing Bangladesh（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-28T19:38:57+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "BD"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-    "fact": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3712,
-  "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-  "description": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-27T07:06:43+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "KR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-    "fact": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3713,
-  "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-  "description": "Cockroaches, memes and cricket: What got India talking in 2026（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-26T10:46:24+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "IN"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
-    "fact": "Cockroaches, memes and cricket: What got India talking in 2026",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3714,
-  "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-  "description": "Small boat arrivals fell in 2026 - what might be behind the drop?（來源：BBC News (Europe)，原文語言：en）",
-  "started_at": "2026-12-29T13:48:49+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
-    "fact": "Small boat arrivals fell in 2026 - what might be behind the drop?",
-    "lang": "en",
-    "source": "BBC News (Europe)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3715,
-  "title": "How posh are YOU according to your suitcase? Whether you favour a trusty Samsonite or a Louis Vuitton holdall says a lot about your status",
-  "description": "How posh are YOU according to your suitcase? Whether you favour a trusty Samsonite or a Louis Vuitton holdall says a lot about your status（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-29T20:44:02+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
+   "IL"
   ],
   "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/lifestyle/article-16397765/How-posh-YOU-according-suitcase-you-favour-trusty-Samsonite-Louis-Vuitton-holdall-says-lot-status.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "How posh are YOU according to your suitcase? Whether you favour a trusty Samsonite or a Louis Vuitton holdall says a lot about your status",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3716,
-  "title": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family",
-  "description": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-29T22:46:01+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/sport/formulaone/article-16399021/ralf-schumacher-cora-david-disinheritance.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3717,
-  "title": "After claims Burnham is leaving the 'hard yards' to others... Downing St defends PM only sending a two-line tweet on Cuba crisis and insists he's 'working throughout Xmas period'",
-  "description": "After claims Burnham is leaving the 'hard yards' to others... Downing St defends PM only sending a two-line tweet on Cuba crisis and insists he's 'working throughout Xmas period'（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-29T22:53:54+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16399577/After-claims-Burnham-leaving-hard-yards-Downing-St-defends-PM-sending-two-line-tweet-Cuba-crisis-insists-hes-working-Xmas-period.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "After claims Burnham is leaving the 'hard yards' to others... Downing St defends PM only sending a two-line tweet on Cuba crisis and insists he's 'working throughout Xmas period'",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3718,
-  "title": "Eamonn Holmes's girlfriend Katie Alexander says she's 'not eating' but has 'managed the odd glass of wine' since the TV presenter's death",
-  "description": "Eamonn Holmes's girlfriend Katie Alexander says she's 'not eating' but has 'managed the odd glass of wine' since the TV presenter's death（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-29T22:50:25+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/tvshowbiz/article-16399515/Eamonn-Holmess-girlfriend-Katie-Alexander-says-shes-not-eating-managed-odd-glass-wine-TV-presenters-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Eamonn Holmes's girlfriend Katie Alexander says she's 'not eating' but has 'managed the odd glass of wine' since the TV presenter's death",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 3719,
-  "title": "Arsenal fans ‘in agreement’ on January transfers after Andrea Berta wins prestigious award",
-  "description": "Arsenal fans ‘in agreement’ on January transfers after Andrea Berta wins prestigious award（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-29T22:51:31+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "diplomacy",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.standard.co.uk/sport/football/arsenal-fc-january-transfers-berta-b1310519.html",
-    "fact": "Arsenal fans ‘in agreement’ on January transfers after Andrea Berta wins prestigious award",
+    "url": "https://www.washingtonpost.com/world/2026/12/29/gaza-death-toll-passes-75000-health-ministry-says/",
+    "fact": "Gaza death toll passes 75,000, Health Ministry says",
     "lang": "en",
-    "source": "Evening Standard",
+    "source": "The Washington Post (World)",
     "status": "reported"
    }
   ],
@@ -1441,24 +313,50 @@
   "article_count": 1
  },
  {
-  "event_id": 3720,
-  "title": "Who is Maryam Eslamdoust? The £106,000-a-year union chief behind the New Year’s Eve Tube strike",
-  "description": "Who is Maryam Eslamdoust? The £106,000-a-year union chief behind the New Year’s Eve Tube strike（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-29T22:50:27+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3810,
+  "title": "There's a reason English idioms have always been barking mad",
+  "description": "There's a reason English idioms have always been barking mad（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-11-06T02:00:49+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16269305/Theres-reason-English-idioms-barking-mad-METAPHOR-ZOO-Jeremy-Butterfield-book-review.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "There's a reason English idioms have always been barking mad",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3811,
+  "title": "Paul O'Grady's widower relists his beloved Kent Edwardian mansion for £2.4million after slashing the asking price",
+  "description": "Paul O'Grady's widower relists his beloved Kent Edwardian mansion for £2.4million after slashing the asking price（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-11-04T08:59:58+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
    "GB"
   ],
   "category": "military",
-  "importance": 2,
+  "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.standard.co.uk/news/london/tube-strike-new-year-eve-tssa-union-maryam-eslamdoust-b1305538.html",
-    "fact": "Who is Maryam Eslamdoust? The £106,000-a-year union chief behind the New Year’s Eve Tube strike",
+    "url": "https://www.dailymail.com/property/article-16261655/Paul-OGradys-widower-relists-beloved-Kent-Edwardian-mansion-2-4million-slashing-asking-price.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Paul O'Grady's widower relists his beloved Kent Edwardian mansion for £2.4million after slashing the asking price",
     "lang": "en",
-    "source": "Evening Standard",
+    "source": "Daily Mail",
     "status": "reported"
    }
   ],
@@ -1467,11 +365,11 @@
   "article_count": 1
  },
  {
-  "event_id": 3721,
-  "title": "What Tottenham talks with Piero Ausilio means for Johan Lange and sporting director role",
-  "description": "What Tottenham talks with Piero Ausilio means for Johan Lange and sporting director role（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-29T22:38:56+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3812,
+  "title": "Boost the value of your home by up to 25%: Property experts reveal the renovations genuinely worth the money - whether you have £1,000 or £100,000 to spend... and the 'improvements' that will put off future buyers",
+  "description": "Boost the value of your home by up to 25%: Property experts reveal the renovations genuinely worth the money - whether you have £1,000 or £100,000 to spend... and the 'improvements' that will put off future buyers（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-11-03T22:07:08+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
    "GB"
@@ -1481,10 +379,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.standard.co.uk/sport/football/tottenham-piero-ausilio-talks-johan-lange-b1310525.html",
-    "fact": "What Tottenham talks with Piero Ausilio means for Johan Lange and sporting director role",
+    "url": "https://www.dailymail.com/property/article-16261751/boost-value-home-property-experts-renovations-buyers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Boost the value of your home by up to 25%: Property experts reveal the renovations genuinely worth the money - whether you have £1,000 or £100,000 to spend... and the 'improvements' that will put off future buyers",
     "lang": "en",
-    "source": "Evening Standard",
+    "source": "Daily Mail",
     "status": "reported"
    }
   ],
@@ -1493,11 +391,37 @@
   "article_count": 1
  },
  {
-  "event_id": 3722,
-  "title": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
-  "description": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-29T22:55:07+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3813,
+  "title": "Global warming or an ice age, the trees will be fine",
+  "description": "Global warming or an ice age, the trees will be fine（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-11-01T18:15:57+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16253127/Global-warming-ice-age-trees-fine-Green-Kingdom-Ben-Dark.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Global warming or an ice age, the trees will be fine",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3814,
+  "title": "Cleopatra...and her monstrous family",
+  "description": "Cleopatra...and her monstrous family（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-11-01T18:00:46+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
    "GB"
@@ -1507,8 +431,216 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310394.html",
-    "fact": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
+    "url": "https://www.dailymail.com/home/books/article-16253097/Cleopatra-monstrous-family-Fatal-Monsters-Jane-Draycott-book-review.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Cleopatra...and her monstrous family",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3815,
+  "title": "Bonnie Garmus' latest in this month's popular fiction: PECK & PECK by Bonnie Garmus, HOODS LANDING by Laura Vincent, Miss Bates is available now MISS BATES by Catherine Cliff",
+  "description": "Bonnie Garmus' latest in this month's popular fiction: PECK & PECK by Bonnie Garmus, HOODS LANDING by Laura Vincent, Miss Bates is available now MISS BATES by Catherine Cliff（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-10-31T12:11:07+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/home/books/article-16252393/Bonnie-Garmus-latest-months-popular-fiction-PECK-PECK-Bonnie-Garmus-HOODS-LANDING-Laura-Vincent-Miss-Bates-available-MISS-BATES-Catherine-Cliff.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Bonnie Garmus' latest in this month's popular fiction: PECK & PECK by Bonnie Garmus, HOODS LANDING by Laura Vincent, Miss Bates is available now MISS BATES by Catherine Cliff",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3816,
+  "title": "Joanna Lumley stops for a cigarette break at a service station - just like her chain smoking Ab Fab alter-ego",
+  "description": "Joanna Lumley stops for a cigarette break at a service station - just like her chain smoking Ab Fab alter-ego（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T23:27:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/tvshowbiz/article-16399527/Joanna-Lumley-stops-cigarette-break-service-station-just-like-chain-smoking-Ab-Fab-alter-ego.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Joanna Lumley stops for a cigarette break at a service station - just like her chain smoking Ab Fab alter-ego",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3817,
+  "title": "The new UK holiday parks opening in 2027 - from budget-friendly escapes to a £24million resort set to rival Soho Farmhouse in the Cotswolds",
+  "description": "The new UK holiday parks opening in 2027 - from budget-friendly escapes to a £24million resort set to rival Soho Farmhouse in the Cotswolds（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T23:24:27+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "economics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/travel/article-16399147/new-holiday-parks-open-2027-budget-luxury.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "The new UK holiday parks opening in 2027 - from budget-friendly escapes to a £24million resort set to rival Soho Farmhouse in the Cotswolds",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3818,
+  "title": "One in five parents wish they could do the school run more often as a third long to cut their working hours",
+  "description": "One in five parents wish they could do the school run more often as a third long to cut their working hours（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T23:17:40+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/news/article-16399645/Parents-wish-school-run-long-cut-working-hours.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "One in five parents wish they could do the school run more often as a third long to cut their working hours",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3819,
+  "title": "Dystopian moment robot housekeeper loses control and smashes vase, before launching terrifying series of kicks",
+  "description": "Dystopian moment robot housekeeper loses control and smashes vase, before launching terrifying series of kicks（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T23:08:30+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "technology",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/news/article-16399539/robot-housekeeper-loses-control-smashes-vase.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Dystopian moment robot housekeeper loses control and smashes vase, before launching terrifying series of kicks",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3820,
+  "title": "Pictured: Woman 'murdered' by her friend's 'on-off partner of 30 years' on Christmas Day",
+  "description": "Pictured: Woman 'murdered' by her friend's 'on-off partner of 30 years' on Christmas Day（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T23:03:26+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "science",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/news/article-16399715/Pictured-woman-murdered-friend-partner-Christmas-Day.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Pictured: Woman 'murdered' by her friend's 'on-off partner of 30 years' on Christmas Day",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3821,
+  "title": "Three-bedroom Victorian terraced house hits the market for £800,000 and it's hiding a magical surprise",
+  "description": "Three-bedroom Victorian terraced house hits the market for £800,000 and it's hiding a magical surprise（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-11-06T01:55:12+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/property/article-16266713/Three-bedroom-house-hits-market-hiding-magical-surprise.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Three-bedroom Victorian terraced house hits the market for £800,000 and it's hiding a magical surprise",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3822,
+  "title": "Coroner’s warning after London schoolboy, 11, ‘distracted by phone’ killed by train",
+  "description": "Coroner’s warning after London schoolboy, 11, ‘distracted by phone’ killed by train（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:03:13+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/news/london/coroner-rail-industry-warning-pedestrians-train-crossing-phone-b1310528.html",
+    "fact": "Coroner’s warning after London schoolboy, 11, ‘distracted by phone’ killed by train",
     "lang": "en",
     "source": "Evening Standard",
     "status": "reported"
@@ -1519,11 +651,193 @@
   "article_count": 1
  },
  {
-  "event_id": 3723,
-  "title": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
-  "description": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken（來源：Deutsche Welle (Deutsch)，原文語言：de）",
-  "started_at": "2026-12-29T22:51:00+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3823,
+  "title": "Alvaro Arbeloa issues Fulham rallying cry as pressure mounts before Arsenal clash",
+  "description": "Alvaro Arbeloa issues Fulham rallying cry as pressure mounts before Arsenal clash（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:26:20+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/arbeloa-fulham-sack-rumours-arsenal-fc-b1310532.html",
+    "fact": "Alvaro Arbeloa issues Fulham rallying cry as pressure mounts before Arsenal clash",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3824,
+  "title": "Manchester United XI vs Sunderland: Confirmed team news, predicted lineup, injury latest for Premier League",
+  "description": "Manchester United XI vs Sunderland: Confirmed team news, predicted lineup, injury latest for Premier League（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:24:54+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/man-utd-xi-vs-sunderland-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310399.html",
+    "fact": "Manchester United XI vs Sunderland: Confirmed team news, predicted lineup, injury latest for Premier League",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3825,
+  "title": "How Manchester United can help Arsenal complete Antonio Nusa signing",
+  "description": "How Manchester United can help Arsenal complete Antonio Nusa signing（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:18:12+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/arsenal-fc-nusa-signing-transfer-man-utd-amad-b1310509.html",
+    "fact": "How Manchester United can help Arsenal complete Antonio Nusa signing",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3826,
+  "title": "Tributes paid to woman who died on Christmas Day in alleged murder",
+  "description": "Tributes paid to woman who died on Christmas Day in alleged murder（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:15:23+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/news/crime/hartlepool-cleveland-police-press-association-b1310530.html",
+    "fact": "Tributes paid to woman who died on Christmas Day in alleged murder",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3827,
+  "title": "Doctor Who legend teases comeback despite producer’s concerns for his health",
+  "description": "Doctor Who legend teases comeback despite producer’s concerns for his health（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:15:01+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/showbiz/doctor-who-frazer-hines-comeback-b1310522.html",
+    "fact": "Doctor Who legend teases comeback despite producer’s concerns for his health",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3828,
+  "title": "The tech launches that lived up to the hype in 2026, according to our experts",
+  "description": "The tech launches that lived up to the hype in 2026, according to our experts（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:06:33+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "technology",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/shopping/esbest/gadgets-tech/best-tech-gadgets-2026-b1310517.html",
+    "fact": "The tech launches that lived up to the hype in 2026, according to our experts",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3829,
+  "title": "Liverpool XI vs Aston Villa: Confirmed team news, predicted lineup, injury latest for Premier League",
+  "description": "Liverpool XI vs Aston Villa: Confirmed team news, predicted lineup, injury latest for Premier League（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T23:27:24+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/liverpool-fc-xi-vs-aston-villa-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310340.html",
+    "fact": "Liverpool XI vs Aston Villa: Confirmed team news, predicted lineup, injury latest for Premier League",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3830,
+  "title": "Ulf Erdmann Ziegler: Lolita wohnt nicht in diesem Buch",
+  "description": "Ulf Erdmann Ziegler: Lolita wohnt nicht in diesem Buch（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T22:58:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
    "DE"
@@ -1533,10 +847,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.dw.com/de/tschechiens-regierung-will-nächtlichen-alkoholverkauf-einschränken/a-80313335?maca=de-rss-de-all-1119-rdf",
-    "fact": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
+    "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/ulf-erdmann-zieglers-roman-mann-ohne-kind-accg-201655422.html",
+    "fact": "Ulf Erdmann Ziegler: Lolita wohnt nicht in diesem Buch",
     "lang": "de",
-    "source": "Deutsche Welle (Deutsch)",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -1545,24 +859,700 @@
   "article_count": 1
  },
  {
-  "event_id": 3724,
-  "title": "Welpe im Vatikan: Dieser Hund stiehlt dem Papst die Chow",
-  "description": "Welpe im Vatikan: Dieser Hund stiehlt dem Papst die Chow（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-29T22:53:00+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3831,
+  "title": "F.A.Z. PODCAST FÜR DEUTSCHLAND: Best of 2026: Ein sehr streitbarer Jörg Kachelmann über „Horrorvorstellungen\"",
+  "description": "F.A.Z. PODCAST FÜR DEUTSCHLAND: Best of 2026: Ein sehr streitbarer Jörg Kachelmann über „Horrorvorstellungen\"（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T23:10:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
    "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/joerg-kachelmann-ueber-klima-trockenheit-und-schlechte-berichterstattung-201803642.html",
+    "fact": "F.A.Z. PODCAST FÜR DEUTSCHLAND: Best of 2026: Ein sehr streitbarer Jörg Kachelmann über „Horrorvorstellungen\"",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3832,
+  "title": "Sprunggewaltig: Frauen fliegen von selbst",
+  "description": "Sprunggewaltig: Frauen fliegen von selbst（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T23:03:37+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/sport/mehr-sport/skispringen-bei-vierschanzentournee-frauen-fliegen-von-selbst-201812685.html",
+    "fact": "Sprunggewaltig: Frauen fliegen von selbst",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3833,
+  "title": "Erfolge und Fehlschläge: Das sind die Manager 2026",
+  "description": "Erfolge und Fehlschläge: Das sind die Manager 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T22:57:57+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ein-sexskandal-der-groesste-boersengang-der-geschichte-und-eine-grandios-gescheiterte-uebernahme-diese-manager-haben-das-jahr-massgeblich-gepraegt-201807472.html",
+    "fact": "Erfolge und Fehlschläge: Das sind die Manager 2026",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3834,
+  "title": "Mietvertrag nicht verlängert: Lorey muss Ladenfläche in MyZeil aufgeben",
+  "description": "Mietvertrag nicht verlängert: Lorey muss Ladenfläche in MyZeil aufgeben（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T23:10:26+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/haushaltswarengeschaeft-lorey-muss-ladenflaeche-im-frankfurter-einkaufszentrum-my-zeil-aufgeben-201812242.html",
+    "fact": "Mietvertrag nicht verlängert: Lorey muss Ladenfläche in MyZeil aufgeben",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3835,
+  "title": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
+  "description": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T22:11:48+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-frauen-kommentar-li.3602452",
+    "fact": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3836,
+  "title": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
+  "description": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T19:30:24+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.sueddeutsche.de/wissen/hunde-katzen-verhaltensforschung-li.3600119",
+    "fact": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3837,
+  "title": "\"Wahrscheinlich vermisster Sohn\": Polizei birgt Leiche aus Keller nach Hausexplosion in Jülich",
+  "description": "\"Wahrscheinlich vermisster Sohn\": Polizei birgt Leiche aus Keller nach Hausexplosion in Jülich（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-29T23:09:29+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/panorama/Polizei-birgt-Leiche-aus-Keller-nach-Hausexplosion-in-Juelich-id31687173.html",
+    "fact": "\"Wahrscheinlich vermisster Sohn\": Polizei birgt Leiche aus Keller nach Hausexplosion in Jülich",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3838,
+  "title": "Allein 600 Kilo an einem Ort: Niederländische Polizei zieht deutsche Böller an der Grenze ein",
+  "description": "Allein 600 Kilo an einem Ort: Niederländische Polizei zieht deutsche Böller an der Grenze ein（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-29T23:09:59+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/panorama/Niederlaendische-Polizei-zieht-deutsche-Boeller-an-der-Grenze-ein-id31687125.html",
+    "fact": "Allein 600 Kilo an einem Ort: Niederländische Polizei zieht deutsche Böller an der Grenze ein",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3839,
+  "title": "Seltenster Hirsch der Erde: Weiblicher Prinz-Alfred-Hirsch in Kölner Zoo geboren",
+  "description": "Seltenster Hirsch der Erde: Weiblicher Prinz-Alfred-Hirsch in Kölner Zoo geboren（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-29T23:27:16+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/panorama/Weiblicher-Prinz-Alfred-Hirsch-in-Koelner-Zoo-geboren-id31687302.html",
+    "fact": "Seltenster Hirsch der Erde: Weiblicher Prinz-Alfred-Hirsch in Kölner Zoo geboren",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3840,
+  "title": "Breaking News: Ermittlungen gegen 56-jährigen Bewohner nach Hauseinsturz in Leverkusen",
+  "description": "Breaking News: Ermittlungen gegen 56-jährigen Bewohner nach Hauseinsturz in Leverkusen（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-29T23:24:27+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/newsletter/breakingnews/Ermittlungen-gegen-56-jaehrigen-Bewohner-nach-Hauseinsturz-in-Leverkusen-id31687399.html",
+    "fact": "Breaking News: Ermittlungen gegen 56-jährigen Bewohner nach Hauseinsturz in Leverkusen",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3841,
+  "title": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+  "description": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-29T22:00:07+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
   ],
   "category": "technology",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.spiegel.de/panorama/welpe-im-vatikan-dieser-hund-stiehlt-dem-papst-die-chow-a-2e32884f-f320-4cdf-8e61-10534864f087#ref=rss",
-    "fact": "Welpe im Vatikan: Dieser Hund stiehlt dem Papst die Chow",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
+    "url": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
+    "fact": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3842,
+  "title": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+  "description": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-29T23:15:07+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+    "fact": "Le surendettement des femmes, reflet de la monoparentalité et de trajectoires professionnelles plus fragiles",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3843,
+  "title": "Dix bons vins à offrir (ou s’offrir) pour les repas de fêtes",
+  "description": "Dix bons vins à offrir (ou s’offrir) pour les repas de fêtes（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-29T12:00:19+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/m-styles/article/2026/12/29/dix-bons-vins-a-offrir-ou-s-offrir-pour-les-repas-de-fetes_6826155_4497319.html",
+    "fact": "Dix bons vins à offrir (ou s’offrir) pour les repas de fêtes",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3844,
+  "title": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+  "description": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-29T22:59:18+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "trade",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+    "fact": "Le narcotrafiquant Mouez Kattoursi, remis en liberté à la suite d’une erreur de procédure, est visé par un mandat d’arrêt",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3845,
+  "title": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
+  "description": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-29T22:59:31+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "PS"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-international/20261229-gaza-le-blocus-emp%C3%AAche-les-humanitaires-de-faire-entrer-du-mat%C3%A9riel-pour-aider-%C3%A0-la-population",
+    "fact": "Gaza: «Le blocus empêche les humanitaires de faire entrer du matériel pour aider à la population»",
+    "lang": "fr",
+    "source": "RFI (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3846,
+  "title": "Qui est l’ovni Nathan Fielder, le coréalisateur de «You Can See Everything» pressenti dans la course aux oscars ?",
+  "description": "Qui est l’ovni Nathan Fielder, le coréalisateur de «You Can See Everything» pressenti dans la course aux oscars ?（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T22:54:47+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/culture/cinema/qui-est-lovni-nathan-fielder-le-corealisateur-de-you-can-see-everything-pressenti-dans-la-course-aux-oscars-20261229_IVA5TPFCKVF2PJS6XZ3SQMHVYU/",
+    "fact": "Qui est l’ovni Nathan Fielder, le coréalisateur de «You Can See Everything» pressenti dans la course aux oscars ?",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3847,
+  "title": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+  "description": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T23:05:47+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/",
+    "fact": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3848,
+  "title": "France Travail va désormais suspendre les allocations chômage en cas d’«indices sérieux» de fraude",
+  "description": "France Travail va désormais suspendre les allocations chômage en cas d’«indices sérieux» de fraude（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T23:06:55+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/economie/france-travail-va-desormais-suspendre-les-allocations-chomage-en-cas-dindices-serieux-de-fraude-20261229_5MZV3ZH74RDTPMUWXSKXM3USMM/",
+    "fact": "France Travail va désormais suspendre les allocations chômage en cas d’«indices sérieux» de fraude",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3849,
+  "title": "Vladimir Poutine et «le général Hiver», par Serge July",
+  "description": "Vladimir Poutine et «le général Hiver», par Serge July（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T23:08:10+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/idees-et-debats/opinions/vladimir-poutine-et-le-general-hiver-par-serge-july-20261229_4MQCGZWLRJCY3H3W7TQMJHGXN4/",
+    "fact": "Vladimir Poutine et «le général Hiver», par Serge July",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3850,
+  "title": "Gaz : l’Europe peut-elle se passer du GNL russe interdit d’importation au 1er janvier ?",
+  "description": "Gaz : l’Europe peut-elle se passer du GNL russe interdit d’importation au 1er janvier ?（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T22:51:23+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "trade",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/economie/gaz-leurope-peut-elle-se-passer-du-gnl-russe-interdit-dimportation-au-1er-janvier-20261229_J6V5SP3KDBG2TJVLXH53D72GVA/",
+    "fact": "Gaz : l’Europe peut-elle se passer du GNL russe interdit d’importation au 1er janvier ?",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3851,
+  "title": "Agathe Sorlet, illustratrice : l’amour à dessein",
+  "description": "Agathe Sorlet, illustratrice : l’amour à dessein（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T22:49:07+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/portraits/agathe-sorlet-illustratrice-lamour-a-dessein-20261229_AMFZFUXUJNBUPCTL5MNOXWMKMU/",
+    "fact": "Agathe Sorlet, illustratrice : l’amour à dessein",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3852,
+  "title": "Le nombre de migrants morts en tentant de rejoindre l’Espagne depuis l’Afrique a presque doublé en un an",
+  "description": "Le nombre de migrants morts en tentant de rejoindre l’Espagne depuis l’Afrique a presque doublé en un an（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T22:44:43+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/international/europe/le-nombre-de-migrants-morts-en-tentant-de-rejoindre-lespagne-depuis-lafrique-a-presque-double-en-un-an-20261229_6LUKVOTMJVF3HBMVXPQULGLLT4/",
+    "fact": "Le nombre de migrants morts en tentant de rejoindre l’Espagne depuis l’Afrique a presque doublé en un an",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3853,
+  "title": "Championnat du monde de fléchettes : Beau Greaves, la femme qui tombe à pointe",
+  "description": "Championnat du monde de fléchettes : Beau Greaves, la femme qui tombe à pointe（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T22:43:29+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/sports/championnat-du-monde-de-flechettes-beau-greaves-la-femme-qui-tombe-a-pointe-20261229_ZG7JDLHT5NHX7FPZTA5EWWOFOY/",
+    "fact": "Championnat du monde de fléchettes : Beau Greaves, la femme qui tombe à pointe",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3854,
+  "title": "Menaces racistes dans un courrier reçu par un habitant en Alsace : la justice saisie par Aurore Bergé",
+  "description": "Menaces racistes dans un courrier reçu par un habitant en Alsace : la justice saisie par Aurore Bergé（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T22:37:23+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/politique/menaces-racistes-dans-un-courrier-recu-par-un-habitant-en-alsace-la-justice-saisie-par-aurore-berge-20261229_7K67OBJJOFBIDGLYTEVAMSQR64/",
+    "fact": "Menaces racistes dans un courrier reçu par un habitant en Alsace : la justice saisie par Aurore Bergé",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3855,
+  "title": "Que sait-on des trois cas de Mers-CoV détectés en Chine ?",
+  "description": "Que sait-on des trois cas de Mers-CoV détectés en Chine ?（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T22:33:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/checknews/que-sait-on-des-trois-cas-de-mers-cov-detectes-en-chine-20261229_5DOZTXC7FJBLHB6SKC5BBSVVLE/",
+    "fact": "Que sait-on des trois cas de Mers-CoV détectés en Chine ?",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3856,
+  "title": "沈伯洋直播勞動部長上火線！洪申翰闢謠：絕對優先保障本國勞工",
+  "description": "沈伯洋直播勞動部長上火線！洪申翰闢謠：絕對優先保障本國勞工（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-29T23:01:19+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687357",
+    "fact": "沈伯洋直播勞動部長上火線！洪申翰闢謠：絕對優先保障本國勞工",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3857,
+  "title": "盧秀燕8年捷運藍線蓋不出1公分 何欣純喊爭取中央協助「全力加速」",
+  "description": "盧秀燕8年捷運藍線蓋不出1公分 何欣純喊爭取中央協助「全力加速」（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-29T22:59:00+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687349",
+    "fact": "盧秀燕8年捷運藍線蓋不出1公分 何欣純喊爭取中央協助「全力加速」",
+    "lang": "zh",
+    "source": "自由時報",
     "status": "reported"
    }
   ],

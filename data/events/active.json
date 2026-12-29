@@ -1,5 +1,74 @@
 [
  {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n在美國對古巴進行空襲後，小規模的韓國社區在古巴受到了影響。韓國媒體報導了無韓國人傷亡的消息，但同時也引發了關於可能升高的通脹率的擔憂。台灣媒體則關注到了這場行動與川普總統對台軍事攻擊的看法，以及歐洲議會議員對於台灣是否是美中交易籌碼的質疑。\n\n### ②各方共識：\n韓國和台灣的媒體都確認了在美國空襲後沒有韓國人或台灣人傷亡的消息。此外，兩邊媒體均關注到這場行動可能對古巴經濟產生影響。\n\n### ③各方分歧（指名來源國或媒體）：\n關於此次事件的經濟影響方面存在分歧。韓國媒體提及了通脹率上升的可能性，而台灣媒體則聚焦於川普總統與歐洲議會議員對於美國軍事行動的看法。\n\n### ④缺席觀點：\n日本、德國、法國以及澳洲均未在提供的資料庫中找到相關的報導，因此無法得知這些國家或地區對此事件的立場和看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 19,
+   "source_countries": {
+    "KR": 11,
+    "TW": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 23,
+  "source_countries": {
+   "KR": 11,
+   "TW": 12
+  }
+ },
+ {
   "event_id": 1321,
   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
   "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
@@ -29,7 +98,18 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "FR": 3,
+    "GB": 5
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 8,
@@ -147,64 +227,6 @@
    "CH": 1,
    "DE": 3,
    "GB": 6
-  }
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 19,
-  "source_countries": {
-   "KR": 11,
-   "TW": 8
   }
  },
  {
@@ -359,107 +381,6 @@
   }
  },
  {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 8,
-  "source_countries": {
-   "US": 8
-  }
- },
- {
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T10:50:05+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-    "fact": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n美國對古巴的軍事行動引發了國際社會的高度關注，多國媒體報道稱，美國航空和達美航空已取消前往古巴的航班。此事件在美國國內引起爭議，同時也反映了世界各主要國家之間在古巴政策上的分歧。\n\n### ②各方共識：\n多數報道指出，美國對古巴的軍事行動導致了國際航線的調整，包括美國航空和達美航空已取消前往古巴的航班。這表明美國的決定受到了全球範圍內的關注與影響。\n\n### ③各方分歧：\n在其他國家方面，日本、韓國和台灣等國媒體未對此事件進行報道或提及相關信息。德國、法國、英國和澳洲的媒體則指出，美國航空和達美航空已取消前往古巴的航班，但對於美國軍事行動的原因與影響，這些國家之間存在分歧。\n\n### ④缺席觀點：\n日本、韓國和台灣未對此事件進行報道或提及相關信息。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 20,
-   "source_countries": {
-    "US": 20
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 20,
-  "source_countries": {
-   "US": 20
-  }
- },
- {
   "event_id": 2055,
   "title": "Russia targeting U.K. banks could impact Americans, experts warn",
   "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
@@ -558,6 +479,107 @@
   "source_countries": {
    "KR": 7,
    "TW": 2
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 8,
+  "source_countries": {
+   "US": 8
+  }
+ },
+ {
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T10:50:05+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "CU",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+    "fact": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n美國對古巴的軍事行動引發了國際社會的高度關注，多國媒體報道稱，美國航空和達美航空已取消前往古巴的航班。此事件在美國國內引起爭議，同時也反映了世界各主要國家之間在古巴政策上的分歧。\n\n### ②各方共識：\n多數報道指出，美國對古巴的軍事行動導致了國際航線的調整，包括美國航空和達美航空已取消前往古巴的航班。這表明美國的決定受到了全球範圍內的關注與影響。\n\n### ③各方分歧：\n在其他國家方面，日本、韓國和台灣等國媒體未對此事件進行報道或提及相關信息。德國、法國、英國和澳洲的媒體則指出，美國航空和達美航空已取消前往古巴的航班，但對於美國軍事行動的原因與影響，這些國家之間存在分歧。\n\n### ④缺席觀點：\n日本、韓國和台灣未對此事件進行報道或提及相關信息。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 20,
+   "source_countries": {
+    "US": 20
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 20,
+  "source_countries": {
+   "US": 20
   }
  },
  {
@@ -820,48 +842,11 @@
   }
  },
  {
-  "event_id": 3704,
-  "title": "China warns of global economic chaos over US chip law",
-  "description": "China warns of global economic chaos over US chip law（來源：BBC News (Asia)，原文語言：en）",
-  "started_at": "2026-12-25T22:01:20+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
-    "fact": "China warns of global economic chaos over US chip law",
-    "lang": "en",
-    "source": "BBC News (Asia)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 3740,
-  "title": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
-  "description": "Kuba: Der Präsident, der nur wenig zu befürchten hat（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T17:14:28+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 3835,
+  "title": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
+  "description": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T22:11:48+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
   "region": "EU",
   "countries": [
    "DE"
@@ -873,8 +858,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.sueddeutsche.de/politik/kuba-praesident-miguel-diaz-canel-raul-castro-li.3602209",
-    "fact": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
+    "url": "https://www.sueddeutsche.de/sport/skispringen-vierschanzentournee-frauen-kommentar-li.3602452",
+    "fact": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
     "lang": "de",
     "source": "Süddeutsche Zeitung",
     "status": "reported"
@@ -894,26 +879,26 @@
   }
  },
  {
-  "event_id": 3690,
-  "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
-  "description": "Thousands of Cubans march in Havana to oppose U.S. attack（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T14:58:52+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
+  "event_id": 3807,
+  "title": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
+  "description": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-29T23:12:04+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
   "countries": [
-   "IN"
+   "FR"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.thehindu.com/news/international/thousands-of-cubans-march-in-havana-to-oppose-us-attack/article71867181.ece",
-    "fact": "Thousands of Cubans march in Havana to oppose U.S. attack",
-    "lang": "en",
-    "source": "The Hindu",
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-arr%C3%AAtez-les-guerres-le-message-de-paix-de-cristiano-ronaldo",
+    "fact": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
+    "lang": "fr",
+    "source": "France 24 (Français)",
     "status": "reported"
    }
   ],
@@ -927,31 +912,30 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "IN": 1
+   "FR": 1
   }
  },
  {
-  "event_id": 1490,
-  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-  "description": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T00:11:47+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
+  "event_id": 3836,
+  "title": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
+  "description": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T19:30:24+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
   "countries": [
-   "BD",
-   "IN"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-    "fact": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-    "lang": "en",
-    "source": "The Hindu",
+    "url": "https://www.sueddeutsche.de/wissen/hunde-katzen-verhaltensforschung-li.3600119",
+    "fact": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
     "status": "reported"
    }
   ],
@@ -963,9 +947,46 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 7,
+  "article_count": 1,
   "source_countries": {
-   "IN": 7
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 3847,
+  "title": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+  "description": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T23:05:47+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/",
+    "fact": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
   }
  },
  {
@@ -1044,14 +1065,14 @@
   }
  },
  {
-  "event_id": 3679,
-  "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-  "description": "One dead in California gurdwara shooting; police say altercation hours before attack（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T10:29:20+08:00",
+  "event_id": 3740,
+  "title": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
+  "description": "Kuba: Der Präsident, der nur wenig zu befürchten hat（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T17:14:28+08:00",
   "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
+  "region": "EU",
   "countries": [
-   "IN"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
@@ -1060,10 +1081,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
-    "fact": "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "lang": "en",
-    "source": "The Hindu",
+    "url": "https://www.sueddeutsche.de/politik/kuba-praesident-miguel-diaz-canel-raul-castro-li.3602209",
+    "fact": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
     "status": "reported"
    }
   ],
@@ -1077,44 +1098,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "IN": 1
-  }
- },
- {
-  "event_id": 3677,
-  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-  "description": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T11:59:08+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "MY"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
-    "fact": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "IN": 1
+   "DE": 1
   }
  },
  {
@@ -1152,6 +1136,44 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
+  }
+ },
+ {
+  "event_id": 1490,
+  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+  "description": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T00:11:47+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+    "fact": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 7,
+  "source_countries": {
+   "IN": 7
   }
  },
  {
@@ -1269,26 +1291,26 @@
   }
  },
  {
-  "event_id": 3752,
-  "title": "El Nino drives extreme weather worldwide and could bring record heat in 2027",
-  "description": "El Nino drives extreme weather worldwide and could bring record heat in 2027（來源：RFI (English)，原文語言：en）",
-  "started_at": "2026-12-29T09:20:24+08:00",
+  "event_id": 3677,
+  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+  "description": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T11:59:08+08:00",
   "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
+  "region": "SA",
   "countries": [
-   "US"
+   "MY"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.rfi.fr/en/environment/20261229-el-nino-watch-the-impacts-around-the-world-this-week",
-    "fact": "El Nino drives extreme weather worldwide and could bring record heat in 2027",
+    "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
+    "fact": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
     "lang": "en",
-    "source": "RFI (English)",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -1302,7 +1324,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "FR": 1
+   "IN": 1
   }
  }
 ]

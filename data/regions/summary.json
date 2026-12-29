@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1508,
+  "n": 1558,
   "countries": 4,
-  "avg_imp": 2.282493368700265,
+  "avg_imp": 2.2682926829268295,
   "top_events": [
    {
     "event_id": 1298,
@@ -106,9 +106,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 563,
+  "n": 569,
   "countries": 1,
-  "avg_imp": 2.2095914742451157,
+  "avg_imp": 2.2073813708260106,
   "top_events": [
    {
     "event_id": 2058,
@@ -193,16 +193,16 @@
  },
  "EA": {
   "region": "EA",
-  "n": 392,
+  "n": 402,
   "countries": 4,
-  "avg_imp": 2.0816326530612246,
+  "avg_imp": 2.0771144278606966,
   "top_events": [
    {
     "event_id": 1949,
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 19,
+    "article_count": 23,
     "countries": [
      "CN",
      "CU",
@@ -628,9 +628,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 60,
+  "n": 61,
   "countries": 1,
-  "avg_imp": 2.683333333333333,
+  "avg_imp": 2.6721311475409837,
   "top_events": [
    {
     "event_id": 3668,
