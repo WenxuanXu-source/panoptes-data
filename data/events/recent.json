@@ -1,5 +1,1181 @@
 [
  {
+  "event_id": 4523,
+  "title": "Target’s post-holiday clearance sale has up to 50% off on Stanley, Dyson and more",
+  "description": "Target’s post-holiday clearance sale has up to 50% off on Stanley, Dyson and more（來源：NBC News，原文語言：en）",
+  "started_at": "2026-12-30T06:08:59+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nbcnews.com/select/shopping/target-post-holiday-clearance-sale-2026-rcna616968",
+    "fact": "Target’s post-holiday clearance sale has up to 50% off on Stanley, Dyson and more",
+    "lang": "en",
+    "source": "NBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2390,
+  "title": "(EDITORIAL from Korea Times on Dec. 29)",
+  "description": "(EDITORIAL from Korea Times on Dec. 29)（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-29T05:50:45+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261229000800320",
+    "fact": "(EDITORIAL from Korea Times on Dec. 29)",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 4524,
+  "title": "15 <em>Atlantic</em> Stories You Might Have Missed",
+  "description": "15 <em>Atlantic</em> Stories You Might Have Missed（來源：The Atlantic，原文語言：en）",
+  "started_at": "2026-12-30T06:00:00+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "environment",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theatlantic.com/newsletters/2026/12/15-atlantic-stories-you-might-have-missed/689951/?utm_source=feed",
+    "fact": "15 <em>Atlantic</em> Stories You Might Have Missed",
+    "lang": "en",
+    "source": "The Atlantic",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4502,
+  "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+  "description": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T05:59:52+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-judge-truth-social-wall-street",
+    "fact": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4503,
+  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T06:09:49+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4504,
+  "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+  "description": "Hezbollah supporters block Beirut roads over push to disarm group（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:39:58+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "ME",
+  "countries": [
+   "QA"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+    "fact": "Hezbollah supporters block Beirut roads over push to disarm group",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4505,
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:44:57+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4506,
+  "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+  "description": "Cuba warns UN Security Council that US strikes threaten regional security（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-30T02:50:03+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+    "fact": "Cuba warns UN Security Council that US strikes threaten regional security",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4507,
+  "title": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+  "description": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T03:19:25+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "SA",
+  "countries": [
+   "BD"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/bangladesh-launches-nationwide-joint-operation-amid-unrest-over-hasinas-failed-return-bid/article71870133.ece",
+    "fact": "Bangladesh launches nationwide joint operation amid unrest over Hasina’s failed return bid",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2389,
+  "title": "(EDITORIAL from Korea JoongAng Daily on Dec. 29)",
+  "description": "(EDITORIAL from Korea JoongAng Daily on Dec. 29)（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-29T05:50:54+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261229000900320",
+    "fact": "(EDITORIAL from Korea JoongAng Daily on Dec. 29)",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 4508,
+  "title": "(Yonhap Feature) Seoul city seeks to prevent suicide with sound, image-recognizing AI",
+  "description": "(Yonhap Feature) Seoul city seeks to prevent suicide with sound, image-recognizing AI（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-30T06:00:04+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261229009000320",
+    "fact": "(Yonhap Feature) Seoul city seeks to prevent suicide with sound, image-recognizing AI",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2391,
+  "title": "(EDITORIAL from Korea Herald on Dec. 29)",
+  "description": "(EDITORIAL from Korea Herald on Dec. 29)（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-29T05:50:36+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261229000700320",
+    "fact": "(EDITORIAL from Korea Herald on Dec. 29)",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 4509,
+  "title": "'Trump did his duty' by striking Cuba, says Mike Waltz",
+  "description": "'Trump did his duty' by striking Cuba, says Mike Waltz（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-30T06:07:12+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "OC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/trump-did-his-duty-by-striking-cuba-says-mike-waltz-20261230-p61pb8.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "'Trump did his duty' by striking Cuba, says Mike Waltz",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "verified"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.7,
+  "article_count": 1
+ },
+ {
+  "event_id": 4510,
+  "title": "UN Condemns U.S. Strikes while Miami cheers",
+  "description": "UN Condemns U.S. Strikes while Miami cheers（來源：NPR (World)，原文語言：en）",
+  "started_at": "2026-12-30T06:11:00+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers",
+    "fact": "UN Condemns U.S. Strikes while Miami cheers",
+    "lang": "en",
+    "source": "NPR (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4511,
+  "title": "Report says New Jersey organ transplant organization's practices put patients at risk",
+  "description": "Report says New Jersey organ transplant organization's practices put patients at risk（來源：NPR (National)，原文語言：en）",
+  "started_at": "2026-12-30T06:08:49+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095295/report-says-new-jersey-organ-transplant-organizations-practices-put-patients-at-risk",
+    "fact": "Report says New Jersey organ transplant organization's practices put patients at risk",
+    "lang": "en",
+    "source": "NPR (National)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4512,
+  "title": "Lindsay Clancy to make court appearance ahead of new trial",
+  "description": "Lindsay Clancy to make court appearance ahead of new trial（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T05:54:06+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/lindsay-clancy-to-make-court-appearance-ahead-of-new-trial-in-march/",
+    "fact": "Lindsay Clancy to make court appearance ahead of new trial",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4513,
+  "title": "Billy Evans says judge \"is taking this seriously\" as Elizabeth Holmes fights conviction",
+  "description": "Billy Evans says judge \"is taking this seriously\" as Elizabeth Holmes fights conviction（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T06:01:45+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/billy-evans-judge-elizabeth-holmes-seeks-overturn-conviction/",
+    "fact": "Billy Evans says judge \"is taking this seriously\" as Elizabeth Holmes fights conviction",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4514,
+  "title": "Woman shot and killed by police officer in Oregon was unarmed, investigators say",
+  "description": "Woman shot and killed by police officer in Oregon was unarmed, investigators say（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T05:57:18+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/woman-shot-and-killed-by-police-officer-in-oregon-was-unarmed-investigators-say/",
+    "fact": "Woman shot and killed by police officer in Oregon was unarmed, investigators say",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4515,
+  "title": "House Judiciary Democrat: Trump ‘trying to provoke’ impeachment over Cuba strikes",
+  "description": "House Judiciary Democrat: Trump ‘trying to provoke’ impeachment over Cuba strikes（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T06:04:16+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/house/6306866-democrats-impeach-trump-cuba/",
+    "fact": "House Judiciary Democrat: Trump ‘trying to provoke’ impeachment over Cuba strikes",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4516,
+  "title": "Trump signs sweeping bipartisan health package into law",
+  "description": "Trump signs sweeping bipartisan health package into law（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T06:09:15+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/healthcare/6306837-trump-signs-healthcare-package/",
+    "fact": "Trump signs sweeping bipartisan health package into law",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4517,
+  "title": "Citibank Korea paves way for Hyundai Mobis to use its China-based funds globally",
+  "description": "Citibank Korea paves way for Hyundai Mobis to use its China-based funds globally（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-30T06:27:02+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "category": "finance",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/business/banking-finance/20261230/citibank-korea-paves-way-for-hyundai-mobis-to-use-its-china-based-funds-globally?utm_source=rss",
+    "fact": "Citibank Korea paves way for Hyundai Mobis to use its China-based funds globally",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4518,
+  "title": "Korea's business leaders turn to AI for new growth in 2027",
+  "description": "Korea's business leaders turn to AI for new growth in 2027（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-30T06:27:02+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/business/companies/20261230/koreas-business-leaders-turn-to-ai-for-new-growth-in-2027?utm_source=rss",
+    "fact": "Korea's business leaders turn to AI for new growth in 2027",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4519,
+  "title": "Kim Yeon-koung's show exposes harsh reality of Korean women's volleyball",
+  "description": "Kim Yeon-koung's show exposes harsh reality of Korean women's volleyball（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-30T06:27:02+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/entertainment/shows-dramas/20261230/kim-yeon-koungs-show-exposes-harsh-reality-of-korean-womens-volleyball?utm_source=rss",
+    "fact": "Kim Yeon-koung's show exposes harsh reality of Korean women's volleyball",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4520,
+  "title": "KOSPI must rise 51% to 7,764 for retail investors to break even",
+  "description": "KOSPI must rise 51% to 7,764 for retail investors to break even（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-30T06:27:02+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-must-rise-51-to-7764-for-retail-investors-to-break-even?utm_source=rss",
+    "fact": "KOSPI must rise 51% to 7,764 for retail investors to break even",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4521,
+  "title": "Tested and reviewed: the best dumbbells for your at-home workout routine",
+  "description": "Tested and reviewed: the best dumbbells for your at-home workout routine（來源：NBC News，原文語言：en）",
+  "started_at": "2026-12-30T06:18:34+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "energy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nbcnews.com/select/shopping/best-dumbbells-rcna616933",
+    "fact": "Tested and reviewed: the best dumbbells for your at-home workout routine",
+    "lang": "en",
+    "source": "NBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4522,
+  "title": "51+ products NBC Selected editors tried and loved in 2026",
+  "description": "51+ products NBC Selected editors tried and loved in 2026（來源：NBC News，原文語言：en）",
+  "started_at": "2026-12-30T06:00:36+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nbcnews.com/select/shopping/best-products-2026-editor-tested-favorites-rcna616940",
+    "fact": "51+ products NBC Selected editors tried and loved in 2026",
+    "lang": "en",
+    "source": "NBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 19
+ },
+ {
+  "event_id": 4525,
+  "title": "Cleanup underway at Havana port after U.S. strikes, satellite imagery shows",
+  "description": "Cleanup underway at Havana port after U.S. strikes, satellite imagery shows（來源：The Washington Post (World)，原文語言：en）",
+  "started_at": "2026-12-30T05:58:34+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.washingtonpost.com/world/2026/12/29/cleanup-underway-havana-port-after-us-strikes-satellite-imagery-shows/",
+    "fact": "Cleanup underway at Havana port after U.S. strikes, satellite imagery shows",
+    "lang": "en",
+    "source": "The Washington Post (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4526,
+  "title": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
+  "description": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans（來源：TIME，原文語言：en）",
+  "started_at": "2026-12-30T06:03:23+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://time.com/article/2026/12/29/trump-cuba-strike-attack-response-republicans/",
+    "fact": "Trump’s Cuba Strikes Draw Mixed Responses from Republicans",
+    "lang": "en",
+    "source": "TIME",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4527,
+  "title": "Australian rules player Impey dies in boat accident",
+  "description": "Australian rules player Impey dies in boat accident（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-29T17:48:37+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/sport/articles/c64gg0rjjzjzo?at_medium=RSS&at_campaign=rss",
+    "fact": "Australian rules player Impey dies in boat accident",
+    "lang": "en",
+    "source": "BBC News (Asia)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4528,
+  "title": "Brutal untold story of Ariana Grande and Ethan Slater's split: His fawning texts after being dumped... and humiliating moment he discovered her new lover",
+  "description": "Brutal untold story of Ariana Grande and Ethan Slater's split: His fawning texts after being dumped... and humiliating moment he discovered her new lover（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T06:10:31+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/tvshowbiz/article-16398121/Ariana-Grandes-Ethan-Slater-split-story-texts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Brutal untold story of Ariana Grande and Ethan Slater's split: His fawning texts after being dumped... and humiliating moment he discovered her new lover",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4529,
+  "title": "Six foreign nationalities are at least 10 times more likely to be convicted of rape or sexual assault than British citizens, Tory analysis shows",
+  "description": "Six foreign nationalities are at least 10 times more likely to be convicted of rape or sexual assault than British citizens, Tory analysis shows（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T06:06:58+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/news/article-16400015/Six-foreign-nationalities-10-times-likely-convicted-rape-sexual-assaulr.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Six foreign nationalities are at least 10 times more likely to be convicted of rape or sexual assault than British citizens, Tory analysis shows",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4530,
+  "title": "Patient safety is being put at risk because of a huge rise in the number of GP appointments conducted online, campaigners warn",
+  "description": "Patient safety is being put at risk because of a huge rise in the number of GP appointments conducted online, campaigners warn（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T06:14:15+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/news/article-16399455/Patient-safety-risk-remote-GP-appointments.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Patient safety is being put at risk because of a huge rise in the number of GP appointments conducted online, campaigners warn",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4531,
+  "title": "Around 100 firefighters tackle blaze at east London skyscraper",
+  "description": "Around 100 firefighters tackle blaze at east London skyscraper（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T06:11:47+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/news/london/hundred-firefighters-blaze-isle-dogs-skyscraper-b1310560.html",
+    "fact": "Around 100 firefighters tackle blaze at east London skyscraper",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4532,
+  "title": "Rival protesters come to blows at Cuba demonstration in Glasgow",
+  "description": "Rival protesters come to blows at Cuba demonstration in Glasgow（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T06:17:25+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/news/politics/cuba-glasgow-scotland-edinburgh-caribbean-b1310561.html",
+    "fact": "Rival protesters come to blows at Cuba demonstration in Glasgow",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4533,
+  "title": "Andy Robertson questions Tottenham referee after controversial Brighton equaliser in hilarious interview",
+  "description": "Andy Robertson questions Tottenham referee after controversial Brighton equaliser in hilarious interview（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T06:17:51+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "energy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/robertson-tottenham-referee-b1310558.html",
+    "fact": "Andy Robertson questions Tottenham referee after controversial Brighton equaliser in hilarious interview",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4534,
+  "title": "Arsenal: Mikel Arteta outlines plan to make Max Dowman ‘feel important’ amid imminent Bukayo Saka return",
+  "description": "Arsenal: Mikel Arteta outlines plan to make Max Dowman ‘feel important’ amid imminent Bukayo Saka return（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T06:30:08+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "trade",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/arsenal-fc-arteta-dowman-saka-b1310403.html",
+    "fact": "Arsenal: Mikel Arteta outlines plan to make Max Dowman ‘feel important’ amid imminent Bukayo Saka return",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4535,
+  "title": "Darts-WM: Van Gerwen und Greaves verpassen Einzug ins Achtelfinale",
+  "description": "Darts-WM: Van Gerwen und Greaves verpassen Einzug ins Achtelfinale（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:13:45+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/sport/mehr-sport/van-gerwen-und-greaves-verpassen-einzug-ins-achtelfinale-201813987.html",
+    "fact": "Darts-WM: Van Gerwen und Greaves verpassen Einzug ins Achtelfinale",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4536,
+  "title": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
+  "description": "烏克蘭與多國達協議　將取得新型防空攔截飛彈（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T06:27:03+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "UA"
+  ],
+  "category": "diplomacy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687424",
+    "fact": "烏克蘭與多國達協議　將取得新型防空攔截飛彈",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4537,
+  "title": "台灣大MyVideo TV搶攻電視直播版圖 網羅愛爾達與緯來體育PLUS 新申辦方案最低月付130元起",
+  "description": "台灣大MyVideo TV搶攻電視直播版圖 網羅愛爾達與緯來體育PLUS 新申辦方案最低月付130元起（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T05:36:00+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://3c.ltn.com.tw/news/68848",
+    "fact": "台灣大MyVideo TV搶攻電視直播版圖 網羅愛爾達與緯來體育PLUS 新申辦方案最低月付130元起",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 48
+ },
+ {
+  "event_id": 4538,
+  "title": "平價羊年錶開啟新春好氣象 G-SHOCK雷雕岩羊展現硬漢風 SWATCH沉穩藍調跳脫大紅色",
+  "description": "平價羊年錶開啟新春好氣象 G-SHOCK雷雕岩羊展現硬漢風 SWATCH沉穩藍調跳脫大紅色（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T05:40:00+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "CH",
+   "JP"
+  ],
+  "category": "history",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://istyle.ltn.com.tw/article/42027",
+    "fact": "平價羊年錶開啟新春好氣象 G-SHOCK雷雕岩羊展現硬漢風 SWATCH沉穩藍調跳脫大紅色",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4539,
+  "title": "Victorinox掌握輕盈旅行節奏 行李箱擴充40%高效收納 包袋防潑水從容探索城市",
+  "description": "Victorinox掌握輕盈旅行節奏 行李箱擴充40%高效收納 包袋防潑水從容探索城市（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T05:38:00+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "CH"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://istyle.ltn.com.tw/article/42028",
+    "fact": "Victorinox掌握輕盈旅行節奏 行李箱擴充40%高效收納 包袋防潑水從容探索城市",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4540,
+  "title": "健康網》糖尿病、心臟病患別放棄！ 近34萬人研究揭護心保腎3原則",
+  "description": "健康網》糖尿病、心臟病患別放棄！ 近34萬人研究揭護心保腎3原則（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T06:24:00+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "science",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://health.ltn.com.tw/article/breakingnews/5686887",
+    "fact": "健康網》糖尿病、心臟病患別放棄！ 近34萬人研究揭護心保腎3原則",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
@@ -384,42 +1560,6 @@
   "article_count": 1
  },
  {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 18
- },
- {
   "event_id": 4480,
   "title": "England star Jarell Quansah 'is engaged to his influencer girlfriend Ela Oliver as she shows off stunning engagement ring after he proposed on Maldives getaway'",
   "description": "England star Jarell Quansah 'is engaged to his influencer girlfriend Ela Oliver as she shows off stunning engagement ring after he proposed on Maldives getaway'（來源：Daily Mail，原文語言：en）",
@@ -464,1147 +1604,6 @@
     "fact": "Google suffers cyberattack as hackers breach system used by 130 million Americans",
     "lang": "en",
     "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4487,
-  "title": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
-  "description": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-23T17:49:12+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/das-sind-die-10-besten-theater-stuecke-2026-accg-201730238.html",
-    "fact": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4482,
-  "title": "Meet Shahla - the bearded collie who will become the first contact-lens-wearing dog to compete at Crufts",
-  "description": "Meet Shahla - the bearded collie who will become the first contact-lens-wearing dog to compete at Crufts（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T05:23:17+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16400221/bearded-collie-contact-lens-wearing-dog-Crufts.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Meet Shahla - the bearded collie who will become the first contact-lens-wearing dog to compete at Crufts",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4483,
-  "title": "Tottenham player ratings vs Brighton: 8/10 Omar Marmoush heeds Roberto De Zerbi advice despite miss",
-  "description": "Tottenham player ratings vs Brighton: 8/10 Omar Marmoush heeds Roberto De Zerbi advice despite miss（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T05:30:54+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/sport/football/tottenham-player-ratings-vs-brighton-marmoush-b1310549.html",
-    "fact": "Tottenham player ratings vs Brighton: 8/10 Omar Marmoush heeds Roberto De Zerbi advice despite miss",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4484,
-  "title": "Thousands form ‘river of fire’ through Edinburgh as Hogmanay celebrations begin",
-  "description": "Thousands form ‘river of fire’ through Edinburgh as Hogmanay celebrations begin（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T05:44:27+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/news/uk/edinburgh-old-town-viking-scotland-gardens-b1310559.html",
-    "fact": "Thousands form ‘river of fire’ through Edinburgh as Hogmanay celebrations begin",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4485,
-  "title": "Inside the Roberto De Zerbi managerial masterclass that unleashed Omar Marmoush",
-  "description": "Inside the Roberto De Zerbi managerial masterclass that unleashed Omar Marmoush（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T06:00:27+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/sport/football/de-zerbi-marmoush-tottenham-brighton-b1310557.html",
-    "fact": "Inside the Roberto De Zerbi managerial masterclass that unleashed Omar Marmoush",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4486,
-  "title": "Skandal bei Gucci: „Diese Kunden sind Verrückte“",
-  "description": "Skandal bei Gucci: „Diese Kunden sind Verrückte“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T05:54:30+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "trade",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/gesellschaft/menschen/skandal-bei-gucci-luca-de-meo-macht-sich-ueber-kunden-lustig-201813970.html",
-    "fact": "Skandal bei Gucci: „Diese Kunden sind Verrückte“",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4488,
-  "title": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga",
-  "description": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T05:29:32+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/afrique/20261229-centrafrique-nouveaux-combats-meurtriers-dans-la-r%C3%A9gion-de-la-vakaga",
-    "fact": "Centrafrique: nouveaux combats meurtriers dans la région de la Vakaga",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4489,
-  "title": "Israël: le chef de la diplomatie recadre les liens des ambassades avec les partis extrémistes étrangers",
-  "description": "Israël: le chef de la diplomatie recadre les liens des ambassades avec les partis extrémistes étrangers（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T05:38:04+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/moyen-orient/20261229-isra%C3%ABl-le-chef-de-la-diplomatie-recadre-les-liens-des-ambassades-avec-les-partis-extr%C3%A9mistes-%C3%A9trangers",
-    "fact": "Israël: le chef de la diplomatie recadre les liens des ambassades avec les partis extrémistes étrangers",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4490,
-  "title": "Sydney Hobart overall winner expected today",
-  "description": "Sydney Hobart overall winner expected today（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T05:32:04+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/tas-syd-to-hob-day-five-wednesday/107544492",
-    "fact": "Sydney Hobart overall winner expected today",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4491,
-  "title": "Breaking: Fatal car fire on Sydney Harbour Bridge",
-  "description": "Breaking: Fatal car fire on Sydney Harbour Bridge（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T05:49:36+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/driver-dies-in-fatal-car-fire-on-sydney-harbour-bridge/107544518",
-    "fact": "Breaking: Fatal car fire on Sydney Harbour Bridge",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4492,
-  "title": "美眾議員金映玉訪台 總統頒授大綬景星勳章",
-  "description": "美眾議員金映玉訪台 總統頒授大綬景星勳章（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T05:30:00+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "US"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/politics/paper/1784181",
-    "fact": "美眾議員金映玉訪台 總統頒授大綬景星勳章",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4493,
-  "title": "餐飲業日廚餘量逾30公斤 買廚餘機補助5成／環境部也補貼再利用機構委託處理費每噸2千元 清運成本估從1萬降至近4千",
-  "description": "餐飲業日廚餘量逾30公斤 買廚餘機補助5成／環境部也補貼再利用機構委託處理費每噸2千元 清運成本估從1萬降至近4千（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T05:30:00+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "environment",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/life/paper/1784129",
-    "fact": "餐飲業日廚餘量逾30公斤 買廚餘機補助5成／環境部也補貼再利用機構委託處理費每噸2千元 清運成本估從1萬降至近4千",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4497,
-  "title": "自由日日shoot》逃亡還幫詐團律師偷渡 偷渡首腦助逾10要犯潛逃",
-  "description": "自由日日shoot》逃亡還幫詐團律師偷渡 偷渡首腦助逾10要犯潛逃（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T05:30:00+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "CN"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/society/paper/1784147",
-    "fact": "自由日日shoot》逃亡還幫詐團律師偷渡 偷渡首腦助逾10要犯潛逃",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4498,
-  "title": "癌症發生率 近3年首度下降 攝護腺癌超越肝癌 躍居十大癌症第四",
-  "description": "癌症發生率 近3年首度下降 攝護腺癌超越肝癌 躍居十大癌症第四（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T05:30:00+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/life/paper/1784176",
-    "fact": "癌症發生率 近3年首度下降 攝護腺癌超越肝癌 躍居十大癌症第四",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4499,
-  "title": "明年30架分批投入9路線 中華郵政推無人機配送",
-  "description": "明年30架分批投入9路線 中華郵政推無人機配送（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T05:30:00+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "environment",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/life/paper/1784177",
-    "fact": "明年30架分批投入9路線 中華郵政推無人機配送",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4500,
-  "title": "iMessage詐騙簡訊狂發 刑事局示警：每日逾50人受害",
-  "description": "iMessage詐騙簡訊狂發 刑事局示警：每日逾50人受害（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T05:30:00+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/society/paper/1784179",
-    "fact": "iMessage詐騙簡訊狂發 刑事局示警：每日逾50人受害",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4501,
-  "title": "川普從下令到精準打擊 關鍵32分鐘",
-  "description": "川普從下令到精準打擊 關鍵32分鐘（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T05:30:00+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/world/paper/1784173",
-    "fact": "川普從下令到精準打擊 關鍵32分鐘",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 44
- },
- {
-  "event_id": 4450,
-  "title": "Why has Trump attacked Cuba now?",
-  "description": "Why has Trump attacked Cuba now?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T04:42:46+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
-    "fact": "Why has Trump attacked Cuba now?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4451,
-  "title": "Nigeria: ADC appeals ruling against presidential candidate",
-  "description": "Nigeria: ADC appeals ruling against presidential candidate（來源：Deutsche Welle，原文語言：en）",
-  "started_at": "2026-12-30T05:22:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "NG"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dw.com/en/nigeria-adc-appeals-ruling-against-presidential-candidate/a-80317544?maca=en-rss-en-all-1573-rdf",
-    "fact": "Nigeria: ADC appeals ruling against presidential candidate",
-    "lang": "en",
-    "source": "Deutsche Welle",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4452,
-  "title": "By attacking Cuba, what is Trump trying to achieve?",
-  "description": "By attacking Cuba, what is Trump trying to achieve?（來源：Deutsche Welle，原文語言：en）",
-  "started_at": "2026-12-30T05:04:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dw.com/en/by-attacking-cuba-what-is-trump-trying-to-achieve/a-80315816?maca=en-rss-en-all-1573-rdf",
-    "fact": "By attacking Cuba, what is Trump trying to achieve?",
-    "lang": "en",
-    "source": "Deutsche Welle",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4453,
-  "title": "J&J moves ahead with $5.5 billion talc settlement",
-  "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T03:05:04+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "SA",
-  "countries": [
-   "IN"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
-    "fact": "J&J moves ahead with $5.5 billion talc settlement",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4457,
-  "title": "Coons says focus should be affordability, not Trump impeachment, ahead of next Congress",
-  "description": "Coons says focus should be affordability, not Trump impeachment, ahead of next Congress（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T05:10:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/senate/6306648-coons-affordability-next-congress/",
-    "fact": "Coons says focus should be affordability, not Trump impeachment, ahead of next Congress",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4458,
-  "title": "Former Trump defense secretary calls claims of imminent Cuba threat ‘dubious’",
-  "description": "Former Trump defense secretary calls claims of imminent Cuba threat ‘dubious’（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T05:23:09+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/policy/defense/6306734-esper-dubious-cuba-drone-threat/",
-    "fact": "Former Trump defense secretary calls claims of imminent Cuba threat ‘dubious’",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4459,
-  "title": "Sanders invites AI CEOs to testify before Senate Health panel",
-  "description": "Sanders invites AI CEOs to testify before Senate Health panel（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T04:56:52+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "technology",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/policy/technology/6306668-sanders-invites-ai-ceos-testify-senate-health-panel/",
-    "fact": "Sanders invites AI CEOs to testify before Senate Health panel",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4460,
-  "title": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
-  "description": "Crise cubaine : l'ONU prisonnière du droit de veto ?（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T04:52:58+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261229-crise-cubaine-l-onu-prisonni%C3%A8re-du-droit-de-veto",
-    "fact": "Crise cubaine : l'ONU prisonnière du droit de veto ?",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4461,
-  "title": "Tottenham 1-1 Brighton: Omar Marmoush on target as Spurs held in entertaining draw",
-  "description": "Tottenham 1-1 Brighton: Omar Marmoush on target as Spurs held in entertaining draw（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T05:20:18+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/sport/football/tottenham-brighton-result-premier-league-marmoush-b1310553.html",
-    "fact": "Tottenham 1-1 Brighton: Omar Marmoush on target as Spurs held in entertaining draw",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4462,
-  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T04:58:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
-    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4463,
-  "title": "Fleischersatz von Planted: „Wir wollen das Tier auf dem Teller ersetzen“",
-  "description": "Fleischersatz von Planted: „Wir wollen das Tier auf dem Teller ersetzen“（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T05:04:13+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/planted-20-millionen-euro-fuer-fleischersatz-aus-einer-frueheren-brauerei-201795088.html",
-    "fact": "Fleischersatz von Planted: „Wir wollen das Tier auf dem Teller ersetzen“",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4464,
-  "title": "Darts-WM: Dreimaliger Weltmeister Van Gerwen verpasst Einzug ins Achtelfinale",
-  "description": "Darts-WM: Dreimaliger Weltmeister Van Gerwen verpasst Einzug ins Achtelfinale（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T05:13:45+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/sport/mehr-sport/michael-van-gerwen-scheitert-bei-der-darts-wm-an-ryan-joyce-201813987.html",
-    "fact": "Darts-WM: Dreimaliger Weltmeister Van Gerwen verpasst Einzug ins Achtelfinale",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4448,
-  "title": "Why a white man is fighting to keep a Caribbean island Black",
-  "description": "Why a white man is fighting to keep a Caribbean island Black（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T04:45:22+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "ME",
-  "countries": [
-   "QA"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
-    "fact": "Why a white man is fighting to keep a Caribbean island Black",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4449,
-  "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
-  "description": "Over 5,700 people died trying to reach Spain this year, aid group says（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T05:06:31+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "ME",
-  "countries": [
-   "ES"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
-    "fact": "Over 5,700 people died trying to reach Spain this year, aid group says",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4454,
-  "title": "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard base: Officials",
-  "description": "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard base: Officials（來源：ABC News，原文語言：en）",
-  "started_at": "2026-12-30T05:10:20+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "science",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://abcnews.com/US/2-16-fighter-jets-collide-tarmac-arizona-air/story?id=139244460",
-    "fact": "2 F-16 fighter jets collide on tarmac at Arizona Air National Guard base: Officials",
-    "lang": "en",
-    "source": "ABC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4455,
-  "title": "Hyundai and Kia to pay $80 million in engine fire settlement",
-  "description": "Hyundai and Kia to pay $80 million in engine fire settlement（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T05:16:49+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/hyundai-kia-80-million-settlement-engine-fires/",
-    "fact": "Hyundai and Kia to pay $80 million in engine fire settlement",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4456,
-  "title": "Trump's ex-aide John McEntee raises far-right hopes for 2028 bid",
-  "description": "Trump's ex-aide John McEntee raises far-right hopes for 2028 bid（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T05:25:18+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/john-mcentee-trump-aide-far-right-maga-white-house-ambitions/",
-    "fact": "Trump's ex-aide John McEntee raises far-right hopes for 2028 bid",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4465,
-  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
-  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T05:09:20+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "UA"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
-    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4466,
-  "title": "Trotz Plädoyer des Kapitäns: Zweitliga-Vorletzter Fürth wirft Trainer nach Weihnachten raus",
-  "description": "Trotz Plädoyer des Kapitäns: Zweitliga-Vorletzter Fürth wirft Trainer nach Weihnachten raus（來源：n-tv.de，原文語言：de）",
-  "started_at": "2026-12-28T23:51:21+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.n-tv.de/sport/fussball/2-Bundesliga-Greuther-Fuerth-trennt-sich-von-Trainer-Heiko-Vogel-id31684133.html",
-    "fact": "Trotz Plädoyer des Kapitäns: Zweitliga-Vorletzter Fürth wirft Trainer nach Weihnachten raus",
-    "lang": "de",
-    "source": "n-tv.de",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4467,
-  "title": "Proteas star fined after bat hits spectator during Test win over England",
-  "description": "Proteas star fined after bat hits spectator during Test win over England（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T05:12:42+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "OC",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/south-africa-england-cricket-test-aiden-markram-fined/107544470",
-    "fact": "Proteas star fined after bat hits spectator during Test win over England",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4468,
-  "title": "Sharks make oil rigs home, complicating infrastructure removal plans",
-  "description": "Sharks make oil rigs home, complicating infrastructure removal plans（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T05:01:40+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "category": "trade",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/offshore-oil-infrastructure-fish-ecology-findings/107372066",
-    "fact": "Sharks make oil rigs home, complicating infrastructure removal plans",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4469,
-  "title": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader",
-  "description": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader（來源：The Age (World)，原文語言：en）",
-  "started_at": "2026-12-30T03:28:22+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "OC",
-  "countries": [
-   "CN"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theage.com.au/world/asia/mongolia-enthrones-11-year-old-boy-as-its-new-spiritual-leader-20261230-p61p9n.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "An 11-year-old boy has just been enthroned as this country’s new spiritual leader",
-    "lang": "en",
-    "source": "The Age (World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4428,
-  "title": "No female Democratic senators to serve on Foreign Relations panel",
-  "description": "No female Democratic senators to serve on Foreign Relations panel（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T04:30:00+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/senate/6306501-senate-foreign-relations-no-dem-women/",
-    "fact": "No female Democratic senators to serve on Foreign Relations panel",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1543,
-  "title": "Trump can’t bomb Cuba into becoming a democracy",
-  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-28T19:10:00+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "OC",
-  "countries": [
-   "CU",
-   "GB",
-   "US"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Trump can’t bomb Cuba into becoming a democracy",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 5
- },
- {
-  "event_id": 4429,
-  "title": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
-  "description": "Watch live: Trump convenes Shield of the Americas leaders in Florida（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T04:36:55+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/",
-    "fact": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
-    "lang": "en",
-    "source": "The Hill",
     "status": "reported"
    }
   ],

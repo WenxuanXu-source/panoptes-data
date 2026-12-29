@@ -1,10 +1,80 @@
 [
  {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n隨著美國對古巴進行空襲的消息傳開，古巴的韓國社區成為焦點。這場事件引起了國際社會的高度關注，特別是對於韓國在古巴社區中的影響和其後果。\n\n### ②各方共識：\n- 多數報導均指出，美國對古巴的空襲行動引發了韓國社區的擔憂。\n- 韓國媒體普遍認為，此次事件可能導致韓國社區內的經濟問題，尤其是食品價格上漲的可能性。\n\n### ③各方分歧：\n- 對於美國空襲後是否會有韓國人受到傷亡的報告尚未得到確認。部分報導稱沒有韓國人在這次行動中受傷。\n- 韩國媒體對此事件的看法存在分歧，有的認為這是轉移國際焦點的手段，而另一些則擔心這可能會削弱國際支援烏克蘭的能力。\n\n### ④缺席觀點：\n- 台灣地區並未提供相關報導。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 37,
+   "source_countries": {
+    "KR": 14,
+    "TW": 23
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 48,
+  "source_countries": {
+   "KR": 16,
+   "TW": 32
+  }
+ },
+ {
   "event_id": 2092,
   "title": "Trump says Fed a bigger enemy to US than China, Russia",
   "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
   "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
   "region": "NA",
   "countries": [
    "BY",
@@ -51,9 +121,9 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 18,
+  "article_count": 19,
   "source_countries": {
-   "US": 18
+   "US": 19
   }
  },
  {
@@ -125,76 +195,6 @@
    "DE": 2,
    "FR": 29,
    "GB": 50
-  }
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n隨著美國對古巴進行空襲的消息傳開，古巴的韓國社區成為焦點。這場事件引起了國際社會的高度關注，特別是對於韓國在古巴社區中的影響和其後果。\n\n### ②各方共識：\n- 多數報導均指出，美國對古巴的空襲行動引發了韓國社區的擔憂。\n- 韓國媒體普遍認為，此次事件可能導致韓國社區內的經濟問題，尤其是食品價格上漲的可能性。\n\n### ③各方分歧：\n- 對於美國空襲後是否會有韓國人受到傷亡的報告尚未得到確認。部分報導稱沒有韓國人在這次行動中受傷。\n- 韩國媒體對此事件的看法存在分歧，有的認為這是轉移國際焦點的手段，而另一些則擔心這可能會削弱國際支援烏克蘭的能力。\n\n### ④缺席觀點：\n- 台灣地區並未提供相關報導。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
-   "article_count": 37,
-   "source_countries": {
-    "KR": 14,
-    "TW": 23
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 44,
-  "source_countries": {
-   "KR": 15,
-   "TW": 29
   }
  },
  {
@@ -915,6 +915,117 @@
   }
  },
  {
+  "event_id": 4503,
+  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T06:09:49+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
+  }
+ },
+ {
+  "event_id": 4505,
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:44:57+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
+  }
+ },
+ {
+  "event_id": 4506,
+  "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+  "description": "Cuba warns UN Security Council that US strikes threaten regional security（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-30T02:50:03+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+    "fact": "Cuba warns UN Security Council that US strikes threaten regional security",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
   "event_id": 4487,
   "title": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
   "description": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
@@ -1026,43 +1137,6 @@
   }
  },
  {
-  "event_id": 4465,
-  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
-  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T05:09:20+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
-    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
   "event_id": 4462,
   "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
   "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
@@ -1083,6 +1157,43 @@
     "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
     "lang": "de",
     "source": "Der Spiegel (Schlagzeilen)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4465,
+  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:09:20+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
+    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -1247,117 +1358,6 @@
   "article_count": 5,
   "source_countries": {
    "AU": 5
-  }
- },
- {
-  "event_id": 4433,
-  "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
-  "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T04:43:57+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
-    "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 4414,
-  "title": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
-  "description": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T21:04:56+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/bayern/ministerpraesidenten-wahl-bayern-1946-josef-mueller-ochsensepp-hans-ehard-verfassung-li.3602163",
-    "fact": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4393,
-  "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-  "description": "Heavy snow and ice across Scotland forecast to cause travel disruption（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T04:07:37+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "CA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-    "fact": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
   }
  }
 ]
