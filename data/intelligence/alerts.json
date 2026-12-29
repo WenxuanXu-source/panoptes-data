@@ -1,5 +1,16 @@
 [
  {
+  "alert_id": 151,
+  "event_id": 1317,
+  "title": "Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1317：Iran dismisses US proposal of direct talks as propaganda to ‘prepare ground for another attack’；區域：EU；類別：politics；獨立來源數：4；已確認（多源/驗證）。",
+  "created_at": "2026-12-30T02:01:32.167305+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 150,
   "event_id": 1978,
   "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
@@ -44,17 +55,6 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 145,
-  "event_id": 3554,
-  "title": "A look back at the US-Cuba Cold War standoff",
-  "severity": "major",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #3554：A look back at the US-Cuba Cold War standoff；區域：OC；類別：politics；獨立來源數：1；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T23:16:32.148296+08:00",
-  "delivered_to_argus": false
- },
- {
   "alert_id": 146,
   "event_id": 3556,
   "title": "‘We’re not finished’: Trump warns Cuba against retaliating after US attack",
@@ -66,13 +66,24 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 132,
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "severity": "critical",
+  "alert_id": 145,
+  "event_id": 3554,
+  "title": "A look back at the US-Cuba Cold War standoff",
+  "severity": "major",
   "confirmed": true,
   "initial_confidence": 0.85,
-  "body": "事件 #1366：Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says；區域：EU；類別：politics；獨立來源數：6；已確認（多源/驗證）。",
+  "body": "事件 #3554：A look back at the US-Cuba Cold War standoff；區域：OC；類別：politics；獨立來源數：1；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T23:16:32.148296+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 133,
+  "event_id": 2291,
+  "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2291：Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial；區域：EA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -99,13 +110,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 133,
-  "event_id": 2291,
-  "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
-  "severity": "major",
+  "alert_id": 132,
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "severity": "critical",
   "confirmed": true,
   "initial_confidence": 0.85,
-  "body": "事件 #2291：Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial；區域：EA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "body": "事件 #1366：Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says；區域：EU；類別：politics；獨立來源數：6；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -231,17 +242,6 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 127,
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "severity": "major",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #1679：SARS outbreak contained worldwide；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T22:27:28.388194+08:00",
-  "delivered_to_argus": false
- },
- {
   "alert_id": 128,
   "event_id": 1955,
   "title": "Culture minister calls for speed and caution in reopening China to K-content",
@@ -319,14 +319,14 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 119,
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "severity": "critical",
-  "confirmed": false,
-  "initial_confidence": 0.5,
-  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T21:36:30.528823+08:00",
+  "alert_id": 127,
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1679：SARS outbreak contained worldwide；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
   "delivered_to_argus": false
  },
  {
@@ -337,6 +337,17 @@
   "confirmed": false,
   "initial_confidence": 0.5,
   "body": "事件 #1220：China calls on US to immediately cease hostilities against Cuba — Foreign Ministry；區域：RC；類別：diplomacy；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T21:36:30.528823+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 119,
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T21:36:30.528823+08:00",
   "delivered_to_argus": false
  },
@@ -352,6 +363,17 @@
   "delivered_to_argus": false
  },
  {
+  "alert_id": 117,
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1371：US launches long-threatened attack on Cuban military targets；區域：EU；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 118,
   "event_id": 1321,
   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
@@ -363,14 +385,14 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 117,
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
+  "alert_id": 114,
+  "event_id": 1227,
+  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
   "severity": "critical",
   "confirmed": false,
   "initial_confidence": 0.5,
-  "body": "事件 #1371：US launches long-threatened attack on Cuban military targets；區域：EU；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "body": "事件 #1227：Russian lawmakers condemn US strikes on Cuba — Duma speaker；區域：RC；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T01:20:48.510030+08:00",
   "delivered_to_argus": false
  },
  {
@@ -392,17 +414,6 @@
   "confirmed": true,
   "initial_confidence": 0.85,
   "body": "事件 #1298：Cuban Americans in Miami hail Trump and celebrate US strikes on the island；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T01:20:48.510030+08:00",
-  "delivered_to_argus": false
- },
- {
-  "alert_id": 114,
-  "event_id": 1227,
-  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
-  "severity": "critical",
-  "confirmed": false,
-  "initial_confidence": 0.5,
-  "body": "事件 #1227：Russian lawmakers condemn US strikes on Cuba — Duma speaker；區域：RC；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T01:20:48.510030+08:00",
   "delivered_to_argus": false
  }

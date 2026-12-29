@@ -116,7 +116,7 @@
    "url": "https://www.ecb.europa.eu",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:16.885040+08:00",
+   "last_collected_at": "2026-12-30T01:32:26.525933+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -131,7 +131,7 @@
    "url": "https://www.economist.com/international",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:05.049776+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.578979+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -146,7 +146,7 @@
    "url": "https://www.federalreserve.gov",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:16.867246+08:00",
+   "last_collected_at": "2026-12-30T01:32:26.508286+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -162,7 +162,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T01:02:05.040373+08:00",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -192,7 +192,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 18,
+   "consecutive_failures": 19,
    "notes": "RSS 穩定"
   },
   {
@@ -206,7 +206,7 @@
    "url": "https://www.lemonde.fr",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:06.951103+08:00",
+   "last_collected_at": "2026-12-30T01:32:09.234576+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -221,8 +221,8 @@
    "url": "https://www.nature.com",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": null,
-   "consecutive_failures": 18,
+   "last_collected_at": "2026-12-30T01:32:26.538551+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
   {
@@ -236,7 +236,7 @@
    "url": "https://www.nytimes.com/section/world",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:51.535220+08:00",
+   "last_collected_at": "2026-12-30T01:31:54.392165+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -296,7 +296,7 @@
    "url": "https://news.un.org",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:11.172672+08:00",
+   "last_collected_at": "2026-12-30T01:32:14.880889+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -311,7 +311,7 @@
    "url": "https://www.washingtonpost.com/world/",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:04.650511+08:00",
+   "last_collected_at": "2026-12-30T01:32:07.705021+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -326,7 +326,7 @@
    "url": "https://www.who.int/news",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:14.731995+08:00",
+   "last_collected_at": "2026-12-30T01:32:16.950480+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -341,7 +341,7 @@
    "url": "https://www.abc.net.au/news/world",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:09.395855+08:00",
+   "last_collected_at": "2026-12-30T01:32:13.553495+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -356,7 +356,7 @@
    "url": "https://abcnews.go.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.876870+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.927969+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -386,7 +386,7 @@
    "url": "https://www.aljazeera.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.462702+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.460079+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -416,7 +416,7 @@
    "url": "https://www.bbc.com/news",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.396669+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.388942+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -431,7 +431,7 @@
    "url": "https://www.bbc.com/news/world/asia",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:05.237543+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.774089+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -446,7 +446,7 @@
    "url": "https://www.bbc.com/news/world/europe",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:05.254484+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.788921+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -461,7 +461,7 @@
    "url": "https://www.cbsnews.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.894054+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.950618+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -492,7 +492,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 7,
+   "consecutive_failures": 8,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -506,7 +506,7 @@
    "url": "https://www.defensenews.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.996889+08:00",
+   "last_collected_at": "2026-12-30T01:31:51.053042+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -521,7 +521,7 @@
    "url": "https://www.dw.com/en",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.518488+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.537465+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -536,7 +536,7 @@
    "url": "https://www.dw.com/de",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:05.498586+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.989274+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -581,7 +581,7 @@
    "url": "https://www.faz.net",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:06.754472+08:00",
+   "last_collected_at": "2026-12-30T01:32:09.064597+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -596,7 +596,7 @@
    "url": "https://foreignpolicy.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:51.969094+08:00",
+   "last_collected_at": "2026-12-30T01:31:56.600345+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -611,7 +611,7 @@
    "url": "https://www.france24.com/en/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.492677+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.498962+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -626,7 +626,7 @@
    "url": "https://www.france24.com/fr/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:50.066474+08:00",
+   "last_collected_at": "2026-12-30T01:31:52.648532+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -656,7 +656,7 @@
    "url": "https://www.theguardian.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.430273+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.420585+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -671,7 +671,7 @@
    "url": "https://www.thehindu.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.607444+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.645155+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -701,7 +701,7 @@
    "url": "https://www.japantimes.co.jp",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:10.077412+08:00",
+   "last_collected_at": "2026-12-30T01:32:13.594710+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -716,7 +716,7 @@
    "url": "https://www.koreaherald.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.646442+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.688141+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -747,7 +747,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -762,7 +762,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 7,
+   "consecutive_failures": 8,
    "notes": "直連已驗證 2026-12-29；經代理回 403"
   },
   {
@@ -776,7 +776,7 @@
    "url": "https://www.liberation.fr",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:09.356311+08:00",
+   "last_collected_at": "2026-12-30T01:32:13.501291+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -791,7 +791,7 @@
    "url": "https://news.ltn.com.tw",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:10.103400+08:00",
+   "last_collected_at": "2026-12-30T01:32:14.797658+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -866,7 +866,7 @@
    "url": "https://www.nbcnews.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:51.584196+08:00",
+   "last_collected_at": "2026-12-30T01:31:56.575106+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -881,7 +881,7 @@
    "url": "https://www3.nhk.or.jp/nhkworld/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.600157+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.638135+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -896,7 +896,7 @@
    "url": "https://www.npr.org/sections/national/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.864740+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.917419+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -911,7 +911,7 @@
    "url": "https://www.npr.org/sections/world/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.852997+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.906640+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -941,7 +941,7 @@
    "url": "https://www.rfi.fr/en",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:06.966795+08:00",
+   "last_collected_at": "2026-12-30T01:32:13.455123+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -956,7 +956,7 @@
    "url": "https://www.rfi.fr/fr",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:09.337300+08:00",
+   "last_collected_at": "2026-12-30T01:32:13.476547+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -972,7 +972,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 18,
+   "consecutive_failures": 19,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -986,7 +986,7 @@
    "url": "https://www.sbs.com.au/news",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:51.266283+08:00",
+   "last_collected_at": "2026-12-30T01:31:54.363902+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29（直連）"
   },
@@ -1001,7 +1001,7 @@
    "url": "https://www.sciencedaily.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:17.236200+08:00",
+   "last_collected_at": "2026-12-30T01:32:26.705432+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -1031,7 +1031,7 @@
    "url": "https://news.sky.com/world",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:50.014407+08:00",
+   "last_collected_at": "2026-12-30T01:31:51.071453+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1046,7 +1046,7 @@
    "url": "https://www.smh.com.au",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.778578+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.826721+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -1061,7 +1061,7 @@
    "url": "https://www.spiegel.de",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:06.160950+08:00",
+   "last_collected_at": "2026-12-30T01:32:09.039922+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1077,7 +1077,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 18,
+   "consecutive_failures": 19,
    "notes": "WordPress feed"
   },
   {
@@ -1106,7 +1106,7 @@
    "url": "https://www.sueddeutsche.de",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:06.884937+08:00",
+   "last_collected_at": "2026-12-30T01:32:09.177222+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1121,7 +1121,7 @@
    "url": "https://www.taipeitimes.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:11.057205+08:00",
+   "last_collected_at": "2026-12-30T01:32:14.838820+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1137,7 +1137,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 7,
+   "consecutive_failures": 8,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1151,7 +1151,7 @@
    "url": "https://www.theage.com.au/world",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:09.416443+08:00",
+   "last_collected_at": "2026-12-30T01:32:13.573927+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1166,7 +1166,7 @@
    "url": "https://www.theatlantic.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:53.320335+08:00",
+   "last_collected_at": "2026-12-30T01:31:56.618608+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1181,7 +1181,7 @@
    "url": "https://time.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:04.798522+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.485334+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1196,7 +1196,7 @@
    "url": "https://udn.com/news/index",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:10.143792+08:00",
+   "last_collected_at": "2026-12-30T01:32:14.835543+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1212,7 +1212,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 18,
+   "consecutive_failures": 19,
    "notes": "WordPress feed"
   },
   {
@@ -1227,7 +1227,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 18,
+   "consecutive_failures": 19,
    "notes": "RSS 穩定（部落格聚合）"
   },
   {
@@ -1256,7 +1256,7 @@
    "url": "http://www.xinhuanet.com/english/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:34.553314+08:00",
+   "last_collected_at": "2026-12-30T01:31:35.815320+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證；GDELT 兜底"
   },
@@ -1271,7 +1271,7 @@
    "url": "https://en.yna.co.kr",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.687195+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.730580+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1286,7 +1286,7 @@
    "url": "https://www.zeit.de/english",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:50.048469+08:00",
+   "last_collected_at": "2026-12-30T01:31:51.892242+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1301,7 +1301,7 @@
    "url": "https://www.zeit.de/politik",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:50.031171+08:00",
+   "last_collected_at": "2026-12-30T01:31:51.347105+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1316,7 +1316,7 @@
    "url": "https://allafrica.com",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.825272+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.881334+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -1346,7 +1346,7 @@
    "url": "https://www.axios.com",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:04.819271+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.508319+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1361,7 +1361,7 @@
    "url": "https://www.dailymail.co.uk",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:05.274816+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.805706+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29；小報，僅作觀點廣度"
   },
@@ -1451,7 +1451,7 @@
    "url": "https://inews.co.uk",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:50.022543+08:00",
+   "last_collected_at": "2026-12-30T01:31:51.336100+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1481,7 +1481,7 @@
    "url": "https://www.koreatimes.co.kr",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:51.525022+08:00",
+   "last_collected_at": "2026-12-30T01:31:54.387588+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1541,7 +1541,7 @@
    "url": "https://www.n-tv.de",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:06.902692+08:00",
+   "last_collected_at": "2026-12-30T01:32:09.189250+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1601,7 +1601,7 @@
    "url": "https://www.standard.co.uk",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:02:05.431453+08:00",
+   "last_collected_at": "2026-12-30T01:32:08.922955+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1617,7 +1617,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-29T22:26:57.211935+08:00",
-   "consecutive_failures": 6,
+   "consecutive_failures": 7,
    "notes": "官方通訊社；RSS 穩定性未驗證"
   },
   {
@@ -1631,7 +1631,7 @@
    "url": "https://thehill.com",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-30T01:01:49.925341+08:00",
+   "last_collected_at": "2026-12-30T01:31:50.976793+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },

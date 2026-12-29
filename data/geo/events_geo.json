@@ -154,36 +154,6 @@
   "approx": true
  },
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 67,
-  "lat": 29.2,
-  "lon": 10.5,
-  "approx": true
- },
- {
   "event_id": 2092,
   "title": "Trump says Fed a bigger enemy to US than China, Russia",
   "importance": 5,
@@ -287,6 +257,36 @@
   "article_count": 32,
   "lat": 31.3,
   "lon": 47.7,
+  "approx": true
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "GB",
+   "IN",
+   "IR",
+   "JP",
+   "KP",
+   "MN",
+   "MX",
+   "PS",
+   "RU",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 70,
+  "lat": 29.2,
+  "lon": 10.5,
   "approx": true
  },
  {

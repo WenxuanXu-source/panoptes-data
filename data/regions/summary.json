@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1399,
+  "n": 1525,
   "countries": 3,
-  "avg_imp": 2.1522516082916368,
+  "avg_imp": 2.1495081967213117,
   "top_events": [
    {
     "event_id": 1298,
@@ -33,33 +33,6 @@
      "RU",
      "SE",
      "UA"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1371,
-    "title": "US launches long-threatened attack on Cuban military targets",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 67,
-    "countries": [
-     "AR",
-     "BR",
-     "CA",
-     "CN",
-     "CO",
-     "CU",
-     "FR",
-     "GB",
-     "IN",
-     "IR",
-     "JP",
-     "KP",
-     "MN",
-     "MX",
-     "PS",
-     "RU",
-     "US"
     ],
     "category": "politics"
    },
@@ -102,14 +75,41 @@
      "IN"
     ],
     "category": "politics"
+   },
+   {
+    "event_id": 1371,
+    "title": "US launches long-threatened attack on Cuban military targets",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 70,
+    "countries": [
+     "AR",
+     "BR",
+     "CA",
+     "CN",
+     "CO",
+     "CU",
+     "FR",
+     "GB",
+     "IN",
+     "IR",
+     "JP",
+     "KP",
+     "MN",
+     "MX",
+     "PS",
+     "RU",
+     "US"
+    ],
+    "category": "politics"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 504,
+  "n": 513,
   "countries": 1,
-  "avg_imp": 2.2083333333333335,
+  "avg_imp": 2.2183235867446394,
   "top_events": [
    {
     "event_id": 2058,
@@ -198,9 +198,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 448,
+  "n": 450,
   "countries": 3,
-  "avg_imp": 2.0625,
+  "avg_imp": 2.062222222222222,
   "top_events": [
    {
     "event_id": 1949,
@@ -317,9 +317,9 @@
  },
  "RC": {
   "region": "RC",
-  "n": 116,
+  "n": 114,
   "countries": 1,
-  "avg_imp": 1.4137931034482758,
+  "avg_imp": 1.4210526315789473,
   "top_events": [
    {
     "event_id": 1227,
@@ -479,9 +479,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 44,
+  "n": 42,
   "countries": 1,
-  "avg_imp": 2.6136363636363638,
+  "avg_imp": 2.6666666666666665,
   "top_events": [
    {
     "event_id": 3668,
@@ -630,9 +630,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 27,
+  "n": 26,
   "countries": 1,
-  "avg_imp": 2.7777777777777777,
+  "avg_imp": 2.730769230769231,
   "top_events": [
    {
     "event_id": 3675,

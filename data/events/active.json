@@ -1,46 +1,41 @@
 [
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "EA",
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T23:02:35+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
   "countries": [
-   "BY",
+   "AR",
+   "BR",
+   "CA",
    "CN",
+   "CO",
    "CU",
    "FR",
    "GB",
-   "IL",
    "IN",
    "IR",
    "JP",
-   "KH",
-   "KR",
-   "LA",
+   "KP",
+   "MN",
    "MX",
-   "MY",
-   "PH",
-   "PK",
+   "PS",
    "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
+   "US"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "diplomacy",
+  "category": "politics",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+    "fact": "US launches long-threatened attack on Cuban military targets",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "France 24",
     "status": "reported"
    }
   ],
@@ -52,21 +47,23 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n在美國對古巴進行空襲後，小規模的韓國社區在古巴受到了影響。韓國媒體報導了無韓國人傷亡的消息，但同時也引發了關於可能升高的通脹率的擔憂。台灣媒體則關注到了這場行動與川普總統對台軍事攻擊的看法，以及歐洲議會議員對於台灣是否是美中交易籌碼的質疑。\n\n### ②各方共識：\n韓國和台灣的媒體都確認了在美國空襲後沒有韓國人或台灣人傷亡的消息。此外，兩邊媒體均關注到這場行動可能對古巴經濟產生影響。\n\n### ③各方分歧（指名來源國或媒體）：\n關於此次事件的經濟影響方面存在分歧。韓國媒體提及了通脹率上升的可能性，而台灣媒體則聚焦於川普總統與歐洲議會議員對於美國軍事行動的看法。\n\n### ④缺席觀點：\n日本、德國、法國以及澳洲均未在提供的資料庫中找到相關的報導，因此無法得知這些國家或地區對此事件的立場和看法。",
+   "analysis": "### ①綜合研判：\n美國對古巴軍事目標發動攻擊的消息已經引起國際社會的高度關注，尤其是對於美古兩國之間的緊張局勢。該事件被視為自1960年代以來最嚴重的一次軍事衝突，引起了多國媒體和政治人物的廣泛討論。\n\n### ②各方共識：\n美國對古巴發動攻擊的消息已經在多數國際媒體中得到確認，並引起了一系列的反應。各國普遍認為這是一場軍事行動，且該事件對全球地緣政治格局可能產生影響。\n\n### ③各方分歧：\n在美國是否應該採取此舉的問題上，不同國家和媒體持有不同的立場。例如，德國媒體表示了對美國行動的支持，稱其為“自1960年代以來最嚴重的一次軍事衝突”，而其他一些媒體則認為這是一種缺乏根據的反應。\n\n### ④缺席觀點：\n台灣地區並未提供相關報導或立場。日本和韓國也沒有提及此事件，因此無法得知其對該事件的看法。",
    "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 19,
+   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
+   "article_count": 67,
    "source_countries": {
-    "KR": 11,
-    "TW": 8
+    "DE": 2,
+    "FR": 24,
+    "GB": 41
    }
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 32,
+  "article_count": 70,
   "source_countries": {
-   "KR": 12,
-   "TW": 20
+   "DE": 2,
+   "FR": 27,
+   "GB": 41
   }
  },
  {
@@ -175,29 +172,47 @@
   }
  },
  {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
-  "started_at": "2020-03-18T15:47:43+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EA",
   "countries": [
-   "AU",
+   "BY",
    "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
    "TW",
-   "US"
+   "UA",
+   "US",
+   "VE",
+   "VN"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "diplomacy",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
-    "fact": "SARS outbreak contained worldwide",
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "lang": "en",
-    "source": "WHO",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -209,23 +224,21 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
+   "analysis": "### ①綜合研判：\n在美國對古巴進行空襲後，小規模的韓國社區在古巴受到了影響。韓國媒體報導了無韓國人傷亡的消息，但同時也引發了關於可能升高的通脹率的擔憂。台灣媒體則關注到了這場行動與川普總統對台軍事攻擊的看法，以及歐洲議會議員對於台灣是否是美中交易籌碼的質疑。\n\n### ②各方共識：\n韓國和台灣的媒體都確認了在美國空襲後沒有韓國人或台灣人傷亡的消息。此外，兩邊媒體均關注到這場行動可能對古巴經濟產生影響。\n\n### ③各方分歧（指名來源國或媒體）：\n關於此次事件的經濟影響方面存在分歧。韓國媒體提及了通脹率上升的可能性，而台灣媒體則聚焦於川普總統與歐洲議會議員對於美國軍事行動的看法。\n\n### ④缺席觀點：\n日本、德國、法國以及澳洲均未在提供的資料庫中找到相關的報導，因此無法得知這些國家或地區對此事件的立場和看法。",
    "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 19,
    "source_countries": {
-    "CH": 1,
-    "DE": 2,
-    "GB": 6
+    "KR": 11,
+    "TW": 8
    }
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 11,
+  "article_count": 32,
   "source_countries": {
-   "CH": 1,
-   "DE": 4,
-   "GB": 6
+   "KR": 12,
+   "TW": 20
   }
  },
  {
@@ -284,42 +297,29 @@
   }
  },
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
+  "started_at": "2020-03-18T15:47:43+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
   "region": "EU",
   "countries": [
-   "AR",
-   "BR",
-   "CA",
+   "AU",
    "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
+   "TW",
    "US"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
+    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
+    "fact": "SARS outbreak contained worldwide",
     "lang": "en",
-    "source": "France 24",
+    "source": "WHO",
     "status": "reported"
    }
   ],
@@ -331,23 +331,23 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n美國對古巴軍事目標發動攻擊的消息已經引起國際社會的高度關注，尤其是對於美古兩國之間的緊張局勢。該事件被視為自1960年代以來最嚴重的一次軍事衝突，引起了多國媒體和政治人物的廣泛討論。\n\n### ②各方共識：\n美國對古巴發動攻擊的消息已經在多數國際媒體中得到確認，並引起了一系列的反應。各國普遍認為這是一場軍事行動，且該事件對全球地緣政治格局可能產生影響。\n\n### ③各方分歧：\n在美國是否應該採取此舉的問題上，不同國家和媒體持有不同的立場。例如，德國媒體表示了對美國行動的支持，稱其為“自1960年代以來最嚴重的一次軍事衝突”，而其他一些媒體則認為這是一種缺乏根據的反應。\n\n### ④缺席觀點：\n台灣地區並未提供相關報導或立場。日本和韓國也沒有提及此事件，因此無法得知其對該事件的看法。",
+   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
    "llm_used": true,
-   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
-   "article_count": 67,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
    "source_countries": {
+    "CH": 1,
     "DE": 2,
-    "FR": 24,
-    "GB": 41
+    "GB": 6
    }
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 67,
+  "article_count": 11,
   "source_countries": {
-   "DE": 2,
-   "FR": 24,
-   "GB": 41
+   "CH": 1,
+   "DE": 4,
+   "GB": 6
   }
  },
  {
@@ -908,14 +908,14 @@
   }
  },
  {
-  "event_id": 4030,
-  "title": "Rückführung aus München: Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?",
-  "description": "Rückführung aus München: Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T21:17:55+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "event_id": 4163,
+  "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+  "description": "Climate change is causing more clouds to form at night — amplifying global warming（來源：Nature，原文語言：en）",
+  "started_at": "2026-12-23T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
   "region": "EU",
   "countries": [
-   "DE"
+   "GB"
   ],
   "organizations": [],
   "individuals": [],
@@ -924,10 +924,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.sueddeutsche.de/meinung/flughafen-muenchen-rueckfuehrung-syrien-vierjaehrige-geisel-kommentar-li.3602217",
-    "fact": "Rückführung aus München: Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
+    "url": "https://www.nature.com/articles/d41586-026-04180-y",
+    "fact": "Climate change is causing more clouds to form at night — amplifying global warming",
+    "lang": "en",
+    "source": "Nature",
     "status": "reported"
    }
   ],
@@ -941,31 +941,30 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "DE": 1
+   "GB": 1
   }
  },
  {
-  "event_id": 1978,
-  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-  "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T12:51:34+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "EA",
+  "event_id": 4178,
+  "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+  "description": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex（來源：Nature，原文語言：en）",
+  "started_at": "2026-12-23T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
   "countries": [
-   "FI",
-   "RU"
+   "GB"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983005",
-    "fact": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+    "url": "https://www.nature.com/articles/s41586-026-11327-4",
+    "fact": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "Nature",
     "status": "reported"
    }
   ],
@@ -977,34 +976,32 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 4,
+  "article_count": 1,
   "source_countries": {
-   "GB": 1,
-   "KR": 2,
-   "TW": 1
+   "GB": 1
   }
  },
  {
-  "event_id": 4085,
-  "title": "Sudan: WFP reaches fewer people as funding falls short",
-  "description": "Sudan: WFP reaches fewer people as funding falls short（來源：UN News，原文語言：en）",
-  "started_at": "2026-12-29T20:00:00+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "event_id": 4109,
+  "title": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
+  "description": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies（來源：NBC News，原文語言：en）",
+  "started_at": "2026-12-30T01:21:43+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
   "region": "NA",
   "countries": [
-   "SD"
+   "MX"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
-    "fact": "Sudan: WFP reaches fewer people as funding falls short",
+    "url": "https://www.nbcnews.com/news/latino/ana-gabriela-esparza-flores-wife-mexican-soccer-star-julian-quinones-d-rcna616917",
+    "fact": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
     "lang": "en",
-    "source": "UN News",
+    "source": "NBC News",
     "status": "reported"
    }
   ],
@@ -1022,65 +1019,26 @@
   }
  },
  {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "ME",
+  "event_id": 4146,
+  "title": "Scientists vow to protect academic freedom after far-right win in Germany",
+  "description": "Scientists vow to protect academic freedom after far-right win in Germany（來源：Nature，原文語言：en）",
+  "started_at": "2026-12-17T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
   "countries": [
-   "FI",
-   "RU",
-   "UA"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "economics",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "url": "https://www.nature.com/articles/d41586-026-04053-4",
+    "fact": "Scientists vow to protect academic freedom after far-right win in Germany",
     "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 5,
-  "source_countries": {
-   "QA": 5
-  }
- },
- {
-  "event_id": 4042,
-  "title": "CIB warns scams using iMessage are increasing",
-  "description": "CIB warns scams using iMessage are increasing（來源：Taipei Times，原文語言：en）",
-  "started_at": "2026-12-30T08:00:00+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870327",
-    "fact": "CIB warns scams using iMessage are increasing",
-    "lang": "en",
-    "source": "Taipei Times",
+    "source": "Nature",
     "status": "reported"
    }
   ],
@@ -1094,28 +1052,102 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "TW": 1
+   "GB": 1
   }
  },
  {
-  "event_id": 3987,
-  "title": "US-Cuba: UN chief warns against further escalation",
-  "description": "US-Cuba: UN chief warns against further escalation（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T00:34:54+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "event_id": 4101,
+  "title": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
+  "description": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt（來源：Zeit Online (Politik)，原文語言：de）",
+  "started_at": "2026-12-30T00:57:47+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
   "region": "EU",
   "countries": [
-   "CU"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "diplomacy",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/us-cuba-un-chief-warns-against-further-escalation",
-    "fact": "US-Cuba: UN chief warns against further escalation",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/machtelite-kuba-regierung-usa-donald-trump",
+    "fact": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
+    "lang": "de",
+    "source": "Zeit Online (Politik)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4167,
+  "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+  "description": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme（來源：Nature，原文語言：en）",
+  "started_at": "2026-12-23T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "science",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nature.com/articles/d41586-026-04096-7",
+    "fact": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+    "lang": "en",
+    "source": "Nature",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
+  }
+ },
+ {
+  "event_id": 4091,
+  "title": "Gaza: Holding on to joy in an act of defiance",
+  "description": "Gaza: Holding on to joy in an act of defiance（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-30T01:04:58+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+    "fact": "Gaza: Holding on to joy in an act of defiance",
     "lang": "en",
     "source": "France 24",
     "status": "reported"
@@ -1135,159 +1167,11 @@
   }
  },
  {
-  "event_id": 3979,
-  "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-  "description": "The Earth didn’t just crack, it curved. And it was caught on camera（來源：Science Daily，原文語言：en）",
-  "started_at": "2026-12-29T20:31:37+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "MM"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "science",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261221234750.htm",
-    "fact": "The Earth didn’t just crack, it curved. And it was caught on camera",
-    "lang": "en",
-    "source": "Science Daily",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 3981,
-  "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-  "description": "After decades of unity, the world’s largest chimpanzee community descends into violence（來源：Science Daily，原文語言：en）",
-  "started_at": "2026-12-29T14:46:46+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sciencedaily.com/releases/2026/12/261219225159.htm",
-    "fact": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-    "lang": "en",
-    "source": "Science Daily",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 3945,
-  "title": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
-  "description": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T00:09:50+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-afrique-du-sud-le-documentaire-wirecar-grand-prix-prim%C3%A9-au-emmy-awards",
-    "fact": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 3957,
-  "title": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
-  "description": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T00:17:00+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.spiegel.de/kultur/literaturagentin-lianne-kolf-warum-sie-ihre-agentur-verkauft-hat-a-f7540172-73ad-4c4c-ad96-328e522be4fd#ref=rss",
-    "fact": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
   "event_id": 2082,
   "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
   "description": "McEntee: Cuba attack ‘makes more sense than Iran’（來源：The Hill，原文語言：en）",
   "started_at": "2026-12-29T05:23:17+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
   "region": "NA",
   "countries": [
    "CU",
@@ -1316,24 +1200,20 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 5,
+  "article_count": 6,
   "source_countries": {
-   "US": 5
+   "US": 6
   }
  },
  {
-  "event_id": 2127,
-  "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-  "description": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-28T04:04:57+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
+  "event_id": 4090,
+  "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+  "description": "Why has Trump accused Cuba of funding Black Lives Matter?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T01:04:51+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "ME",
   "countries": [
-   "CN",
-   "CU",
-   "IR",
-   "TW",
-   "US"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -1342,10 +1222,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
-    "fact": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+    "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+    "fact": "Why has Trump accused Cuba of funding Black Lives Matter?",
     "lang": "en",
-    "source": "The Hill",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1357,9 +1237,120 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 6,
+  "article_count": 1,
   "source_countries": {
-   "US": 6
+   "QA": 1
+  }
+ },
+ {
+  "event_id": 4127,
+  "title": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
+  "description": "Feuerwerk: Warum manche Händler keine Böller verkaufen（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T01:25:26+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/boeller-und-raketen-warum-manche-haendler-bewusst-auf-den-verkauf-verzichten-201811702.html",
+    "fact": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4096,
+  "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
+  "description": "Inside Finland's nuclear bunkers that double as gyms and playgrounds（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T01:06:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "NA",
+  "countries": [
+   "FI"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
+    "fact": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4186,
+  "title": "On-chip training and planning with cognitive maps on a memristive chip",
+  "description": "On-chip training and planning with cognitive maps on a memristive chip（來源：Nature，原文語言：en）",
+  "started_at": "2026-12-23T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nature.com/articles/s41586-026-11456-w",
+    "fact": "On-chip training and planning with cognitive maps on a memristive chip",
+    "lang": "en",
+    "source": "Nature",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
   }
  }
 ]

@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1216,
+  "n": 1284,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 799,
+  "n": 819,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 609,
+  "n": 623,
   "top_events": [
    {
     "event_id": 1227,
@@ -171,32 +171,6 @@
     ]
    },
    {
-    "event_id": 1371,
-    "title": "US launches long-threatened attack on Cuban military targets",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 67,
-    "countries": [
-     "AR",
-     "BR",
-     "CA",
-     "CN",
-     "CO",
-     "CU",
-     "FR",
-     "GB",
-     "IN",
-     "IR",
-     "JP",
-     "KP",
-     "MN",
-     "MX",
-     "PS",
-     "RU",
-     "US"
-    ]
-   },
-   {
     "event_id": 2092,
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
@@ -213,12 +187,25 @@
      "UA",
      "US"
     ]
+   },
+   {
+    "event_id": 1366,
+    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "FI",
+     "PL",
+     "RU",
+     "UA"
+    ]
    }
   ]
  },
  "technology": {
   "topic": "technology",
-  "n": 217,
+  "n": 237,
   "top_events": [
    {
     "event_id": 1618,
@@ -276,7 +263,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 157,
+  "n": 164,
   "top_events": [
    {
     "event_id": 1243,
@@ -332,9 +319,65 @@
    }
   ]
  },
+ "science": {
+  "topic": "science",
+  "n": 148,
+  "top_events": [
+   {
+    "event_id": 1624,
+    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 3979,
+    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MM"
+    ]
+   },
+   {
+    "event_id": 4167,
+    "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1638,
+    "title": "WHO experts to travel to China",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CA"
+    ]
+   }
+  ]
+ },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 140,
+  "n": 142,
   "top_events": [
    {
     "event_id": 1220,
@@ -414,65 +457,9 @@
    }
   ]
  },
- "science": {
-  "topic": "science",
-  "n": 121,
-  "top_events": [
-   {
-    "event_id": 1624,
-    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 3979,
-    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MM"
-    ]
-   },
-   {
-    "event_id": 1638,
-    "title": "WHO experts to travel to China",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   },
-   {
-    "event_id": 1852,
-    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CA"
-    ]
-   },
-   {
-    "event_id": 2323,
-    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   }
-  ]
- },
  "trade": {
   "topic": "trade",
-  "n": 112,
+  "n": 113,
   "top_events": [
    {
     "event_id": 1628,
@@ -529,7 +516,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 96,
+  "n": 100,
   "top_events": [
    {
     "event_id": 1348,
@@ -587,7 +574,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 94,
+  "n": 96,
   "top_events": [
    {
     "event_id": 1475,
@@ -643,7 +630,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 53,
+  "n": 56,
   "top_events": [
    {
     "event_id": 2234,
@@ -703,7 +690,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 46,
+  "n": 48,
   "top_events": [
    {
     "event_id": 1803,
