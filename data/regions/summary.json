@@ -94,9 +94,9 @@
  },
  "RC": {
   "region": "RC",
-  "n": 205,
+  "n": 207,
   "countries": 1,
-  "avg_imp": 1.4682926829268292,
+  "avg_imp": 1.463768115942029,
   "top_events": [
    {
     "event_id": 1227,
@@ -114,15 +114,43 @@
    {
     "event_id": 1231,
     "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "importance": 4,
+    "importance": 5,
     "status": "developing",
-    "article_count": 4,
+    "article_count": 12,
     "countries": [
      "IQ",
      "RU",
      "UA"
     ],
     "category": "military"
+   },
+   {
+    "event_id": 1220,
+    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "RU",
+     "US"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 1243,
+    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 8,
+    "countries": [
+     "CN",
+     "IN",
+     "RU"
+    ],
+    "category": "energy"
    },
    {
     "event_id": 1236,
@@ -141,35 +169,11 @@
     "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
     "importance": 4,
     "status": "developing",
-    "article_count": 4,
+    "article_count": 7,
     "countries": [
      "CU",
      "IR",
      "US"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1220,
-    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "CN",
-     "CU",
-     "RU"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1218,
-    "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
     ],
     "category": "military"
    }

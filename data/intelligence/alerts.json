@@ -1,13 +1,35 @@
 [
  {
-  "alert_id": 117,
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
+  "alert_id": 121,
+  "event_id": 1220,
+  "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "severity": "critical",
   "confirmed": false,
   "initial_confidence": 0.5,
-  "body": "事件 #1371：US launches long-threatened attack on Cuban military targets；區域：EU；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "body": "事件 #1220：China calls on US to immediately cease hostilities against Cuba — Foreign Ministry；區域：RC；類別：diplomacy；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T21:36:30.528823+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 119,
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T21:36:30.528823+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 120,
+  "event_id": 1243,
+  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1243：China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry；區域：RC；類別：energy；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T21:36:30.528823+08:00",
   "delivered_to_argus": false
  },
  {
@@ -18,6 +40,17 @@
   "confirmed": true,
   "initial_confidence": 0.85,
   "body": "事件 #1321：Ousted prime minister Sheikh Hasina denied entry into Bangladesh；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 117,
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1371：US launches long-threatened attack on Cuban military targets；區域：EU；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T20:27:45.834274+08:00",
   "delivered_to_argus": false
  },
@@ -33,17 +66,6 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 115,
-  "event_id": 1298,
-  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-  "severity": "critical",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #1298：Cuban Americans in Miami hail Trump and celebrate US strikes on the island；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T01:20:48.510030+08:00",
-  "delivered_to_argus": false
- },
- {
   "alert_id": 116,
   "event_id": 1313,
   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -51,6 +73,17 @@
   "confirmed": true,
   "initial_confidence": 0.85,
   "body": "事件 #1313：Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T01:20:48.510030+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 115,
+  "event_id": 1298,
+  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1298：Cuban Americans in Miami hail Trump and celebrate US strikes on the island；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
   "created_at": "2026-12-29T01:20:48.510030+08:00",
   "delivered_to_argus": false
  }

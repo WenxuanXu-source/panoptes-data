@@ -1,111 +1,23 @@
 [
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "EU",
+  "event_id": 1866,
+  "title": "Russian budget approval performed at professional level — Putin",
+  "description": "Russian budget approval performed at professional level — Putin（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T19:38:18+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "IR",
-   "MX",
-   "RU",
-   "US"
+   "RU"
   ],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 13
- },
- {
-  "event_id": 1852,
-  "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
-  "description": "Two astronauts complete third spacewalk to fix broken ISS pump（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T20:49:24+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "EU",
-  "countries": [
-   "CA"
-  ],
-  "category": "science",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/science/20261229-two-astronauts-complete-third-spacewalk-to-fix-broken-iss-pump",
-    "fact": "Two astronauts complete third spacewalk to fix broken ISS pump",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1853,
-  "title": "A decade at the helm of the UN: Assessing Guterres's legacy",
-  "description": "A decade at the helm of the UN: Assessing Guterres's legacy（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T20:43:53+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
-    "fact": "A decade at the helm of the UN: Assessing Guterres's legacy",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1854,
-  "title": "South Africa: Madlanga Commission Shows How Prosecutorial Missteps Can Put Our Constitutional Rights At Risk",
-  "description": "South Africa: Madlanga Commission Shows How Prosecutorial Missteps Can Put Our Constitutional Rights At Risk（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:43:59+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "politics",
+  "category": "economics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://allafrica.com/stories/202612290332.html",
-    "fact": "South Africa: Madlanga Commission Shows How Prosecutorial Missteps Can Put Our Constitutional Rights At Risk",
+    "url": "https://tass.com/politics/2242795",
+    "fact": "Russian budget approval performed at professional level — Putin",
     "lang": "en",
-    "source": "AllAfrica",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -114,78 +26,26 @@
   "article_count": 1
  },
  {
-  "event_id": 1855,
-  "title": "Nigeria: Tinubu Sends 2027-2029 Fiscal Framework to Reps, Seeks Expeditious Approval",
-  "description": "Nigeria: Tinubu Sends 2027-2029 Fiscal Framework to Reps, Seeks Expeditious Approval（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:43:58+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
+  "event_id": 1867,
+  "title": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement",
+  "description": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T21:04:41+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "NG"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290331.html",
-    "fact": "Nigeria: Tinubu Sends 2027-2029 Fiscal Framework to Reps, Seeks Expeditious Approval",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1856,
-  "title": "Tunisia: Tunisian Women Continue to Navigate Disparities in Employment, Political Voice, Personal Safety",
-  "description": "Tunisia: Tunisian Women Continue to Navigate Disparities in Employment, Political Voice, Personal Safety（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:43:43+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "TN"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290329.html",
-    "fact": "Tunisia: Tunisian Women Continue to Navigate Disparities in Employment, Political Voice, Personal Safety",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1857,
-  "title": "Congo-Kinshasa: U.S.-Based Virtus Gets $475m to Restart Copper, Cobalt Mines in DR Congo",
-  "description": "Congo-Kinshasa: U.S.-Based Virtus Gets $475m to Restart Copper, Cobalt Mines in DR Congo（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:43:43+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "CD",
-   "GB",
-   "IN"
+   "HU",
+   "MD",
+   "UA"
   ],
   "category": "diplomacy",
-  "importance": 1,
+  "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://allafrica.com/stories/202612290330.html",
-    "fact": "Congo-Kinshasa: U.S.-Based Virtus Gets $475m to Restart Copper, Cobalt Mines in DR Congo",
+    "url": "https://tass.com/world/2242861",
+    "fact": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement",
     "lang": "en",
-    "source": "AllAfrica",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -194,24 +54,77 @@
   "article_count": 1
  },
  {
-  "event_id": 1858,
-  "title": "Nigeria: Akpabio - State Police Will Help End Banditry, Kidnapping",
-  "description": "Nigeria: Akpabio - State Police Will Help End Banditry, Kidnapping（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:41:50+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
+  "event_id": 1868,
+  "title": "Prices of precious metals futures growing",
+  "description": "Prices of precious metals futures growing（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T21:03:17+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "NG"
+   "RU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242859",
+    "fact": "Prices of precious metals futures growing",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1869,
+  "title": "Iran detained two foreign vessels with 60,000 smuggled fuel on board",
+  "description": "Iran detained two foreign vessels with 60,000 smuggled fuel on board（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:44:04+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "IR"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242839",
+    "fact": "Iran detained two foreign vessels with 60,000 smuggled fuel on board",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1870,
+  "title": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba",
+  "description": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:29:57+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU",
+   "MX"
   ],
   "category": "politics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://allafrica.com/stories/202612290320.html",
-    "fact": "Nigeria: Akpabio - State Police Will Help End Banditry, Kidnapping",
+    "url": "https://tass.com/world/2242823",
+    "fact": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba",
     "lang": "en",
-    "source": "AllAfrica",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -220,15 +133,40 @@
   "article_count": 1
  },
  {
-  "event_id": 1859,
-  "title": "Nigeria: How 18 Months of Talks Yielded $1bn Ajaokuta Steel Deal - Power Minister",
-  "description": "Nigeria: How 18 Months of Talks Yielded $1bn Ajaokuta Steel Deal - Power Minister（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:41:49+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
+  "event_id": 1871,
+  "title": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
+  "description": "Kamaz boosted exports by 20% over 9M 2026 — CEO（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:24:13+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "CN",
-   "NG",
+   "RU"
+  ],
+  "category": "trade",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242821",
+    "fact": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1872,
+  "title": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
+  "description": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:20:53+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "GB",
    "UA"
   ],
   "category": "politics",
@@ -236,10 +174,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://allafrica.com/stories/202612290319.html",
-    "fact": "Nigeria: How 18 Months of Talks Yielded $1bn Ajaokuta Steel Deal - Power Minister",
+    "url": "https://tass.com/world/2242819",
+    "fact": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
     "lang": "en",
-    "source": "AllAfrica",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -248,418 +186,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1860,
-  "title": "Nigeria: Govt Denies Diverting $20bn Reserves to Chagoury, Faults Misread of Economist Report",
-  "description": "Nigeria: Govt Denies Diverting $20bn Reserves to Chagoury, Faults Misread of Economist Report（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:41:48+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290318.html",
-    "fact": "Nigeria: Govt Denies Diverting $20bn Reserves to Chagoury, Faults Misread of Economist Report",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1861,
-  "title": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness",
-  "description": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:41:46+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290317.html",
-    "fact": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1862,
-  "title": "Nigeria: Tinubu Tackling Insecurity, Rebuilding Nigeria's Rural Economies - Shettima",
-  "description": "Nigeria: Tinubu Tackling Insecurity, Rebuilding Nigeria's Rural Economies - Shettima（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:41:44+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290316.html",
-    "fact": "Nigeria: Tinubu Tackling Insecurity, Rebuilding Nigeria's Rural Economies - Shettima",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1863,
-  "title": "Nigeria: NEMA Confirms Recovery of Four Bodies, Rescue of Survivor in Owerri Plane Crash",
-  "description": "Nigeria: NEMA Confirms Recovery of Four Bodies, Rescue of Survivor in Owerri Plane Crash（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:39:42+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290315.html",
-    "fact": "Nigeria: NEMA Confirms Recovery of Four Bodies, Rescue of Survivor in Owerri Plane Crash",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1864,
-  "title": "Nigeria: Tinubu Presents 2027 Budget to National Assembly",
-  "description": "Nigeria: Tinubu Presents 2027 Budget to National Assembly（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T20:39:41+08:00",
-  "updated_at": "2026-12-29T21:08:20.558508+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290314.html",
-    "fact": "Nigeria: Tinubu Presents 2027 Budget to National Assembly",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1812,
-  "title": "Turkey : Building collapses onto highway",
-  "description": "Turkey : Building collapses onto highway（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T19:55:02+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "TR"
-  ],
-  "category": "society",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/turkey-building-collapses-onto-highway",
-    "fact": "Turkey : Building collapses onto highway",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1813,
-  "title": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-  "description": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T19:39:02+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
+  "event_id": 1873,
+  "title": "Deeper confrontation between the US and Cuba may entail petroleum products price hike",
+  "description": "Deeper confrontation between the US and Cuba may entail petroleum products price hike（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:19:15+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
    "CU"
   ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-the-legality-of-attacking-cuba-legal-experts-say-us-strikes-may-be-unconstitutional",
-    "fact": "The legality of attacking Cuba: Legal experts say US strikes may be unconstitutional",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1814,
-  "title": "Breakdancing tries to find its place in Kinshasa",
-  "description": "Breakdancing tries to find its place in Kinshasa（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T19:22:54+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-breakdancing-tries-to-find-its-place-in-kinshasa",
-    "fact": "Breakdancing tries to find its place in Kinshasa",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1815,
-  "title": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
-  "description": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T17:29:37+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/europe/20261229-pope-leo-xiv-gets-chow-chow-puppy-named-max-breaking-vatican-tradition",
-    "fact": "Pope Leo XIV gets a Chow Chow puppy named Max, breaking Vatican tradition",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1816,
-  "title": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
-  "description": "K-pop star Rain faces backlash over New Year's Eve Myanmar show（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T16:16:04+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "MM"
-  ],
-  "category": "society",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/asia-pacific/20261229-k-pop-star-rain-faces-backlash-over-new-year-s-eve-myanmar-show",
-    "fact": "K-pop star Rain faces backlash over New Year's Eve Myanmar show",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1817,
-  "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-  "description": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T15:44:45+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "AE",
-   "FR"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/tv-shows/sports/20261229-kylian-mbapp%C3%A9-receives-globe-soccer-award-from-idol-cristiano-ronaldo",
-    "fact": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1818,
-  "title": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-  "description": "Death toll in Gaza Strip reaches 75,000, health ministry says（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T08:47:40+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "IL"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says",
-    "fact": "Death toll in Gaza Strip reaches 75,000, health ministry says",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1819,
-  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-  "description": "Sudan hits out at Ethiopia over RSF cross-border attacks（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T08:38:49+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "CD",
-   "ET",
-   "NG",
-   "SD"
-  ],
-  "category": "diplomacy",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-    "fact": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1820,
-  "title": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
-  "description": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T04:29:21+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/americas/20261228-strikes-on-cuba-met-with-scattered-support-but-widespread-doubt-in-the-united-states",
-    "fact": "‘What is the plan?’: Even Trump allies are weary over new foreign intervention in Cuba",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1821,
-  "title": "Thousands rally in Europe against US strikes on Cuba",
-  "description": "Thousands rally in Europe against US strikes on Cuba（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T03:19:40+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/europe/20261228-thousands-rally-in-europe-against-us-strikes-on-cuba",
-    "fact": "Thousands rally in Europe against US strikes on Cuba",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1822,
-  "title": "Africa: All of Africa Today - December 29, 2026",
-  "description": "Africa: All of Africa Today - December 29, 2026（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T13:52:12+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
+  "category": "energy",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://allafrica.com/stories/202612290136.html",
-    "fact": "Africa: All of Africa Today - December 29, 2026",
+    "url": "https://tass.com/economy/2242817",
+    "fact": "Deeper confrontation between the US and Cuba may entail petroleum products price hike",
     "lang": "en",
-    "source": "AllAfrica",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -668,799 +212,13 @@
   "article_count": 1
  },
  {
-  "event_id": 1823,
-  "title": "South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026",
-  "description": "South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T13:33:32+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
+  "event_id": 1874,
+  "title": "Russia, US need to advance efforts toward resuming direct air travel — MFA",
+  "description": "Russia, US need to advance efforts toward resuming direct air travel — MFA（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:07:53+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290135.html",
-    "fact": "South Africa: Gauteng Braced for Severe Thunderstorms - South African News Briefs - December 29, 2026",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1824,
-  "title": "South Africa: Fatal Crashes Claim Over 900 Lives",
-  "description": "South Africa: Fatal Crashes Claim Over 900 Lives（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:40:53+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290267.html",
-    "fact": "South Africa: Fatal Crashes Claim Over 900 Lives",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1825,
-  "title": "Nigeria: Civil Aviation Authority Pledges Support for XEJet Crash Probe",
-  "description": "Nigeria: Civil Aviation Authority Pledges Support for XEJet Crash Probe（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:07:39+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "technology",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290237.html",
-    "fact": "Nigeria: Civil Aviation Authority Pledges Support for XEJet Crash Probe",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1826,
-  "title": "Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
-  "description": "Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T15:55:44+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "HT"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290165.html",
-    "fact": "Cote d'Ivoire: C&#xf4;te d'Ivoire to Deploy 750 Soldiers to Haiti in Fight Against Armed Gangs",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1827,
-  "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
-  "description": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T13:15:34+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "CU",
-   "NG"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290110.html",
-    "fact": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1828,
-  "title": "Mozambique: Two Dead, 550 Houses Damaged As Storm Hits Gaza",
-  "description": "Mozambique: Two Dead, 550 Houses Damaged As Storm Hits Gaza（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T12:59:36+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "MZ"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290075.html",
-    "fact": "Mozambique: Two Dead, 550 Houses Damaged As Storm Hits Gaza",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1829,
-  "title": "South Africa: Police Probe Killings of 13 Ekurhuleni Women, but DNA Link Absent",
-  "description": "South Africa: Police Probe Killings of 13 Ekurhuleni Women, but DNA Link Absent（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T12:58:25+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290066.html",
-    "fact": "South Africa: Police Probe Killings of 13 Ekurhuleni Women, but DNA Link Absent",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1830,
-  "title": "Africa: Increasing Attacks Against LGBTIQ+ People Harm Us All - UN Rights Chief",
-  "description": "Africa: Increasing Attacks Against LGBTIQ+ People Harm Us All - UN Rights Chief（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T12:38:22+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290022.html",
-    "fact": "Africa: Increasing Attacks Against LGBTIQ+ People Harm Us All - UN Rights Chief",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1831,
-  "title": "Nigeria: Xejet Owerri Crash - 'Visibility Was Poor' - Eyewitnesses - As Focus Turns to Landing Systems",
-  "description": "Nigeria: Xejet Owerri Crash - 'Visibility Was Poor' - Eyewitnesses - As Focus Turns to Landing Systems（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:40:49+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290263.html",
-    "fact": "Nigeria: Xejet Owerri Crash - 'Visibility Was Poor' - Eyewitnesses - As Focus Turns to Landing Systems",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1832,
-  "title": "Zambia: Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits",
-  "description": "Zambia: Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T12:35:47+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZM"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290020.html",
-    "fact": "Zambia: Zambia's Civil Society Rallies Against Bid to Scrap Presidential Term Limits",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1834,
-  "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-  "description": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T13:04:42+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "SO"
-  ],
-  "category": "environment",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290078.html",
-    "fact": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1835,
-  "title": "South Africa: SAPS Border Operation Nabs 51 Suspects",
-  "description": "South Africa: SAPS Border Operation Nabs 51 Suspects（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:48:25+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA",
-   "ZW"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290277.html",
-    "fact": "South Africa: SAPS Border Operation Nabs 51 Suspects",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1836,
-  "title": "South Africa: SAHPRA Issues Recall of Heart Failure, High Blood Pressure Medication",
-  "description": "South Africa: SAHPRA Issues Recall of Heart Failure, High Blood Pressure Medication（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:47:27+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290276.html",
-    "fact": "South Africa: SAHPRA Issues Recall of Heart Failure, High Blood Pressure Medication",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1837,
-  "title": "Africa: Their Recovery, His Greatest Victory",
-  "description": "Africa: Their Recovery, His Greatest Victory（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T12:39:22+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290023.html",
-    "fact": "Africa: Their Recovery, His Greatest Victory",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1838,
-  "title": "Zimbabwe: El Ni&#xf1;o Heat Suspected in Lithium Train Derailment",
-  "description": "Zimbabwe: El Ni&#xf1;o Heat Suspected in Lithium Train Derailment（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:40:53+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZW"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290268.html",
-    "fact": "Zimbabwe: El Ni&#xf1;o Heat Suspected in Lithium Train Derailment",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1839,
-  "title": "South Africa: NSFAS Provides Update for Continuing Students",
-  "description": "South Africa: NSFAS Provides Update for Continuing Students（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:40:52+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290266.html",
-    "fact": "South Africa: NSFAS Provides Update for Continuing Students",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1840,
-  "title": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026",
-  "description": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:40:50+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290264.html",
-    "fact": "Nigeria: 7 Major Plane Incidents Recorded Across Nigeria in 2026",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1841,
-  "title": "South Africa: More Than 8,000 Motorists Arrested Since Beginning of Festive Season",
-  "description": "South Africa: More Than 8,000 Motorists Arrested Since Beginning of Festive Season（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:40:50+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "ZA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290265.html",
-    "fact": "South Africa: More Than 8,000 Motorists Arrested Since Beginning of Festive Season",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1842,
-  "title": "Nigeria: Govt Names 4 Owerri Plane Crash Victims, Identifies Sole Survivor",
-  "description": "Nigeria: Govt Names 4 Owerri Plane Crash Victims, Identifies Sole Survivor（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:40:48+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290262.html",
-    "fact": "Nigeria: Govt Names 4 Owerri Plane Crash Victims, Identifies Sole Survivor",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1844,
-  "title": "Nigeria: Pastor Bolaji - Obinna Breaks Silence After Release, Launches $25,000 Gofundme",
-  "description": "Nigeria: Pastor Bolaji - Obinna Breaks Silence After Release, Launches $25,000 Gofundme（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:08:10+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290243.html",
-    "fact": "Nigeria: Pastor Bolaji - Obinna Breaks Silence After Release, Launches $25,000 Gofundme",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1845,
-  "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
-  "description": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:08:08+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290241.html",
-    "fact": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1843,
-  "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
-  "description": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:08:10+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NE",
-   "NG"
-  ],
-  "category": "society",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290242.html",
-    "fact": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 1846,
-  "title": "Nigeria: Ahead Jan. 1 Deadline, 15 Centres Declare Readiness for CBN Data Localisation",
-  "description": "Nigeria: Ahead Jan. 1 Deadline, 15 Centres Declare Readiness for CBN Data Localisation（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:08:06+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "finance",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290239.html",
-    "fact": "Nigeria: Ahead Jan. 1 Deadline, 15 Centres Declare Readiness for CBN Data Localisation",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1847,
-  "title": "Mozambique: Maputo National Park Enters Critical Phase of Coastal Dune Restoration",
-  "description": "Mozambique: Maputo National Park Enters Critical Phase of Coastal Dune Restoration（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T19:08:03+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "MZ"
-  ],
-  "category": "environment",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290238.html",
-    "fact": "Mozambique: Maputo National Park Enters Critical Phase of Coastal Dune Restoration",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1833,
-  "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-  "description": "Africa: How World Leaders Reacted to U.S. Attack On Cuba（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T14:46:34+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290142.html",
-    "fact": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 1848,
-  "title": "Nigeria: XEJet Embraer ERJ145 Crashes in Owerri, Four Confirmed Dead, One Rescued Alive",
-  "description": "Nigeria: XEJet Embraer ERJ145 Crashes in Owerri, Four Confirmed Dead, One Rescued Alive（來源：AllAfrica，原文語言：en）",
-  "started_at": "2026-12-29T16:00:09+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "AF",
-  "countries": [
-   "NG"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://allafrica.com/stories/202612290166.html",
-    "fact": "Nigeria: XEJet Embraer ERJ145 Crashes in Owerri, Four Confirmed Dead, One Rescued Alive",
-    "lang": "en",
-    "source": "AllAfrica",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1849,
-  "title": "Haiti: UN deputy chief calls for peace, security and early recovery",
-  "description": "Haiti: UN deputy chief calls for peace, security and early recovery（來源：UN News，原文語言：en）",
-  "started_at": "2026-12-29T20:00:00+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "NA",
-  "countries": [
-   "HT"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169084",
-    "fact": "Haiti: UN deputy chief calls for peace, security and early recovery",
-    "lang": "en",
-    "source": "UN News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1850,
-  "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-  "description": "Afghanistan faces deepening humanitarian crisis in 2027（來源：UN News，原文語言：en）",
-  "started_at": "2026-12-28T20:00:00+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "NA",
-  "countries": [
-   "AF"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-    "fact": "Afghanistan faces deepening humanitarian crisis in 2027",
-    "lang": "en",
-    "source": "UN News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1851,
-  "title": "US military attack on Cuba violates international law says UN chief",
-  "description": "US military attack on Cuba violates international law says UN chief（來源：UN News，原文語言：en）",
-  "started_at": "2026-12-28T20:00:00+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169081",
-    "fact": "US military attack on Cuba violates international law says UN chief",
-    "lang": "en",
-    "source": "UN News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T21:06:30+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 4
- },
- {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T00:27:24+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
-  "countries": [
-   "FI",
    "RU"
   ],
   "category": "politics",
@@ -1468,38 +226,1167 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "url": "https://tass.com/politics/2242807",
+    "fact": "Russia, US need to advance efforts toward resuming direct air travel — MFA",
     "lang": "en",
-    "source": "France 24",
+    "source": "TASS",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 2
+  "article_count": 1
  },
  {
-  "event_id": 1313,
-  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-  "description": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-27T20:44:01+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "EU",
+  "event_id": 1875,
+  "title": "Five people, two children among them, injured in Ukrainian attack on LPR",
+  "description": "Five people, two children among them, injured in Ukrainian attack on LPR（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:06:35+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "GE",
+   "UA"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242811",
+    "fact": "Five people, two children among them, injured in Ukrainian attack on LPR",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1876,
+  "title": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration",
+  "description": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T20:02:48+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242809",
+    "fact": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1877,
+  "title": "US strikes destroy or damage eight buildings in Cuba — NYT",
+  "description": "US strikes destroy or damage eight buildings in Cuba — NYT（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T19:58:27+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242805",
+    "fact": "US strikes destroy or damage eight buildings in Cuba — NYT",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1878,
+  "title": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
+  "description": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T19:53:17+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242803",
+    "fact": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1879,
+  "title": "Russian economy and political system show their resilience — Putin",
+  "description": "Russian economy and political system show their resilience — Putin（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T19:29:13+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242789",
+    "fact": "Russian economy and political system show their resilience — Putin",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1880,
+  "title": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA",
+  "description": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T19:22:16+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "JP",
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242787",
+    "fact": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1881,
+  "title": "Kazakhstan’s GDP approaches $400 bln in 2026",
+  "description": "Kazakhstan’s GDP approaches $400 bln in 2026（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T19:07:10+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "KZ"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242783",
+    "fact": "Kazakhstan’s GDP approaches $400 bln in 2026",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1882,
+  "title": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets",
+  "description": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T19:00:45+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "diplomacy",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242779",
+    "fact": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1883,
+  "title": "Russian savings market to grow by 10% in 2027 — experts",
+  "description": "Russian savings market to grow by 10% in 2027 — experts（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T18:51:09+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "economics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242775",
+    "fact": "Russian savings market to grow by 10% in 2027 — experts",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1884,
+  "title": "Ukraine’s drone tech development has slowed — expert",
+  "description": "Ukraine’s drone tech development has slowed — expert（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T18:39:37+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "UA"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/defense/2242767",
+    "fact": "Ukraine’s drone tech development has slowed — expert",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1885,
+  "title": "Russia remains committed to notifying US of intercontinental missile launches — MFA",
+  "description": "Russia remains committed to notifying US of intercontinental missile launches — MFA（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T18:32:56+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242763",
+    "fact": "Russia remains committed to notifying US of intercontinental missile launches — MFA",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1886,
+  "title": "Thousands rally in Havana to condemn US attack on Cuba",
+  "description": "Thousands rally in Havana to condemn US attack on Cuba（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T18:20:27+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242751",
+    "fact": "Thousands rally in Havana to condemn US attack on Cuba",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1887,
+  "title": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat",
+  "description": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T18:18:59+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "diplomacy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242749",
+    "fact": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1888,
+  "title": "UN puts number of displaced Yemenis since August at almost 450,000",
+  "description": "UN puts number of displaced Yemenis since August at almost 450,000（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T18:10:52+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242747",
+    "fact": "UN puts number of displaced Yemenis since August at almost 450,000",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1889,
+  "title": "Russia hopes for resumption of arms control dialogue with US — MFA",
+  "description": "Russia hopes for resumption of arms control dialogue with US — MFA（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T18:09:30+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242745",
+    "fact": "Russia hopes for resumption of arms control dialogue with US — MFA",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1890,
+  "title": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
+  "description": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T17:48:26+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "trade",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242737",
+    "fact": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1891,
+  "title": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
+  "description": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T17:46:12+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/defense/2242733",
+    "fact": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1892,
+  "title": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
+  "description": "Russia harbors no illusions about prospects for economic cooperation with US — MFA（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T17:38:51+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242719",
+    "fact": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1893,
+  "title": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027",
+  "description": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T17:37:44+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242717",
+    "fact": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1894,
+  "title": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
+  "description": "Cambodia, Thailand agree to continue efforts to resolve border conflict（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T17:15:36+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CN",
+   "KH",
+   "TH"
+  ],
+  "category": "diplomacy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242695",
+    "fact": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1895,
+  "title": "Munich conference chair warns of risk of unintentional escalation in Europe",
+  "description": "Munich conference chair warns of risk of unintentional escalation in Europe（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T17:06:38+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "UA"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242681",
+    "fact": "Munich conference chair warns of risk of unintentional escalation in Europe",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1896,
+  "title": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut",
+  "description": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T16:57:17+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/science/2242677",
+    "fact": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1897,
+  "title": "SJ-100 completes key flights under certification testing program",
+  "description": "SJ-100 completes key flights under certification testing program（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T16:54:10+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242675",
+    "fact": "SJ-100 completes key flights under certification testing program",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1898,
+  "title": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios",
+  "description": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T16:30:52+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242669",
+    "fact": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1899,
+  "title": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
+  "description": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T16:26:03+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "diplomacy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242665",
+    "fact": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1900,
+  "title": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
+  "description": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T16:25:35+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/defense/2242667",
+    "fact": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1234,
+  "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+  "description": "US attack on Cuba could be precursor to new strikes against Iran, expert says（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:04:26+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU",
+   "IR",
+   "US"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242219",
+    "fact": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 7
+ },
+ {
+  "event_id": 1901,
+  "title": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says",
+  "description": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T16:04:31+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU",
+   "VE"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242659",
+    "fact": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1902,
+  "title": "Roscosmos increases share of revenue from civilian products to 25%",
+  "description": "Roscosmos increases share of revenue from civilian products to 25%（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T15:50:44+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "science",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/science/2242657",
+    "fact": "Roscosmos increases share of revenue from civilian products to 25%",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1903,
+  "title": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert",
+  "description": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T15:46:56+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242655",
+    "fact": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1904,
+  "title": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister",
+  "description": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T15:45:26+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242653",
+    "fact": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T20:24:37+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "IQ",
    "RU",
    "UA"
   ],
-  "category": "politics",
+  "category": "military",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-    "fact": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "url": "https://tass.com/politics/2242225",
+    "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 12
+ },
+ {
+  "event_id": 1905,
+  "title": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert",
+  "description": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T15:36:38+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242651",
+    "fact": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1906,
+  "title": "Russian stocks down as main trading session opens",
+  "description": "Russian stocks down as main trading session opens（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T15:31:40+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "finance",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242645",
+    "fact": "Russian stocks down as main trading session opens",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1907,
+  "title": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin",
+  "description": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T15:21:18+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "diplomacy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242641",
+    "fact": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1908,
+  "title": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz",
+  "description": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T15:16:23+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "energy",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242643",
+    "fact": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1909,
+  "title": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec",
+  "description": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T14:57:42+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/defense/2242637",
+    "fact": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1910,
+  "title": "US strike on Havana could strengthen Cuban unity, experts say",
+  "description": "US strike on Havana could strengthen Cuban unity, experts say（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T14:53:55+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242635",
+    "fact": "US strike on Havana could strengthen Cuban unity, experts say",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1911,
+  "title": "Kaliningrad governor calls Western remarks on region provocations",
+  "description": "Kaliningrad governor calls Western remarks on region provocations（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T14:15:53+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/politics/2242623",
+    "fact": "Kaliningrad governor calls Western remarks on region provocations",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1912,
+  "title": "US strikes four warehouses in Cuba, destroys two — newspaper",
+  "description": "US strikes four warehouses in Cuba, destroys two — newspaper（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T14:06:53+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242619",
+    "fact": "US strikes four warehouses in Cuba, destroys two — newspaper",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1913,
+  "title": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda",
+  "description": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T13:16:45+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242609",
+    "fact": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1914,
+  "title": "At least three US military aircraft near Cuba’s air borders",
+  "description": "At least three US military aircraft near Cuba’s air borders（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T13:07:35+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242607",
+    "fact": "At least three US military aircraft near Cuba’s air borders",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1915,
+  "title": "Serbia’s PM candidate opposes military supplies to Ukraine",
+  "description": "Serbia’s PM candidate opposes military supplies to Ukraine（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T12:58:49+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "RS",
+   "UA"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242601",
+    "fact": "Serbia’s PM candidate opposes military supplies to Ukraine",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1220,
+  "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+  "description": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T21:45:43+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "RU",
+   "US"
+  ],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242263",
+    "fact": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+    "lang": "en",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -1508,24 +1395,24 @@
   "article_count": 10
  },
  {
-  "event_id": 1810,
-  "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-  "description": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T02:37:22+08:00",
-  "updated_at": "2026-12-29T17:55:06.306078+08:00",
-  "region": "EU",
+  "event_id": 1916,
+  "title": "US diplomats can leave Cuba within 96 hours on military aircraft — TV",
+  "description": "US diplomats can leave Cuba within 96 hours on military aircraft — TV（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T12:38:33+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
    "CU"
   ],
-  "category": "politics",
-  "importance": 3,
+  "category": "diplomacy",
+  "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-    "fact": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
+    "url": "https://tass.com/world/2242597",
+    "fact": "US diplomats can leave Cuba within 96 hours on military aircraft — TV",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -1534,24 +1421,103 @@
   "article_count": 1
  },
  {
-  "event_id": 1811,
-  "title": "Damage and destruction at Cuban site after US strikes",
-  "description": "Damage and destruction at Cuban site after US strikes（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T02:20:01+08:00",
-  "updated_at": "2026-12-29T17:55:06.306078+08:00",
-  "region": "ME",
+  "event_id": 1917,
+  "title": "Intelligence to give Congress justification for strike against Cuba — representative to UN",
+  "description": "Intelligence to give Congress justification for strike against Cuba — representative to UN（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T12:27:27+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "QA"
+   "CU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242595",
+    "fact": "Intelligence to give Congress justification for strike against Cuba — representative to UN",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1919,
+  "title": "Wang Yi calls Taiwan question China’s red line",
+  "description": "Wang Yi calls Taiwan question China’s red line（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T11:59:06+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CN",
+   "TW"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242591",
+    "fact": "Wang Yi calls Taiwan question China’s red line",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1920,
+  "title": "China to continue to develop constructive and stable relations with US — Wang Yi",
+  "description": "China to continue to develop constructive and stable relations with US — Wang Yi（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T11:49:08+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CN"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242589",
+    "fact": "China to continue to develop constructive and stable relations with US — Wang Yi",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1921,
+  "title": "US to continue its attempts to destabilize Cuba, including through CIA — activist",
+  "description": "US to continue its attempts to destabilize Cuba, including through CIA — activist（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T11:39:00+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
   ],
   "category": "military",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/damage-and-destruction-at-cuban-site-after-us-strikes?traffic_source=rss",
-    "fact": "Damage and destruction at Cuban site after US strikes",
+    "url": "https://tass.com/world/2242583",
+    "fact": "US to continue its attempts to destabilize Cuba, including through CIA — activist",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "TASS",
     "status": "reported"
    }
   ],
@@ -1560,31 +1526,57 @@
   "article_count": 1
  },
  {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
-  "updated_at": "2026-12-29T17:55:06.306078+08:00",
-  "region": "ME",
+  "event_id": 1922,
+  "title": "New US strikes on Cuba highly likely in coming days — analyst",
+  "description": "New US strikes on Cuba highly likely in coming days — analyst（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T11:24:49+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
   "countries": [
-   "FI",
-   "RU",
-   "UA"
+   "CU"
   ],
-  "category": "economics",
-  "importance": 3,
+  "category": "politics",
+  "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "url": "https://tass.com/world/2242579",
+    "fact": "New US strikes on Cuba highly likely in coming days — analyst",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "TASS",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 2
+  "article_count": 1
+ },
+ {
+  "event_id": 1243,
+  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+  "description": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:10:40+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CN",
+   "IN",
+   "RU"
+  ],
+  "category": "energy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242173",
+    "fact": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 8
  }
 ]

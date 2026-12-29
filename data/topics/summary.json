@@ -1,69 +1,7 @@
 {
- "military": {
-  "topic": "military",
-  "n": 305,
-  "top_events": [
-   {
-    "event_id": 1298,
-    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "BR",
-     "CU",
-     "GB",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1196,
-    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 1817,
-    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AE",
-     "FR"
-    ]
-   },
-   {
-    "event_id": 1231,
-    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 4,
-    "countries": [
-     "IQ",
-     "RU",
-     "UA"
-    ]
-   },
-   {
-    "event_id": 1850,
-    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AF"
-    ]
-   }
-  ]
- },
  "society": {
   "topic": "society",
-  "n": 303,
+  "n": 305,
   "top_events": [
    {
     "event_id": 1619,
@@ -113,6 +51,68 @@
     "article_count": 1,
     "countries": [
      "CH"
+    ]
+   }
+  ]
+ },
+ "military": {
+  "topic": "military",
+  "n": 305,
+  "top_events": [
+   {
+    "event_id": 1298,
+    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "BR",
+     "CU",
+     "GB",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1231,
+    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 12,
+    "countries": [
+     "IQ",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 1196,
+    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 1817,
+    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AE",
+     "FR"
+    ]
+   },
+   {
+    "event_id": 1850,
+    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AF"
     ]
    }
   ]
@@ -248,6 +248,20 @@
   "n": 92,
   "top_events": [
    {
+    "event_id": 1220,
+    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "RU",
+     "US"
+    ]
+   },
+   {
     "event_id": 1819,
     "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
     "importance": 4,
@@ -291,16 +305,6 @@
      "IQ",
      "IR"
     ]
-   },
-   {
-    "event_id": 1593,
-    "title": "UN envoy urges stronger protection for children caught in armed conflict",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
    }
   ]
  },
@@ -311,9 +315,9 @@
    {
     "event_id": 1243,
     "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "importance": 3,
+    "importance": 5,
     "status": "developing",
-    "article_count": 3,
+    "article_count": 8,
     "countries": [
      "CN",
      "IN",
