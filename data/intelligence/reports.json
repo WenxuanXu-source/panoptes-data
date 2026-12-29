@@ -1,6 +1,15 @@
 {
  "list": [
   {
+   "report_id": 25,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+   "period": "2026-12-29",
+   "generated_at": "2026-12-29T21:38:54.159405+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
    "report_id": 24,
    "kind": "daily",
    "title": "每日全球情報報告 2026-12-28",
@@ -1222,6 +1231,67 @@
  },
  "joint": [
   {
+   "report_id": 25,
+   "kind": "joint",
+   "title": "PANOPTES×ARGUS 聯合情報：China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+   "period": "2026-12-29",
+   "generated_at": "2026-12-29T21:38:54.159405+08:00",
+   "content": {
+    "kind": "joint",
+    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
+    "dossier": {
+     "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+     "summary": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
+     "provenance": {
+      "system": "PANOPTES"
+     }
+    },
+    "language": "zh-Hant",
+    "generated_at": "2026-12-29T13:38:54.160395+00:00",
+    "argus_analysis": {
+     "provenance": {
+      "system": "ARGUS"
+     },
+     "market_context": {
+      "SP500": {
+       "as_of": "2026-12-23",
+       "title": "S&P 500",
+       "value": 7378.44
+      },
+      "VIXCLS": {
+       "as_of": "2026-12-24",
+       "title": "CBOE Volatility Index: VIX",
+       "value": 14.82
+      },
+      "DTWEXBGS": {
+       "as_of": "2026-12-18",
+       "title": "Nominal Broad U.S. Dollar Index",
+       "value": 125.8799
+      },
+      "DCOILWTICO": {
+       "as_of": "2026-12-22",
+       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+       "value": 86.64
+      },
+      "GOLD_PRICE_USD": {
+       "as_of": "2026-12-28",
+       "title": "Gold Futures Price (COMEX GC=F)",
+       "value": 3605.89990234375
+      },
+      "CRYPTO_TOTAL_MCAP": {
+       "as_of": "2026-12-29",
+       "title": "总市值",
+       "value": 1788729310265.45
+      }
+     },
+     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+     "affected_sectors": [
+      "energy"
+     ]
+    }
+   }
+  },
+  {
    "report_id": 23,
    "kind": "joint",
    "title": "PANOPTES×ARGUS 聯合情報：Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -1778,69 +1848,6 @@
       "energy",
       "defense",
       "technology"
-     ]
-    }
-   }
-  },
-  {
-   "report_id": 14,
-   "kind": "joint",
-   "title": "PANOPTES×ARGUS 聯合情報：Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-   "period": "2026-12-28",
-   "generated_at": "2026-12-29T01:15:15.523999+08:00",
-   "content": {
-    "kind": "joint",
-    "note": "PANOPTES 提供情境情報；ARGUS 獨立完成金融分析；兩方結論互不自動視為事實。",
-    "dossier": {
-     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-     "summary": "Conditions are worsening and needs climbing sharply in war-ravaged Gaza and the West Bank, Ramiz Alakbarov, acting UN Special Coordinator for the Middle East Peace Process, warned on Tuesday in Geneva at the launch a 2027 humanitarian needs and response plan.",
-     "provenance": {
-      "system": "PANOPTES"
-     }
-    },
-    "language": "zh-Hant",
-    "generated_at": "2026-12-28T17:15:15.524451+00:00",
-    "argus_analysis": {
-     "provenance": {
-      "system": "ARGUS"
-     },
-     "market_context": {
-      "SP500": {
-       "as_of": "2026-12-23",
-       "title": "S&P 500",
-       "value": 7378.44
-      },
-      "VIXCLS": {
-       "as_of": "2026-12-24",
-       "title": "CBOE Volatility Index: VIX",
-       "value": 14.82
-      },
-      "DTWEXBGS": {
-       "as_of": "2026-12-18",
-       "title": "Nominal Broad U.S. Dollar Index",
-       "value": 125.8799
-      },
-      "DCOILWTICO": {
-       "as_of": "2026-12-22",
-       "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
-       "value": 86.64
-      },
-      "GOLD_PRICE_USD": {
-       "as_of": "2026-12-28",
-       "title": "Gold Futures Price (COMEX GC=F)",
-       "value": 3605.89990234375
-      },
-      "CRYPTO_TOTAL_MCAP": {
-       "as_of": "2026-12-29",
-       "title": "总市值",
-       "value": 1788729310265.45
-      }
-     },
-     "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
-     "affected_sectors": [
-      "defense",
-      "technology",
-      "financials"
      ]
     }
    }

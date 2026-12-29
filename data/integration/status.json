@@ -4,15 +4,54 @@
    "dossier_id": "D-20261229-ef55bbcb",
    "event_id": 1243,
    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-   "status": "pending",
+   "status": "joint",
    "financial_relevance": true,
    "financial_angles": [
     "energy"
    ],
-   "sent_to_argus_at": null,
-   "argus_acked_at": null,
-   "argus_response": null,
-   "joint_report": null
+   "sent_to_argus_at": "2026-12-29T21:38:52.975872+08:00",
+   "argus_acked_at": "2026-12-29T21:38:53.563324+08:00",
+   "argus_response": {
+    "schema": "argus.response.v1",
+    "dossier_id": "D-20261229-ef55bbcb",
+    "market_context": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    },
+    "risk_assessment": "基於 ARGUS 最新宏觀快照的市場語境（獨立於 PANOPTES 結論）；具體標的級風險評估需結合 ARGUS 組合與預測模組，此處僅提供宏觀語境。",
+    "affected_sectors": [
+     "energy"
+    ]
+   },
+   "joint_report": "report_id=25"
   },
   {
    "dossier_id": "D-20261228-ecfde599",
@@ -1269,6 +1308,30 @@
  ],
  "exchanges": [
   {
+   "direction": "in",
+   "kind": "argus_response",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T21:38:54.158042+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "ack",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T21:38:53.564716+08:00",
+   "error": null
+  },
+  {
+   "direction": "out",
+   "kind": "dossier_delivery",
+   "counterparty": "ARGUS",
+   "status": "ok",
+   "created_at": "2026-12-29T21:38:52.973857+08:00",
+   "error": null
+  },
+  {
    "direction": "out",
    "kind": "dossier",
    "counterparty": "ARGUS",
@@ -1562,30 +1625,6 @@
    "counterparty": "ARGUS",
    "status": "ok",
    "created_at": "2026-12-29T01:15:10.671916+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "argus_response",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:15:10.152571+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "ack",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:15:09.627410+08:00",
-   "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "argus_response",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:15:08.973653+08:00",
    "error": null
   }
  ],
