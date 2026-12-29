@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1675,
+  "n": 1687,
   "countries": 3,
-  "avg_imp": 2.142089552238806,
+  "avg_imp": 2.140486069946651,
   "top_events": [
    {
     "event_id": 1298,
@@ -55,7 +55,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 80,
+    "article_count": 81,
     "countries": [
      "AR",
      "BR",
@@ -70,10 +70,12 @@
      "IR",
      "JP",
      "KP",
+     "MG",
      "MN",
      "MX",
      "PS",
      "RU",
+     "SO",
      "UA",
      "US"
     ],
@@ -109,9 +111,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 582,
+  "n": 589,
   "countries": 1,
-  "avg_imp": 2.2353951890034365,
+  "avg_imp": 2.232597623089983,
   "top_events": [
    {
     "event_id": 2058,
@@ -160,7 +162,7 @@
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 17,
+    "article_count": 18,
     "countries": [
      "BY",
      "CN",
@@ -202,9 +204,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 467,
+  "n": 485,
   "countries": 3,
-  "avg_imp": 2.068522483940043,
+  "avg_imp": 2.0701030927835053,
   "top_events": [
    {
     "event_id": 2220,
@@ -268,7 +270,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 38,
+    "article_count": 44,
     "countries": [
      "BY",
      "CN",
@@ -408,9 +410,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 97,
+  "n": 99,
   "countries": 1,
-  "avg_imp": 2.3917525773195876,
+  "avg_imp": 2.3838383838383836,
   "top_events": [
    {
     "event_id": 1547,
@@ -483,9 +485,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 52,
+  "n": 53,
   "countries": 1,
-  "avg_imp": 2.6346153846153846,
+  "avg_imp": 2.6226415094339623,
   "top_events": [
    {
     "event_id": 3668,

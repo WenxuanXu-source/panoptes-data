@@ -1,10 +1,67 @@
 [
  {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T06:16:32.157976+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n特朗普將聯準會視為對美國最大的敵人，而非中國和俄國。此事件在美國媒體中有所報導，顯示了特朗普對於聯準會政策的強烈反感。\n\n### ②各方共識：\n特朗普均認為聯準會是對美國的最大威脅之一，未有爭議點。\n\n### ③各方分歧：\n其他國家和地區的媒體並未提及此事件。例如，在英國、德國、法國、澳洲、日本、韓國以及台灣的媒體中，均未找到相關報導。\n\n### ④缺席觀點：\n在美國之外的國家或地區，包括英國、德國、法國、澳洲、日本、韓國以及台灣等，均無提及此事件。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 17,
+   "source_countries": {
+    "US": 17
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 18,
+  "source_countries": {
+   "US": 18
+  }
+ },
+ {
   "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
   "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "updated_at": "2026-12-30T06:16:32.157976+08:00",
   "region": "EU",
   "countries": [
    "AR",
@@ -20,10 +77,12 @@
    "IR",
    "JP",
    "KP",
+   "MG",
    "MN",
    "MX",
    "PS",
    "RU",
+   "SO",
    "UA",
    "US"
   ],
@@ -61,10 +120,10 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 80,
+  "article_count": 81,
   "source_countries": {
    "DE": 2,
-   "FR": 28,
+   "FR": 29,
    "GB": 50
   }
  },
@@ -73,7 +132,7 @@
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
   "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "updated_at": "2026-12-30T06:16:32.157976+08:00",
   "region": "EA",
   "countries": [
    "BY",
@@ -132,67 +191,10 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 38,
+  "article_count": 44,
   "source_countries": {
    "KR": 15,
-   "TW": 23
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n特朗普將聯準會視為對美國最大的敵人，而非中國和俄國。此事件在美國媒體中有所報導，顯示了特朗普對於聯準會政策的強烈反感。\n\n### ②各方共識：\n特朗普均認為聯準會是對美國的最大威脅之一，未有爭議點。\n\n### ③各方分歧：\n其他國家和地區的媒體並未提及此事件。例如，在英國、德國、法國、澳洲、日本、韓國以及台灣的媒體中，均未找到相關報導。\n\n### ④缺席觀點：\n在美國之外的國家或地區，包括英國、德國、法國、澳洲、日本、韓國以及台灣等，均無提及此事件。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
-   "article_count": 17,
-   "source_countries": {
-    "US": 17
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 17,
-  "source_countries": {
-   "US": 17
+   "TW": 29
   }
  },
  {
@@ -913,11 +915,11 @@
   }
  },
  {
-  "event_id": 4462,
-  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T04:58:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "event_id": 4487,
+  "title": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
+  "description": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-23T17:49:12+08:00",
+  "updated_at": "2026-12-30T06:16:32.157976+08:00",
   "region": "EU",
   "countries": [
    "DE"
@@ -929,10 +931,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
-    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+    "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/theater/das-sind-die-10-besten-theater-stuecke-2026-accg-201730238.html",
+    "fact": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
     "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -947,6 +949,80 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
+  }
+ },
+ {
+  "event_id": 4473,
+  "title": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA",
+  "description": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-30T05:31:17+08:00",
+  "updated_at": "2026-12-30T06:16:32.157976+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261230000400315",
+    "fact": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
+  "event_id": 4453,
+  "title": "J&J moves ahead with $5.5 billion talc settlement",
+  "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T03:05:04+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
+    "fact": "J&J moves ahead with $5.5 billion talc settlement",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
   }
  },
  {
@@ -987,14 +1063,14 @@
   }
  },
  {
-  "event_id": 4453,
-  "title": "J&J moves ahead with $5.5 billion talc settlement",
-  "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T03:05:04+08:00",
+  "event_id": 4462,
+  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T04:58:00+08:00",
   "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "SA",
+  "region": "EU",
   "countries": [
-   "IN"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
@@ -1003,10 +1079,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
-    "fact": "J&J moves ahead with $5.5 billion talc settlement",
-    "lang": "en",
-    "source": "The Hindu",
+    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
+    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
     "status": "reported"
    }
   ],
@@ -1020,7 +1096,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "IN": 1
+   "DE": 1
   }
  },
  {
@@ -1098,6 +1174,43 @@
   }
  },
  {
+  "event_id": 4443,
+  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-30T04:38:08+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
   "event_id": 1543,
   "title": "Trump can’t bomb Cuba into becoming a democracy",
   "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
@@ -1157,43 +1270,6 @@
     "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
     "lang": "fr",
     "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 4443,
-  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T04:38:08+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
-    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-    "lang": "fr",
-    "source": "Le Monde",
     "status": "reported"
    }
   ],
@@ -1282,80 +1358,6 @@
   "article_count": 1,
   "source_countries": {
    "GB": 1
-  }
- },
- {
-  "event_id": 4411,
-  "title": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
-  "description": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-22T20:45:31+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/das-sind-die-romane-des-jahres-2026-accg-201786835.html",
-    "fact": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4413,
-  "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
-  "description": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T03:59:07+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/besser-leben/essen/raclette-so-schmeckt-der-kaeselaib-aus-dem-ofen-201621737.html",
-    "fact": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
   }
  }
 ]
