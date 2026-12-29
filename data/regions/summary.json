@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1653,
+  "n": 1665,
   "countries": 3,
-  "avg_imp": 2.1421657592256502,
+  "avg_imp": 2.1417417417417415,
   "top_events": [
    {
     "event_id": 1298,
@@ -109,9 +109,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 565,
+  "n": 576,
   "countries": 1,
-  "avg_imp": 2.2442477876106195,
+  "avg_imp": 2.243055555555556,
   "top_events": [
    {
     "event_id": 2058,
@@ -160,7 +160,7 @@
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 15,
+    "article_count": 17,
     "countries": [
      "BY",
      "CN",
@@ -202,9 +202,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 464,
+  "n": 466,
   "countries": 3,
-  "avg_imp": 2.064655172413793,
+  "avg_imp": 2.0665236051502145,
   "top_events": [
    {
     "event_id": 2220,
@@ -268,7 +268,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 35,
+    "article_count": 37,
     "countries": [
      "BY",
      "CN",
@@ -408,9 +408,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 90,
+  "n": 94,
   "countries": 1,
-  "avg_imp": 2.411111111111111,
+  "avg_imp": 2.404255319148936,
   "top_events": [
    {
     "event_id": 1547,
@@ -483,9 +483,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 48,
+  "n": 49,
   "countries": 1,
-  "avg_imp": 2.6666666666666665,
+  "avg_imp": 2.6530612244897958,
   "top_events": [
    {
     "event_id": 3668,
@@ -634,9 +634,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 30,
+  "n": 31,
   "countries": 1,
-  "avg_imp": 2.6666666666666665,
+  "avg_imp": 2.7096774193548385,
   "top_events": [
    {
     "event_id": 3675,

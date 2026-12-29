@@ -1,10 +1,67 @@
 [
  {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 17,
+  "source_countries": {
+   "US": 17
+  }
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
   "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
   "region": "EA",
   "countries": [
    "BY",
@@ -63,10 +120,10 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 35,
+  "article_count": 37,
   "source_countries": {
-   "KR": 13,
-   "TW": 22
+   "KR": 14,
+   "TW": 23
   }
  },
  {
@@ -136,63 +193,6 @@
    "DE": 2,
    "FR": 28,
    "GB": 49
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 15,
-  "source_countries": {
-   "US": 15
   }
  },
  {
@@ -912,14 +912,14 @@
   }
  },
  {
-  "event_id": 4414,
-  "title": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
-  "description": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T21:04:56+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "event_id": 4433,
+  "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+  "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T04:43:57+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
   "region": "EU",
   "countries": [
-   "DE"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -928,10 +928,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.sueddeutsche.de/bayern/ministerpraesidenten-wahl-bayern-1946-josef-mueller-ochsensepp-hans-ehard-verfassung-li.3602163",
-    "fact": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
+    "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+    "lang": "fr",
+    "source": "France 24 (Français)",
     "status": "reported"
    }
   ],
@@ -945,67 +945,30 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "DE": 1
+   "FR": 1
   }
  },
  {
-  "event_id": 4411,
-  "title": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
-  "description": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-22T20:45:31+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
+  "event_id": 4423,
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T04:28:13+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "SA",
   "countries": [
-   "DE"
+   "US"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/das-sind-die-romane-des-jahres-2026-accg-201786835.html",
-    "fact": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4393,
-  "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-  "description": "Heavy snow and ice across Scotland forecast to cause travel disruption（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T04:07:37+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "CA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-    "fact": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -1019,7 +982,120 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 4431,
+  "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+  "description": "DoD wants swarms of X-ray drones to detect nuclear bombs（來源：Defense News，原文語言：en）",
+  "started_at": "2026-12-30T04:32:48+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+    "fact": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "lang": "en",
+    "source": "Defense News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4443,
+  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-30T04:38:08+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
+  "event_id": 1543,
+  "title": "Trump can’t bomb Cuba into becoming a democracy",
+  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-28T19:10:00+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "OC",
+  "countries": [
+   "CU",
+   "GB",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Trump can’t bomb Cuba into becoming a democracy",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 5,
+  "source_countries": {
+   "AU": 5
   }
  },
  {
@@ -1134,6 +1210,117 @@
   }
  },
  {
+  "event_id": 4393,
+  "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+  "description": "Heavy snow and ice across Scotland forecast to cause travel disruption（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T04:07:37+08:00",
+  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "region": "EU",
+  "countries": [
+   "CA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+    "fact": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
+  }
+ },
+ {
+  "event_id": 4411,
+  "title": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
+  "description": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-22T20:45:31+08:00",
+  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/buecher/literatur/das-sind-die-romane-des-jahres-2026-accg-201786835.html",
+    "fact": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4414,
+  "title": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
+  "description": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T21:04:56+08:00",
+  "updated_at": "2026-12-30T04:46:32.163745+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.sueddeutsche.de/bayern/ministerpraesidenten-wahl-bayern-1946-josef-mueller-ochsensepp-hans-ehard-verfassung-li.3602163",
+    "fact": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
   "event_id": 4361,
   "title": "Inside a new defense startup as U.S. engages in its own arms race",
   "description": "Inside a new defense startup as U.S. engages in its own arms race（來源：CBS News，原文語言：en）",
@@ -1168,193 +1355,6 @@
   "article_count": 1,
   "source_countries": {
    "US": 1
-  }
- },
- {
-  "event_id": 4383,
-  "title": "Ladies & Gentlemen: Stilhelden des Jahres 2026",
-  "description": "Ladies & Gentlemen: Stilhelden des Jahres 2026（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T22:00:00+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/leben/celine-dion-david-sedaris-mode-stil-2026-li.3600381",
-    "fact": "Ladies & Gentlemen: Stilhelden des Jahres 2026",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4368,
-  "title": "Dirtier Air, Dirtier Water",
-  "description": "Dirtier Air, Dirtier Water（來源：The New York Times (World)，原文語言：en）",
-  "started_at": "2026-12-30T03:53:48+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-    "fact": "Dirtier Air, Dirtier Water",
-    "lang": "en",
-    "source": "The New York Times (World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 4388,
-  "title": "School graduation marks milestone in Canberra family's fight for inclusion",
-  "description": "School graduation marks milestone in Canberra family's fight for inclusion（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T03:40:36+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/how-schools-can-support-accessible-pathways-to-employment/107508140",
-    "fact": "School graduation marks milestone in Canberra family's fight for inclusion",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "AU": 1
-  }
- },
- {
-  "event_id": 4360,
-  "title": "How high could the Federal Reserve push interest rates in 2027?",
-  "description": "How high could the Federal Reserve push interest rates in 2027?（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T03:29:14+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
-    "fact": "How high could the Federal Reserve push interest rates in 2027?",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 2345,
-  "title": "What ties does Cuba have to Russia and China, and could they act?",
-  "description": "What ties does Cuba have to Russia and China, and could they act?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T20:46:45+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "ME",
-  "countries": [
-   "CN",
-   "CU",
-   "RU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "society",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-    "fact": "What ties does Cuba have to Russia and China, and could they act?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 3,
-  "source_countries": {
-   "QA": 3
   }
  }
 ]

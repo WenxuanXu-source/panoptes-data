@@ -1,5 +1,792 @@
 [
  {
+  "event_id": 4428,
+  "title": "No female Democratic senators to serve on Foreign Relations panel",
+  "description": "No female Democratic senators to serve on Foreign Relations panel（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T04:30:00+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/senate/6306501-senate-foreign-relations-no-dem-women/",
+    "fact": "No female Democratic senators to serve on Foreign Relations panel",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1543,
+  "title": "Trump can’t bomb Cuba into becoming a democracy",
+  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-28T19:10:00+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "OC",
+  "countries": [
+   "CU",
+   "GB",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Trump can’t bomb Cuba into becoming a democracy",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 5
+ },
+ {
+  "event_id": 4429,
+  "title": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
+  "description": "Watch live: Trump convenes Shield of the Americas leaders in Florida（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T04:36:55+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6306532-live-trump-latin-american-leaders-meeting/",
+    "fact": "Watch live: Trump convenes Shield of the Americas leaders in Florida",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4430,
+  "title": "Hegseth’s father criticizes Fox News reporter",
+  "description": "Hegseth’s father criticizes Fox News reporter（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T04:43:11+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/media/6306614-pete-hegseth-father-criticizes-fox-news-reporter/",
+    "fact": "Hegseth’s father criticizes Fox News reporter",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4431,
+  "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+  "description": "DoD wants swarms of X-ray drones to detect nuclear bombs（來源：Defense News，原文語言：en）",
+  "started_at": "2026-12-30T04:32:48+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+    "fact": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "lang": "en",
+    "source": "Defense News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4432,
+  "title": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+  "description": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T03:38:15+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/fr/france/20261229-joseph-menconi-figure-du-grand-banditisme-corse-assassin%C3%A9-%C3%A0-cannes",
+    "fact": "Joseph Menconi, figure du grand banditisme corse, assassiné à Cannes",
+    "lang": "fr",
+    "source": "France 24 (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4439,
+  "title": "Leverkusen: Nach Hauseinsturz richtet sich Verdacht gegen Bewohner",
+  "description": "Leverkusen: Nach Hauseinsturz richtet sich Verdacht gegen Bewohner（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T04:49:23+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-drittes-todesopfer-geborgen-accg-201811803.html",
+    "fact": "Leverkusen: Nach Hauseinsturz richtet sich Verdacht gegen Bewohner",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4440,
+  "title": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
+  "description": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-30T04:45:02+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/sport/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
+    "fact": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4441,
+  "title": "Von Schüssen getroffen: Israelisches Militär tötet offenbar 10-Jährige im Gazastreifen",
+  "description": "Von Schüssen getroffen: Israelisches Militär tötet offenbar 10-Jährige im Gazastreifen（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-30T04:36:02+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "IL"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/politik/Israelisches-Militaer-toetet-offenbar-10-Jaehrige-im-Gazastreifen-id31687898.html",
+    "fact": "Von Schüssen getroffen: Israelisches Militär tötet offenbar 10-Jährige im Gazastreifen",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4442,
+  "title": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+  "description": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-30T01:37:10+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/afrique/article/2026/12/29/en-rdc-les-sous-sols-du-palais-presidentiel-soupconnes-d-abriter-des-prisons-secretes_6826288_3212.html",
+    "fact": "En RDC, les sous-sols du palais présidentiel soupçonnés d’abriter des prisons secrètes",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4443,
+  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-30T04:38:08+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4422,
+  "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+  "description": "Argentina raises price of ‘golden passport’ offering investors citizenship（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T04:10:37+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "ME",
+  "countries": [
+   "AR"
+  ],
+  "category": "finance",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+    "fact": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4423,
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T04:28:13+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "SA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4424,
+  "title": "How Marco Rubio's ambition to change Cuba led to this moment",
+  "description": "How Marco Rubio's ambition to change Cuba led to this moment（來源：NPR (World)，原文語言：en）",
+  "started_at": "2026-12-30T04:58:59+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6094518/how-marco-rubios-ambition-to-change-cuba-led-to-this-moment",
+    "fact": "How Marco Rubio's ambition to change Cuba led to this moment",
+    "lang": "en",
+    "source": "NPR (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4425,
+  "title": "Spacewalk to replace faulty pump on ISS successful",
+  "description": "Spacewalk to replace faulty pump on ISS successful（來源：NPR (National)，原文語言：en）",
+  "started_at": "2026-12-30T04:40:14+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "science",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+    "fact": "Spacewalk to replace faulty pump on ISS successful",
+    "lang": "en",
+    "source": "NPR (National)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4426,
+  "title": "Trump will sign the college sports bill into law at the White House on Monday",
+  "description": "Trump will sign the college sports bill into law at the White House on Monday（來源：ABC News，原文語言：en）",
+  "started_at": "2026-12-30T04:42:58+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://abcnews.com/US/wireStory/trump-sign-college-sports-bill-law-white-house-139243838",
+    "fact": "Trump will sign the college sports bill into law at the White House on Monday",
+    "lang": "en",
+    "source": "ABC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4427,
+  "title": "Cuban human rights activist on what comes next for country after U.S. strikes",
+  "description": "Cuban human rights activist on what comes next for country after U.S. strikes（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T04:22:39+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/activist-on-what-comes-next-for-cubans-after-us-strikes/",
+    "fact": "Cuban human rights activist on what comes next for country after U.S. strikes",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4433,
+  "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+  "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T04:43:57+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
+    "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+    "lang": "fr",
+    "source": "France 24 (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 17
+ },
+ {
+  "event_id": 4434,
+  "title": "Pup Max I: The Vatican Has a New Best Friend",
+  "description": "Pup Max I: The Vatican Has a New Best Friend（來源：The New York Times (World)，原文語言：en）",
+  "started_at": "2026-12-30T04:40:18+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nytimes.com/2026/12/29/world/europe/pope-dog-vatican-max-chow-chow.html",
+    "fact": "Pup Max I: The Vatican Has a New Best Friend",
+    "lang": "en",
+    "source": "The New York Times (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4435,
+  "title": "Mr Tumble star Justin Fletcher's girlfriend Samantha Dorrance, 34, shares her first loved-up snap with him and gushes she and the star, 56, are a 'very happy pair' after denying split",
+  "description": "Mr Tumble star Justin Fletcher's girlfriend Samantha Dorrance, 34, shares her first loved-up snap with him and gushes she and the star, 56, are a 'very happy pair' after denying split（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T04:57:50+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/tvshowbiz/article-16400303/Mr-Tumble-star-Justin-Fletcher-loved-snap-girlfriend-Samantha-Dorrance.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Mr Tumble star Justin Fletcher's girlfriend Samantha Dorrance, 34, shares her first loved-up snap with him and gushes she and the star, 56, are a 'very happy pair' after denying split",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4436,
+  "title": "Diddy's prison release date moved up again as disgraced mogul is another step closer to tasting freedom",
+  "description": "Diddy's prison release date moved up again as disgraced mogul is another step closer to tasting freedom（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-30T04:04:43+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.dailymail.com/tvshowbiz/article-16400101/Diddys-prison-release-date-moved-freedom.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Diddy's prison release date moved up again as disgraced mogul is another step closer to tasting freedom",
+    "lang": "en",
+    "source": "Daily Mail",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4437,
+  "title": "NHS issues New Year’s Eve heart attack warning as hospital admissions spike by a fifth",
+  "description": "NHS issues New Year’s Eve heart attack warning as hospital admissions spike by a fifth（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T04:54:06+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/news/health/nhs-new-year-s-eve-heart-attack-warning-b1310554.html",
+    "fact": "NHS issues New Year’s Eve heart attack warning as hospital admissions spike by a fifth",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4438,
+  "title": "What is happening with the Polar Vortex and how much snow will it bring to London?",
+  "description": "What is happening with the Polar Vortex and how much snow will it bring to London?（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T04:38:24+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/news/london/polar-vortex-snow-london-forecast-b1310539.html",
+    "fact": "What is happening with the Polar Vortex and how much snow will it bring to London?",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4444,
+  "title": "En Allemagne, l’effondrement d’un immeuble fait quatre morts",
+  "description": "En Allemagne, l’effondrement d’un immeuble fait quatre morts（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T04:53:56+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/international/europe/en-allemagne-leffondrement-dun-immeuble-fait-quatre-morts-20261229_I6M7UTESY5DNJFNUOFTZ2GQY4Q/",
+    "fact": "En Allemagne, l’effondrement d’un immeuble fait quatre morts",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4445,
+  "title": "Fires in SA regions contained by CFS crews",
+  "description": "Fires in SA regions contained by CFS crews（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T04:52:03+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/swan-reach-and-wirrina-cove-fires-contained/107544456",
+    "fact": "Fires in SA regions contained by CFS crews",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4446,
+  "title": "Gemini AI code stolen by hacker, Google says",
+  "description": "Gemini AI code stolen by hacker, Google says（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T04:47:01+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/google-gemini-hack-stolen-code/107544416",
+    "fact": "Gemini AI code stolen by hacker, Google says",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4447,
+  "title": "Alice Springs patients waiting months for urgently needed ultrasounds",
+  "description": "Alice Springs patients waiting months for urgently needed ultrasounds（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T04:53:39+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/ultrasound-waits-alice-springs-nt-sonographer-shortage/107540084",
+    "fact": "Alice Springs patients waiting months for urgently needed ultrasounds",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 37
+ },
+ {
   "event_id": 4419,
   "title": "Timber town ponders future as logging ban looms",
   "description": "Timber town ponders future as logging ban looms（來源：ABC News (Australia, World)，原文語言：en）",
@@ -385,53 +1172,6 @@
   "disputed_claims": [],
   "confidence": 0.4,
   "article_count": 1
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 35
  },
  {
   "event_id": 4395,
@@ -868,746 +1608,6 @@
     "fact": "Congo-Brazzaville: les opposants Jean-Marie Michel Mokoko et André Okombi Salissa libérés de prison",
     "lang": "fr",
     "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4417,
-  "title": "En Mongolie, un garçon de 11 ans intronisé nouveau chef spirituel bouddhiste",
-  "description": "En Mongolie, un garçon de 11 ans intronisé nouveau chef spirituel bouddhiste（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T03:31:50+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "diplomacy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-en-mongolie-un-gar%C3%A7on-de-11-ans-intronis%C3%A9-nouveau-chef-spirituel-bouddhiste",
-    "fact": "En Mongolie, un garçon de 11 ans intronisé nouveau chef spirituel bouddhiste",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4418,
-  "title": "A Cuba, des ONG alertent sur plusieurs arrestations d’opposants politiques après les frappes américaines",
-  "description": "A Cuba, des ONG alertent sur plusieurs arrestations d’opposants politiques après les frappes américaines（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-30T03:57:19+08:00",
-  "updated_at": "2026-12-30T04:46:32.163745+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.liberation.fr/international/amerique/a-cuba-des-ong-alertent-sur-plusieurs-arrestations-dopposants-politiques-apres-les-frappes-americaines-20261229_A7LB3I57TRAMFEOGAVUQGG3SCA/",
-    "fact": "A Cuba, des ONG alertent sur plusieurs arrestations d’opposants politiques après les frappes américaines",
-    "lang": "fr",
-    "source": "Libération",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4391,
-  "title": "Renter says her Sydney home heats up 'like a pizza oven' in summer",
-  "description": "Renter says her Sydney home heats up 'like a pizza oven' in summer（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T03:40:07+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/nsw-rental-homes-energy-efficiency-dilemma-amid-hot-summer/107533860",
-    "fact": "Renter says her Sydney home heats up 'like a pizza oven' in summer",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4358,
-  "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-  "description": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T03:33:41+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
-    "fact": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4359,
-  "title": "Israel joining UNICEF board despite killing over 20,000 children",
-  "description": "Israel joining UNICEF board despite killing over 20,000 children（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T03:13:28+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "ME",
-  "countries": [
-   "IL"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-    "fact": "Israel joining UNICEF board despite killing over 20,000 children",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4360,
-  "title": "How high could the Federal Reserve push interest rates in 2027?",
-  "description": "How high could the Federal Reserve push interest rates in 2027?（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T03:29:14+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/fed-rate-hikes-2027-inflation-jobs/",
-    "fact": "How high could the Federal Reserve push interest rates in 2027?",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4361,
-  "title": "Inside a new defense startup as U.S. engages in its own arms race",
-  "description": "Inside a new defense startup as U.S. engages in its own arms race（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T03:41:23+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/new-defense-startup-us-weapons-stockpile-questions/",
-    "fact": "Inside a new defense startup as U.S. engages in its own arms race",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4362,
-  "title": "Ambassador Mike Waltz doubles down on Trump's decision to strike Cuba",
-  "description": "Ambassador Mike Waltz doubles down on Trump's decision to strike Cuba（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T03:53:56+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/un-ambassador-mike-waltz-doubles-down-on-trumps-decision-to-strike-cuba/",
-    "fact": "Ambassador Mike Waltz doubles down on Trump's decision to strike Cuba",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4363,
-  "title": "World leaders denounce U.S. strikes on Cuba, lawmakers from both parties demand answers",
-  "description": "World leaders denounce U.S. strikes on Cuba, lawmakers from both parties demand answers（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T03:22:03+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/world-leaders-denounce-us-strikes-on-cuba-lawmakers-from-both-parties-demand-answers/",
-    "fact": "World leaders denounce U.S. strikes on Cuba, lawmakers from both parties demand answers",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4364,
-  "title": "House to vote next week on Cuba war powers resolution limiting Trump",
-  "description": "House to vote next week on Cuba war powers resolution limiting Trump（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T03:37:48+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/house/6306450-house-democrats-plan-cuba-war-powers-resolution/",
-    "fact": "House to vote next week on Cuba war powers resolution limiting Trump",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4365,
-  "title": "US revokes citizenship of former ambassador charged with spying for Cuba: DOJ",
-  "description": "US revokes citizenship of former ambassador charged with spying for Cuba: DOJ（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T03:51:54+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6306406-former-diplomat-cuban-spy-loses-citizenship/",
-    "fact": "US revokes citizenship of former ambassador charged with spying for Cuba: DOJ",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4366,
-  "title": "Sherrod Brown, former Banking chair, to return to panel",
-  "description": "Sherrod Brown, former Banking chair, to return to panel（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T03:39:24+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "finance",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/senate/6306417-brown-joins-senate-banking-committee/",
-    "fact": "Sherrod Brown, former Banking chair, to return to panel",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4367,
-  "title": "State Department heightens travel warning for Cuba after US strikes",
-  "description": "State Department heightens travel warning for Cuba after US strikes（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T03:27:31+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/policy/international/6306371-state-department-heightens-travel-warning-cuba-us-strikes/",
-    "fact": "State Department heightens travel warning for Cuba after US strikes",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4368,
-  "title": "Dirtier Air, Dirtier Water",
-  "description": "Dirtier Air, Dirtier Water（來源：The New York Times (World)，原文語言：en）",
-  "started_at": "2026-12-30T03:53:48+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nytimes.com/2026/12/29/climate/dirtier-air-dirtier-water.html",
-    "fact": "Dirtier Air, Dirtier Water",
-    "lang": "en",
-    "source": "The New York Times (World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4370,
-  "title": "FBI investigates theft of Google’s state of the art AI model",
-  "description": "FBI investigates theft of Google’s state of the art AI model（來源：Financial Times，原文語言：en）",
-  "started_at": "2026-12-30T03:11:29+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
-    "fact": "FBI investigates theft of Google’s state of the art AI model",
-    "lang": "en",
-    "source": "Financial Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4371,
-  "title": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-  "description": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event（來源：Financial Times，原文語言：en）",
-  "started_at": "2026-12-30T03:28:17+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-    "fact": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-    "lang": "en",
-    "source": "Financial Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2345,
-  "title": "What ties does Cuba have to Russia and China, and could they act?",
-  "description": "What ties does Cuba have to Russia and China, and could they act?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T20:46:45+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "ME",
-  "countries": [
-   "CN",
-   "CU",
-   "RU"
-  ],
-  "category": "society",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-    "fact": "What ties does Cuba have to Russia and China, and could they act?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 3
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 15
- },
- {
-  "event_id": 4369,
-  "title": "Trump Promises Regime Change Without the Hard Parts",
-  "description": "Trump Promises Regime Change Without the Hard Parts（來源：The Atlantic，原文語言：en）",
-  "started_at": "2026-12-30T03:36:50+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theatlantic.com/ideas/2026/12/the-contradiction-in-trumps-plans-for-cuba/689986/?utm_source=feed",
-    "fact": "Trump Promises Regime Change Without the Hard Parts",
-    "lang": "en",
-    "source": "The Atlantic",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4372,
-  "title": "Trump's Epstein nightmare that may never end... Democrats prepare secret investigative plan and more files set to be released in the new year",
-  "description": "Trump's Epstein nightmare that may never end... Democrats prepare secret investigative plan and more files set to be released in the new year（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T03:52:44+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/us-politics/article-16378303/Trump-Epstein-DOJ-Democrats-federal-court-incoming-Congress.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Trump's Epstein nightmare that may never end... Democrats prepare secret investigative plan and more files set to be released in the new year",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4373,
-  "title": "Trump's 'human printer' Natalie Harp has outlasted his cutthroat inner circle to become his closest aide... as she's seen in late-night Mar-a-Lago huddle with the President and his new chief",
-  "description": "Trump's 'human printer' Natalie Harp has outlasted his cutthroat inner circle to become his closest aide... as she's seen in late-night Mar-a-Lago huddle with the President and his new chief（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T01:42:08+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16380953/trump-natalie-harp-inner-circle.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Trump's 'human printer' Natalie Harp has outlasted his cutthroat inner circle to become his closest aide... as she's seen in late-night Mar-a-Lago huddle with the President and his new chief",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4374,
-  "title": "Kylie Jenner oozes LA glam as she and Timothee Chalamet celebrate his birthday surrounded by HER friends",
-  "description": "Kylie Jenner oozes LA glam as she and Timothee Chalamet celebrate his birthday surrounded by HER friends（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T03:46:09+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/tvshowbiz/article-16400093/kylie-jenner-la-glam-timothee-chalamet-birthday-friends.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Kylie Jenner oozes LA glam as she and Timothee Chalamet celebrate his birthday surrounded by HER friends",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4375,
-  "title": "Theranos fraudster Elizabeth Holmes can appeal her conviction, judge rules, as husband Billy shows up to court with her lawyers",
-  "description": "Theranos fraudster Elizabeth Holmes can appeal her conviction, judge rules, as husband Billy shows up to court with her lawyers（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T03:54:22+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16400211/theranos-elizabeth-holmes-appeal-conviction-judge-husband-billy-court.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Theranos fraudster Elizabeth Holmes can appeal her conviction, judge rules, as husband Billy shows up to court with her lawyers",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4376,
-  "title": "Gianluigi Donnarumma ‘in talks over Man City exit’ as Enzo Maresca brutally drops struggling keeper",
-  "description": "Gianluigi Donnarumma ‘in talks over Man City exit’ as Enzo Maresca brutally drops struggling keeper（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T03:35:40+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/sport/football/donnarumma-transfer-latest-man-city-rulli-b1310550.html",
-    "fact": "Gianluigi Donnarumma ‘in talks over Man City exit’ as Enzo Maresca brutally drops struggling keeper",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4377,
-  "title": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-  "description": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?（來源：Deutsche Welle (Deutsch)，原文語言：de）",
-  "started_at": "2026-12-22T04:38:00+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dw.com/de/russlands-sabotagekrieg-in-europa-eine-neue-eskalationsstufe/a-80272780?maca=de-rss-de-all-1119-rdf",
-    "fact": "Russlands Sabotagekrieg in Europa - eine neue Eskalationsstufe?",
-    "lang": "de",
-    "source": "Deutsche Welle (Deutsch)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4378,
-  "title": "Unicef: 2027 werden rund 200 Millionen Kinder humanitäre Hilfe brauchen",
-  "description": "Unicef: 2027 werden rund 200 Millionen Kinder humanitäre Hilfe brauchen（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T03:53:00+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.spiegel.de/ausland/unicef-2027-werden-rund-200-millionen-kinder-humanitaere-hilfe-brauchen-a-0dd010f2-e9e5-4ba4-a578-1a312ff631ff#ref=rss",
-    "fact": "Unicef: 2027 werden rund 200 Millionen Kinder humanitäre Hilfe brauchen",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4379,
-  "title": "Kuba: Donald Trump will Havanna gefügig machen. Aber wer regiert dort überhaupt?",
-  "description": "Kuba: Donald Trump will Havanna gefügig machen. Aber wer regiert dort überhaupt?（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T03:33:00+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "VE"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.spiegel.de/ausland/kuba-donald-trump-will-havanna-gefuegig-machen-aber-wer-regiert-dort-ueberhaupt-a-2827eeea-725c-4eae-a786-feb9bbd7f1b3#ref=rss",
-    "fact": "Kuba: Donald Trump will Havanna gefügig machen. Aber wer regiert dort überhaupt?",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4380,
-  "title": "Liveblog Ukrainekrieg: Ukraine: Mehrere Länder werden uns Abfangraketen liefern",
-  "description": "Liveblog Ukrainekrieg: Ukraine: Mehrere Länder werden uns Abfangraketen liefern（來源：Frankfurter Allgemeine Zeitung，原文語言：fr）",
-  "started_at": "2026-12-30T03:32:33+08:00",
-  "updated_at": "2026-12-30T04:16:32.156328+08:00",
-  "region": "EU",
-  "countries": [
-   "UA"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukraine-mehrere-laender-werden-uns-abfangraketen-liefern-faz-110683325.html",
-    "fact": "Liveblog Ukrainekrieg: Ukraine: Mehrere Länder werden uns Abfangraketen liefern",
-    "lang": "fr",
-    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
