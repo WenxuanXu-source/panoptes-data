@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1431,
+  "n": 1508,
   "countries": 4,
-  "avg_imp": 2.285814116002795,
+  "avg_imp": 2.282493368700265,
   "top_events": [
    {
     "event_id": 1298,
@@ -20,14 +20,29 @@
     "category": "military"
    },
    {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ],
+    "category": "military"
+   },
+   {
     "event_id": 1313,
     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
     "importance": 5,
     "status": "developing",
-    "article_count": 21,
+    "article_count": 24,
     "countries": [
      "AM",
      "AZ",
+     "FR",
      "GE",
      "RU",
      "SE",
@@ -49,18 +64,16 @@
     "category": "politics"
    },
    {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
+    "event_id": 1321,
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
     "importance": 5,
     "status": "developing",
-    "article_count": 9,
+    "article_count": 8,
     "countries": [
-     "AU",
-     "CN",
-     "TW",
-     "US"
+     "BD",
+     "IN"
     ],
-    "category": "military"
+    "category": "politics"
    },
    {
     "event_id": 1371,
@@ -88,25 +101,14 @@
      "US"
     ],
     "category": "politics"
-   },
-   {
-    "event_id": 1802,
-    "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 559,
+  "n": 563,
   "countries": 1,
-  "avg_imp": 2.211091234347048,
+  "avg_imp": 2.2095914742451157,
   "top_events": [
    {
     "event_id": 2058,
@@ -191,10 +193,41 @@
  },
  "EA": {
   "region": "EA",
-  "n": 376,
+  "n": 392,
   "countries": 4,
-  "avg_imp": 2.0824468085106385,
+  "avg_imp": 2.0816326530612246,
   "top_events": [
+   {
+    "event_id": 1949,
+    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 19,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KH",
+     "KR",
+     "LA",
+     "MX",
+     "MY",
+     "PH",
+     "PK",
+     "RU",
+     "TW",
+     "UA",
+     "US",
+     "VE",
+     "VN"
+    ],
+    "category": "diplomacy"
+   },
    {
     "event_id": 2220,
     "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
@@ -230,36 +263,6 @@
      "US"
     ],
     "category": "politics"
-   },
-   {
-    "event_id": 1949,
-    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 12,
-    "countries": [
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KH",
-     "KR",
-     "LA",
-     "MX",
-     "PH",
-     "PK",
-     "RU",
-     "TW",
-     "UA",
-     "US",
-     "VE",
-     "VN"
-    ],
-    "category": "diplomacy"
    },
    {
     "event_id": 2218,
@@ -393,6 +396,159 @@
    }
   ]
  },
+ "OC": {
+  "region": "OC",
+  "n": 88,
+  "countries": 1,
+  "avg_imp": 2.5227272727272725,
+  "top_events": [
+   {
+    "event_id": 1547,
+    "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1546,
+    "title": "Fears of Middle East escalation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1549,
+    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN",
+     "IR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1556,
+    "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 2415,
+    "title": "'Economic asphyxiation': US unveils sweeping new sanctions campaign in attempt to isolate Iran",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IR"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 2428,
+    "title": "'Alarm bells': How Australia ended up back where it started",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ],
+    "category": "military"
+   }
+  ]
+ },
+ "SA": {
+  "region": "SA",
+  "n": 87,
+  "countries": 1,
+  "avg_imp": 2.574712643678161,
+  "top_events": [
+   {
+    "event_id": 3675,
+    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU",
+     "IR"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3676,
+    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3677,
+    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3679,
+    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1493,
+    "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 5,
+    "countries": [
+     "CU",
+     "FR",
+     "IN",
+     "US"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1489,
+    "title": "U.S. launches military strike on Cuba, warns against retaliation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
  "AF": {
   "region": "AF",
   "n": 71,
@@ -470,163 +626,23 @@
    }
   ]
  },
- "OC": {
-  "region": "OC",
-  "n": 62,
-  "countries": 1,
-  "avg_imp": 2.7096774193548385,
-  "top_events": [
-   {
-    "event_id": 1547,
-    "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1546,
-    "title": "Fears of Middle East escalation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1549,
-    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN",
-     "IR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1556,
-    "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 2415,
-    "title": "'Economic asphyxiation': US unveils sweeping new sanctions campaign in attempt to isolate Iran",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IR"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 2428,
-    "title": "'Alarm bells': How Australia ended up back where it started",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
-    ],
-    "category": "military"
-   }
-  ]
- },
- "SA": {
-  "region": "SA",
-  "n": 61,
-  "countries": 1,
-  "avg_imp": 2.5081967213114753,
-  "top_events": [
-   {
-    "event_id": 1489,
-    "title": "U.S. launches military strike on Cuba, warns against retaliation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1501,
-    "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN",
-     "TW"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1504,
-    "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1506,
-    "title": "Six injured in shooting at gurdwara in California; one arrested",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "FR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1518,
-    "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1497,
-    "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "RU",
-     "UA"
-    ],
-    "category": "military"
-   }
-  ]
- },
  "ME": {
   "region": "ME",
-  "n": 57,
+  "n": 60,
   "countries": 1,
-  "avg_imp": 2.6842105263157894,
+  "avg_imp": 2.683333333333333,
   "top_events": [
+   {
+    "event_id": 3668,
+    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
    {
     "event_id": 1335,
     "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
@@ -681,17 +697,6 @@
      "MY"
     ],
     "category": "politics"
-   },
-   {
-    "event_id": 2337,
-    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
    }
   ]
  }

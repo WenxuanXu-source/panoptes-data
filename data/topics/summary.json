@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1226,
+  "n": 1301,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 910,
+  "n": 950,
   "top_events": [
    {
     "event_id": 1298,
@@ -82,6 +82,19 @@
      "IQ",
      "RU",
      "UA"
+    ]
+   },
+   {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
     ]
    },
    {
@@ -110,25 +123,12 @@
      "UA",
      "US"
     ]
-   },
-   {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "AU",
-     "CN",
-     "TW",
-     "US"
-    ]
    }
   ]
  },
  "politics": {
   "topic": "politics",
-  "n": 687,
+  "n": 725,
   "top_events": [
    {
     "event_id": 1227,
@@ -140,6 +140,22 @@
      "CU",
      "RU",
      "US"
+    ]
+   },
+   {
+    "event_id": 1313,
+    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 24,
+    "countries": [
+     "AM",
+     "AZ",
+     "FR",
+     "GE",
+     "RU",
+     "SE",
+     "UA"
     ]
    },
    {
@@ -159,21 +175,6 @@
     ]
    },
    {
-    "event_id": 1313,
-    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 21,
-    "countries": [
-     "AM",
-     "AZ",
-     "GE",
-     "RU",
-     "SE",
-     "UA"
-    ]
-   },
-   {
     "event_id": 1366,
     "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
     "importance": 5,
@@ -186,36 +187,21 @@
     ]
    },
    {
-    "event_id": 1371,
-    "title": "US launches long-threatened attack on Cuban military targets",
+    "event_id": 1321,
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
     "importance": 5,
     "status": "developing",
-    "article_count": 66,
+    "article_count": 8,
     "countries": [
-     "AR",
-     "BR",
-     "CA",
-     "CN",
-     "CO",
-     "CU",
-     "FR",
-     "GB",
-     "IN",
-     "IR",
-     "JP",
-     "KP",
-     "MN",
-     "MX",
-     "PS",
-     "RU",
-     "US"
+     "BD",
+     "IN"
     ]
    }
   ]
  },
  "technology": {
   "topic": "technology",
-  "n": 230,
+  "n": 237,
   "top_events": [
    {
     "event_id": 1618,
@@ -259,20 +245,21 @@
     ]
    },
    {
-    "event_id": 2777,
-    "title": "AI is upending the porn industry",
+    "event_id": 1548,
+    "title": "Trump calls Taiwan part of China in social media post",
     "importance": 3,
     "status": "developing",
-    "article_count": 1,
+    "article_count": 2,
     "countries": [
-     "GB"
+     "CN",
+     "TW"
     ]
    }
   ]
  },
  "energy": {
   "topic": "energy",
-  "n": 195,
+  "n": 201,
   "top_events": [
    {
     "event_id": 1243,
@@ -328,9 +315,90 @@
    }
   ]
  },
+ "diplomacy": {
+  "topic": "diplomacy",
+  "n": 191,
+  "top_events": [
+   {
+    "event_id": 1220,
+    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "RU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1949,
+    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 19,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KH",
+     "KR",
+     "LA",
+     "MX",
+     "MY",
+     "PH",
+     "PK",
+     "RU",
+     "TW",
+     "UA",
+     "US",
+     "VE",
+     "VN"
+    ]
+   },
+   {
+    "event_id": 1368,
+    "title": "US-Cuba: A history of tensions between two neighbours",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ]
+   },
+   {
+    "event_id": 1434,
+    "title": "EU sanctions bar Russia's flag and anthem at sports events",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "DE",
+     "RU"
+    ]
+   },
+   {
+    "event_id": 2377,
+    "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ]
+   }
+  ]
+ },
  "science": {
   "topic": "science",
-  "n": 186,
+  "n": 189,
   "top_events": [
    {
     "event_id": 1624,
@@ -384,92 +452,9 @@
    }
   ]
  },
- "diplomacy": {
-  "topic": "diplomacy",
-  "n": 183,
-  "top_events": [
-   {
-    "event_id": 1220,
-    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "RU",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1949,
-    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 12,
-    "countries": [
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KH",
-     "KR",
-     "LA",
-     "MX",
-     "PH",
-     "PK",
-     "RU",
-     "TW",
-     "UA",
-     "US",
-     "VE",
-     "VN"
-    ]
-   },
-   {
-    "event_id": 1819,
-    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "CD",
-     "ET",
-     "NG",
-     "SD"
-    ]
-   },
-   {
-    "event_id": 1368,
-    "title": "US-Cuba: A history of tensions between two neighbours",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ]
-   },
-   {
-    "event_id": 1434,
-    "title": "EU sanctions bar Russia's flag and anthem at sports events",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "DE",
-     "RU"
-    ]
-   }
-  ]
- },
  "trade": {
   "topic": "trade",
-  "n": 126,
+  "n": 133,
   "top_events": [
    {
     "event_id": 1628,
@@ -526,7 +511,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 111,
+  "n": 118,
   "top_events": [
    {
     "event_id": 1348,
@@ -538,6 +523,16 @@
      "FI",
      "RU",
      "UA"
+    ]
+   },
+   {
+    "event_id": 3670,
+    "title": "From wildfires to floods: The growing cost of the climate crisis",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
     ]
    },
    {
@@ -569,22 +564,12 @@
     "countries": [
      "US"
     ]
-   },
-   {
-    "event_id": 1804,
-    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
    }
   ]
  },
  "finance": {
   "topic": "finance",
-  "n": 110,
+  "n": 115,
   "top_events": [
    {
     "event_id": 1475,
@@ -640,7 +625,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 61,
+  "n": 63,
   "top_events": [
    {
     "event_id": 2234,
@@ -700,7 +685,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 58,
+  "n": 60,
   "top_events": [
    {
     "event_id": 1803,
@@ -744,13 +729,13 @@
     ]
    },
    {
-    "event_id": 1834,
-    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-    "importance": 2,
+    "event_id": 3761,
+    "title": "DRC: Kinshasa floods leave at least 115 dead",
+    "importance": 3,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "SO"
+     "CD"
     ]
    }
   ]

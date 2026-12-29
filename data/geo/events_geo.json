@@ -83,6 +83,77 @@
   "approx": true
  },
  {
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AU",
+   "CN",
+   "TW",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 10,
+  "lat": 17.1,
+  "lon": 77.5,
+  "approx": true
+ },
+ {
+  "event_id": 1313,
+  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AM",
+   "AZ",
+   "FR",
+   "GE",
+   "RU",
+   "SE",
+   "UA"
+  ],
+  "category": "politics",
+  "article_count": 24,
+  "lat": 48.1,
+  "lon": 32.5,
+  "approx": true
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "article_count": 19,
+  "lat": 30.2,
+  "lon": 48.7,
+  "approx": true
+ },
+ {
   "event_id": 2058,
   "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
   "importance": 5,
@@ -138,25 +209,6 @@
   "approx": true
  },
  {
-  "event_id": 1313,
-  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "AM",
-   "AZ",
-   "GE",
-   "RU",
-   "SE",
-   "UA"
-  ],
-  "category": "politics",
-  "article_count": 21,
-  "lat": 48.0,
-  "lon": 37.6,
-  "approx": true
- },
- {
   "event_id": 1366,
   "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
   "importance": 5,
@@ -173,20 +225,18 @@
   "approx": true
  },
  {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
   "importance": 5,
   "status": "developing",
   "countries": [
-   "AU",
-   "CN",
-   "TW",
-   "US"
+   "BD",
+   "IN"
   ],
-  "category": "military",
-  "article_count": 9,
-  "lat": 17.1,
-  "lon": 77.5,
+  "category": "politics",
+  "article_count": 8,
+  "lat": 26.2,
+  "lon": 83.8,
   "approx": true
  },
  {
@@ -262,39 +312,6 @@
   "approx": true
  },
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "article_count": 12,
-  "lat": 31.6,
-  "lon": 46.0,
-  "approx": true
- },
- {
   "event_id": 2218,
   "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
   "importance": 5,
@@ -330,6 +347,20 @@
   "article_count": 1,
   "lat": 37.6,
   "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 3668,
+  "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
   "approx": true
  },
  {
@@ -387,23 +418,6 @@
   "article_count": 1,
   "lat": 36.7,
   "lon": 28.4,
-  "approx": true
- },
- {
-  "event_id": 1819,
-  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CD",
-   "ET",
-   "NG",
-   "SD"
-  ],
-  "category": "diplomacy",
-  "article_count": 2,
-  "lat": 7.3,
-  "lon": 23.5,
   "approx": true
  },
  {
@@ -633,6 +647,21 @@
   "approx": true
  },
  {
+  "event_id": 3675,
+  "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU",
+   "IR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 29.4,
+  "lon": -15.5,
+  "approx": true
+ },
+ {
   "event_id": 1347,
   "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
   "importance": 4,
@@ -689,6 +718,20 @@
   "approx": true
  },
  {
+  "event_id": 3676,
+  "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CN"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 39.9,
+  "lon": 116.4,
+  "approx": true
+ },
+ {
   "event_id": 1355,
   "title": "China warns of countermeasures over proposed US AI chip restrictions",
   "importance": 4,
@@ -714,6 +757,34 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 3677,
+  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "MY"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 3.1,
+  "lon": 101.7,
+  "approx": true
+ },
+ {
+  "event_id": 3679,
+  "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IN"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 28.6,
+  "lon": 77.2,
   "approx": true
  },
  {
@@ -860,6 +931,23 @@
   "article_count": 1,
   "lat": 28.6,
   "lon": 77.2,
+  "approx": true
+ },
+ {
+  "event_id": 1493,
+  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU",
+   "FR",
+   "IN",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 5,
+  "lat": 34.9,
+  "lon": -19.9,
   "approx": true
  },
  {
@@ -1103,23 +1191,8 @@
   "approx": true
  },
  {
-  "event_id": 1501,
-  "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "TW"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 32.5,
-  "lon": 119.0,
-  "approx": true
- },
- {
-  "event_id": 1504,
-  "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+  "event_id": 3690,
+  "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
   "importance": 4,
   "status": "developing",
   "countries": [
@@ -1132,22 +1205,8 @@
   "approx": true
  },
  {
-  "event_id": 1506,
-  "title": "Six injured in shooting at gurdwara in California; one arrested",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "FR"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 48.9,
-  "lon": 2.4,
-  "approx": true
- },
- {
-  "event_id": 1518,
-  "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+  "event_id": 3691,
+  "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
   "importance": 4,
   "status": "developing",
   "countries": [
@@ -1160,75 +1219,18 @@
   "approx": true
  },
  {
-  "event_id": 1497,
-  "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+  "event_id": 1501,
+  "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "RU",
-   "UA"
-  ],
-  "category": "military",
-  "article_count": 3,
-  "lat": 53.1,
-  "lon": 34.0,
-  "approx": true
- },
- {
-  "event_id": 2291,
-  "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "KR"
+   "CN",
+   "TW"
   ],
   "category": "politics",
-  "article_count": 5,
-  "lat": 37.6,
-  "lon": 127.0,
-  "approx": true
- },
- {
-  "event_id": 2377,
-  "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "KR"
-  ],
-  "category": "diplomacy",
   "article_count": 1,
-  "lat": 37.6,
-  "lon": 127.0,
-  "approx": true
- },
- {
-  "event_id": 1531,
-  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IQ",
-   "IR"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 34.5,
-  "lon": 47.9,
-  "approx": true
- },
- {
-  "event_id": 1958,
-  "title": "Business group chiefs warn exports alone cannot sustain growth",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "KR"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 37.6,
-  "lon": 127.0,
+  "lat": 32.5,
+  "lon": 119.0,
   "approx": true
  }
 ]

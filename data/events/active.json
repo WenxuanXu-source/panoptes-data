@@ -1,23 +1,14 @@
 [
  {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "JP",
-   "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
-   "US"
+   "BD",
+   "IN"
   ],
   "organizations": [],
   "individuals": [],
@@ -26,8 +17,177 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 8,
+  "source_countries": {
+   "FR": 3,
+   "GB": 5
+  }
+ },
+ {
+  "event_id": 1313,
+  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+  "description": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-27T20:44:01+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "AM",
+   "AZ",
+   "FR",
+   "GE",
+   "RU",
+   "SE",
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "fact": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\nBurnham的言論表明，他將加快向烏克蘭轉移凍結俄羅斯資產的努力。此事件涉及多個國家，包括美國、英國、德國、法國、澳洲、日本、韓國以及台灣和當事國媒體。\n\n### ②各方共識：\n各主要來源國的報導均確認了Burnham的言論，即他將加快轉移凍結俄羅斯資產的努力。這些報導強調了烏克蘭政府對俄軍行動的擔憂，以及國際社會在處理凍結資產問題上的合作。\n\n### ③各方分歧：\n目前並未發現與此事件相關的直接爭議或不同觀點。各來源國的報導均為Burnham言論的確認，沒有出現任何異議或質疑。\n\n### ④缺席觀點：\n日本和澳洲的媒體在此次事件中缺席，無相關報導。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 21,
+   "source_countries": {
+    "DE": 7,
+    "FR": 2,
+    "GB": 12
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 24,
+  "source_countries": {
+   "DE": 7,
+   "FR": 5,
+   "GB": 12
+  }
+ },
+ {
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
+  "started_at": "2020-03-18T15:47:43+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "AU",
+   "CN",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
+    "fact": "SARS outbreak contained worldwide",
+    "lang": "en",
+    "source": "WHO",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
+   "source_countries": {
+    "CH": 1,
+    "DE": 2,
+    "GB": 6
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 10,
+  "source_countries": {
+   "CH": 1,
+   "DE": 3,
+   "GB": 6
+  }
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "lang": "en",
     "source": "The Korea Herald",
     "status": "reported"
@@ -41,112 +201,10 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 9,
+  "article_count": 19,
   "source_countries": {
-   "KR": 7,
-   "TW": 2
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 8,
-  "source_countries": {
-   "US": 8
-  }
- },
- {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "HK",
-   "JP",
-   "KP",
-   "KR",
-   "NL",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
-    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "lang": "en",
-    "source": "The Korea Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 20,
-  "source_countries": {
-   "JP": 3,
-   "KR": 13,
-   "TW": 4
+   "KR": 11,
+   "TW": 8
   }
  },
  {
@@ -200,172 +258,6 @@
    "DE": 1,
    "FR": 2,
    "GB": 6
-  }
- },
- {
-  "event_id": 1313,
-  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-  "description": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-27T20:44:01+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AM",
-   "AZ",
-   "GE",
-   "RU",
-   "SE",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-    "fact": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\nBurnham的言論表明，他將加快向烏克蘭轉移凍結俄羅斯資產的努力。此事件涉及多個國家，包括美國、英國、德國、法國、澳洲、日本、韓國以及台灣和當事國媒體。\n\n### ②各方共識：\n各主要來源國的報導均確認了Burnham的言論，即他將加快轉移凍結俄羅斯資產的努力。這些報導強調了烏克蘭政府對俄軍行動的擔憂，以及國際社會在處理凍結資產問題上的合作。\n\n### ③各方分歧：\n目前並未發現與此事件相關的直接爭議或不同觀點。各來源國的報導均為Burnham言論的確認，沒有出現任何異議或質疑。\n\n### ④缺席觀點：\n日本和澳洲的媒體在此次事件中缺席，無相關報導。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 21,
-   "source_countries": {
-    "DE": 7,
-    "FR": 2,
-    "GB": 12
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 21,
-  "source_countries": {
-   "DE": 7,
-   "FR": 2,
-   "GB": 12
-  }
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 12,
-  "source_countries": {
-   "KR": 10,
-   "TW": 2
-  }
- },
- {
-  "event_id": 2055,
-  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-  "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T15:25:23+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "GB",
-   "MD",
-   "PL",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-    "fact": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及俄罗斯对英国银行的攻击可能影响到美国民众，专家警告。CBS News報導了这一消息，并指出该事件与俄乌战争有关。\n\n### ②各方共識：\n所有报道均表明，俄罗斯对英国银行的攻击可能会对美国人产生影响，且有专家对此表示担忧。\n\n### ③各方分歧：\n目前没有发现关于此事件的不同观点或立场。CBS News報導了这一消息，并未提及任何不同意见。\n\n### ④缺席觀點：\n其他国家媒体（如日本、韓國等）未對此事件進行報道，因此無法得知其立場和觀點。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 11,
-   "source_countries": {
-    "US": 11
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "US": 11
   }
  },
  {
@@ -424,6 +316,102 @@
   }
  },
  {
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CU",
+   "KP",
+   "KR",
+   "MX",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
+    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 21,
+  "source_countries": {
+   "JP": 1,
+   "KR": 17,
+   "TW": 3
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 8,
+  "source_countries": {
+   "US": 8
+  }
+ },
+ {
   "event_id": 2058,
   "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
   "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
@@ -472,17 +460,76 @@
   }
  },
  {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
+  "event_id": 2055,
+  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+  "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T15:25:23+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "CU",
+   "GB",
+   "MD",
+   "PL",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+    "fact": "Russia targeting U.K. banks could impact Americans, experts warn",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及俄罗斯对英国银行的攻击可能影响到美国民众，专家警告。CBS News報導了这一消息，并指出该事件与俄乌战争有关。\n\n### ②各方共識：\n所有报道均表明，俄罗斯对英国银行的攻击可能会对美国人产生影响，且有专家对此表示担忧。\n\n### ③各方分歧：\n目前没有发现关于此事件的不同观点或立场。CBS News報導了这一消息，并未提及任何不同意见。\n\n### ④缺席觀點：\n其他国家媒体（如日本、韓國等）未對此事件進行報道，因此無法得知其立場和觀點。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 11,
+   "source_countries": {
+    "US": 11
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "US": 11
+  }
+ },
+ {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
+   "CN",
    "CU",
-   "KP",
+   "HK",
+   "JP",
    "KR",
-   "MX",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
    "US"
   ],
   "organizations": [],
@@ -492,8 +539,56 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
-    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "KR": 7,
+   "TW": 2
+  }
+ },
+ {
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "HK",
+   "JP",
+   "KP",
+   "KR",
+   "NL",
+   "RU",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
+    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
     "lang": "en",
     "source": "The Korea Times",
     "status": "reported"
@@ -507,65 +602,11 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 21,
+  "article_count": 20,
   "source_countries": {
-   "JP": 1,
-   "KR": 17,
-   "TW": 3
-  }
- },
- {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
-  "started_at": "2020-03-18T15:47:43+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU",
-   "CN",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
-    "fact": "SARS outbreak contained worldwide",
-    "lang": "en",
-    "source": "WHO",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
-   "source_countries": {
-    "CH": 1,
-    "DE": 2,
-    "GB": 6
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 9,
-  "source_countries": {
-   "CH": 1,
-   "DE": 2,
-   "GB": 6
+   "JP": 3,
+   "KR": 13,
+   "TW": 4
   }
  },
  {
@@ -779,26 +820,26 @@
   }
  },
  {
-  "event_id": 2326,
-  "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
-  "description": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T21:28:39+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3704,
+  "title": "China warns of global economic chaos over US chip law",
+  "description": "China warns of global economic chaos over US chip law（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-25T22:01:20+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "CU"
+   "CN"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-    "fact": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "fact": "China warns of global economic chaos over US chip law",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -816,91 +857,14 @@
   }
  },
  {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
+  "event_id": 3740,
+  "title": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
+  "description": "Kuba: Der Präsident, der nur wenig zu befürchten hat（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T17:14:28+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "economics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 3,
-  "source_countries": {
-   "QA": 3
-  }
- },
- {
-  "event_id": 2335,
-  "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-  "description": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T15:52:57+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "MY"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-    "fact": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
-  }
- },
- {
-  "event_id": 2346,
-  "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-  "description": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T21:49:17+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "CN",
-   "TW"
+   "DE"
   ],
   "organizations": [],
   "individuals": [],
@@ -909,10 +873,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/trump-snubs-ai-chip-curbs-calls-taiwan-part-of-china-whats-behind-it?traffic_source=rss",
-    "fact": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-    "lang": "en",
-    "source": "Al Jazeera",
+    "url": "https://www.sueddeutsche.de/politik/kuba-praesident-miguel-diaz-canel-raul-castro-li.3602209",
+    "fact": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
     "status": "reported"
    }
   ],
@@ -926,16 +890,16 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "QA": 1
+   "DE": 1
   }
  },
  {
-  "event_id": 2349,
-  "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-  "description": "Avalanche kills four soldiers in Indian-administered Kashmir（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T21:01:13+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
+  "event_id": 3690,
+  "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+  "description": "Thousands of Cubans march in Havana to oppose U.S. attack（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T14:58:52+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
   "countries": [
    "IN"
   ],
@@ -946,10 +910,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/avalanche-kills-four-soldiers-in-indian-administered-kashmir?traffic_source=rss",
-    "fact": "Avalanche kills four soldiers in Indian-administered Kashmir",
+    "url": "https://www.thehindu.com/news/international/thousands-of-cubans-march-in-havana-to-oppose-us-attack/article71867181.ece",
+    "fact": "Thousands of Cubans march in Havana to oppose U.S. attack",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -963,18 +927,56 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "QA": 1
+   "IN": 1
   }
  },
  {
-  "event_id": 2316,
-  "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-  "description": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T13:53:47+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 1490,
+  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+  "description": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T00:11:47+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+    "fact": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 7,
+  "source_countries": {
+   "IN": 7
+  }
+ },
+ {
+  "event_id": 3737,
+  "title": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+  "description": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T05:32:54+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "AU"
+   "CN"
   ],
   "organizations": [],
   "individuals": [],
@@ -983,10 +985,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-    "fact": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-    "lang": "en",
-    "source": "The Guardian",
+    "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-li.3593852",
+    "fact": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
     "status": "reported"
    }
   ],
@@ -1000,33 +1002,31 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "DE": 1
   }
  },
  {
-  "event_id": 1819,
-  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-  "description": "Sudan hits out at Ethiopia over RSF cross-border attacks（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T08:38:49+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
+  "event_id": 3675,
+  "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+  "description": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T13:27:58+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
   "countries": [
-   "CD",
-   "ET",
-   "NG",
-   "SD"
+   "CU",
+   "IR"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "diplomacy",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-    "fact": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
+    "fact": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
     "lang": "en",
-    "source": "France 24",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -1038,19 +1038,92 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 2,
+  "article_count": 1,
   "source_countries": {
-   "FR": 1,
-   "GB": 1
+   "IN": 1
   }
  },
  {
-  "event_id": 2303,
-  "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-  "description": "Democrats push war powers measure after Trump's strikes on Cuba（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T09:41:10+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
+  "event_id": 3679,
+  "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+  "description": "One dead in California gurdwara shooting; police say altercation hours before attack（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T10:29:20+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
+    "fact": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 3677,
+  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+  "description": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T11:59:08+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "MY"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
+    "fact": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 3668,
+  "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+  "description": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T22:41:51+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "ME",
   "countries": [
    "CU"
   ],
@@ -1061,82 +1134,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-    "fact": "Democrats push war powers measure after Trump's strikes on Cuba",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 2317,
-  "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-  "description": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T12:57:00+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-    "fact": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 2337,
-  "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-  "description": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:08:44+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "QA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
-    "fact": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+    "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+    "fact": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
     "lang": "en",
     "source": "Al Jazeera",
     "status": "reported"
@@ -1156,126 +1155,13 @@
   }
  },
  {
-  "event_id": 2330,
-  "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-  "description": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T16:56:50+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
+  "event_id": 3691,
+  "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+  "description": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T14:57:57+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
   "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-    "fact": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 2340,
-  "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-  "description": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:43:25+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "CU",
-   "IR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-    "fact": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 2,
-  "source_countries": {
-   "QA": 2
-  }
- },
- {
-  "event_id": 2353,
-  "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
-  "description": "Cristiano Ronaldo urges world leaders to ‘stop the wars’（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T19:34:46+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "QA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cristiano-ronaldo-urges-world-leaders-to-stop-the-wars?traffic_source=rss",
-    "fact": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
-  }
- },
- {
-  "event_id": 1307,
-  "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-  "description": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T20:18:18+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU",
    "CU"
   ],
   "organizations": [],
@@ -1285,10 +1171,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-    "fact": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
+    "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
+    "fact": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -1300,9 +1186,123 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 2,
+  "article_count": 1,
   "source_countries": {
-   "GB": 2
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 1493,
+  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-28T23:53:23+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU",
+   "FR",
+   "IN",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 5,
+  "source_countries": {
+   "IN": 5
+  }
+ },
+ {
+  "event_id": 3676,
+  "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+  "description": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T12:36:45+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+    "fact": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 3752,
+  "title": "El Nino drives extreme weather worldwide and could bring record heat in 2027",
+  "description": "El Nino drives extreme weather worldwide and could bring record heat in 2027（來源：RFI (English)，原文語言：en）",
+  "started_at": "2026-12-29T09:20:24+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/en/environment/20261229-el-nino-watch-the-impacts-around-the-world-this-week",
+    "fact": "El Nino drives extreme weather worldwide and could bring record heat in 2027",
+    "lang": "en",
+    "source": "RFI (English)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
   }
  }
 ]

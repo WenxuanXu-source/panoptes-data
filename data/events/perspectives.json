@@ -1,5 +1,229 @@
 [
  {
+  "event_id": 1313,
+  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "by_country": {
+   "FR": [
+    {
+     "source": "RFI (English)",
+     "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "GB": [
+    {
+     "source": "BBC News (Europe)",
+     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "The Ukraine war is intensifying, expanding and stuck",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Georgia's surrogacy industry is booming but at what cost?",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "by_country": {
+   "DE": [
+    {
+     "source": "Süddeutsche Zeitung",
+     "title": "US-Angriff auf Kuba: Warum China beharrlich zu Kuba hält",
+     "lang": "de",
+     "verification": "reported"
+    },
+    {
+     "source": "n-tv.de",
+     "title": "Fatales Signal an China?: Warum der Kuba-Angriff Taiwan gefährlich werden könnte",
+     "lang": "de",
+     "verification": "reported"
+    },
+    {
+     "source": "Zeit Online (Politik)",
+     "title": "Taiwan: Taiwan weist Äußerungen Trumps über Zugehörigkeit zu China zurück",
+     "lang": "de",
+     "verification": "reported"
+    }
+   ],
+   "GB": [
+    {
+     "source": "The Economist (International)",
+     "title": "Donald Trump picks the wrong trade fight with China",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "Taking Taiwan’s democracy hostage",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "CH": [
+    {
+     "source": "WHO",
+     "title": "SARS outbreak contained worldwide",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "by_country": {
+   "GB": [
+    {
+     "source": "The Guardian",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "BBC News",
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "FR": [
+    {
+     "source": "RFI (English)",
+     "title": "Ousted Bangladesh PM Hasina says blocked from returning home",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "RFI (Français)",
+     "title": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
+     "lang": "fr",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "by_country": {
+   "KR": [
+    {
+     "source": "The Korea Times",
+     "title": "WEDNESDAY, Dec. 30, 2026",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "自由時報",
+     "title": "批空襲古巴「魯莽」 民主黨預告下週提案限制總統軍事權力",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "古巴行動范斯神隱 川普：他完全不反對空襲",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "不想淪馬杜羅第二 古巴前總統勞爾交代：美若入侵就殺了我  以免被活捉",
+     "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
   "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 5,
@@ -29,19 +253,19 @@
    "GB": [
     {
      "source": "The Economist (International)",
-     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "title": "China is backing Russia’s war to keep America distracted, says Kaja Kallas",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "Hurricane Trump threatens to blow China off course",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
      "title": "A UN vote on Palestine underlines America’s weakening clout",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "China is backing Russia’s war to keep America distracted, says Kaja Kallas",
      "lang": "en",
      "verification": "reported"
     }
@@ -63,120 +287,6 @@
   }
  },
  {
-  "event_id": 1313,
-  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "GB": [
-    {
-     "source": "BBC News (Europe)",
-     "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "The Ukraine war is intensifying, expanding and stuck",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "FR": [
-    {
-     "source": "France 24",
-     "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Georgia's surrogacy industry is booming but at what cost?",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "GB": [
-    {
-     "source": "The Economist (International)",
-     "title": "Donald Trump picks the wrong trade fight with China",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "Taking Taiwan’s democracy hostage",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "Australia prepares for a lonelier, harsher world",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "CH": [
-    {
-     "source": "WHO",
-     "title": "SARS outbreak contained worldwide",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "n-tv.de",
-     "title": "Fatales Signal an China?: Warum der Kuba-Angriff Taiwan gefährlich werden könnte",
-     "lang": "de",
-     "verification": "reported"
-    },
-    {
-     "source": "Zeit Online (Politik)",
-     "title": "Taiwan: Taiwan weist Äußerungen Trumps über Zugehörigkeit zu China zurück",
-     "lang": "de",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
   "event_id": 1366,
   "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
   "importance": 5,
@@ -192,7 +302,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
      "lang": "en",
      "verification": "reported"
     },
@@ -228,35 +338,6 @@
   }
  },
  {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "US": [
-    {
-     "source": "The Washington Post (World)",
-     "title": "Taiwan admonishes Trump for reference to island as part of China",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Axios",
-     "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The New York Times (World)",
-     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
   "event_id": 2055,
   "title": "Russia targeting U.K. banks could impact Americans, experts warn",
   "importance": 5,
@@ -279,6 +360,35 @@
     {
      "source": "CBS News",
      "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "by_country": {
+   "US": [
+    {
+     "source": "The Washington Post (World)",
+     "title": "Taiwan admonishes Trump for reference to island as part of China",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Axios",
+     "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The New York Times (World)",
+     "title": "Trump’s Strike on Cuba Could Embolden China on Taiwan",
      "lang": "en",
      "verification": "reported"
     }
@@ -372,30 +482,24 @@
    "KR": [
     {
      "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "No S. Korean casualties reported in Cuba after U.S. strikes; concerns grow over possible price hikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "U.S. strike on Cuba expected to have limited impact on S. Korean companies: gov't",
+     "title": "S. Korea issues travel alert for all of Cuba amid U.S. strike",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
      "lang": "en",
      "verification": "reported"
     }
    ],
    "TW": [
-    {
-     "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
-     "lang": "zh",
-     "verification": "reported"
-    },
     {
      "source": "自由時報",
      "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
@@ -405,6 +509,12 @@
     {
      "source": "自由時報",
      "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
     }
@@ -427,57 +537,14 @@
     },
     {
      "source": "The New York Times (World)",
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
+     "title": "Here’s the latest.",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The New York Times (World)",
-     "title": "Here’s the latest.",
+     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
      "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "WEDNESDAY, Dec. 30, 2026",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "Taipei Times",
-     "title": "India and Taiwan’s FTA ambitions",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "古巴前總統勞爾卡斯楚傳指示家人　若美軍欲活捉便殺死他",
-     "lang": "zh",
      "verification": "reported"
     }
    ]
@@ -513,43 +580,14 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
+     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
      "lang": "zh",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:16:08.067536+08:00",
-  "by_country": {
-   "RU": [
-    {
-     "source": "TASS",
-     "title": "Europeans ‘bending over backwards’ to derail Ukraine talks — Russian senior diplomat",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "TASS",
-     "title": "Ukrainian strikes kill 18 civilians, injure 125 others over past week — diplomat",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "TASS",
-     "title": "Short on missiles, Ukrainian aircraft use cannons against Russia's drones — expert",
-     "lang": "en",
      "verification": "reported"
     }
    ]

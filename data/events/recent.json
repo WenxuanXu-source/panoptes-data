@@ -1,23 +1,155 @@
 [
  {
-  "event_id": 2292,
-  "title": "How Canada is turning its cultural hits into a soft power play",
-  "description": "How Canada is turning its cultural hits into a soft power play（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T08:08:40+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3668,
+  "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+  "description": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T22:41:51+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/whats-driving-marco-rubio-mastermind-behind-us-strike-on-cuba?traffic_source=rss",
+    "fact": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3669,
+  "title": "South Africa beat England by 191 runs in second Test to level the series",
+  "description": "South Africa beat England by 191 runs in second Test to level the series（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T22:39:27+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "ME",
+  "countries": [
+   "ZA"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/sports/2026/12/29/south-africa-beat-england-by-191-runs-in-second-test-to-level-the-series?traffic_source=rss",
+    "fact": "South Africa beat England by 191 runs in second Test to level the series",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2351,
+  "title": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+  "description": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-29T19:55:12+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "ME",
+  "countries": [
+   "ET",
+   "SD"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss",
+    "fact": "Why has Sudan’s army accused Ethiopia of supporting rebel RSF?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 3670,
+  "title": "From wildfires to floods: The growing cost of the climate crisis",
+  "description": "From wildfires to floods: The growing cost of the climate crisis（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T22:49:26+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "CA"
+   "GB"
+  ],
+  "category": "economics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261229-from-wildfires-to-floods-the-growing-cost-of-the-climate-crisis",
+    "fact": "From wildfires to floods: The growing cost of the climate crisis",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3671,
+  "title": "Crans-Montana fire: One year on, survivors struggle to rebuild",
+  "description": "Crans-Montana fire: One year on, survivors struggle to rebuild（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T22:46:42+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "CH",
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261229-crans-montana-fire-one-year-on-survivors-struggle-to-rebuild",
+    "fact": "Crans-Montana fire: One year on, survivors struggle to rebuild",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3672,
+  "title": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
+  "description": "Several dead as powerful storm hits U.S. East Coast with rain and snow（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T11:13:37+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
   ],
   "category": "energy",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-    "fact": "How Canada is turning its cultural hits into a soft power play",
+    "url": "https://www.thehindu.com/news/international/several-dead-as-powerful-storm-hits-east-coast-with-rain-and-snow/article71867329.ece",
+    "fact": "Several dead as powerful storm hits U.S. East Coast with rain and snow",
     "lang": "en",
-    "source": "BBC News",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -26,24 +158,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2293,
-  "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-  "description": "El Niño-linked heatwave in Bolivia kills 13, president says（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-27T21:34:38+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
+  "event_id": 3673,
+  "title": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report",
+  "description": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T13:40:40+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
   "countries": [
-   "BO"
+   "BD"
   ],
-  "category": "politics",
+  "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
-    "fact": "El Niño-linked heatwave in Bolivia kills 13, president says",
+    "url": "https://www.thehindu.com/news/international/former-bangladesh-captain-mashrafe-mortaza-arrested-in-dhaka-report/article71867579.ece",
+    "fact": "Former Bangladesh captain Mashrafe Mortaza arrested in Dhaka: Report",
     "lang": "en",
-    "source": "BBC News",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -52,24 +184,344 @@
   "article_count": 1
  },
  {
-  "event_id": 2294,
-  "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-  "description": "Funeral held for Hezbollah commander killed in Israeli strike（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T01:51:10+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
+  "event_id": 3674,
+  "title": "Three global developments to watch in 2027",
+  "description": "Three global developments to watch in 2027（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T13:36:01+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
   "countries": [
-   "IL"
+   "IN"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/the-view-from-india-three-global-developments-to-watch-in-2027/article71864855.ece",
+    "fact": "Three global developments to watch in 2027",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3675,
+  "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+  "description": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T13:27:58+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU",
+   "IR"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
+    "fact": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3676,
+  "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+  "description": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T12:36:45+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CN"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
+    "fact": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3677,
+  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+  "description": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T11:59:08+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "MY"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
+    "fact": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3678,
+  "title": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
+  "description": "Flight disruptions ripple across the Americas after U.S. attack on Cuba（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T11:12:19+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/flight-disruptions-ripple-across-the-americas-after-us-attack-on-cuba/article71866558.ece",
+    "fact": "Flight disruptions ripple across the Americas after U.S. attack on Cuba",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3679,
+  "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+  "description": "One dead in California gurdwara shooting; police say altercation hours before attack（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T10:29:20+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/california-sikh-gurudwara-shooting-death-police-updates/article71867279.ece",
+    "fact": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3680,
+  "title": "ICJ 2026: verdicts, opinions and pending disputes",
+  "description": "ICJ 2026: verdicts, opinions and pending disputes（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T06:43:43+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "EC",
+   "IL",
+   "IR",
+   "MM",
+   "UA"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/icj-2026-verdicts-opinions-and-pending-disputes/article71865563.ece",
+    "fact": "ICJ 2026: verdicts, opinions and pending disputes",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3681,
+  "title": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
+  "description": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T05:41:55+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "NG"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/nigeria-gunman-attack-death-toll-updates-december-29-2026/article71866559.ece",
+    "fact": "Attack by gunmen kills at least 18 people in northwestern Nigeria, lawmaker and residents say",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3682,
+  "title": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
+  "description": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T21:50:05+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "BD"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/sheikh-hasina-condemns-killings-of-awami-league-activists-blames-bangladesh-security-forces/article71868965.ece",
+    "fact": "Sheikh Hasina condemns killings of Awami League activists; blames Bangladesh security forces",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1493,
+  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-28T23:53:23+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU",
+   "FR",
+   "IN",
+   "US"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 5
+ },
+ {
+  "event_id": 3683,
+  "title": "Truck crash kills at least 41 in Nigeria",
+  "description": "Truck crash kills at least 41 in Nigeria（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T16:27:11+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "NG"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/truck-crash-kills-at-least-41-in-nigeria/article71868066.ece",
+    "fact": "Truck crash kills at least 41 in Nigeria",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3684,
+  "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+  "description": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T15:35:56+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "BD"
+  ],
+  "category": "trade",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/national/trade-resumes-at-south-bengals-border-land-ports-day-after-hasinas-failed-bid-to-return-to-bangladesh/article71867721.ece",
+    "fact": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3685,
+  "title": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
+  "description": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T15:33:30+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
   ],
   "category": "politics",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "fact": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "url": "https://www.thehindu.com/videos/trumps-cuba-strikes-a-dangerous-violation-of-sovereignty-the-hindu-editorial/article71867881.ece",
+    "fact": "Trump’s Cuba strikes: A dangerous violation of sovereignty | The Hindu Editorial",
     "lang": "en",
-    "source": "BBC News",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -78,50 +530,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2295,
-  "title": "Putin admits Russian cruise missile entered Finnish airspace",
-  "description": "Putin admits Russian cruise missile entered Finnish airspace（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T04:03:17+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
+  "event_id": 3686,
+  "title": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
+  "description": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T15:09:31+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
   "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss",
-    "fact": "Putin admits Russian cruise missile entered Finnish airspace",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2296,
-  "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-  "description": "Organisers detained after 21 die at Tiakola concert crush in Cameroon（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T09:13:42+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CM"
+   "BD"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
-    "fact": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+    "url": "https://www.thehindu.com/news/international/bangladesh-continues-to-witness-political-violence-after-sheikh-hasinas-failed-bid-to-return-home/article71867480.ece",
+    "fact": "Bangladesh continues to witness political violence after Sheikh Hasina's failed bid to return home",
     "lang": "en",
-    "source": "BBC News",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -130,11 +556,298 @@
   "article_count": 1
  },
  {
-  "event_id": 2516,
-  "title": "Remember the Maine",
-  "description": "Remember the Maine（來源：The Atlantic，原文語言：en）",
-  "started_at": "2026-12-29T06:59:32+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3687,
+  "title": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+  "description": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T15:02:51+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/cuba-breaks-off-diplomatic-ties-with-us-foreign-minister/article71867160.ece",
+    "fact": "Cuba breaks off diplomatic ties with U.S.: Foreign Minister",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3688,
+  "title": "UN Security Council to hold emergency meeting on Cuba on December 29",
+  "description": "UN Security Council to hold emergency meeting on Cuba on December 29（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T14:59:49+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/un-security-council-to-hold-emergency-meeting-on-cuba-on-december-29/article71867176.ece",
+    "fact": "UN Security Council to hold emergency meeting on Cuba on December 29",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3689,
+  "title": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+  "description": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T14:59:07+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/us-hits-cuban-military-plant-that-officials-said-in-april-made-fuel-saving-stoves-repaired-fishing-boats/article71867367.ece",
+    "fact": "U.S. hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3690,
+  "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+  "description": "Thousands of Cubans march in Havana to oppose U.S. attack（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T14:58:52+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/thousands-of-cubans-march-in-havana-to-oppose-us-attack/article71867181.ece",
+    "fact": "Thousands of Cubans march in Havana to oppose U.S. attack",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3691,
+  "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+  "description": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T14:57:57+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
+    "fact": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3692,
+  "title": "Daily Quiz: On the Cuban revolution",
+  "description": "Daily Quiz: On the Cuban revolution（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T14:52:56+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/quiz-on-cuban-revolution-rocky-relationship-with-us/article71867742.ece",
+    "fact": "Daily Quiz: On the Cuban revolution",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1490,
+  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+  "description": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-29T00:11:47+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "SA",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
+    "fact": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 7
+ },
+ {
+  "event_id": 3693,
+  "title": "Trump turns into a Cuban heel",
+  "description": "Trump turns into a Cuban heel（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-29T13:20:00+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "OC",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/north-america/trump-turns-into-a-cuban-heel-20261229-p61p6f.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Trump turns into a Cuban heel",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3694,
+  "title": "When does the 2027 Social Security COLA start? See the dates.",
+  "description": "When does the 2027 Social Security COLA start? See the dates.（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T22:36:29+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/social-security-2027-cola-payment-dates/",
+    "fact": "When does the 2027 Social Security COLA start? See the dates.",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3695,
+  "title": "Tips for caring for your parents from afar",
+  "description": "Tips for caring for your parents from afar（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T22:43:32+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/tips-for-caring-for-your-parents-from-afar/",
+    "fact": "Tips for caring for your parents from afar",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3696,
+  "title": "Simple ways to set yourself up for nutritional success in 2027",
+  "description": "Simple ways to set yourself up for nutritional success in 2027（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T22:37:06+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/simple-ways-to-set-yourself-up-for-nutritional-success-in-2027/",
+    "fact": "Simple ways to set yourself up for nutritional success in 2027",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3697,
+  "title": "Incoming House Armed Services chair sees ‘no justification’ for Cuba strikes",
+  "description": "Incoming House Armed Services chair sees ‘no justification’ for Cuba strikes（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T22:58:24+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "NA",
   "countries": [
    "CU"
@@ -144,10 +857,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theatlantic.com/ideas/2026/12/cuba-maine/689988/?utm_source=feed",
-    "fact": "Remember the Maine",
+    "url": "https://thehill.com/homenews/house/6305692-adam-smith-house-democrats-us-cuba-strikes-criticism/",
+    "fact": "Incoming House Armed Services chair sees ‘no justification’ for Cuba strikes",
     "lang": "en",
-    "source": "The Atlantic",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -156,24 +869,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2297,
-  "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-  "description": "Record Himalayan snow and rain raises threat of avalanches and landslides（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T06:37:54+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3698,
+  "title": "The overlooked early signs of a heart attack, according to cardiologists",
+  "description": "The overlooked early signs of a heart attack, according to cardiologists（來源：The i Paper，原文語言：en）",
+  "started_at": "2026-12-29T22:52:34+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
    "GB"
   ],
-  "category": "society",
-  "importance": 2,
+  "category": "military",
+  "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "fact": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+    "url": "https://inews.co.uk/news/overlooked-early-signs-heart-attack-according-to-cardiologists-5014771",
+    "fact": "The overlooked early signs of a heart attack, according to cardiologists",
     "lang": "en",
-    "source": "BBC News",
+    "source": "The i Paper",
     "status": "reported"
    }
   ],
@@ -182,24 +895,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2298,
-  "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-  "description": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-27T16:33:11+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3699,
+  "title": "I met Cuba’s leader – he’s defensive and blames the US for everything",
+  "description": "I met Cuba’s leader – he’s defensive and blames the US for everything（來源：The i Paper，原文語言：en）",
+  "started_at": "2026-12-29T22:55:06+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
    "CU"
   ],
   "category": "politics",
-  "importance": 2,
+  "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "fact": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "url": "https://inews.co.uk/news/world/i-met-cubas-leader-hes-defensive-blames-us-for-everything-5012853",
+    "fact": "I met Cuba’s leader – he’s defensive and blames the US for everything",
     "lang": "en",
-    "source": "BBC News",
+    "source": "The i Paper",
     "status": "reported"
    }
   ],
@@ -208,11 +921,11 @@
   "article_count": 1
  },
  {
-  "event_id": 2299,
-  "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-  "description": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T03:00:14+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3700,
+  "title": "10 ‘grey swans’ for markets in 2027",
+  "description": "10 ‘grey swans’ for markets in 2027（來源：Financial Times，原文語言：en）",
+  "started_at": "2026-12-29T13:00:12+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
    "GB"
@@ -222,10 +935,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo?at_medium=RSS&at_campaign=rss",
-    "fact": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "url": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+    "fact": "10 ‘grey swans’ for markets in 2027",
     "lang": "en",
-    "source": "BBC News",
+    "source": "Financial Times",
     "status": "reported"
    }
   ],
@@ -234,24 +947,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2300,
-  "title": "Historic Paris BHV department store closes after 170 years",
-  "description": "Historic Paris BHV department store closes after 170 years（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T00:09:39+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3701,
+  "title": "Al Jazeera network banned from operating in Pakistan",
+  "description": "Al Jazeera network banned from operating in Pakistan（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-26T15:05:51+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "FR"
+   "PK"
   ],
   "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "fact": "Historic Paris BHV department store closes after 170 years",
+    "url": "https://www.bbc.co.uk/news/articles/cqz00rxr929lo?at_medium=RSS&at_campaign=rss",
+    "fact": "Al Jazeera network banned from operating in Pakistan",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -260,24 +973,50 @@
   "article_count": 1
  },
  {
-  "event_id": 2301,
-  "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-  "description": "Scores injured as pro-Netanyahu protesters clash with Israeli police（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-27T17:13:58+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3702,
+  "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+  "description": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-28T11:37:58+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "IL"
+   "SG"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "fact": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "lang": "en",
+    "source": "BBC News (Asia)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3703,
+  "title": "Japan's defence minister admits failures over soldier's death",
+  "description": "Japan's defence minister admits failures over soldier's death（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-26T13:10:00+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "JP"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "fact": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "url": "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&at_campaign=rss",
+    "fact": "Japan's defence minister admits failures over soldier's death",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -286,50 +1025,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2302,
-  "title": "How we got here: 7 moments that explain US-Cuba relations",
-  "description": "How we got here: 7 moments that explain US-Cuba relations（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T03:52:02+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3704,
+  "title": "China warns of global economic chaos over US chip law",
+  "description": "China warns of global economic chaos over US chip law（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-25T22:01:20+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
-    "fact": "How we got here: 7 moments that explain US-Cuba relations",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2303,
-  "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-  "description": "Democrats push war powers measure after Trump's strikes on Cuba（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T09:41:10+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
+   "CN"
   ],
   "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
-    "fact": "Democrats push war powers measure after Trump's strikes on Cuba",
+    "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "fact": "China warns of global economic chaos over US chip law",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -338,76 +1051,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2304,
-  "title": "Bombs and severed ties: What's next after US strikes on Cuba?",
-  "description": "Bombs and severed ties: What's next after US strikes on Cuba?（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T09:01:47+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3705,
+  "title": "Chinese trail runner stripped of 100km title over missing cable",
+  "description": "Chinese trail runner stripped of 100km title over missing cable（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-29T14:36:14+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/videos/c6n88rgk1e30o?at_medium=RSS&at_campaign=rss",
-    "fact": "Bombs and severed ties: What's next after US strikes on Cuba?",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2305,
-  "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-  "description": "Cuban drone pictures shared by US 'underwhelming' - analyst（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T22:47:15+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
-    "fact": "Cuban drone pictures shared by US 'underwhelming' - analyst",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2306,
-  "title": "Why has the US launched an attack on Cuba?",
-  "description": "Why has the US launched an attack on Cuba?（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T22:19:07+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
+   "CN"
   ],
   "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
-    "fact": "Why has the US launched an attack on Cuba?",
+    "url": "https://www.bbc.co.uk/news/articles/ckvgg58j8rxqo?at_medium=RSS&at_campaign=rss",
+    "fact": "Chinese trail runner stripped of 100km title over missing cable",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -416,24 +1077,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2307,
-  "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
-  "description": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T10:49:28+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3706,
+  "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+  "description": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-28T18:58:53+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "CU"
+   "BD"
   ],
-  "category": "military",
+  "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
-    "fact": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+    "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+    "fact": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -442,79 +1103,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2308,
-  "title": "Why has the US struck Cuba and what do we know so far?",
-  "description": "Why has the US struck Cuba and what do we know so far?（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T13:18:53+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3707,
+  "title": "Indian-administered Kashmir sees heaviest snowfall in a decade",
+  "description": "Indian-administered Kashmir sees heaviest snowfall in a decade（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-28T18:32:44+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "fact": "Why has the US struck Cuba and what do we know so far?",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1819,
-  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-  "description": "Sudan hits out at Ethiopia over RSF cross-border attacks（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T08:38:49+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CD",
-   "ET",
-   "NG",
-   "SD"
-  ],
-  "category": "diplomacy",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks",
-    "fact": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 2309,
-  "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
-  "description": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-27T08:03:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
+   "IN"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
-    "fact": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "url": "https://www.bbc.co.uk/news/videos/cqj9914kk88ko?at_medium=RSS&at_campaign=rss",
+    "fact": "Indian-administered Kashmir sees heaviest snowfall in a decade",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -523,11 +1129,11 @@
   "article_count": 1
  },
  {
-  "event_id": 2310,
-  "title": "Korean food is having a global moment - but is struggling at home",
-  "description": "Korean food is having a global moment - but is struggling at home（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-27T07:05:52+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3708,
+  "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+  "description": "South Korea's 'divorce of the century' closes as court confirms $700m settlement（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-24T11:20:17+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
    "KR"
@@ -537,10 +1143,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
-    "fact": "Korean food is having a global moment - but is struggling at home",
+    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "fact": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -549,50 +1155,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2311,
-  "title": "Serbia's student-led movement declares victory in presidential election",
-  "description": "Serbia's student-led movement declares victory in presidential election（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T11:10:33+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3709,
+  "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+  "description": "Singapore bus driver shot dead by police after dramatic expressway chase（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-24T12:06:39+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "RS"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "fact": "Serbia's student-led movement declares victory in presidential election",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2312,
-  "title": "One dead and five injured after California Sikh temple shooting",
-  "description": "One dead and five injured after California Sikh temple shooting（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T22:27:41+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
+   "SG"
   ],
   "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-    "fact": "One dead and five injured after California Sikh temple shooting",
+    "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
+    "fact": "Singapore bus driver shot dead by police after dramatic expressway chase",
     "lang": "en",
-    "source": "BBC News",
+    "source": "BBC News (Asia)",
     "status": "reported"
    }
   ],
@@ -601,757 +1181,128 @@
   "article_count": 1
  },
  {
-  "event_id": 2532,
-  "title": "Can Americans Still Talk About History?",
-  "description": "Can Americans Still Talk About History?（來源：The Atlantic，原文語言：en）",
-  "started_at": "2026-12-29T21:00:00+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "history",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theatlantic.com/podcasts/2026/12/can-americans-still-talk-about-history/689903/?utm_source=feed",
-    "fact": "Can Americans Still Talk About History?",
-    "lang": "en",
-    "source": "The Atlantic",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2313,
-  "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-  "description": "Ukrainian pilot among four killed in plane crash near Nigerian airport（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T21:52:30+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 3710,
+  "title": "Indian courts have more than 50 million pending cases - can AI help?",
+  "description": "Indian courts have more than 50 million pending cases - can AI help?（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-28T08:20:31+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
-  "countries": [
-   "UA"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
-    "fact": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2314,
-  "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-  "description": "Pope welcomes Chow Chow puppy Max to Vatican（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-29T19:19:52+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss",
-    "fact": "Pope welcomes Chow Chow puppy Max to Vatican",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2315,
-  "title": "Japan executes man who stabbed 19 people to death in a care home",
-  "description": "Japan executes man who stabbed 19 people to death in a care home（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-28T15:15:27+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "JP"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
-    "fact": "Japan executes man who stabbed 19 people to death in a care home",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2316,
-  "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-  "description": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T13:53:47+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-    "fact": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2317,
-  "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-  "description": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T12:57:00+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/29/extremely-dangerous-drug-cocktail-happy-water-seized-for-first-time-australia-ntwnfb",
-    "fact": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2318,
-  "title": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
-  "description": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T17:24:16+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-    "fact": "Widespread power outages in Victorian tourism hotspots as bushfire danger makes way for wild winds",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2319,
-  "title": "UK electric car charger rollout slows for second year in a row",
-  "description": "UK electric car charger rollout slows for second year in a row（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T22:00:53+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/environment/2026/dec/29/uk-electric-car-charger-rollout-ev-sales-targets",
-    "fact": "UK electric car charger rollout slows for second year in a row",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2320,
-  "title": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
-  "description": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T21:55:27+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/technology/2026/dec/29/coroner-urges-action-on-harmful-algorithms-after-death-of-girl-14",
-    "fact": "Coroner urges action on ‘harmful algorithms’ after death of girl, 14, by suicide",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2321,
-  "title": "People aged 65 and over projected to outnumber children in UK next year for first time",
-  "description": "People aged 65 and over projected to outnumber children in UK next year for first time（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T21:01:56+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/business/2026/dec/29/65s-and-over-projected-to-outnumber-children-uk-next-year-for-first-time",
-    "fact": "People aged 65 and over projected to outnumber children in UK next year for first time",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2322,
-  "title": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
-  "description": "Suspension of refugee family reunions cost my girl her life, says UK-based father（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T21:00:54+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/uk-news/2026/dec/29/suspension-of-refugee-family-reunions-cost-my-girl-her-life-father",
-    "fact": "Suspension of refugee family reunions cost my girl her life, says UK-based father",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2323,
-  "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-  "description": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T20:04:52+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "science",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
-    "fact": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2324,
-  "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-  "description": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T19:00:51+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
-    "fact": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2325,
-  "title": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
-  "description": "Odd man out? Vance keeps low profile over Trump’s Cuba attack（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T18:00:48+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
-    "fact": "Odd man out? Vance keeps low profile over Trump’s Cuba attack",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2326,
-  "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
-  "description": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T21:28:39+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/29/us-allies-response-cuba-attack-divided-wary-diplomatic-offence-analysis",
-    "fact": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2327,
-  "title": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
-  "description": "Woman fatally shot by Oregon police officer was unarmed, authorities say（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T22:19:13+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/woman-fatally-shot-oregon-police-unarmed",
-    "fact": "Woman fatally shot by Oregon police officer was unarmed, authorities say",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1307,
-  "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-  "description": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T20:18:18+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU",
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-    "fact": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 2328,
-  "title": "Misinformation quickly circulates online in hours after US attack on Cuba",
-  "description": "Misinformation quickly circulates online in hours after US attack on Cuba（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T21:00:54+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba",
-    "fact": "Misinformation quickly circulates online in hours after US attack on Cuba",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2329,
-  "title": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-  "description": "Experts and officials question what’s next after Trump’s strikes on Cuba（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T21:00:54+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba",
-    "fact": "Experts and officials question what’s next after Trump’s strikes on Cuba",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2330,
-  "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-  "description": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T16:56:50+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-    "fact": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2331,
-  "title": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-  "description": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T19:09:31+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "CU",
-   "FI"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks",
-    "fact": "First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2332,
-  "title": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-  "description": "Britain cannot support US strike on Cuba, Foreign Secretary says（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T19:23:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "CU",
-   "GB"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/britain-cannot-support-us-strike-on-cuba-foreign-secretary-says?traffic_source=rss",
-    "fact": "Britain cannot support US strike on Cuba, Foreign Secretary says",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2333,
-  "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-  "description": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T15:39:20+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "IL",
-   "PS"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-    "fact": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2495,
-  "title": "Our Best Profiles of 2026",
-  "description": "Our Best Profiles of 2026（來源：Foreign Policy，原文語言：en）",
-  "started_at": "2026-12-25T21:00:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers/",
-    "fact": "Our Best Profiles of 2026",
-    "lang": "en",
-    "source": "Foreign Policy",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2334,
-  "title": "Children in Yemen’s Sanaa live in fear of going to school",
-  "description": "Children in Yemen’s Sanaa live in fear of going to school（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T15:42:50+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "YE"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-    "fact": "Children in Yemen’s Sanaa live in fear of going to school",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2335,
-  "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-  "description": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T15:52:57+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "MY"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-    "fact": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2336,
-  "title": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-  "description": "Salva Kiir seeks to extend 15-year rule in South Sudan election（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:05:38+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "SD",
-   "SS"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/salva-kiir-seeks-to-extend-15-year-rule-in-south-sudan-election?traffic_source=rss",
-    "fact": "Salva Kiir seeks to extend 15-year rule in South Sudan election",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2337,
-  "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-  "description": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:08:44+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "QA"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
-    "fact": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2338,
-  "title": "Seven killed as ethnic violence flares in India’s Manipur",
-  "description": "Seven killed as ethnic violence flares in India’s Manipur（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:17:09+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
   "countries": [
    "IN"
   ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+    "fact": "Indian courts have more than 50 million pending cases - can AI help?",
+    "lang": "en",
+    "source": "BBC News (Asia)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3711,
+  "title": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
+  "description": "Why Sheikh Hasina's attempt to return is dividing Bangladesh（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-28T19:38:57+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "BD"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+    "fact": "Why Sheikh Hasina's attempt to return is dividing Bangladesh",
+    "lang": "en",
+    "source": "BBC News (Asia)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3712,
+  "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+  "description": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-27T07:06:43+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+    "fact": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+    "lang": "en",
+    "source": "BBC News (Asia)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3713,
+  "title": "Cockroaches, memes and cricket: What got India talking in 2026",
+  "description": "Cockroaches, memes and cricket: What got India talking in 2026（來源：BBC News (Asia)，原文語言：en）",
+  "started_at": "2026-12-26T10:46:24+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "IN"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss",
+    "fact": "Cockroaches, memes and cricket: What got India talking in 2026",
+    "lang": "en",
+    "source": "BBC News (Asia)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3714,
+  "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+  "description": "Small boat arrivals fell in 2026 - what might be behind the drop?（來源：BBC News (Europe)，原文語言：en）",
+  "started_at": "2026-12-29T13:48:49+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
-    "fact": "Seven killed as ethnic violence flares in India’s Manipur",
+    "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o?at_medium=RSS&at_campaign=rss",
+    "fact": "Small boat arrivals fell in 2026 - what might be behind the drop?",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "BBC News (Europe)",
     "status": "reported"
    }
   ],
@@ -1360,24 +1311,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2339,
-  "title": "Black Sun, Crusader cross: How far-right symbols spread across borders",
-  "description": "Black Sun, Crusader cross: How far-right symbols spread across borders（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:38:12+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
+  "event_id": 3715,
+  "title": "How posh are YOU according to your suitcase? Whether you favour a trusty Samsonite or a Louis Vuitton holdall says a lot about your status",
+  "description": "How posh are YOU according to your suitcase? Whether you favour a trusty Samsonite or a Louis Vuitton holdall says a lot about your status（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T20:44:02+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
-   "QA"
+   "GB"
   ],
-  "category": "society",
+  "category": "military",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
-    "fact": "Black Sun, Crusader cross: How far-right symbols spread across borders",
+    "url": "https://www.dailymail.com/lifestyle/article-16397765/How-posh-YOU-according-suitcase-you-favour-trusty-Samsonite-Louis-Vuitton-holdall-says-lot-status.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "How posh are YOU according to your suitcase? Whether you favour a trusty Samsonite or a Louis Vuitton holdall says a lot about your status",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "Daily Mail",
     "status": "reported"
    }
   ],
@@ -1386,24 +1337,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2341,
-  "title": "Africa’s cocoa farmers should not foot Europe’s green bill",
-  "description": "Africa’s cocoa farmers should not foot Europe’s green bill（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T18:03:12+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
+  "event_id": 3716,
+  "title": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family",
+  "description": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T22:46:01+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
-   "QA"
+   "GB"
   ],
   "category": "society",
-  "importance": 2,
+  "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/opinions/2026/12/29/africas-cocoa-farmers-should-not-foot-europes-green-bill?traffic_source=rss",
-    "fact": "Africa’s cocoa farmers should not foot Europe’s green bill",
+    "url": "https://www.dailymail.com/sport/formulaone/article-16399021/ralf-schumacher-cora-david-disinheritance.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Ralf Schumacher's ex-wife 'disinherits their son' over his 'gross ingratitude' since his dad came out as gay in latest 'hurtful' row plaguing Michael Schumacher's family",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "Daily Mail",
     "status": "reported"
    }
   ],
@@ -1412,38 +1363,12 @@
   "article_count": 1
  },
  {
-  "event_id": 2342,
-  "title": "Cubans describe shrapnel falling on homes during US attack",
-  "description": "Cubans describe shrapnel falling on homes during US attack（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T18:18:34+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "QA"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/cubans-describe-shrapnel-falling-on-homes-during-us-attack?traffic_source=rss",
-    "fact": "Cubans describe shrapnel falling on homes during US attack",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 2343,
-  "title": "Fight, submit or rise up? What are Cuba’s options after US attack?",
-  "description": "Fight, submit or rise up? What are Cuba’s options after US attack?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T18:41:31+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
+  "event_id": 3717,
+  "title": "After claims Burnham is leaving the 'hard yards' to others... Downing St defends PM only sending a two-line tweet on Cuba crisis and insists he's 'working throughout Xmas period'",
+  "description": "After claims Burnham is leaving the 'hard yards' to others... Downing St defends PM only sending a two-line tweet on Cuba crisis and insists he's 'working throughout Xmas period'（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T22:53:54+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
    "CU"
   ],
@@ -1452,10 +1377,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/fight-submit-or-rise-up-what-are-cubas-options-after-us-attack?traffic_source=rss",
-    "fact": "Fight, submit or rise up? What are Cuba’s options after US attack?",
+    "url": "https://www.dailymail.com/news/article-16399577/After-claims-Burnham-leaving-hard-yards-Downing-St-defends-PM-sending-two-line-tweet-Cuba-crisis-insists-hes-working-Xmas-period.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "After claims Burnham is leaving the 'hard yards' to others... Downing St defends PM only sending a two-line tweet on Cuba crisis and insists he's 'working throughout Xmas period'",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "Daily Mail",
     "status": "reported"
    }
   ],
@@ -1464,24 +1389,24 @@
   "article_count": 1
  },
  {
-  "event_id": 2496,
-  "title": "Latin America’s Turbulent 2026",
-  "description": "Latin America’s Turbulent 2026（來源：Foreign Policy，原文語言：en）",
-  "started_at": "2026-12-25T21:00:00+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
+  "event_id": 3718,
+  "title": "Eamonn Holmes's girlfriend Katie Alexander says she's 'not eating' but has 'managed the odd glass of wine' since the TV presenter's death",
+  "description": "Eamonn Holmes's girlfriend Katie Alexander says she's 'not eating' but has 'managed the odd glass of wine' since the TV presenter's death（來源：Daily Mail，原文語言：en）",
+  "started_at": "2026-12-29T22:50:25+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
-   "US"
+   "GB"
   ],
-  "category": "energy",
-  "importance": 2,
+  "category": "society",
+  "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://foreignpolicy.com/2026/12/25/latin-america-trump-venezuela-maduro-un-secretary-general-el-nino/",
-    "fact": "Latin America’s Turbulent 2026",
+    "url": "https://www.dailymail.com/tvshowbiz/article-16399515/Eamonn-Holmess-girlfriend-Katie-Alexander-says-shes-not-eating-managed-odd-glass-wine-TV-presenters-death.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
+    "fact": "Eamonn Holmes's girlfriend Katie Alexander says she's 'not eating' but has 'managed the odd glass of wine' since the TV presenter's death",
     "lang": "en",
-    "source": "Foreign Policy",
+    "source": "Daily Mail",
     "status": "reported"
    }
   ],
@@ -1490,51 +1415,50 @@
   "article_count": 1
  },
  {
-  "event_id": 2340,
-  "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-  "description": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T17:43:25+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
+  "event_id": 3719,
+  "title": "Arsenal fans ‘in agreement’ on January transfers after Andrea Berta wins prestigious award",
+  "description": "Arsenal fans ‘in agreement’ on January transfers after Andrea Berta wins prestigious award（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T22:51:31+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
-   "CU",
-   "IR"
+   "GB"
+  ],
+  "category": "diplomacy",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/arsenal-fc-january-transfers-berta-b1310519.html",
+    "fact": "Arsenal fans ‘in agreement’ on January transfers after Andrea Berta wins prestigious award",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3720,
+  "title": "Who is Maryam Eslamdoust? The £106,000-a-year union chief behind the New Year’s Eve Tube strike",
+  "description": "Who is Maryam Eslamdoust? The £106,000-a-year union chief behind the New Year’s Eve Tube strike（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T22:50:27+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
   ],
   "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
-    "fact": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 2
- },
- {
-  "event_id": 2344,
-  "title": "Lebanon’s second airport brings optimism over potential economic boost",
-  "description": "Lebanon’s second airport brings optimism over potential economic boost（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T21:00:27+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
-  "countries": [
-   "LB"
-  ],
-  "category": "economics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/features/2026/12/29/lebanons-second-airport-brings-optimism-over-potential-economic-boost?traffic_source=rss",
-    "fact": "Lebanon’s second airport brings optimism over potential economic boost",
+    "url": "https://www.standard.co.uk/news/london/tube-strike-new-year-eve-tssa-union-maryam-eslamdoust-b1305538.html",
+    "fact": "Who is Maryam Eslamdoust? The £106,000-a-year union chief behind the New Year’s Eve Tube strike",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "Evening Standard",
     "status": "reported"
    }
   ],
@@ -1543,26 +1467,102 @@
   "article_count": 1
  },
  {
-  "event_id": 2345,
-  "title": "What ties does Cuba have to Russia and China, and could they act?",
-  "description": "What ties does Cuba have to Russia and China, and could they act?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-29T20:46:45+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "ME",
+  "event_id": 3721,
+  "title": "What Tottenham talks with Piero Ausilio means for Johan Lange and sporting director role",
+  "description": "What Tottenham talks with Piero Ausilio means for Johan Lange and sporting director role（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T22:38:56+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
   "countries": [
-   "CN",
-   "CU",
-   "RU"
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/tottenham-piero-ausilio-talks-johan-lange-b1310525.html",
+    "fact": "What Tottenham talks with Piero Ausilio means for Johan Lange and sporting director role",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3722,
+  "title": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
+  "description": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-29T22:55:07+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/chelsea-fc-xi-vs-ipswich-confirmed-team-news-predicted-lineup-injury-latest-premier-league-2026-b1310394.html",
+    "fact": "Chelsea XI vs Ipswich: Confirmed team news, predicted lineup, injury latest for Premier League",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3723,
+  "title": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
+  "description": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken（來源：Deutsche Welle (Deutsch)，原文語言：de）",
+  "started_at": "2026-12-29T22:51:00+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
   ],
   "category": "society",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/what-ties-does-cuba-have-to-russia-and-china-and-could-they-act?traffic_source=rss",
-    "fact": "What ties does Cuba have to Russia and China, and could they act?",
-    "lang": "en",
-    "source": "Al Jazeera",
+    "url": "https://www.dw.com/de/tschechiens-regierung-will-nächtlichen-alkoholverkauf-einschränken/a-80313335?maca=de-rss-de-all-1119-rdf",
+    "fact": "Tschechiens Regierung will nächtlichen Alkoholverkauf einschränken",
+    "lang": "de",
+    "source": "Deutsche Welle (Deutsch)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 3724,
+  "title": "Welpe im Vatikan: Dieser Hund stiehlt dem Papst die Chow",
+  "description": "Welpe im Vatikan: Dieser Hund stiehlt dem Papst die Chow（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-29T22:53:00+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/panorama/welpe-im-vatikan-dieser-hund-stiehlt-dem-papst-die-chow-a-2e32884f-f320-4cdf-8e61-10534864f087#ref=rss",
+    "fact": "Welpe im Vatikan: Dieser Hund stiehlt dem Papst die Chow",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
     "status": "reported"
    }
   ],
