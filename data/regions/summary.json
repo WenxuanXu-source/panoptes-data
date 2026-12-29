@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1525,
+  "n": 1539,
   "countries": 3,
-  "avg_imp": 2.1495081967213117,
+  "avg_imp": 2.146198830409357,
   "top_events": [
    {
     "event_id": 1298,
@@ -81,7 +81,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 70,
+    "article_count": 72,
     "countries": [
      "AR",
      "BR",
@@ -99,6 +99,7 @@
      "MX",
      "PS",
      "RU",
+     "UA",
      "US"
     ],
     "category": "politics"
@@ -107,9 +108,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 513,
+  "n": 516,
   "countries": 1,
-  "avg_imp": 2.2183235867446394,
+  "avg_imp": 2.2209302325581395,
   "top_events": [
    {
     "event_id": 2058,
@@ -198,42 +199,10 @@
  },
  "EA": {
   "region": "EA",
-  "n": 450,
+  "n": 451,
   "countries": 3,
-  "avg_imp": 2.062222222222222,
+  "avg_imp": 2.0620842572062084,
   "top_events": [
-   {
-    "event_id": 1949,
-    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 32,
-    "countries": [
-     "BY",
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KH",
-     "KR",
-     "LA",
-     "MX",
-     "MY",
-     "PH",
-     "PK",
-     "RU",
-     "TW",
-     "UA",
-     "US",
-     "VE",
-     "VN"
-    ],
-    "category": "diplomacy"
-   },
    {
     "event_id": 2220,
     "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
@@ -269,6 +238,38 @@
      "US"
     ],
     "category": "politics"
+   },
+   {
+    "event_id": 1949,
+    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 33,
+    "countries": [
+     "BY",
+     "CN",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KH",
+     "KR",
+     "LA",
+     "MX",
+     "MY",
+     "PH",
+     "PK",
+     "RU",
+     "TW",
+     "UA",
+     "US",
+     "VE",
+     "VN"
+    ],
+    "category": "diplomacy"
    },
    {
     "event_id": 2218,
@@ -317,9 +318,9 @@
  },
  "RC": {
   "region": "RC",
-  "n": 114,
+  "n": 111,
   "countries": 1,
-  "avg_imp": 1.4210526315789473,
+  "avg_imp": 1.4054054054054055,
   "top_events": [
    {
     "event_id": 1227,
@@ -479,9 +480,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 42,
+  "n": 41,
   "countries": 1,
-  "avg_imp": 2.6666666666666665,
+  "avg_imp": 2.682926829268293,
   "top_events": [
    {
     "event_id": 3668,
@@ -553,9 +554,9 @@
  },
  "AF": {
   "region": "AF",
-  "n": 41,
+  "n": 40,
   "countries": 1,
-  "avg_imp": 1.1951219512195121,
+  "avg_imp": 1.2,
   "top_events": [
    {
     "event_id": 1845,
@@ -630,9 +631,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 26,
+  "n": 27,
   "countries": 1,
-  "avg_imp": 2.730769230769231,
+  "avg_imp": 2.7037037037037037,
   "top_events": [
    {
     "event_id": 3675,
@@ -680,20 +681,6 @@
     "category": "military"
    },
    {
-    "event_id": 1493,
-    "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 5,
-    "countries": [
-     "CU",
-     "FR",
-     "IN",
-     "US"
-    ],
-    "category": "military"
-   },
-   {
     "event_id": 1489,
     "title": "U.S. launches military strike on Cuba, warns against retaliation",
     "importance": 4,
@@ -701,6 +688,17 @@
     "article_count": 1,
     "countries": [
      "CU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3690,
+    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
     ],
     "category": "politics"
    }

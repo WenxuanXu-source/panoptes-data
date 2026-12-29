@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1284,
+  "n": 1294,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 819,
+  "n": 824,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 623,
+  "n": 620,
   "top_events": [
    {
     "event_id": 1227,
@@ -205,7 +205,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 237,
+  "n": 240,
   "top_events": [
    {
     "event_id": 1618,
@@ -321,7 +321,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 148,
+  "n": 147,
   "top_events": [
    {
     "event_id": 1624,
@@ -398,7 +398,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 32,
+    "article_count": 33,
     "countries": [
      "BY",
      "CN",
@@ -516,7 +516,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 100,
+  "n": 99,
   "top_events": [
    {
     "event_id": 1348,
@@ -574,7 +574,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 96,
+  "n": 97,
   "top_events": [
    {
     "event_id": 1475,
@@ -690,7 +690,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 48,
+  "n": 47,
   "top_events": [
    {
     "event_id": 1803,

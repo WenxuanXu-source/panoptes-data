@@ -4,7 +4,7 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
   "by_country": {
    "FR": [
     {
@@ -15,13 +15,13 @@
     },
     {
      "source": "France 24",
-     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
+     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "France 24",
-     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
      "lang": "en",
      "verification": "reported"
     }
@@ -29,7 +29,7 @@
    "GB": [
     {
      "source": "The Economist (International)",
-     "title": "Hurricane Trump threatens to blow China off course",
+     "title": "The War Room newsletter: Will America or Iran blink first?",
      "lang": "en",
      "verification": "reported"
     },
@@ -57,6 +57,55 @@
      "source": "Deutsche Welle",
      "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
      "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "by_country": {
+   "KR": [
+    {
+     "source": "The Korea Times",
+     "title": "WEDNESDAY, Dec. 30, 2026",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "自由時報",
+     "title": "美國空襲古巴　基輔憂轉移注意力、削弱國際援烏力道",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "「底線就是照我們說的做！」川普藉空襲古巴重啟砲艦外交",
+     "lang": "zh",
      "verification": "reported"
     }
    ]
@@ -104,7 +153,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
      "lang": "en",
      "verification": "reported"
     }
@@ -129,13 +178,13 @@
    "GB": [
     {
      "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
      "lang": "en",
      "verification": "reported"
     },
@@ -171,55 +220,6 @@
      "source": "Deutsche Welle",
      "title": "What did Hasina achieve by trying to enter Bangladesh?",
      "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "by_country": {
-   "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "WEDNESDAY, Dec. 30, 2026",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "自由時報",
-     "title": "台南買早餐遇到「這1事」 日本音樂人超感動：台灣人怎這麼好！",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
-     "lang": "zh",
      "verification": "reported"
     }
    ]
@@ -267,7 +267,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Australia prepares for a lonelier, harsher world",
+     "title": "Taking Taiwan’s democracy hostage",
      "lang": "en",
      "verification": "reported"
     }
@@ -390,7 +390,7 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Georgia's surrogacy industry is booming but at what cost?",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     },
@@ -402,7 +402,7 @@
     },
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Georgia's surrogacy industry is booming but at what cost?",
      "lang": "en",
      "verification": "reported"
     }
@@ -456,19 +456,19 @@
    "KR": [
     {
      "source": "Yonhap News",
-     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "(2nd LD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
      "lang": "en",
      "verification": "reported"
     }
@@ -531,13 +531,13 @@
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "title": "Leaders around the globe criticize US attack on Cuba",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
      "lang": "en",
      "verification": "reported"
     }
@@ -551,13 +551,13 @@
     },
     {
      "source": "自由時報",
-     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
      "lang": "zh",
      "verification": "reported"
     }
@@ -574,7 +574,7 @@
    "US": [
     {
      "source": "The New York Times (World)",
-     "title": "Here’s the latest.",
+     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
      "lang": "en",
      "verification": "reported"
     },
@@ -586,7 +586,7 @@
     },
     {
      "source": "The New York Times (World)",
-     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
+     "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
      "lang": "en",
      "verification": "reported"
     }

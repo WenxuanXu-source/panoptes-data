@@ -4,7 +4,7 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
   "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
   "region": "EU",
   "countries": [
    "AR",
@@ -23,6 +23,7 @@
    "MX",
    "PS",
    "RU",
+   "UA",
    "US"
   ],
   "organizations": [],
@@ -59,116 +60,11 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 70,
+  "article_count": 72,
   "source_countries": {
    "DE": 2,
-   "FR": 27,
-   "GB": 41
-  }
- },
- {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T21:06:30+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "EU",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "FR": 3,
-    "GB": 5
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 10,
-  "source_countries": {
-   "DE": 1,
-   "FR": 4,
-   "GB": 5
-  }
- },
- {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T00:27:24+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "EU",
-  "countries": [
-   "FI",
-   "PL",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
-   "source_countries": {
-    "DE": 1,
-    "FR": 2,
-    "GB": 6
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "DE": 1,
-   "FR": 3,
-   "GB": 7
+   "FR": 28,
+   "GB": 42
   }
  },
  {
@@ -176,7 +72,7 @@
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
   "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
   "region": "EA",
   "countries": [
    "BY",
@@ -235,10 +131,169 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 32,
+  "article_count": 33,
   "source_countries": {
    "KR": 12,
-   "TW": 20
+   "TW": 21
+  }
+ },
+ {
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T00:27:24+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "FI",
+   "PL",
+   "RU",
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
+   "source_countries": {
+    "DE": 1,
+    "FR": 2,
+    "GB": 6
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "DE": 1,
+   "FR": 3,
+   "GB": 7
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EU",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "FR": 3,
+    "GB": 5
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 10,
+  "source_countries": {
+   "DE": 1,
+   "FR": 4,
+   "GB": 5
+  }
+ },
+ {
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
+  "started_at": "2020-03-18T15:47:43+08:00",
+  "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "region": "EU",
+  "countries": [
+   "AU",
+   "CN",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
+    "fact": "SARS outbreak contained worldwide",
+    "lang": "en",
+    "source": "WHO",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
+   "source_countries": {
+    "CH": 1,
+    "DE": 2,
+    "GB": 6
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "CH": 1,
+   "DE": 4,
+   "GB": 6
   }
  },
  {
@@ -294,60 +349,6 @@
   "article_count": 9,
   "source_countries": {
    "US": 9
-  }
- },
- {
-  "event_id": 1679,
-  "title": "SARS outbreak contained worldwide",
-  "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
-  "started_at": "2020-03-18T15:47:43+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "EU",
-  "countries": [
-   "AU",
-   "CN",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide",
-    "fact": "SARS outbreak contained worldwide",
-    "lang": "en",
-    "source": "WHO",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\nSARS疫情在全球範圍內已經得到控制，這一消息由世界衛生組織（WHO）報告。該事件的重要性為5，可信度評估為0.4。\n\n### ②各方共識：\n各主要來源國均確認了SARS疫情已得到有效控制的資訊，包括英國、德國和瑞士等國家的媒體報導。\n\n### ③各方分歧：\n美國方面未見相關報導。日本與韓國亦無相關消息披露，因此無法得知其立場。\n\n### ④缺席觀點：\n美國、日本及韓國的媒體均未提及SARS疫情控制的情況，因此無法得知其觀點。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
-   "source_countries": {
-    "CH": 1,
-    "DE": 2,
-    "GB": 6
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "CH": 1,
-   "DE": 4,
-   "GB": 6
   }
  },
  {
@@ -457,6 +458,54 @@
   }
  },
  {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "KR": 7,
+   "TW": 2
+  }
+ },
+ {
   "event_id": 2058,
   "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
   "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
@@ -505,23 +554,17 @@
   }
  },
  {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
-   "CN",
    "CU",
-   "HK",
-   "JP",
+   "KP",
    "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
+   "MX",
    "US"
   ],
   "organizations": [],
@@ -531,10 +574,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
+    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -546,10 +589,11 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 9,
+  "article_count": 21,
   "source_countries": {
-   "KR": 7,
-   "TW": 2
+   "JP": 1,
+   "KR": 17,
+   "TW": 3
   }
  },
  {
@@ -599,49 +643,6 @@
    "JP": 3,
    "KR": 13,
    "TW": 4
-  }
- },
- {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CU",
-   "KP",
-   "KR",
-   "MX",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
-    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-    "lang": "en",
-    "source": "The Korea Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 21,
-  "source_countries": {
-   "JP": 1,
-   "KR": 17,
-   "TW": 3
   }
  },
  {
@@ -908,14 +909,17 @@
   }
  },
  {
-  "event_id": 4163,
-  "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-  "description": "Climate change is causing more clouds to form at night — amplifying global warming（來源：Nature，原文語言：en）",
-  "started_at": "2026-12-23T08:00:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
+  "event_id": 1493,
+  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-28T23:53:23+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "region": "SA",
   "countries": [
-   "GB"
+   "CU",
+   "FR",
+   "IN",
+   "US"
   ],
   "organizations": [],
   "individuals": [],
@@ -924,10 +928,85 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.nature.com/articles/d41586-026-04180-y",
-    "fact": "Climate change is causing more clouds to form at night — amplifying global warming",
+    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
     "lang": "en",
-    "source": "Nature",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 6,
+  "source_countries": {
+   "IN": 6
+  }
+ },
+ {
+  "event_id": 1543,
+  "title": "Trump can’t bomb Cuba into becoming a democracy",
+  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-28T19:10:00+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "region": "OC",
+  "countries": [
+   "CU",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Trump can’t bomb Cuba into becoming a democracy",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 4,
+  "source_countries": {
+   "AU": 4
+  }
+ },
+ {
+  "event_id": 4235,
+  "title": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
+  "description": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T22:18:46+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.sueddeutsche.de/wirtschaft/bertelsmann-thomas-rabe-rtl-konzernchef-uebergabe-li.3589864",
+    "fact": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
     "status": "reported"
    }
   ],
@@ -941,18 +1020,20 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "DE": 1
   }
  },
  {
-  "event_id": 4178,
-  "title": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
-  "description": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex（來源：Nature，原文語言：en）",
-  "started_at": "2026-12-23T08:00:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "event_id": 2745,
+  "title": "The War Room newsletter: The war that shaped modern Iran",
+  "description": "The War Room newsletter: The war that shaped modern Iran（來源：The Economist (International)，原文語言：en）",
+  "started_at": "2026-03-28T00:45:33+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
   "region": "EU",
   "countries": [
-   "GB"
+   "IQ",
+   "IR",
+   "LB"
   ],
   "organizations": [],
   "individuals": [],
@@ -961,8 +1042,120 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.nature.com/articles/s41586-026-11327-4",
-    "fact": "Dendritic plateau potentials drive rapid plasticity and learning in the neocortex",
+    "url": "https://www.economist.com/international/2026/03/27/the-war-room-newsletter-the-war-that-shaped-modern-iran",
+    "fact": "The War Room newsletter: The war that shaped modern Iran",
+    "lang": "en",
+    "source": "The Economist (International)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 2,
+  "source_countries": {
+   "DE": 1,
+   "GB": 1
+  }
+ },
+ {
+  "event_id": 4096,
+  "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
+  "description": "Inside Finland's nuclear bunkers that double as gyms and playgrounds（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T01:06:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "NA",
+  "countries": [
+   "FI"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
+    "fact": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4091,
+  "title": "Gaza: Holding on to joy in an act of defiance",
+  "description": "Gaza: Holding on to joy in an act of defiance（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-30T01:04:58+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
+    "fact": "Gaza: Holding on to joy in an act of defiance",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
+  "event_id": 4167,
+  "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+  "description": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme（來源：Nature，原文語言：en）",
+  "started_at": "2026-12-23T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "science",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nature.com/articles/d41586-026-04096-7",
+    "fact": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
     "lang": "en",
     "source": "Nature",
     "status": "reported"
@@ -1056,10 +1249,10 @@
   }
  },
  {
-  "event_id": 4101,
-  "title": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
-  "description": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt（來源：Zeit Online (Politik)，原文語言：de）",
-  "started_at": "2026-12-30T00:57:47+08:00",
+  "event_id": 4127,
+  "title": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
+  "description": "Feuerwerk: Warum manche Händler keine Böller verkaufen（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T01:25:26+08:00",
   "updated_at": "2026-12-30T01:46:32.158516+08:00",
   "region": "EU",
   "countries": [
@@ -1067,15 +1260,15 @@
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.zeit.de/politik/ausland/2026-12/machtelite-kuba-regierung-usa-donald-trump",
-    "fact": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
+    "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/boeller-und-raketen-warum-manche-haendler-bewusst-auf-den-verkauf-verzichten-201811702.html",
+    "fact": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
     "lang": "de",
-    "source": "Zeit Online (Politik)",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -1090,80 +1283,6 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
-  }
- },
- {
-  "event_id": 4167,
-  "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-  "description": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme（來源：Nature，原文語言：en）",
-  "started_at": "2026-12-23T08:00:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "science",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nature.com/articles/d41586-026-04096-7",
-    "fact": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-    "lang": "en",
-    "source": "Nature",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 4091,
-  "title": "Gaza: Holding on to joy in an act of defiance",
-  "description": "Gaza: Holding on to joy in an act of defiance（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T01:04:58+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-    "fact": "Gaza: Holding on to joy in an act of defiance",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
   }
  },
  {
@@ -1240,117 +1359,6 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
-  }
- },
- {
-  "event_id": 4127,
-  "title": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
-  "description": "Feuerwerk: Warum manche Händler keine Böller verkaufen（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T01:25:26+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/boeller-und-raketen-warum-manche-haendler-bewusst-auf-den-verkauf-verzichten-201811702.html",
-    "fact": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4096,
-  "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-  "description": "Inside Finland's nuclear bunkers that double as gyms and playgrounds（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T01:06:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "FI"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
-    "fact": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 4186,
-  "title": "On-chip training and planning with cognitive maps on a memristive chip",
-  "description": "On-chip training and planning with cognitive maps on a memristive chip（來源：Nature，原文語言：en）",
-  "started_at": "2026-12-23T08:00:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nature.com/articles/s41586-026-11456-w",
-    "fact": "On-chip training and planning with cognitive maps on a memristive chip",
-    "lang": "en",
-    "source": "Nature",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
   }
  }
 ]
