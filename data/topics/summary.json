@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1342,
+  "n": 1381,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 960,
+  "n": 976,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 733,
+  "n": 749,
   "top_events": [
    {
     "event_id": 1227,
@@ -175,33 +175,33 @@
     ]
    },
    {
-    "event_id": 1366,
-    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "FI",
-     "RU",
-     "UA"
-    ]
-   },
-   {
     "event_id": 1321,
     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
     "importance": 5,
     "status": "developing",
-    "article_count": 8,
+    "article_count": 9,
     "countries": [
      "BD",
      "IN"
+    ]
+   },
+   {
+    "event_id": 2456,
+    "title": "Unclear What Comes Next For Cuba’s Leaders",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "CU",
+     "US",
+     "VE"
     ]
    }
   ]
  },
  "technology": {
   "topic": "technology",
-  "n": 241,
+  "n": 246,
   "top_events": [
    {
     "event_id": 1618,
@@ -259,7 +259,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 201,
+  "n": 203,
   "top_events": [
    {
     "event_id": 1243,
@@ -315,9 +315,65 @@
    }
   ]
  },
+ "science": {
+  "topic": "science",
+  "n": 200,
+  "top_events": [
+   {
+    "event_id": 1624,
+    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1638,
+    "title": "WHO experts to travel to China",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CA"
+    ]
+   },
+   {
+    "event_id": 2323,
+    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1302,
+    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   }
+  ]
+ },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 194,
+  "n": 195,
   "top_events": [
    {
     "event_id": 1220,
@@ -338,7 +394,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 23,
+    "article_count": 25,
     "countries": [
      "CN",
      "CU",
@@ -396,65 +452,9 @@
    }
   ]
  },
- "science": {
-  "topic": "science",
-  "n": 191,
-  "top_events": [
-   {
-    "event_id": 1624,
-    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1638,
-    "title": "WHO experts to travel to China",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   },
-   {
-    "event_id": 1852,
-    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CA"
-    ]
-   },
-   {
-    "event_id": 2323,
-    "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1302,
-    "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   }
-  ]
- },
  "trade": {
   "topic": "trade",
-  "n": 135,
+  "n": 137,
   "top_events": [
    {
     "event_id": 1628,
@@ -511,7 +511,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 121,
+  "n": 123,
   "top_events": [
    {
     "event_id": 1348,
@@ -569,7 +569,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 115,
+  "n": 117,
   "top_events": [
    {
     "event_id": 1475,
@@ -685,7 +685,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 60,
+  "n": 61,
   "top_events": [
    {
     "event_id": 1803,

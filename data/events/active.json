@@ -1,10 +1,154 @@
 [
  {
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T00:27:24+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "EU",
+  "countries": [
+   "FI",
+   "PL",
+   "RU",
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
+    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 9,
+   "source_countries": {
+    "DE": 1,
+    "FR": 2,
+    "GB": 6
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 10,
+  "source_countries": {
+   "DE": 1,
+   "FR": 3,
+   "GB": 6
+  }
+ },
+ {
+  "event_id": 2456,
+  "title": "Unclear What Comes Next For Cuba’s Leaders",
+  "description": "Unclear What Comes Next For Cuba’s Leaders（來源：The New York Times (World)，原文語言：en）",
+  "started_at": "2026-12-29T05:02:41+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "NA",
+  "countries": [
+   "CU",
+   "US",
+   "VE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+    "fact": "Unclear What Comes Next For Cuba’s Leaders",
+    "lang": "en",
+    "source": "The New York Times (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "US": 9
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "EU",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "FR": 3,
+    "GB": 5
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "DE": 1,
+   "FR": 3,
+   "GB": 5
+  }
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
   "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
   "region": "EA",
   "countries": [
    "CN",
@@ -62,77 +206,37 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 23,
+  "article_count": 25,
   "source_countries": {
    "KR": 11,
-   "TW": 12
+   "TW": 14
   }
  },
  {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T21:06:30+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T23:02:35+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
   "region": "EU",
   "countries": [
-   "BD",
-   "IN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "FR": 3,
-    "GB": 5
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 8,
-  "source_countries": {
-   "FR": 3,
-   "GB": 5
-  }
- },
- {
-  "event_id": 1313,
-  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-  "description": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-27T20:44:01+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "AM",
-   "AZ",
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
    "FR",
-   "GE",
+   "GB",
+   "IN",
+   "IR",
+   "JP",
+   "KP",
+   "MN",
+   "MX",
+   "PS",
    "RU",
-   "SE",
-   "UA"
+   "US"
   ],
   "organizations": [],
   "individuals": [],
@@ -141,10 +245,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
-    "fact": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+    "fact": "US launches long-threatened attack on Cuban military targets",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "France 24",
     "status": "reported"
    }
   ],
@@ -153,26 +257,14 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\nBurnham的言論表明，他將加快向烏克蘭轉移凍結俄羅斯資產的努力。此事件涉及多個國家，包括美國、英國、德國、法國、澳洲、日本、韓國以及台灣和當事國媒體。\n\n### ②各方共識：\n各主要來源國的報導均確認了Burnham的言論，即他將加快轉移凍結俄羅斯資產的努力。這些報導強調了烏克蘭政府對俄軍行動的擔憂，以及國際社會在處理凍結資產問題上的合作。\n\n### ③各方分歧：\n目前並未發現與此事件相關的直接爭議或不同觀點。各來源國的報導均為Burnham言論的確認，沒有出現任何異議或質疑。\n\n### ④缺席觀點：\n日本和澳洲的媒體在此次事件中缺席，無相關報導。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 21,
-   "source_countries": {
-    "DE": 7,
-    "FR": 2,
-    "GB": 12
-   }
-  },
+  "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 24,
+  "article_count": 67,
   "source_countries": {
-   "DE": 7,
-   "FR": 5,
-   "GB": 12
+   "DE": 2,
+   "FR": 24,
+   "GB": 41
   }
  },
  {
@@ -230,15 +322,19 @@
   }
  },
  {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T00:27:24+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "event_id": 1313,
+  "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+  "description": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-27T20:44:01+08:00",
+  "updated_at": "2026-12-29T23:16:32.147205+08:00",
   "region": "EU",
   "countries": [
-   "FI",
+   "AM",
+   "AZ",
+   "FR",
+   "GE",
    "RU",
+   "SE",
    "UA"
   ],
   "organizations": [],
@@ -248,10 +344,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+    "fact": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
     "lang": "en",
-    "source": "France 24",
+    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -263,78 +359,23 @@
   "agent_analysis": {
    "note": null,
    "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此次事件中，普京將俄羅斯飛彈進入芬蘭領空的責任歸咎於技術故障。該消息在多個西方國家媒體上均有報導，顯示了國際社會對此事態的關注。\n\n### ②各方共識：\n主要來源國如英國、法國和德國均報道了普京的聲明，確認俄羅斯飛彈進入芬蘭領空是由技術故障引起的。這表明多數西方國家認同普京的解釋，認為這是一次意外事件。\n\n### ③各方分歧\n日本、韓國以及台灣地區媒體並未報導此消息或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。此外，芬蘭當地媒體也未發表相關報道，這表明芬蘭國內對此事的關注度不高。\n\n### ④缺席觀點\n缺席觀點：日本、韓國以及台灣地區媒體均未報導此事件或相關聲明，顯示這些國家在該事件上的立場可能與西方國家有所不同，或者對此事態持保留態度。",
+   "analysis": "### ①綜合研判：\nBurnham的言論表明，他將加快向烏克蘭轉移凍結俄羅斯資產的努力。此事件涉及多個國家，包括美國、英國、德國、法國、澳洲、日本、韓國以及台灣和當事國媒體。\n\n### ②各方共識：\n各主要來源國的報導均確認了Burnham的言論，即他將加快轉移凍結俄羅斯資產的努力。這些報導強調了烏克蘭政府對俄軍行動的擔憂，以及國際社會在處理凍結資產問題上的合作。\n\n### ③各方分歧：\n目前並未發現與此事件相關的直接爭議或不同觀點。各來源國的報導均為Burnham言論的確認，沒有出現任何異議或質疑。\n\n### ④缺席觀點：\n日本和澳洲的媒體在此次事件中缺席，無相關報導。",
    "llm_used": true,
    "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 9,
+   "article_count": 21,
    "source_countries": {
-    "DE": 1,
+    "DE": 7,
     "FR": 2,
-    "GB": 6
+    "GB": 12
    }
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 9,
+  "article_count": 24,
   "source_countries": {
-   "DE": 1,
-   "FR": 2,
-   "GB": 6
-  }
- },
- {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EU",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 66,
-  "source_countries": {
-   "DE": 2,
-   "FR": 23,
-   "GB": 41
+   "DE": 7,
+   "FR": 5,
+   "GB": 12
   }
  },
  {
@@ -842,6 +883,308 @@
   }
  },
  {
+  "event_id": 3890,
+  "title": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
+  "description": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-29T23:47:00+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "EU",
+  "countries": [
+   "JP"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/panorama/leute/norwegen-koenig-haakons-reisen-in-die-usa-und-nach-japan-kosteten-rund-eine-halbe-millionen-euro-a-6d373f77-a61a-48f7-ac41-e754308743f4#ref=rss",
+    "fact": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 2749,
+  "title": "How America and Israel built vast military targeting machines",
+  "description": "How America and Israel built vast military targeting machines（來源：The Economist (International)，原文語言：en）",
+  "started_at": "2026-03-12T06:07:41+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "EU",
+  "countries": [
+   "IL",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.economist.com/international/2026/03/11/how-america-and-israel-built-vast-military-targeting-machines",
+    "fact": "How America and Israel built vast military targeting machines",
+    "lang": "en",
+    "source": "The Economist (International)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 3,
+  "source_countries": {
+   "DE": 1,
+   "GB": 2
+  }
+ },
+ {
+  "event_id": 3877,
+  "title": "Why Trump Would Risk a War to Win a News Cycle",
+  "description": "Why Trump Would Risk a War to Win a News Cycle（來源：TIME，原文語言：en）",
+  "started_at": "2026-12-29T23:50:00+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://time.com/article/2026/12/29/donald-trump-cuba-distraction-epstein-files-democrats-congress/",
+    "fact": "Why Trump Would Risk a War to Win a News Cycle",
+    "lang": "en",
+    "source": "TIME",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 2436,
+  "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+  "description": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria（來源：The New York Times (World)，原文語言：en）",
+  "started_at": "2026-12-29T18:04:29+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "NA",
+  "countries": [
+   "IL",
+   "IR",
+   "LB",
+   "SY"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+    "fact": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+    "lang": "en",
+    "source": "The New York Times (World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 4,
+  "source_countries": {
+   "US": 4
+  }
+ },
+ {
+  "event_id": 3898,
+  "title": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
+  "description": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T23:39:41+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/schlaflos/eine-ads-diagnose-kann-anspornend-sein-201813435.html",
+    "fact": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 3899,
+  "title": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
+  "description": "Reise zum Polarkreis: Die Frau, die in die Kälte will（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T23:30:21+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/reise/reise-zum-polarkreis-die-frau-die-in-die-kaelte-will-201795051.html",
+    "fact": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 3889,
+  "title": "KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind",
+  "description": "KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-29T01:13:00+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/netzwelt/ki-probleme-in-der-arbeitswelt-warum-firmen-von-ki-ernuechtert-sind-a-0a0e99d4-1639-4a23-911a-49b171ae4fc3#ref=rss",
+    "fact": "KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 3847,
+  "title": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+  "description": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-29T23:05:47+08:00",
+  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/",
+    "fact": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
   "event_id": 3835,
   "title": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
   "description": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen（來源：Süddeutsche Zeitung，原文語言：de）",
@@ -953,155 +1296,6 @@
   }
  },
  {
-  "event_id": 3847,
-  "title": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
-  "description": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-29T23:05:47+08:00",
-  "updated_at": "2026-12-29T23:46:32.162488+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.liberation.fr/societe/droits-des-femmes/cest-laccueil-le-plus-doux-qui-soit-pour-une-femme-trentenaires-ou-octogenaires-elles-racontent-leur-planning-familial-20261229_NCKBHZEHHNAMLMXFRGZQWTVVCA/",
-    "fact": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
-    "lang": "fr",
-    "source": "Libération",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 3737,
-  "title": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
-  "description": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T05:32:54+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/politik/usa-news-liveblog-trump-kuba-militaerschlag-un-sicherheitsrat-russland-china-li.3593852",
-    "fact": "USA: UN-Sicherheitsrat setzt Sondersitzung zu Kuba an",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 3675,
-  "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-  "description": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T13:27:58+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "IR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-us-congress/article71867314.ece",
-    "fact": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "IN": 1
-  }
- },
- {
-  "event_id": 3740,
-  "title": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
-  "description": "Kuba: Der Präsident, der nur wenig zu befürchten hat（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T17:14:28+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/politik/kuba-praesident-miguel-diaz-canel-raul-castro-li.3602209",
-    "fact": "Kuba: Der Präsident, der nur wenig zu befürchten hat",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
   "event_id": 3668,
   "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
   "description": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?（來源：Al Jazeera，原文語言：en）",
@@ -1136,195 +1330,6 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
-  }
- },
- {
-  "event_id": 1490,
-  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-  "description": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T00:11:47+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/sheikh-hasina-came-to-india-legally-at-bangladesh-governments-request-says-official/article71864681.ece",
-    "fact": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 7,
-  "source_countries": {
-   "IN": 7
-  }
- },
- {
-  "event_id": 3691,
-  "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-  "description": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T14:57:57+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/trumps-cuba-allegations-revive-cold-war-era-accusations-against-civil-rights-groups/article71867499.ece",
-    "fact": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "IN": 1
-  }
- },
- {
-  "event_id": 1493,
-  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-28T23:53:23+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "FR",
-   "IN",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
-    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 5,
-  "source_countries": {
-   "IN": 5
-  }
- },
- {
-  "event_id": 3676,
-  "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-  "description": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T12:36:45+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/chinese-foreign-minister-hails-historic-year-in-us-ties/article71867431.ece",
-    "fact": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "IN": 1
-  }
- },
- {
-  "event_id": 3677,
-  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-  "description": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-29T11:59:08+08:00",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "region": "SA",
-  "countries": [
-   "MY"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/malaysias-anwar-drops-ahmad-zahid-as-deputy-pm-offers-him-new-role/article71867380.ece",
-    "fact": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "IN": 1
   }
  }
 ]

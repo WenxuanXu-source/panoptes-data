@@ -1,5 +1,27 @@
 [
  {
+  "alert_id": 149,
+  "event_id": 2749,
+  "title": "How America and Israel built vast military targeting machines",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2749：How America and Israel built vast military targeting machines；區域：EU；類別：military；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-30T00:31:32.226368+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 148,
+  "event_id": 2436,
+  "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2436：Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria；區域：NA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-30T00:31:32.226368+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 147,
   "event_id": 1440,
   "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
@@ -33,13 +55,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 131,
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "alert_id": 132,
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
   "severity": "critical",
   "confirmed": true,
   "initial_confidence": 0.85,
-  "body": "事件 #2220：N. Korea touts regional development campaign as year-end parliamentary session nears；區域：EA；類別：politics；獨立來源數：4；已確認（多源/驗證）。",
+  "body": "事件 #1366：Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says；區域：EU；類別：politics；獨立來源數：6；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -55,13 +77,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 132,
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "alert_id": 131,
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
   "severity": "critical",
   "confirmed": true,
   "initial_confidence": 0.85,
-  "body": "事件 #1366：Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says；區域：EU；類別：politics；獨立來源數：6；已確認（多源/驗證）。",
+  "body": "事件 #2220：N. Korea touts regional development campaign as year-end parliamentary session nears；區域：EA；類別：politics；獨立來源數：4；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -209,28 +231,6 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 124,
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "severity": "critical",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #2058：American Airlines, Delta cancel Cuba flights after U.S. strikes；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T22:27:28.388194+08:00",
-  "delivered_to_argus": false
- },
- {
-  "alert_id": 125,
-  "event_id": 1800,
-  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-  "severity": "major",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #1800：Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry；區域：SA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T22:27:28.388194+08:00",
-  "delivered_to_argus": false
- },
- {
   "alert_id": 126,
   "event_id": 1319,
   "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
@@ -286,6 +286,28 @@
   "delivered_to_argus": false
  },
  {
+  "alert_id": 124,
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2058：American Airlines, Delta cancel Cuba flights after U.S. strikes；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 125,
+  "event_id": 1800,
+  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1800：Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry；區域：SA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 119,
   "event_id": 1231,
   "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
@@ -319,17 +341,6 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 117,
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "severity": "critical",
-  "confirmed": false,
-  "initial_confidence": 0.5,
-  "body": "事件 #1371：US launches long-threatened attack on Cuban military targets；區域：EU；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T20:27:45.834274+08:00",
-  "delivered_to_argus": false
- },
- {
   "alert_id": 118,
   "event_id": 1321,
   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
@@ -341,14 +352,14 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 114,
-  "event_id": 1227,
-  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+  "alert_id": 117,
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
   "severity": "critical",
   "confirmed": false,
   "initial_confidence": 0.5,
-  "body": "事件 #1227：Russian lawmakers condemn US strikes on Cuba — Duma speaker；區域：RC；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T01:20:48.510030+08:00",
+  "body": "事件 #1371：US launches long-threatened attack on Cuban military targets；區域：EU；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T20:27:45.834274+08:00",
   "delivered_to_argus": false
  },
  {
@@ -359,6 +370,17 @@
   "confirmed": true,
   "initial_confidence": 0.85,
   "body": "事件 #1313：Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T01:20:48.510030+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 114,
+  "event_id": 1227,
+  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1227：Russian lawmakers condemn US strikes on Cuba — Duma speaker；區域：RC；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T01:20:48.510030+08:00",
   "delivered_to_argus": false
  },

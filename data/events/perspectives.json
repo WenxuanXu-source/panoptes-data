@@ -1,18 +1,218 @@
 [
  {
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "by_country": {
+   "FR": [
+    {
+     "source": "France 24",
+     "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Putin admits 'responsibility' for missile entering Finland",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "GB": [
+    {
+     "source": "The Economist (International)",
+     "title": "The perils of appeasing a warlike Russia",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "BBC News (Europe)",
+     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "BBC News (Europe)",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "by_country": {
+   "FR": [
+    {
+     "source": "Libération",
+     "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
+     "lang": "fr",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "GB": [
+    {
+     "source": "The Economist (International)",
+     "title": "Hurricane Trump threatens to blow China off course",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "America’s new plan to fight a war with China",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "The War Room newsletter: Will America or Iran blink first?",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "World leaders condemn US strike on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 2456,
+  "title": "Unclear What Comes Next For Cuba’s Leaders",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "by_country": {
+   "US": [
+    {
+     "source": "The Washington Post (World)",
+     "title": "Cuba could be the next Venezuela, Trump warns. But it’s a vastly different foe.",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "UN News",
+     "title": "Security Council LIVE: US attack on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "CBS News",
+     "title": "Lawmakers pressure Trump to prove claim that Cuba posed \"direct threat\" to U.S.",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "by_country": {
+   "GB": [
+    {
+     "source": "The Guardian",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "BBC News",
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "What did Hasina achieve by trying to enter Bangladesh?",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "FR": [
+    {
+     "source": "RFI (English)",
+     "title": "Ousted Bangladesh PM Hasina says blocked from returning home",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "RFI (Français)",
+     "title": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
+     "lang": "fr",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-29T23:46:32.162488+08:00",
+  "updated_at": "2026-12-30T00:16:32.150168+08:00",
   "by_country": {
    "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
     {
      "source": "The Korea Times",
      "title": "WEDNESDAY, Dec. 30, 2026",
@@ -24,24 +224,30 @@
      "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
      "lang": "en",
      "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "World stocks under pressure, dollar gains after US strike on Cuba",
+     "lang": "en",
+     "verification": "reported"
     }
    ],
    "TW": [
     {
      "source": "自由時報",
-     "title": "王毅譴責美襲古巴同時讚中美關係　歐媒關注北京立場",
+     "title": "川普發言連同黨都看不下去 前美駐聯大使：台灣不屬於中國！",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "英相柏南遭跨黨派施壓後　稱英國無法支持美國打擊古巴",
+     "title": "澤倫斯基示警：俄擬在新年停火前發動大規模攻擊",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "川普下令攻擊古巴　前MAGA大將：破壞共和黨2028年選情",
+     "title": "台灣是中國一部分？龐皮歐駁斥川普：從不曾是 永遠也不可能是！",
      "lang": "zh",
      "verification": "reported"
     }
@@ -98,13 +304,13 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
      "lang": "en",
      "verification": "reported"
     },
@@ -153,7 +359,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Taiwan thinks the unthinkable: resisting China without America",
+     "title": "China’s stunning new campaign to turn the world against Taiwan",
      "lang": "en",
      "verification": "reported"
     },
@@ -168,198 +374,6 @@
     {
      "source": "WHO",
      "title": "SARS outbreak contained worldwide",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T23:16:32.147205+08:00",
-  "by_country": {
-   "GB": [
-    {
-     "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "BBC News",
-     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "FR": [
-    {
-     "source": "RFI (English)",
-     "title": "Ousted Bangladesh PM Hasina says blocked from returning home",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "RFI (Français)",
-     "title": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
-     "lang": "fr",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "FR": [
-    {
-     "source": "Libération",
-     "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
-     "lang": "fr",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "GB": [
-    {
-     "source": "The Economist (International)",
-     "title": "Hurricane Trump threatens to blow China off course",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "Cold war deterrence doesn’t work any more",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "World leaders condemn US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "GB": [
-    {
-     "source": "The Economist (International)",
-     "title": "The perils of appeasing a warlike Russia",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "BBC News (Europe)",
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "BBC News (Europe)",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "FR": [
-    {
-     "source": "France 24",
-     "title": "Putin admits 'responsibility' for missile entering Finland",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 2055,
-  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "US": [
-    {
-     "source": "The Washington Post (World)",
-     "title": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Foreign Policy",
-     "title": "How the Russia-Ukraine War Has Shifted",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "CBS News",
-     "title": "Russia targeting U.K. banks could impact Americans, experts warn",
      "lang": "en",
      "verification": "reported"
     }
@@ -396,57 +410,29 @@
   }
  },
  {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "event_id": 2055,
+  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "by_country": {
-   "JP": [
+   "US": [
     {
-     "source": "The Japan Times",
-     "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "KR": [
-    {
-     "source": "Yonhap News",
-     "title": "(LEAD) Seoul shares open higher despite chip curbs, Cuba strikes",
+     "source": "The Washington Post (World)",
+     "title": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
      "lang": "en",
      "verification": "reported"
     },
     {
-     "source": "Yonhap News",
-     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
+     "source": "Foreign Policy",
+     "title": "How the Russia-Ukraine War Has Shifted",
      "lang": "en",
      "verification": "reported"
     },
     {
-     "source": "Yonhap News",
-     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "source": "CBS News",
+     "title": "Russia targeting U.K. banks could impact Americans, experts warn",
      "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "自由時報",
-     "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
-     "lang": "zh",
      "verification": "reported"
     }
    ]
@@ -468,18 +454,24 @@
     },
     {
      "source": "The Japan Times",
-     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Japan Times",
-     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
      "lang": "en",
      "verification": "reported"
     }
    ],
    "KR": [
+    {
+     "source": "The Korea Times",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "lang": "en",
+     "verification": "reported"
+    },
     {
      "source": "The Korea Times",
      "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
@@ -489,12 +481,6 @@
     {
      "source": "The Korea Times",
      "title": "Leaders around the globe criticize US attack on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
      "lang": "en",
      "verification": "reported"
     }
@@ -508,13 +494,70 @@
     },
     {
      "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
      "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "by_country": {
+   "JP": [
+    {
+     "source": "The Japan Times",
+     "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "KR": [
+    {
+     "source": "Yonhap News",
+     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "自由時報",
+     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
     }
@@ -531,6 +574,12 @@
    "US": [
     {
      "source": "The New York Times (World)",
+     "title": "Here’s the latest.",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The New York Times (World)",
      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
      "lang": "en",
      "verification": "reported"
@@ -539,55 +588,6 @@
      "source": "The New York Times (World)",
      "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
      "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The New York Times (World)",
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "How new US chip export curbs could affect China and the world",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "Seoul stocks rise, shrugging off US strikes on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "自由時報",
-     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
-     "lang": "zh",
      "verification": "reported"
     }
    ]
