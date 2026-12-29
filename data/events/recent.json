@@ -1,130 +1,24 @@
 [
  {
-  "event_id": 1866,
-  "title": "Russian budget approval performed at professional level — Putin",
-  "description": "Russian budget approval performed at professional level — Putin（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:38:18+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2126,
+  "title": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
+  "description": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T05:11:21+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
-   "RU"
-  ],
-  "category": "economics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242795",
-    "fact": "Russian budget approval performed at professional level — Putin",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1867,
-  "title": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement",
-  "description": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T21:04:41+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "HU",
-   "MD",
-   "UA"
-  ],
-  "category": "diplomacy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242861",
-    "fact": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1868,
-  "title": "Prices of precious metals futures growing",
-  "description": "Prices of precious metals futures growing（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T21:03:17+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242859",
-    "fact": "Prices of precious metals futures growing",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1869,
-  "title": "Iran detained two foreign vessels with 60,000 smuggled fuel on board",
-  "description": "Iran detained two foreign vessels with 60,000 smuggled fuel on board（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:44:04+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "IR"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242839",
-    "fact": "Iran detained two foreign vessels with 60,000 smuggled fuel on board",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1870,
-  "title": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba",
-  "description": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:29:57+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU",
-   "MX"
+   "SO",
+   "US"
   ],
   "category": "politics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242823",
-    "fact": "Diaz-Canel thanks Mexico for support amid US aggression against Cuba",
+    "url": "https://thehill.com/homenews/administration/6303156-trump-ban-money-transfers-somalia/",
+    "fact": "Trump announces plan to ban money transfers from US to Somalia, citing alleged welfare fraud",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -133,626 +27,51 @@
   "article_count": 1
  },
  {
-  "event_id": 1871,
-  "title": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
-  "description": "Kamaz boosted exports by 20% over 9M 2026 — CEO（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:24:13+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "trade",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242821",
-    "fact": "Kamaz boosted exports by 20% over 9M 2026 — CEO",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1872,
-  "title": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
-  "description": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:20:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "GB",
-   "UA"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242819",
-    "fact": "Zelensky personally approves schemes to siphon Defense Ministry funds — ex-spokesperson",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1873,
-  "title": "Deeper confrontation between the US and Cuba may entail petroleum products price hike",
-  "description": "Deeper confrontation between the US and Cuba may entail petroleum products price hike（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:19:15+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "energy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242817",
-    "fact": "Deeper confrontation between the US and Cuba may entail petroleum products price hike",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1874,
-  "title": "Russia, US need to advance efforts toward resuming direct air travel — MFA",
-  "description": "Russia, US need to advance efforts toward resuming direct air travel — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:07:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242807",
-    "fact": "Russia, US need to advance efforts toward resuming direct air travel — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1875,
-  "title": "Five people, two children among them, injured in Ukrainian attack on LPR",
-  "description": "Five people, two children among them, injured in Ukrainian attack on LPR（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:06:35+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242811",
-    "fact": "Five people, two children among them, injured in Ukrainian attack on LPR",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1876,
-  "title": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration",
-  "description": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T20:02:48+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242809",
-    "fact": "Thirteen civilians evacuated from environs of Kupyansk, Kharkov Region — administration",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1877,
-  "title": "US strikes destroy or damage eight buildings in Cuba — NYT",
-  "description": "US strikes destroy or damage eight buildings in Cuba — NYT（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:58:27+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242805",
-    "fact": "US strikes destroy or damage eight buildings in Cuba — NYT",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1878,
-  "title": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
-  "description": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:53:17+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242803",
-    "fact": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1879,
-  "title": "Russian economy and political system show their resilience — Putin",
-  "description": "Russian economy and political system show their resilience — Putin（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:29:13+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242789",
-    "fact": "Russian economy and political system show their resilience — Putin",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1880,
-  "title": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA",
-  "description": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:22:16+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "JP",
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242787",
-    "fact": "Moscow open to dialogue with Tokyo, Japan has to reject anti-Russian course first — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1881,
-  "title": "Kazakhstan’s GDP approaches $400 bln in 2026",
-  "description": "Kazakhstan’s GDP approaches $400 bln in 2026（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:07:10+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "KZ"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242783",
-    "fact": "Kazakhstan’s GDP approaches $400 bln in 2026",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1882,
-  "title": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets",
-  "description": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T19:00:45+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "diplomacy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242779",
-    "fact": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1883,
-  "title": "Russian savings market to grow by 10% in 2027 — experts",
-  "description": "Russian savings market to grow by 10% in 2027 — experts（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:51:09+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "economics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242775",
-    "fact": "Russian savings market to grow by 10% in 2027 — experts",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1884,
-  "title": "Ukraine’s drone tech development has slowed — expert",
-  "description": "Ukraine’s drone tech development has slowed — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:39:37+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "UA"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242767",
-    "fact": "Ukraine’s drone tech development has slowed — expert",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1885,
-  "title": "Russia remains committed to notifying US of intercontinental missile launches — MFA",
-  "description": "Russia remains committed to notifying US of intercontinental missile launches — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:32:56+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242763",
-    "fact": "Russia remains committed to notifying US of intercontinental missile launches — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1886,
-  "title": "Thousands rally in Havana to condemn US attack on Cuba",
-  "description": "Thousands rally in Havana to condemn US attack on Cuba（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:20:27+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242751",
-    "fact": "Thousands rally in Havana to condemn US attack on Cuba",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1887,
-  "title": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat",
-  "description": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:18:59+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242749",
-    "fact": "Russia rules out aggressive deployment of Sarmat systems but 'keeps powder dry' — diplomat",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1888,
-  "title": "UN puts number of displaced Yemenis since August at almost 450,000",
-  "description": "UN puts number of displaced Yemenis since August at almost 450,000（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:10:52+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242747",
-    "fact": "UN puts number of displaced Yemenis since August at almost 450,000",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1889,
-  "title": "Russia hopes for resumption of arms control dialogue with US — MFA",
-  "description": "Russia hopes for resumption of arms control dialogue with US — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T18:09:30+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242745",
-    "fact": "Russia hopes for resumption of arms control dialogue with US — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1890,
-  "title": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
-  "description": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:48:26+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "trade",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242737",
-    "fact": "Rostec to supply first batch of 42 import-substituted SJ-100s in three years",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1891,
-  "title": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
-  "description": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:46:12+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242733",
-    "fact": "Pacific Fleet ships return to base after lengthy Asia-Pacific voyage",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1892,
-  "title": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
-  "description": "Russia harbors no illusions about prospects for economic cooperation with US — MFA（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:38:51+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242719",
-    "fact": "Russia harbors no illusions about prospects for economic cooperation with US — MFA",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1893,
-  "title": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027",
-  "description": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:37:44+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242717",
-    "fact": "Deputy foreign minister hopes Russia will achieve special operation goals in 2027",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1894,
-  "title": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
-  "description": "Cambodia, Thailand agree to continue efforts to resolve border conflict（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:15:36+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2090,
+  "title": "Taiwan asserts autonomy after Trump refers to island as ‘China’",
+  "description": "Taiwan asserts autonomy after Trump refers to island as ‘China’（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T02:02:31+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
    "CN",
-   "KH",
-   "TH"
+   "TW"
   ],
-  "category": "diplomacy",
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/",
+    "fact": "Taiwan asserts autonomy after Trump refers to island as ‘China’",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 2257,
+  "title": "Korea to invest $172 bil. in 10-year railway plan",
+  "description": "Korea to invest $172 bil. in 10-year railway plan（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "economics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242695",
-    "fact": "Cambodia, Thailand agree to continue efforts to resolve border conflict",
+    "url": "https://www.koreatimes.co.kr/business/20261229/korea-to-invest-1724-bil-in-10-year-railway-plan?utm_source=rss",
+    "fact": "Korea to invest $172 bil. in 10-year railway plan",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -761,24 +80,26 @@
   "article_count": 1
  },
  {
-  "event_id": 1895,
-  "title": "Munich conference chair warns of risk of unintentional escalation in Europe",
-  "description": "Munich conference chair warns of risk of unintentional escalation in Europe（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T17:06:38+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2127,
+  "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+  "description": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T04:04:57+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
-   "UA"
+   "CN",
+   "IR",
+   "US"
   ],
   "category": "military",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242681",
-    "fact": "Munich conference chair warns of risk of unintentional escalation in Europe",
+    "url": "https://thehill.com/policy/defense/6303096-secret-air-force-study-iran-war-vulnerability/",
+    "fact": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -787,24 +108,102 @@
   "article_count": 1
  },
  {
-  "event_id": 1896,
-  "title": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut",
-  "description": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:57:17+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2258,
+  "title": "Koreans welcome new technology but worry about AI taking over jobs",
+  "description": "Koreans welcome new technology but worry about AI taking over jobs（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
   "countries": [
-   "RU"
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/lifestyle/trends/20261229/koreans-welcome-new-technology-but-worry-about-ai-taking-over-jobs?utm_source=rss",
+    "fact": "Koreans welcome new technology but worry about AI taking over jobs",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1983,
+  "title": "S. Korea revises rules to give franchisees greater bargaining power",
+  "description": "S. Korea revises rules to give franchisees greater bargaining power（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T12:26:47+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10982978",
+    "fact": "S. Korea revises rules to give franchisees greater bargaining power",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 2
+ },
+ {
+  "event_id": 2263,
+  "title": "PM pledges to uncover truth behind 2024 plane crash on second anniversary",
+  "description": "PM pledges to uncover truth behind 2024 plane crash on second anniversary（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/southkorea/20261229/pm-pledges-to-uncover-truth-behind-2024-plane-crash-on-second-anniversary?utm_source=rss",
+    "fact": "PM pledges to uncover truth behind 2024 plane crash on second anniversary",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2264,
+  "title": "Suffering is not a lesson. Ask how the year really was.",
+  "description": "Suffering is not a lesson. Ask how the year really was.（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
   ],
   "category": "society",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/science/2242677",
-    "fact": "Expedition 74 sets record for number of cakes made on ISS — Russian cosmonaut",
+    "url": "https://www.koreatimes.co.kr/opinion/20261229/suffering-is-not-a-lesson-ask-how-the-year-really-was?utm_source=rss",
+    "fact": "Suffering is not a lesson. Ask how the year really was.",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -813,12 +212,247 @@
   "article_count": 1
  },
  {
-  "event_id": 1897,
-  "title": "SJ-100 completes key flights under certification testing program",
-  "description": "SJ-100 completes key flights under certification testing program（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:54:10+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2128,
+  "title": "Whitmer: Election of Democratic female governors shows US is ready for female executives",
+  "description": "Whitmer: Election of Democratic female governors shows US is ready for female executives（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T01:29:42+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/state-watch/6303001-whitmer-historic-female-governors/",
+    "fact": "Whitmer: Election of Democratic female governors shows US is ready for female executives",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2129,
+  "title": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
+  "description": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T01:11:25+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/state-watch/6303002-klobuchar-to-pushback-trump/",
+    "fact": "Klobuchar on working with Trump while defending Minnesota: ‘You’ve got to do both things’",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2130,
+  "title": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
+  "description": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T01:00:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/opinion/healthcare/6302098-aging-services-labor-shortage/",
+    "fact": "America needs help: Now’s the time to modernize our immigration system, bolster caregivers",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2131,
+  "title": "Future of US military assistance to Israel in doubt with Trump threats",
+  "description": "Future of US military assistance to Israel in doubt with Trump threats（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T01:00:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "IL",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6300675-trump-challenges-israel-mou-funding/",
+    "fact": "Future of US military assistance to Israel in doubt with Trump threats",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2170,
+  "title": "Wirtschaft in Kuba: »Auf dem Immobilienmarkt in Havanna ist viel Geld zu verdienen«",
+  "description": "Wirtschaft in Kuba: »Auf dem Immobilienmarkt in Havanna ist viel Geld zu verdienen«（來源：Zeit Online (Politik)，原文語言：de）",
+  "started_at": "2026-12-29T20:27:50+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.zeit.de/wirtschaft/2026-12/wirtschaft-kuba-us-sanktionen-oelembargo-bert-hoffmann",
+    "fact": "Wirtschaft in Kuba: »Auf dem Immobilienmarkt in Havanna ist viel Geld zu verdienen«",
+    "lang": "de",
+    "source": "Zeit Online (Politik)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2132,
+  "title": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’",
+  "description": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T00:24:31+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/technology/6302995-hinton-warns-ai-disaster/",
+    "fact": "‘Godfather of AI’ warns AI has little incentive to ‘keep us around’",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2133,
+  "title": "China can now attack the US from space",
+  "description": "China can now attack the US from space（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-28T00:00:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "CN"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/opinion/national-security/6297847-china-test-space-interceptors/",
+    "fact": "China can now attack the US from space",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2134,
+  "title": "Ernst voices concerns about Hegseth’s tenure, treatment of women in military",
+  "description": "Ernst voices concerns about Hegseth’s tenure, treatment of women in military（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T23:47:47+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/senate/6302973-ernst-criticizes-hegseth-military-women/",
+    "fact": "Ernst voices concerns about Hegseth’s tenure, treatment of women in military",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2135,
+  "title": "Republicans can still deliver on MAHA if they focus on healthy food, not anti-vax",
+  "description": "Republicans can still deliver on MAHA if they focus on healthy food, not anti-vax（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T23:00:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/opinion/healthcare/6277773-republicans-can-still-deliver-on-maha-if-they-focus-on-healthy-food-not-anti-vax/",
+    "fact": "Republicans can still deliver on MAHA if they focus on healthy food, not anti-vax",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2136,
+  "title": "Putin says he has ‘a certain chemistry’ with Trump",
+  "description": "Putin says he has ‘a certain chemistry’ with Trump（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T22:08:46+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
    "RU"
   ],
@@ -827,10 +461,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/economy/2242675",
-    "fact": "SJ-100 completes key flights under certification testing program",
+    "url": "https://thehill.com/homenews/administration/6302940-putin-trump-chemistry-peace-deal/",
+    "fact": "Putin says he has ‘a certain chemistry’ with Trump",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -839,76 +473,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1898,
-  "title": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios",
-  "description": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:30:52+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2188,
+  "title": "The Centerpiece is »Lavender«",
+  "description": "The Centerpiece is »Lavender«（來源：Zeit Online (English)，原文語言：en）",
+  "started_at": "2026-07-14T15:35:44+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EU",
   "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242669",
-    "fact": "Democrats in Congress weighing measures to respond to Trump’s action on Cuba — Axios",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1899,
-  "title": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
-  "description": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:26:03+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242665",
-    "fact": "US, Cuba discuss possible departure of diplomatic personnel from Havana — State Department",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1900,
-  "title": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
-  "description": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:25:35+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
+   "DE"
   ],
   "category": "military",
-  "importance": 1,
+  "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/defense/2242667",
-    "fact": "Space technologies, AI integrated into Russian unmanned systems forces — Defense Ministry",
+    "url": "https://www.zeit.de/politik/2026-07/the-gaza-chef-podcast-episode-4",
+    "fact": "The Centerpiece is »Lavender«",
     "lang": "en",
-    "source": "TASS",
+    "source": "Zeit Online (English)",
     "status": "reported"
    }
   ],
@@ -917,15 +499,253 @@
   "article_count": 1
  },
  {
-  "event_id": 1234,
-  "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
-  "description": "US attack on Cuba could be precursor to new strikes against Iran, expert says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:04:26+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EU",
   "countries": [
-   "CU",
-   "IR",
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 5
+ },
+ {
+  "event_id": 2189,
+  "title": "Gaza: The IDF Reaches out",
+  "description": "Gaza: The IDF Reaches out（來源：Zeit Online (English)，原文語言：en）",
+  "started_at": "2026-07-14T15:35:51+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.zeit.de/politik/2026-07/the-gaza-chef-podcast-episode-5",
+    "fact": "Gaza: The IDF Reaches out",
+    "lang": "en",
+    "source": "Zeit Online (English)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2206,
+  "title": "Cameroun : les organisateurs du concert de Tiakola interpellés",
+  "description": "Cameroun : les organisateurs du concert de Tiakola interpellés（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-29T20:25:22+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
+    "fact": "Cameroun : les organisateurs du concert de Tiakola interpellés",
+    "lang": "fr",
+    "source": "France 24 (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2265,
+  "title": "Trump stops Nvidia exports to China",
+  "description": "Trump stops Nvidia exports to China（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "category": "trade",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/opinion/20261229/trump-stops-nvidia-exports-to-china?utm_source=rss",
+    "fact": "Trump stops Nvidia exports to China",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2266,
+  "title": "Son Tae-young, Kwon Sang-woo earn praise for charity amid celebrity wealth controversies",
+  "description": "Son Tae-young, Kwon Sang-woo earn praise for charity amid celebrity wealth controversies（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/entertainment/20261229/son-tae-young-kwon-sang-woo-earn-praise-for-charity-amid-celebrity-wealth-controversies?utm_source=rss",
+    "fact": "Son Tae-young, Kwon Sang-woo earn praise for charity amid celebrity wealth controversies",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2279,
+  "title": "Lee warns BOK not to put self-interest above relocation push",
+  "description": "Lee warns BOK not to put self-interest above relocation push（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/southkorea/politics/20261229/lee-warns-bok-not-to-put-self-interest-above-relocation-push?utm_source=rss",
+    "fact": "Lee warns BOK not to put self-interest above relocation push",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2284,
+  "title": "Travel ad questions warming denial",
+  "description": "Travel ad questions warming denial（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/opinion/20261229/travel-ad-questions-warming-denial?utm_source=rss",
+    "fact": "Travel ad questions warming denial",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2285,
+  "title": "Christmas memories from a boomer",
+  "description": "Christmas memories from a boomer（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/opinion/20261229/christmas-memories-from-a-boomer?utm_source=rss",
+    "fact": "Christmas memories from a boomer",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2286,
+  "title": "Two dead and 10 missing in Germany after apartment building collapses",
+  "description": "Two dead and 10 missing in Germany after apartment building collapses（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "DE"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/world/20261229/two-dead-and-10-missing-in-germany-after-apartment-building-collapses?utm_source=rss",
+    "fact": "Two dead and 10 missing in Germany after apartment building collapses",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2055,
+  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+  "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T15:25:23+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "GB",
+   "MD",
+   "PL",
+   "RU",
+   "UA",
    "US"
   ],
   "category": "military",
@@ -933,351 +753,36 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242219",
-    "fact": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+    "fact": "Russia targeting U.K. banks could impact Americans, experts warn",
     "lang": "en",
-    "source": "TASS",
+    "source": "CBS News",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 7
+  "article_count": 2
  },
  {
-  "event_id": 1901,
-  "title": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says",
-  "description": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T16:04:31+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2287,
+  "title": "Gaza war death toll reaches 75,000: health ministry",
+  "description": "Gaza war death toll reaches 75,000: health ministry（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
   "countries": [
-   "CU",
-   "VE"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242659",
-    "fact": "Intelligence from Venezuela helped US lay groundwork for attack on Cuba, daily says",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1902,
-  "title": "Roscosmos increases share of revenue from civilian products to 25%",
-  "description": "Roscosmos increases share of revenue from civilian products to 25%（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:50:44+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "science",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/science/2242657",
-    "fact": "Roscosmos increases share of revenue from civilian products to 25%",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1903,
-  "title": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert",
-  "description": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:46:56+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242655",
-    "fact": "Russian forces maintain strategic initiative in special op area throughout 2026 — expert",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1904,
-  "title": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister",
-  "description": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:45:26+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242653",
-    "fact": "Offshore output accounts for 4% of total oil production in Russia in 2026 — minister",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:24:37+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "IQ",
-   "RU",
-   "UA"
-  ],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242225",
-    "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 12
- },
- {
-  "event_id": 1905,
-  "title": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert",
-  "description": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:36:38+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242651",
-    "fact": "Drone photos shared by Trump cannot substantiate claims of threat from Cuba — expert",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1906,
-  "title": "Russian stocks down as main trading session opens",
-  "description": "Russian stocks down as main trading session opens（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:31:40+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "finance",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242645",
-    "fact": "Russian stocks down as main trading session opens",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1907,
-  "title": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin",
-  "description": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:21:18+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
+   "IL"
   ],
   "category": "diplomacy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242641",
-    "fact": "Slovak PM’s visit to Russia unrelated to invitation for Europeans to come — Kremlin",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1908,
-  "title": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz",
-  "description": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T15:16:23+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "energy",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242643",
-    "fact": "Qatari LNG tanker Bu Samra attacked in Strait of Hormuz",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1909,
-  "title": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec",
-  "description": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:57:42+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/defense/2242637",
-    "fact": "UAC delivers batch of new Su-35S fighter jets to Russian Aerospace Forces — Rostec",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1910,
-  "title": "US strike on Havana could strengthen Cuban unity, experts say",
-  "description": "US strike on Havana could strengthen Cuban unity, experts say（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:53:55+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242635",
-    "fact": "US strike on Havana could strengthen Cuban unity, experts say",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1911,
-  "title": "Kaliningrad governor calls Western remarks on region provocations",
-  "description": "Kaliningrad governor calls Western remarks on region provocations（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:15:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242623",
-    "fact": "Kaliningrad governor calls Western remarks on region provocations",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1912,
-  "title": "US strikes four warehouses in Cuba, destroys two — newspaper",
-  "description": "US strikes four warehouses in Cuba, destroys two — newspaper（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T14:06:53+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242619",
-    "fact": "US strikes four warehouses in Cuba, destroys two — newspaper",
+    "url": "https://www.koreatimes.co.kr/world/20261229/gaza-war-death-toll-reaches-75000-health-ministry?utm_source=rss",
+    "fact": "Gaza war death toll reaches 75,000: health ministry",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -1286,50 +791,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1913,
-  "title": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda",
-  "description": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T13:16:45+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2288,
+  "title": "Defense ministry launches online tip line to counter false information",
+  "description": "Defense ministry launches online tip line to counter false information（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
   "countries": [
-   "RU"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242609",
-    "fact": "Serbian PM candidate calls claims about Russian sabotage in Europe propaganda",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1914,
-  "title": "At least three US military aircraft near Cuba’s air borders",
-  "description": "At least three US military aircraft near Cuba’s air borders（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T13:07:35+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
+   "KR"
   ],
   "category": "military",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242607",
-    "fact": "At least three US military aircraft near Cuba’s air borders",
+    "url": "https://www.koreatimes.co.kr/southkorea/defense/20261229/defense-ministry-launches-online-tip-line-to-counter-false-information?utm_source=rss",
+    "fact": "Defense ministry launches online tip line to counter false information",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -1338,25 +817,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1915,
-  "title": "Serbia’s PM candidate opposes military supplies to Ukraine",
-  "description": "Serbia’s PM candidate opposes military supplies to Ukraine（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T12:58:49+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2289,
+  "title": "TWS sheds youthful image, emerges as K-pop's new heartthrobs",
+  "description": "TWS sheds youthful image, emerges as K-pop's new heartthrobs（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
   "countries": [
-   "RS",
-   "UA"
+   "KR"
   ],
-  "category": "military",
-  "importance": 3,
+  "category": "technology",
+  "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242601",
-    "fact": "Serbia’s PM candidate opposes military supplies to Ukraine",
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/tws-sheds-youthful-image-emerges-as-k-pops-new-heartthrobs?utm_source=rss",
+    "fact": "TWS sheds youthful image, emerges as K-pop's new heartthrobs",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -1365,54 +843,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1220,
-  "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-  "description": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T21:45:43+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2137,
+  "title": "Don’t execute the filibuster: Put it on probation instead",
+  "description": "Don’t execute the filibuster: Put it on probation instead（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T21:00:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "RU",
    "US"
   ],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242263",
-    "fact": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 10
- },
- {
-  "event_id": 1916,
-  "title": "US diplomats can leave Cuba within 96 hours on military aircraft — TV",
-  "description": "US diplomats can leave Cuba within 96 hours on military aircraft — TV（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T12:38:33+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
+  "category": "society",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242597",
-    "fact": "US diplomats can leave Cuba within 96 hours on military aircraft — TV",
+    "url": "https://thehill.com/opinion/congress-blog/6299761-senate-filibuster-reform-strategy/",
+    "fact": "Don’t execute the filibuster: Put it on probation instead",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -1421,24 +869,77 @@
   "article_count": 1
  },
  {
-  "event_id": 1917,
-  "title": "Intelligence to give Congress justification for strike against Cuba — representative to UN",
-  "description": "Intelligence to give Congress justification for strike against Cuba — representative to UN（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T12:27:27+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T10:50:05+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
-   "CU"
+   "CU",
+   "US"
+  ],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+    "fact": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 11
+ },
+ {
+  "event_id": 2138,
+  "title": "Schumer’s biggest 2027 headache? Half a dozen White House hopefuls in his caucus",
+  "description": "Schumer’s biggest 2027 headache? Half a dozen White House hopefuls in his caucus（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T19:00:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/the-120/6298392-schumers-biggest-2027-headache-half-a-dozen-white-house-hopefuls-in-his-caucus/",
+    "fact": "Schumer’s biggest 2027 headache? Half a dozen White House hopefuls in his caucus",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2139,
+  "title": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
+  "description": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T08:23:35+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "IL"
   ],
   "category": "military",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242595",
-    "fact": "Intelligence to give Congress justification for strike against Cuba — representative to UN",
+    "url": "https://thehill.com/policy/international/6302850-idf-investigation-soldier-killed/",
+    "fact": "Israeli military says soldier taken hostage on Oct. 7 likely killed by Israeli airstrike",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -1447,25 +948,24 @@
   "article_count": 1
  },
  {
-  "event_id": 1919,
-  "title": "Wang Yi calls Taiwan question China’s red line",
-  "description": "Wang Yi calls Taiwan question China’s red line（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:59:06+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2140,
+  "title": "Texas state Rep. wins reelection by 5 votes after recount",
+  "description": "Texas state Rep. wins reelection by 5 votes after recount（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T07:14:56+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
-   "CN",
-   "TW"
+   "US"
   ],
   "category": "politics",
   "importance": 1,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242591",
-    "fact": "Wang Yi calls Taiwan question China’s red line",
+    "url": "https://thehill.com/homenews/state-watch/6302839-texas-state-rep-wins-reelection-by-5-votes-after-recount/",
+    "fact": "Texas state Rep. wins reelection by 5 votes after recount",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Hill",
     "status": "reported"
    }
   ],
@@ -1474,48 +974,74 @@
   "article_count": 1
  },
  {
-  "event_id": 1920,
-  "title": "China to continue to develop constructive and stable relations with US — Wang Yi",
-  "description": "China to continue to develop constructive and stable relations with US — Wang Yi（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:49:08+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 2141,
+  "title": "Cornyn launches a Substack as he prepares to exit Senate",
+  "description": "Cornyn launches a Substack as he prepares to exit Senate（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T06:00:15+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
   "countries": [
-   "CN"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/world/2242589",
-    "fact": "China to continue to develop constructive and stable relations with US — Wang Yi",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1921,
-  "title": "US to continue its attempts to destabilize Cuba, including through CIA — activist",
-  "description": "US to continue its attempts to destabilize Cuba, including through CIA — activist（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:39:00+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CU"
+   "US"
   ],
   "category": "military",
   "importance": 3,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242583",
-    "fact": "US to continue its attempts to destabilize Cuba, including through CIA — activist",
+    "url": "https://thehill.com/homenews/senate/6302815-cornyn-launches-substack-note/",
+    "fact": "Cornyn launches a Substack as he prepares to exit Senate",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2142,
+  "title": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+  "description": "Johnson, Scalise mark end of an unusual era in House GOP leadership（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-27T06:00:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/house/6301687-louisiana-duo-leaves-house-gop/",
+    "fact": "Johnson, Scalise mark end of an unusual era in House GOP leadership",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1944,
+  "title": "US struck densely-populated district in Cuba — ambassador",
+  "description": "US struck densely-populated district in Cuba — ambassador（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T22:16:14+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "RC",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/world/2242941",
+    "fact": "US struck densely-populated district in Cuba — ambassador",
     "lang": "en",
     "source": "TASS",
     "status": "reported"
@@ -1526,24 +1052,258 @@
   "article_count": 1
  },
  {
-  "event_id": 1922,
-  "title": "New US strikes on Cuba highly likely in coming days — analyst",
-  "description": "New US strikes on Cuba highly likely in coming days — analyst（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-29T11:24:49+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "event_id": 1945,
+  "title": "Dutch prosecutors decline to open investigation against arms maker Destinus",
+  "description": "Dutch prosecutors decline to open investigation against arms maker Destinus（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-29T22:21:49+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
   "region": "RC",
   "countries": [
-   "CU"
+   "NL"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/society/2242943",
+    "fact": "Dutch prosecutors decline to open investigation against arms maker Destinus",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1946,
+  "title": "외국인 유학생 졸업자 절반 ‘체류 종료’… 국내 취업은 17%에 그쳐",
+  "description": "외국인 유학생 졸업자 절반 ‘체류 종료’… 국내 취업은 17%에 그쳐（來源：The Korea Herald，原文語言：ko）",
+  "started_at": "2026-12-29T18:17:46+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983408",
+    "fact": "외국인 유학생 졸업자 절반 ‘체류 종료’… 국내 취업은 17%에 그쳐",
+    "lang": "ko",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1947,
+  "title": "Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
+  "description": "Nearly 400,000 immigration records feared leaked in Korea cyberattacks（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T18:07:17+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983400",
+    "fact": "Nearly 400,000 immigration records feared leaked in Korea cyberattacks",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1948,
+  "title": "&apos;채팅방에 불이 났죠&apos;… 美 공습 뒤 쿠바 교민 20여 명의 일상",
+  "description": "&apos;채팅방에 불이 났죠&apos;… 美 공습 뒤 쿠바 교민 20여 명의 일상（來源：The Korea Herald，原文語言：ko）",
+  "started_at": "2026-12-29T18:06:53+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983399",
+    "fact": "&apos;채팅방에 불이 났죠&apos;… 美 공습 뒤 쿠바 교민 20여 명의 일상",
+    "lang": "ko",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1950,
+  "title": "Karina, BTS&apos; V lead K-pop stars on top 100 faces",
+  "description": "Karina, BTS&apos; V lead K-pop stars on top 100 faces（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:14:05+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983328",
+    "fact": "Karina, BTS&apos; V lead K-pop stars on top 100 faces",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1952,
+  "title": "Customs agency uncovers W467b in trade-based financial crimes in 2026",
+  "description": "Customs agency uncovers W467b in trade-based financial crimes in 2026（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T15:10:00+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "finance",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983247",
+    "fact": "Customs agency uncovers W467b in trade-based financial crimes in 2026",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1953,
+  "title": "S. Korea to invest W230t in 10-year railway plan",
+  "description": "S. Korea to invest W230t in 10-year railway plan（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T15:09:53+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983246",
+    "fact": "S. Korea to invest W230t in 10-year railway plan",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1954,
+  "title": "Suzy, Lee Jin-wook largely skip the romance in breakup drama",
+  "description": "Suzy, Lee Jin-wook largely skip the romance in breakup drama（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:52:50+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983224",
+    "fact": "Suzy, Lee Jin-wook largely skip the romance in breakup drama",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1956,
+  "title": "Why is Korea spending W250b on free AI when ChatGPT is already free?",
+  "description": "Why is Korea spending W250b on free AI when ChatGPT is already free?（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:39:46+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983210",
+    "fact": "Why is Korea spending W250b on free AI when ChatGPT is already free?",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1957,
+  "title": "Korea attracts more foreign students, but struggles to keep them",
+  "description": "Korea attracts more foreign students, but struggles to keep them（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:30:48+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
   ],
   "category": "politics",
   "importance": 2,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/world/2242579",
-    "fact": "New US strikes on Cuba highly likely in coming days — analyst",
+    "url": "https://www.koreaherald.com/article/10983194",
+    "fact": "Korea attracts more foreign students, but struggles to keep them",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -1552,31 +1312,263 @@
   "article_count": 1
  },
  {
-  "event_id": 1243,
-  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-  "description": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:10:40+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 1958,
+  "title": "Business group chiefs warn exports alone cannot sustain growth",
+  "description": "Business group chiefs warn exports alone cannot sustain growth（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:26:21+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
   "countries": [
-   "CN",
-   "IN",
-   "RU"
+   "KR"
   ],
-  "category": "energy",
-  "importance": 5,
+  "category": "military",
+  "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://tass.com/economy/2242173",
-    "fact": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "url": "https://www.koreaherald.com/article/10983184",
+    "fact": "Business group chiefs warn exports alone cannot sustain growth",
     "lang": "en",
-    "source": "TASS",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
   "disputed_claims": [],
   "confidence": 0.4,
-  "article_count": 8
+  "article_count": 1
+ },
+ {
+  "event_id": 1959,
+  "title": "Korea&apos;s nuclear submarine plan: Build now, fuel later",
+  "description": "Korea&apos;s nuclear submarine plan: Build now, fuel later（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:26:02+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983182",
+    "fact": "Korea&apos;s nuclear submarine plan: Build now, fuel later",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1960,
+  "title": "MBK disputes charges against executives in Homeplus case",
+  "description": "MBK disputes charges against executives in Homeplus case（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:23:57+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983178",
+    "fact": "MBK disputes charges against executives in Homeplus case",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1961,
+  "title": "When robots become coworkers: Korea sets safety ground rules",
+  "description": "When robots become coworkers: Korea sets safety ground rules（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:18:15+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983164",
+    "fact": "When robots become coworkers: Korea sets safety ground rules",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1962,
+  "title": "The IB Korea blends fruit, flavor and visual appeal",
+  "description": "The IB Korea blends fruit, flavor and visual appeal（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:17:53+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983162",
+    "fact": "The IB Korea blends fruit, flavor and visual appeal",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1963,
+  "title": "Sealink brings homegrown innovation to chipmaking equipment",
+  "description": "Sealink brings homegrown innovation to chipmaking equipment（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:17:31+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983159",
+    "fact": "Sealink brings homegrown innovation to chipmaking equipment",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1964,
+  "title": "Miracell expands global reach with Smart M-Cell",
+  "description": "Miracell expands global reach with Smart M-Cell（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:17:02+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983155",
+    "fact": "Miracell expands global reach with Smart M-Cell",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1965,
+  "title": "ZYX Technology pioneers AI-powered spatial design",
+  "description": "ZYX Technology pioneers AI-powered spatial design（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:15:55+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983151",
+    "fact": "ZYX Technology pioneers AI-powered spatial design",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1966,
+  "title": "UD Dental Clinic builds on 34 years of patient-centered care",
+  "description": "UD Dental Clinic builds on 34 years of patient-centered care（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:14:44+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "finance",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983147",
+    "fact": "UD Dental Clinic builds on 34 years of patient-centered care",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1967,
+  "title": "Cheongyul Cosmetics innovates in hygiene, workplace safety",
+  "description": "Cheongyul Cosmetics innovates in hygiene, workplace safety（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:14:22+08:00",
+  "updated_at": "2026-12-29T22:27:25.088093+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "category": "finance",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983145",
+    "fact": "Cheongyul Cosmetics innovates in hygiene, workplace safety",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
  }
 ]

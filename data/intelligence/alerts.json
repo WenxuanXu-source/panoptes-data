@@ -1,5 +1,93 @@
 [
  {
+  "alert_id": 129,
+  "event_id": 2055,
+  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2055：Russia targeting U.K. banks could impact Americans, experts warn；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 122,
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1949：Inside Cuba&apos;s tiny Korean community after US airstrikes；區域：EA；類別：diplomacy；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 123,
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #2218：US strikes Cuba in major escalation leading to diplomatic rupture；區域：EA；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 124,
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2058：American Airlines, Delta cancel Cuba flights after U.S. strikes；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 125,
+  "event_id": 1800,
+  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1800：Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry；區域：SA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 126,
+  "event_id": 1319,
+  "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1319：Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 127,
+  "event_id": 1679,
+  "title": "SARS outbreak contained worldwide",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1679：SARS outbreak contained worldwide；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 128,
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1955：Culture minister calls for speed and caution in reopening China to K-content；區域：EA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 121,
   "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",

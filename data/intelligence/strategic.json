@@ -4,57 +4,57 @@
  "trends_7d": [
   {
    "d": "2026-12-29",
-   "n": 852
+   "n": 1265
   }
  ],
  "by_topic_7d": [
   {
-   "topic": "society",
-   "n": 305
+   "topic": "military",
+   "n": 477
   },
   {
-   "topic": "military",
-   "n": 305
+   "topic": "society",
+   "n": 446
   },
   {
    "topic": "politics",
-   "n": 237
+   "n": 402
   },
   {
    "topic": "science",
-   "n": 100
+   "n": 135
   },
   {
    "topic": "diplomacy",
-   "n": 92
-  },
-  {
-   "topic": "energy",
-   "n": 69
+   "n": 129
   },
   {
    "topic": "technology",
-   "n": 55
+   "n": 108
+  },
+  {
+   "topic": "energy",
+   "n": 99
   },
   {
    "topic": "economics",
-   "n": 44
+   "n": 72
   },
   {
    "topic": "trade",
-   "n": 37
+   "n": 71
   },
   {
    "topic": "finance",
-   "n": 33
-  },
-  {
-   "topic": "environment",
-   "n": 23
+   "n": 68
   },
   {
    "topic": "history",
-   "n": 20
+   "n": 31
+  },
+  {
+   "topic": "environment",
+   "n": 29
   }
  ]
 }

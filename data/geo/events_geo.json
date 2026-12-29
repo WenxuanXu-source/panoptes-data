@@ -1,29 +1,5 @@
 [
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "IR",
-   "MX",
-   "RU",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 13,
-  "lat": 23.8,
-  "lon": -27.9,
-  "approx": true
- },
- {
   "event_id": 1227,
   "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
   "importance": 5,
@@ -54,22 +30,6 @@
   "article_count": 9,
   "lat": 24.4,
   "lon": -51.9,
-  "approx": true
- },
- {
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "IQ",
-   "RU",
-   "UA"
-  ],
-  "category": "military",
-  "article_count": 12,
-  "lat": 46.5,
-  "lon": 37.5,
   "approx": true
  },
  {
@@ -123,6 +83,116 @@
   "approx": true
  },
  {
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CU",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 11,
+  "lat": 31.0,
+  "lon": -79.7,
+  "approx": true
+ },
+ {
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "IQ",
+   "RU",
+   "UA"
+  ],
+  "category": "military",
+  "article_count": 13,
+  "lat": 46.5,
+  "lon": 37.5,
+  "approx": true
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "IR",
+   "MX",
+   "RU",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 16,
+  "lat": 23.8,
+  "lon": -27.9,
+  "approx": true
+ },
+ {
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "JP",
+   "KP",
+   "KR",
+   "NL",
+   "RU",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 11,
+  "lat": 41.3,
+  "lon": 43.8,
+  "approx": true
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KR",
+   "LA",
+   "MX",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "article_count": 10,
+  "lat": 31.6,
+  "lon": 46.0,
+  "approx": true
+ },
+ {
   "event_id": 1196,
   "title": "U.S. nuke-powered submarine makes port call in S. Korea",
   "importance": 4,
@@ -134,20 +204,6 @@
   "article_count": 1,
   "lat": 37.6,
   "lon": 127.0,
-  "approx": true
- },
- {
-  "event_id": 1800,
-  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IL"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 31.8,
-  "lon": 35.2,
   "approx": true
  },
  {
@@ -325,18 +381,17 @@
   "approx": true
  },
  {
-  "event_id": 1319,
-  "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+  "event_id": 2188,
+  "title": "The Centerpiece is »Lavender«",
   "importance": 4,
   "status": "developing",
   "countries": [
-   "IL",
-   "LB"
+   "DE"
   ],
-  "category": "politics",
+  "category": "military",
   "article_count": 1,
-  "lat": 32.9,
-  "lon": 35.4,
+  "lat": 52.5,
+  "lon": 13.4,
   "approx": true
  },
  {
@@ -349,7 +404,7 @@
    "IN"
   ],
   "category": "politics",
-  "article_count": 4,
+  "article_count": 5,
   "lat": 26.2,
   "lon": 83.8,
   "approx": true
@@ -536,6 +591,25 @@
   "article_count": 1,
   "lat": 52.5,
   "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 2055,
+  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "GB",
+   "MD",
+   "PL",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 2,
+  "lat": 49.3,
+  "lon": 6.8,
   "approx": true
  },
  {
@@ -840,6 +914,34 @@
   "approx": true
  },
  {
+  "event_id": 1958,
+  "title": "Business group chiefs warn exports alone cannot sustain growth",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "KR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1959,
+  "title": "Korea&apos;s nuclear submarine plan: Build now, fuel later",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
   "event_id": 1533,
   "title": "Iran says it will continue nuclear activities 'stronger than before'",
   "importance": 4,
@@ -940,6 +1042,48 @@
   "approx": true
  },
  {
+  "event_id": 1979,
+  "title": "Hwang Hee-chan wins Bundesliga Goal of the Month",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "KR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1989,
+  "title": "War in Gaza death toll reaches 75,000: Health Ministry",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IL"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 31.8,
+  "lon": 35.2,
+  "approx": true
+ },
+ {
+  "event_id": 1992,
+  "title": "Thousands of Cubans march in Havana to oppose US attack",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
   "event_id": 1588,
   "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
   "importance": 4,
@@ -979,6 +1123,20 @@
   "article_count": 1,
   "lat": 38.9,
   "lon": -77.0,
+  "approx": true
+ },
+ {
+  "event_id": 1800,
+  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IL"
+  ],
+  "category": "politics",
+  "article_count": 2,
+  "lat": 31.8,
+  "lon": 35.2,
   "approx": true
  },
  {
@@ -1035,133 +1193,6 @@
   "article_count": 1,
   "lat": 38.9,
   "lon": -77.0,
-  "approx": true
- },
- {
-  "event_id": 1610,
-  "title": "Iran: Repression intensifies a year after protest crackdown",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IR"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 35.7,
-  "lon": 51.4,
-  "approx": true
- },
- {
-  "event_id": 1597,
-  "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "SD",
-   "SS"
-  ],
-  "category": "military",
-  "article_count": 2,
-  "lat": 10.2,
-  "lon": 32.0,
-  "approx": true
- },
- {
-  "event_id": 1618,
-  "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "technology",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1622,
-  "title": "COVID-19 could reverse decades of progress toward eliminating preventable child deaths, agencies warn",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1619,
-  "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "society",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1621,
-  "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "technology",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1623,
-  "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "society",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1624,
-  "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "science",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1626,
-  "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "society",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
   "approx": true
  }
 ]

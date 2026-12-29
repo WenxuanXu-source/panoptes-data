@@ -1,7 +1,70 @@
 {
+ "military": {
+  "topic": "military",
+  "n": 477,
+  "top_events": [
+   {
+    "event_id": 1298,
+    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "BR",
+     "CU",
+     "GB",
+     "US"
+    ]
+   },
+   {
+    "event_id": 2058,
+    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "CU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1231,
+    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 13,
+    "countries": [
+     "IQ",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 1196,
+    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 1817,
+    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AE",
+     "FR"
+    ]
+   }
+  ]
+ },
  "society": {
   "topic": "society",
-  "n": 305,
+  "n": 446,
   "top_events": [
    {
     "event_id": 1619,
@@ -55,92 +118,10 @@
    }
   ]
  },
- "military": {
-  "topic": "military",
-  "n": 305,
-  "top_events": [
-   {
-    "event_id": 1298,
-    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "BR",
-     "CU",
-     "GB",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1231,
-    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 12,
-    "countries": [
-     "IQ",
-     "RU",
-     "UA"
-    ]
-   },
-   {
-    "event_id": 1196,
-    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 1817,
-    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AE",
-     "FR"
-    ]
-   },
-   {
-    "event_id": 1850,
-    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AF"
-    ]
-   }
-  ]
- },
  "politics": {
   "topic": "politics",
-  "n": 237,
+  "n": 402,
   "top_events": [
-   {
-    "event_id": 1371,
-    "title": "US launches long-threatened attack on Cuban military targets",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 13,
-    "countries": [
-     "AR",
-     "BR",
-     "CA",
-     "CN",
-     "CO",
-     "CU",
-     "FR",
-     "IR",
-     "MX",
-     "RU",
-     "US"
-    ]
-   },
    {
     "event_id": 1227,
     "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
@@ -166,13 +147,41 @@
     ]
    },
    {
-    "event_id": 1800,
-    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-    "importance": 4,
+    "event_id": 1371,
+    "title": "US launches long-threatened attack on Cuban military targets",
+    "importance": 5,
     "status": "developing",
-    "article_count": 1,
+    "article_count": 16,
     "countries": [
-     "IL"
+     "AR",
+     "BR",
+     "CA",
+     "CN",
+     "CO",
+     "CU",
+     "FR",
+     "IR",
+     "MX",
+     "RU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 2218,
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "JP",
+     "KP",
+     "KR",
+     "NL",
+     "RU",
+     "US"
     ]
    },
    {
@@ -189,7 +198,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 100,
+  "n": 135,
   "top_events": [
    {
     "event_id": 1624,
@@ -245,7 +254,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 92,
+  "n": 129,
   "top_events": [
    {
     "event_id": 1220,
@@ -259,6 +268,35 @@
      "HK",
      "RU",
      "US"
+    ]
+   },
+   {
+    "event_id": 1949,
+    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KH",
+     "KR",
+     "LA",
+     "MX",
+     "PH",
+     "PK",
+     "RU",
+     "TW",
+     "UA",
+     "US",
+     "VE",
+     "VN"
     ]
    },
    {
@@ -294,23 +332,69 @@
      "DE",
      "RU"
     ]
-   },
+   }
+  ]
+ },
+ "technology": {
+  "topic": "technology",
+  "n": 108,
+  "top_events": [
    {
-    "event_id": 1531,
-    "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+    "event_id": 1618,
+    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "IQ",
-     "IR"
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1621,
+    "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 1247,
+    "title": "Russia-India ties progressing, despite Western pressure — ambassador",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "IN",
+     "RU"
+    ]
+   },
+   {
+    "event_id": 2209,
+    "title": "En images : 2026, l'année où l'IA est (vraiment) entrée dans nos vies",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "event_id": 1308,
+    "title": "Bakers bemoan impossible cake designs inspired by AI",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
     ]
    }
   ]
  },
  "energy": {
   "topic": "energy",
-  "n": 69,
+  "n": 99,
   "top_events": [
    {
     "event_id": 1243,
@@ -366,66 +450,9 @@
    }
   ]
  },
- "technology": {
-  "topic": "technology",
-  "n": 55,
-  "top_events": [
-   {
-    "event_id": 1618,
-    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1621,
-    "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1247,
-    "title": "Russia-India ties progressing, despite Western pressure — ambassador",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "IN",
-     "RU"
-    ]
-   },
-   {
-    "event_id": 1308,
-    "title": "Bakers bemoan impossible cake designs inspired by AI",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1419,
-    "title": "Is China's AI boom starting to show signs of being a bubble?",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   }
-  ]
- },
  "economics": {
   "topic": "economics",
-  "n": 44,
+  "n": 72,
   "top_events": [
    {
     "event_id": 1348,
@@ -437,6 +464,16 @@
      "FI",
      "RU",
      "UA"
+    ]
+   },
+   {
+    "event_id": 2039,
+    "title": "Is $20,000 in credit card debt enough to consider bankruptcy?",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
     ]
    },
    {
@@ -468,22 +505,12 @@
     "countries": [
      "CN"
     ]
-   },
-   {
-    "event_id": 1452,
-    "title": "Soaring prices: Can central banks bring inflation under control?",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
    }
   ]
  },
  "trade": {
   "topic": "trade",
-  "n": 37,
+  "n": 71,
   "top_events": [
    {
     "event_id": 1628,
@@ -540,7 +567,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 33,
+  "n": 68,
   "top_events": [
    {
     "event_id": 1475,
@@ -583,78 +610,34 @@
     ]
    },
    {
-    "event_id": 1700,
-    "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+    "event_id": 1952,
+    "title": "Customs agency uncovers W467b in trade-based financial crimes in 2026",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "US"
-    ]
-   }
-  ]
- },
- "environment": {
-  "topic": "environment",
-  "n": 23,
-  "top_events": [
-   {
-    "event_id": 1803,
-    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1500,
-    "title": "13 dead in Bolivia in El Nino-linked heat wave",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "BO",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1523,
-    "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "EC"
-    ]
-   },
-   {
-    "event_id": 1834,
-    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SO"
-    ]
-   },
-   {
-    "event_id": 1389,
-    "title": "Are plastic-free coffee pods better for the planet or just marketing?",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
+     "KR"
     ]
    }
   ]
  },
  "history": {
   "topic": "history",
-  "n": 20,
+  "n": 31,
   "top_events": [
+   {
+    "event_id": 2234,
+    "title": "Conductor Hong Seok-won to lead Gyeonggi Philharmonic",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "DE",
+     "FR",
+     "KR",
+     "US"
+    ]
+   },
    {
     "event_id": 1303,
     "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
@@ -694,6 +677,63 @@
     "article_count": 1,
     "countries": [
      "DE"
+    ]
+   }
+  ]
+ },
+ "environment": {
+  "topic": "environment",
+  "n": 29,
+  "top_events": [
+   {
+    "event_id": 1803,
+    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1500,
+    "title": "13 dead in Bolivia in El Nino-linked heat wave",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "BO",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1523,
+    "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "EC"
+    ]
+   },
+   {
+    "event_id": 2194,
+    "title": "Heat: It’s Enough to Make Your Overheated Head Spin",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 1834,
+    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SO"
     ]
    }
   ]
