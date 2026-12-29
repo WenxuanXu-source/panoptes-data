@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1294,
+  "n": 1318,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 824,
+  "n": 836,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 620,
+  "n": 624,
   "top_events": [
    {
     "event_id": 1227,
@@ -159,23 +159,11 @@
     ]
    },
    {
-    "event_id": 2456,
-    "title": "Unclear What Comes Next For Cuba’s Leaders",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "CU",
-     "US",
-     "VE"
-    ]
-   },
-   {
     "event_id": 2092,
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 9,
+    "article_count": 12,
     "countries": [
      "BY",
      "CN",
@@ -186,6 +174,18 @@
      "TW",
      "UA",
      "US"
+    ]
+   },
+   {
+    "event_id": 2456,
+    "title": "Unclear What Comes Next For Cuba’s Leaders",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "CU",
+     "US",
+     "VE"
     ]
    },
    {
@@ -205,7 +205,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 240,
+  "n": 241,
   "top_events": [
    {
     "event_id": 1618,
@@ -263,7 +263,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 164,
+  "n": 165,
   "top_events": [
    {
     "event_id": 1243,
@@ -321,7 +321,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 147,
+  "n": 148,
   "top_events": [
    {
     "event_id": 1624,
@@ -364,20 +364,20 @@
     ]
    },
    {
-    "event_id": 1852,
-    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "event_id": 4257,
+    "title": "This popular space-saving walking pad is 60% off",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CA"
+     "US"
     ]
    }
   ]
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 142,
+  "n": 143,
   "top_events": [
    {
     "event_id": 1220,
@@ -459,7 +459,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 113,
+  "n": 114,
   "top_events": [
    {
     "event_id": 1628,
@@ -516,7 +516,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 99,
+  "n": 101,
   "top_events": [
    {
     "event_id": 1348,
@@ -574,7 +574,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 97,
+  "n": 98,
   "top_events": [
    {
     "event_id": 1475,
@@ -690,7 +690,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 47,
+  "n": 48,
   "top_events": [
    {
     "event_id": 1803,

@@ -4,8 +4,28 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
   "by_country": {
+   "GB": [
+    {
+     "source": "Financial Times",
+     "title": "Trump’s reckless trifecta of wars of choice",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "Hurricane Trump threatens to blow China off course",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
    "FR": [
     {
      "source": "Libération",
@@ -22,26 +42,6 @@
     {
      "source": "France 24",
      "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "GB": [
-    {
-     "source": "The Economist (International)",
-     "title": "The War Room newsletter: Will America or Iran blink first?",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "America’s new plan to fight a war with China",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "Cold war deterrence doesn’t work any more",
      "lang": "en",
      "verification": "reported"
     }
@@ -63,6 +63,92 @@
   }
  },
  {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "by_country": {
+   "US": [
+    {
+     "source": "The Washington Post (World)",
+     "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Washington Post (World)",
+     "title": "Taiwan admonishes Trump for reference to island as part of China",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "by_country": {
+   "GB": [
+    {
+     "source": "The Guardian",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Guardian",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "BBC News",
+     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "FR": [
+    {
+     "source": "Le Monde",
+     "title": "Bangladesh : « L’ex-dirigeante Sheikh Hasina a fini par parasiter l’ensemble de la relation bilatérale de Dacca et Delhi »",
+     "lang": "fr",
+     "verification": "reported"
+    },
+    {
+     "source": "RFI (Français)",
+     "title": "Le Bangladesh accuse l'Inde d'avoir facilité la venue de Sheikh Hasina à sa frontière, New Delhi dément",
+     "lang": "fr",
+     "verification": "reported"
+    },
+    {
+     "source": "RFI (English)",
+     "title": "Ousted Bangladesh PM Hasina says blocked from returning home",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "What did Hasina achieve by trying to enter Bangladesh?",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
@@ -72,13 +158,13 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "WEDNESDAY, Dec. 30, 2026",
+     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "No Korean casualties reported in Cuba after US strikes; concerns grow over possible price hikes",
+     "title": "WEDNESDAY, Dec. 30, 2026",
      "lang": "en",
      "verification": "reported"
     },
@@ -98,13 +184,13 @@
     },
     {
      "source": "自由時報",
-     "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
+     "title": "台南買早餐遇到「這1事」 日本音樂人超感動：台灣人怎這麼好！",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "「底線就是照我們說的做！」川普藉空襲古巴重啟砲艦外交",
+     "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
      "lang": "zh",
      "verification": "reported"
     }
@@ -153,7 +239,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "lang": "en",
      "verification": "reported"
     }
@@ -162,63 +248,6 @@
     {
      "source": "Deutsche Welle",
      "title": "Putin 'apologizes' to Finland for Russian missile incursion",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "by_country": {
-   "GB": [
-    {
-     "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "BBC News",
-     "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "FR": [
-    {
-     "source": "RFI (Français)",
-     "title": "Le Bangladesh accuse l'Inde d'avoir facilité la venue de Sheikh Hasina à sa frontière, New Delhi dément",
-     "lang": "fr",
-     "verification": "reported"
-    },
-    {
-     "source": "RFI (English)",
-     "title": "Ousted Bangladesh PM Hasina says blocked from returning home",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "RFI (Français)",
-     "title": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
-     "lang": "fr",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "What did Hasina achieve by trying to enter Bangladesh?",
      "lang": "en",
      "verification": "reported"
     }
@@ -276,35 +305,6 @@
     {
      "source": "WHO",
      "title": "SARS outbreak contained worldwide",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "by_country": {
-   "US": [
-    {
-     "source": "The Washington Post (World)",
-     "title": "Taiwan admonishes Trump for reference to island as part of China",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Hill",
-     "title": "Trump announces ‘final’ prisoner exchange between Ukraine, Russia",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Axios",
-     "title": "Trump says he'll let chip export bill \"move forward\" but won't sign it",
      "lang": "en",
      "verification": "reported"
     }
@@ -376,13 +376,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
+     "title": "The Ukraine war is intensifying, expanding and stuck",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "The Ukraine war is intensifying, expanding and stuck",
+     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
      "lang": "en",
      "verification": "reported"
     }
@@ -456,19 +456,19 @@
    "KR": [
     {
      "source": "Yonhap News",
-     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
      "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
+     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -525,7 +525,7 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
      "lang": "en",
      "verification": "reported"
     },
@@ -537,7 +537,7 @@
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
      "lang": "en",
      "verification": "reported"
     }
@@ -551,13 +551,13 @@
     },
     {
      "source": "自由時報",
-     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
+     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
      "lang": "zh",
      "verification": "reported"
     }
@@ -574,12 +574,6 @@
    "US": [
     {
      "source": "The New York Times (World)",
-     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The New York Times (World)",
      "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
      "lang": "en",
      "verification": "reported"
@@ -587,6 +581,12 @@
     {
      "source": "The New York Times (World)",
      "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The New York Times (World)",
+     "title": "Cuba’s Foreign Minister Says Leaders Aim for Peace but Will Remain and Fight",
      "lang": "en",
      "verification": "reported"
     }

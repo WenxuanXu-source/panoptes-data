@@ -138,22 +138,6 @@
   "approx": true
  },
  {
-  "event_id": 2456,
-  "title": "Unclear What Comes Next For Cuba’s Leaders",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "US",
-   "VE"
-  ],
-  "category": "politics",
-  "article_count": 9,
-  "lat": 24.2,
-  "lon": -75.4,
-  "approx": true
- },
- {
   "event_id": 2092,
   "title": "Trump says Fed a bigger enemy to US than China, Russia",
   "importance": 5,
@@ -170,9 +154,25 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 9,
+  "article_count": 12,
   "lat": 38.3,
   "lon": 37.8,
+  "approx": true
+ },
+ {
+  "event_id": 2456,
+  "title": "Unclear What Comes Next For Cuba’s Leaders",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CU",
+   "US",
+   "VE"
+  ],
+  "category": "politics",
+  "article_count": 9,
+  "lat": 24.2,
+  "lon": -75.4,
   "approx": true
  },
  {
@@ -219,9 +219,40 @@
    "IN"
   ],
   "category": "politics",
-  "article_count": 10,
+  "article_count": 11,
   "lat": 26.2,
   "lon": 83.8,
+  "approx": true
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "GB",
+   "IN",
+   "IR",
+   "JP",
+   "KP",
+   "MN",
+   "MX",
+   "PS",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 73,
+  "lat": 30.4,
+  "lon": 11.6,
   "approx": true
  },
  {
@@ -264,37 +295,6 @@
   "article_count": 9,
   "lat": 27.7,
   "lon": 71.8,
-  "approx": true
- },
- {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 72,
-  "lat": 30.4,
-  "lon": 11.6,
   "approx": true
  },
  {
@@ -567,6 +567,20 @@
   "article_count": 1,
   "lat": -35.3,
   "lon": 149.1,
+  "approx": true
+ },
+ {
+  "event_id": 4270,
+  "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
   "approx": true
  },
  {
@@ -1219,20 +1233,6 @@
   "article_count": 1,
   "lat": 32.5,
   "lon": 119.0,
-  "approx": true
- },
- {
-  "event_id": 1504,
-  "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IN"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 28.6,
-  "lon": 77.2,
   "approx": true
  }
 ]

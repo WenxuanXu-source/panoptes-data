@@ -1,5 +1,1183 @@
 [
  {
+  "event_id": 4249,
+  "title": "Harris urges Democrats to hold Trump accountable for Cuba strikes",
+  "description": "Harris urges Democrats to hold Trump accountable for Cuba strikes（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T02:06:54+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/policy/defense/6306202-harris-condemns-trump-cuba-strikes/",
+    "fact": "Harris urges Democrats to hold Trump accountable for Cuba strikes",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4250,
+  "title": "Hochul proposes raising New York minimum wage in March after delay",
+  "description": "Hochul proposes raising New York minimum wage in March after delay（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T02:04:10+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "economics",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/state-watch/6306205-hochul-new-york-minimum-wage-hike/",
+    "fact": "Hochul proposes raising New York minimum wage in March after delay",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4251,
+  "title": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
+  "description": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T01:53:36+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/campaign/6306188-nancy-mace-marco-rubio-cuba-2028/",
+    "fact": "Mace: Rubio pushed Vance aside in 2028 presidential race with Cuba strikes",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4252,
+  "title": "Ensure, other Abbott products recalled over possible spoilage",
+  "description": "Ensure, other Abbott products recalled over possible spoilage（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T02:11:01+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/business/6305171-abbott-products-ensure-recalled-spoilage/",
+    "fact": "Ensure, other Abbott products recalled over possible spoilage",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4253,
+  "title": "Vereinte Nationen: USA verteidigen Angriff auf Kuba vor UN-Sicherheitsrat",
+  "description": "Vereinte Nationen: USA verteidigen Angriff auf Kuba vor UN-Sicherheitsrat（來源：Zeit Online (Politik)，原文語言：de）",
+  "started_at": "2026-12-30T02:14:04+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.zeit.de/politik/ausland/2026-12/us-luftangriffe-kuba-mike-waltz-drohnen-florida-iran",
+    "fact": "Vereinte Nationen: USA verteidigen Angriff auf Kuba vor UN-Sicherheitsrat",
+    "lang": "de",
+    "source": "Zeit Online (Politik)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4254,
+  "title": "Kuba: Droht der Koalition ein neuer Streit ums Völkerrecht?",
+  "description": "Kuba: Droht der Koalition ein neuer Streit ums Völkerrecht?（來源：Zeit Online (Politik)，原文語言：de）",
+  "started_at": "2026-12-30T02:22:48+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.zeit.de/politik/deutschland/2026-12/kuba-usa-donald-trump-voelkerrecht-bundesregierung-koalition",
+    "fact": "Kuba: Droht der Koalition ein neuer Streit ums Völkerrecht?",
+    "lang": "de",
+    "source": "Zeit Online (Politik)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4255,
+  "title": "Does using an under-desk elliptical count as a workout?",
+  "description": "Does using an under-desk elliptical count as a workout?（來源：NBC News，原文語言：en）",
+  "started_at": "2026-02-24T00:58:24+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nbcnews.com/select/shopping/do-under-desk-ellipticals-work-rcna260253",
+    "fact": "Does using an under-desk elliptical count as a workout?",
+    "lang": "en",
+    "source": "NBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4256,
+  "title": "Starbucks planning new food items in a bid to boost afternoon sales",
+  "description": "Starbucks planning new food items in a bid to boost afternoon sales（來源：NBC News，原文語言：en）",
+  "started_at": "2026-12-30T02:17:21+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nbcnews.com/business/business-news/starbucks-planning-new-food-items-bid-boost-afternoon-sales-rcna616938",
+    "fact": "Starbucks planning new food items in a bid to boost afternoon sales",
+    "lang": "en",
+    "source": "NBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4257,
+  "title": "This popular space-saving walking pad is 60% off",
+  "description": "This popular space-saving walking pad is 60% off（來源：NBC News，原文語言：en）",
+  "started_at": "2026-12-30T02:12:26+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "science",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.nbcnews.com/select/shopping/walking-pad-deal-of-the-day-2026-rcna616929",
+    "fact": "This popular space-saving walking pad is 60% off",
+    "lang": "en",
+    "source": "NBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4266,
+  "title": "Rhein-Main-Liveblog: Polizei nimmt im Odenwald Bewaffneten fest",
+  "description": "Rhein-Main-Liveblog: Polizei nimmt im Odenwald Bewaffneten fest（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:13:00+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/rhein-main/hoechst-im-odenwald-polizei-nimmt-bewaffneten-mann-fest-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+    "fact": "Rhein-Main-Liveblog: Polizei nimmt im Odenwald Bewaffneten fest",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4267,
+  "title": "Tournee-Auftakt: Schlechtester Start der Geschichte für deutsche Skispringer",
+  "description": "Tournee-Auftakt: Schlechtester Start der Geschichte für deutsche Skispringer（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:01:05+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/sport/wintersport/vierschanzentournee-schlechtester-start-der-deutschen-skispringer-in-75-jahren-201813852.html",
+    "fact": "Tournee-Auftakt: Schlechtester Start der Geschichte für deutsche Skispringer",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4268,
+  "title": "Felipe VI.: Der König schweigt zu den Rechtspopulisten",
+  "description": "Felipe VI.: Der König schweigt zu den Rechtspopulisten（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T01:59:37+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/ausland/warum-spaniens-koenig-felipe-vi-zu-vox-schweigt-201812381.html",
+    "fact": "Felipe VI.: Der König schweigt zu den Rechtspopulisten",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4269,
+  "title": "Italiens Haushalt: Ein Puzzle ohne klares Bild",
+  "description": "Italiens Haushalt: Ein Puzzle ohne klares Bild（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:22:24+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/italiens-staatshaushalt-ein-puzzle-ohne-klare-richtung-201812499.html",
+    "fact": "Italiens Haushalt: Ein Puzzle ohne klares Bild",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4270,
+  "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
+  "description": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:16:40+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/sport/fussball/vorsatz-fuer-2027-seien-wir-selbst-oefter-unser-eigener-juergen-klopp-201808101.html",
+    "fact": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4271,
+  "title": "Landkreis Augsburg: Erster Vogelgrippe-Verdacht der Saison in Legehennenbetrieb",
+  "description": "Landkreis Augsburg: Erster Vogelgrippe-Verdacht der Saison in Legehennenbetrieb（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T01:56:02+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.sueddeutsche.de/bayern/vogelgrippe-landkreis-augsburg-legehennenbetrieb-h5n1-bayern-li.3602696",
+    "fact": "Landkreis Augsburg: Erster Vogelgrippe-Verdacht der Saison in Legehennenbetrieb",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4272,
+  "title": "Überfälle im Südsudan: Ärzte ohne Grenzen stellt Arbeit in zwei Kliniken ein",
+  "description": "Überfälle im Südsudan: Ärzte ohne Grenzen stellt Arbeit in zwei Kliniken ein（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-30T02:26:22+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/politik/Aerzte-ohne-Grenzen-stellt-Arbeit-in-zwei-Kliniken-ein-id31687707.html",
+    "fact": "Überfälle im Südsudan: Ärzte ohne Grenzen stellt Arbeit in zwei Kliniken ein",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4273,
+  "title": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
+  "description": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-30T02:06:42+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/sport/Lindvik-gewinnt-in-Oberstdorf-Deutsche-historisch-schwach-id31687739.html",
+    "fact": "Start der Vierschanzentournee: Lindvik gewinnt in Oberstdorf - Deutsche historisch schwach",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4275,
+  "title": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
+  "description": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T02:04:39+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "NG"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/fr/afrique/20261229-cameroun-douze-militaires-tu%C3%A9s-dans-une-attaque-du-groupe-iswap-dans-le-nord-du-pays",
+    "fact": "Cameroun: douze militaires tués dans une attaque du groupe Iswap dans le nord du pays",
+    "lang": "fr",
+    "source": "RFI (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4276,
+  "title": "Les victimes de violences sexuelles seront désormais systématiquement informées de la libération de leurs agresseurs",
+  "description": "Les victimes de violences sexuelles seront désormais systématiquement informées de la libération de leurs agresseurs（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T02:16:35+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/societe/police-justice/les-victimes-de-violences-sexuelles-seront-desormais-systematiquement-informees-de-la-liberation-de-leur-agresseur-20261229_GP7JUSS6YNAXXHSBOPTM5XNADY/",
+    "fact": "Les victimes de violences sexuelles seront désormais systématiquement informées de la libération de leurs agresseurs",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4277,
+  "title": "Frappes sur La Havane : «Trump veut le scalp de la révolution cubaine»",
+  "description": "Frappes sur La Havane : «Trump veut le scalp de la révolution cubaine»（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T02:08:51+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/international/amerique/frappes-sur-la-havane-trump-veut-le-scalp-de-la-revolution-cubaine-20261229_7H2YTTKFYJCAVP2DMP3AVYKP7A/",
+    "fact": "Frappes sur La Havane : «Trump veut le scalp de la révolution cubaine»",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4278,
+  "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+  "description": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T02:05:46+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/societe/police-justice/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-20261229_L2FAJTYHWBDXFIHMQFHACWBIUM/",
+    "fact": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1554,
+  "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+  "description": "Ukraine fears Russia planning large-scale attack between ceasefires（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-27T16:08:51+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "OC",
+  "countries": [
+   "FI",
+   "RU",
+   "UA"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Ukraine fears Russia planning large-scale attack between ceasefires",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 6
+ },
+ {
+  "event_id": 4279,
+  "title": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+  "description": "Google資料外洩　駭客竊取兩款Gemini模型程式碼（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T02:12:03+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "environment",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/life/breakingnews/5687407",
+    "fact": "Google資料外洩　駭客竊取兩款Gemini模型程式碼",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 12
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 11
+ },
+ {
+  "event_id": 4274,
+  "title": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
+  "description": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T02:21:35+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "finance",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
+    "fact": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
+    "lang": "fr",
+    "source": "RFI (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T23:02:35+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "GB",
+   "IN",
+   "IR",
+   "JP",
+   "KP",
+   "MN",
+   "MX",
+   "PS",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
+    "fact": "US launches long-threatened attack on Cuban military targets",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 73
+ },
+ {
+  "event_id": 4258,
+  "title": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+  "description": "Democrats have limited options to quickly halt Trump’s Cuba campaign（來源：Financial Times，原文語言：en）",
+  "started_at": "2026-12-30T02:00:09+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+    "fact": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+    "lang": "en",
+    "source": "Financial Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4259,
+  "title": "Why did the US really attack Cuba?",
+  "description": "Why did the US really attack Cuba?（來源：Financial Times，原文語言：en）",
+  "started_at": "2026-12-30T01:49:12+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.ft.com/content/e2148a65-1d10-4fa3-b307-3aa721a56f18?syn-25a6b1a6=1",
+    "fact": "Why did the US really attack Cuba?",
+    "lang": "en",
+    "source": "Financial Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4260,
+  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+  "description": "Anthropic disables hidden Claude fraud test after spyware accusations（來源：Financial Times，原文語言：en）",
+  "started_at": "2026-12-30T01:50:04+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "CN"
+  ],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+    "fact": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "lang": "en",
+    "source": "Financial Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4261,
+  "title": "Ex-Chelsea star explains why he chose summer transfer: ‘Things change’",
+  "description": "Ex-Chelsea star explains why he chose summer transfer: ‘Things change’（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T02:12:48+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/chelsea-fc-transfer-decision-latest-chalobah-b1310546.html",
+    "fact": "Ex-Chelsea star explains why he chose summer transfer: ‘Things change’",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4262,
+  "title": "Tottenham XI vs Brighton: Starting lineup, confirmed team news, injury latest for Premier League today",
+  "description": "Tottenham XI vs Brighton: Starting lineup, confirmed team news, injury latest for Premier League today（來源：Evening Standard，原文語言：en）",
+  "started_at": "2026-12-30T02:19:30+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "category": "society",
+  "importance": 1,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.standard.co.uk/sport/football/tottenham-xi-vs-brighton-starting-lineup-confirmed-team-news-injury-latest-premier-league-2026-today-b1310334.html",
+    "fact": "Tottenham XI vs Brighton: Starting lineup, confirmed team news, injury latest for Premier League today",
+    "lang": "en",
+    "source": "Evening Standard",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4263,
+  "title": "Syrien - Libanon: Hisbollah hat offenbar Chemiewaffenexperten von Baschar al-Assad rektrutiert",
+  "description": "Syrien - Libanon: Hisbollah hat offenbar Chemiewaffenexperten von Baschar al-Assad rektrutiert（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T02:13:00+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/ausland/syrien-libanon-hisbollah-hat-offenbar-chemiewaffenexperten-von-baschar-al-assad-rektrutiert-a-32601b4a-f3c0-4a4e-bf84-336654377193#ref=rss",
+    "fact": "Syrien - Libanon: Hisbollah hat offenbar Chemiewaffenexperten von Baschar al-Assad rektrutiert",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4264,
+  "title": "Kuba-News: Donald Trump überlegte offenbar, Raúl Castro von Spezialkommando entführen zu lassen",
+  "description": "Kuba-News: Donald Trump überlegte offenbar, Raúl Castro von Spezialkommando entführen zu lassen（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T02:20:00+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/ausland/kuba-news-donald-trump-ueberlegte-offenbar-raul-castro-von-spezialkommando-entfuehren-zu-lassen-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+    "fact": "Kuba-News: Donald Trump überlegte offenbar, Raúl Castro von Spezialkommando entführen zu lassen",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4265,
+  "title": "Wiener Neujahrskonzert 2027: Diesjähriger Dirigent sorgt für Diskussionen",
+  "description": "Wiener Neujahrskonzert 2027: Diesjähriger Dirigent sorgt für Diskussionen（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:08:15+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/wiener-neujahrskonzert-2027-dirigent-tugan-sokhiev-sorgt-fuer-kontroversen-201813810.html",
+    "fact": "Wiener Neujahrskonzert 2027: Diesjähriger Dirigent sorgt für Diskussionen",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4240,
+  "title": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+  "description": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T02:01:22+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "ME",
+  "countries": [
+   "BR",
+   "CA",
+   "CU",
+   "MX"
+  ],
+  "category": "diplomacy",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/brazil-canada-and-mexico-issue-joint-condemnation-of-us-attack-on-cuba?traffic_source=rss",
+    "fact": "Brazil, Canada and Mexico issue joint condemnation of US attack on Cuba",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4241,
+  "title": "In pictures: How France's youth movement sparked protests across Europe",
+  "description": "In pictures: How France's youth movement sparked protests across Europe（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-30T02:00:02+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/france/20261229-in-pictures-how-france-youth-movement-sparked-protests-across-europe",
+    "fact": "In pictures: How France's youth movement sparked protests across Europe",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4242,
+  "title": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+  "description": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T01:56:35+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "SA",
+  "countries": [
+   "AF",
+   "PK"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/militant-attacks-surged-in-pakistan-in-2026-as-drone-use-rose-sharply-report-says/article71870131.ece",
+    "fact": "Militant attacks surged in Pakistan in 2026 as drone use rose sharply, report says",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4243,
+  "title": "28 people killed by strike in Yemeni port: Health Ministry",
+  "description": "28 people killed by strike in Yemeni port: Health Ministry（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T02:12:27+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/28-people-killed-by-strike-in-yemeni-port-health-ministry/article71870148.ece",
+    "fact": "28 people killed by strike in Yemeni port: Health Ministry",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4244,
+  "title": "Iraq PM orders dismantling of Iran-backed brigade",
+  "description": "Iraq PM orders dismantling of Iran-backed brigade（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T02:20:39+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "SA",
+  "countries": [
+   "IQ",
+   "IR",
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/iraq-pm-orders-dismantling-of-iran-backed-brigade/article71870147.ece",
+    "fact": "Iraq PM orders dismantling of Iran-backed brigade",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4245,
+  "title": "WATCH:  What military capabilities does Cuba have?",
+  "description": "WATCH:  What military capabilities does Cuba have?（來源：ABC News，原文語言：en）",
+  "started_at": "2026-12-30T02:18:07+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://abcnews.com/video/139241063/",
+    "fact": "WATCH:  What military capabilities does Cuba have?",
+    "lang": "en",
+    "source": "ABC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4246,
+  "title": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+  "description": "Leaders of top AI companies are set to testify before Congress in February as security fears grow（來源：ABC News，原文語言：en）",
+  "started_at": "2026-12-30T02:11:43+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://abcnews.com/Technology/wireStory/leaders-top-ai-companies-set-testify-congress-february-139240533",
+    "fact": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+    "lang": "en",
+    "source": "ABC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4247,
+  "title": "WATCH:  Baby Fever: Animal Edition",
+  "description": "WATCH:  Baby Fever: Animal Edition（來源：ABC News，原文語言：en）",
+  "started_at": "2026-12-30T02:19:26+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://abcnews.com/video/139241143/",
+    "fact": "WATCH:  Baby Fever: Animal Edition",
+    "lang": "en",
+    "source": "ABC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4248,
+  "title": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
+  "description": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-30T02:16:50+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/house/6306183-salazar-praises-trump-cuba-strikes/",
+    "fact": "Salazar: Trump has duty to protect US from ‘ayatollahs of the Caribbean’",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 2745,
   "title": "The War Room newsletter: The war that shaped modern Iran",
   "description": "The War Room newsletter: The war that shaped modern Iran（來源：The Economist (International)，原文語言：en）",
@@ -415,1191 +1593,6 @@
    {
     "url": "https://www.dailymail.com/tvshowbiz/article-16399803/Frankie-Valli-brother-breaks-silence-final-days.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
     "fact": "Frankie Valli's devastated brother breaks silence on star's final days and secret suffering which left him struggling to move onstage",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4233,
-  "title": "FTSE 100 edges higher to extend winning streak",
-  "description": "FTSE 100 edges higher to extend winning streak（來源：Evening Standard，原文語言：en）",
-  "started_at": "2026-12-30T01:31:15+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.standard.co.uk/business/business-news/iran-cuba-aim-paris-donald-trump-b1310545.html",
-    "fact": "FTSE 100 edges higher to extend winning streak",
-    "lang": "en",
-    "source": "Evening Standard",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4234,
-  "title": "Flusswärmepumpen: Wie man mit einem Fluss ganze Städte heizen kann",
-  "description": "Flusswärmepumpen: Wie man mit einem Fluss ganze Städte heizen kann（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T21:21:23+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/wissen/flusswaermepumpe-waermewende-li.3602582",
-    "fact": "Flusswärmepumpen: Wie man mit einem Fluss ganze Städte heizen kann",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4235,
-  "title": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
-  "description": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T22:18:46+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.sueddeutsche.de/wirtschaft/bertelsmann-thomas-rabe-rtl-konzernchef-uebergabe-li.3589864",
-    "fact": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
-    "lang": "de",
-    "source": "Süddeutsche Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4236,
-  "title": "Wenn die Ehe gescheitert ist: Trennungsjahr: Diese Regeln sollten Sie beachten",
-  "description": "Wenn die Ehe gescheitert ist: Trennungsjahr: Diese Regeln sollten Sie beachten（來源：n-tv.de，原文語言：de）",
-  "started_at": "2026-12-30T02:00:06+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.n-tv.de/ratgeber/Trennungsjahr-Diese-Regeln-sollten-Sie-beachten-id31551694.html",
-    "fact": "Wenn die Ehe gescheitert ist: Trennungsjahr: Diese Regeln sollten Sie beachten",
-    "lang": "de",
-    "source": "n-tv.de",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4237,
-  "title": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
-  "description": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T01:55:48+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/societe/article/2026/12/29/joseph-menconi-figure-du-grand-banditisme-en-corse-a-ete-abattu-a-cannes_6826289_3224.html",
-    "fact": "Joseph Menconi, figure du grand banditisme en Corse, a été abattu à Cannes",
-    "lang": "fr",
-    "source": "Le Monde",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "AR",
-   "BR",
-   "CA",
-   "CN",
-   "CO",
-   "CU",
-   "FR",
-   "GB",
-   "IN",
-   "IR",
-   "JP",
-   "KP",
-   "MN",
-   "MX",
-   "PS",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-    "fact": "US launches long-threatened attack on Cuban military targets",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 72
- },
- {
-  "event_id": 4238,
-  "title": "« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action",
-  "description": "« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T01:30:00+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/culture/article/2026/12/29/you-can-see-everything-une-immersion-dans-l-univers-d-elizabeth-holmes-l-info-spectacle-en-pleine-action_6826286_3246.html",
-    "fact": "« You Can See Everything », une immersion dans l’univers d’Elizabeth Holmes : l’info-spectacle en pleine action",
-    "lang": "fr",
-    "source": "Le Monde",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4239,
-  "title": "Narcotrafiquant libéré à cause d’une faute de calendrier : «C’est du bricolage, on manque d’un outil intégré qui délivre un système d’alerte permanent»",
-  "description": "Narcotrafiquant libéré à cause d’une faute de calendrier : «C’est du bricolage, on manque d’un outil intégré qui délivre un système d’alerte permanent»（來源：Libération，原文語言：fr）",
-  "started_at": "2026-12-30T01:45:26+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.liberation.fr/societe/police-justice/narcotrafiquant-libere-a-cause-dune-faute-de-calendrier-cest-du-bricolage-on-manque-dun-outil-integre-qui-delivre-un-systeme-dalerte-permanent-20261229_BYXWLV2XCNHHNJJAVC6QBQFMEY/",
-    "fact": "Narcotrafiquant libéré à cause d’une faute de calendrier : «C’est du bricolage, on manque d’un outil intégré qui délivre un système d’alerte permanent»",
-    "lang": "fr",
-    "source": "Libération",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "EA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 33
- },
- {
-  "event_id": 2082,
-  "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
-  "description": "McEntee: Cuba attack ‘makes more sense than Iran’（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T05:23:17+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "IR",
-   "OM"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
-    "fact": "McEntee: Cuba attack ‘makes more sense than Iran’",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 6
- },
- {
-  "event_id": 4086,
-  "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-  "description": "Three dead after storms in US northeast as West Coast braces for more severe weather（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-30T01:09:57+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "energy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-    "fact": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4087,
-  "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
-  "description": "Death toll keeps rising in Gaza despite Israel’s change of leadership（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T00:58:14+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "IL"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-    "fact": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4088,
-  "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-  "description": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T00:59:41+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
-    "fact": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4089,
-  "title": "New AI tool spots heart inflammation years before it can cause heart attack",
-  "description": "New AI tool spots heart inflammation years before it can cause heart attack（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T01:00:03+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
-    "fact": "New AI tool spots heart inflammation years before it can cause heart attack",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4090,
-  "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-  "description": "Why has Trump accused Cuba of funding Black Lives Matter?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T01:04:51+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-    "fact": "Why has Trump accused Cuba of funding Black Lives Matter?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4091,
-  "title": "Gaza: Holding on to joy in an act of defiance",
-  "description": "Gaza: Holding on to joy in an act of defiance（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T01:04:58+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-    "fact": "Gaza: Holding on to joy in an act of defiance",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4092,
-  "title": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-  "description": "REPLAY: UN chief urges end to military action in Cuba after US strikes（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T00:48:03+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes",
-    "fact": "REPLAY: UN chief urges end to military action in Cuba after US strikes",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4093,
-  "title": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
-  "description": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T00:46:29+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-cuba-s-d%C3%ADaz-canel-from-low-profile-leader-to-the-centre-of-a-us-crisis",
-    "fact": "Cuba's Díaz-Canel: From low-profile leader to the centre of a US crisis",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4094,
-  "title": "More than just doner: 65 years of Turkish cuisine in Germany",
-  "description": "More than just doner: 65 years of Turkish cuisine in Germany（來源：Deutsche Welle，原文語言：en）",
-  "started_at": "2026-12-30T01:19:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "DE",
-   "TR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dw.com/en/more-than-just-doner-65-years-of-turkish-cuisine-in-germany/a-80135254?maca=en-rss-en-all-1573-rdf",
-    "fact": "More than just doner: 65 years of Turkish cuisine in Germany",
-    "lang": "en",
-    "source": "Deutsche Welle",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4095,
-  "title": "Trump administration’s purported Cuba drone photos fuel skepticism",
-  "description": "Trump administration’s purported Cuba drone photos fuel skepticism（來源：ABC News，原文語言：en）",
-  "started_at": "2026-12-29T16:28:35+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://abcnews.com/Politics/trump-administrations-purported-cuba-drone-photos-fuel-skepticism/story?id=139215557",
-    "fact": "Trump administration’s purported Cuba drone photos fuel skepticism",
-    "lang": "en",
-    "source": "ABC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4096,
-  "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-  "description": "Inside Finland's nuclear bunkers that double as gyms and playgrounds（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T01:06:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "FI"
-  ],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/inside-nuclear-shelters-beneath-helsinki-finland/",
-    "fact": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4097,
-  "title": "Bessent, citing Musk’s deposits, says 4 million more Trump Accounts claimed",
-  "description": "Bessent, citing Musk’s deposits, says 4 million more Trump Accounts claimed（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T01:02:35+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "category": "technology",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
-    "fact": "Bessent, citing Musk’s deposits, says 4 million more Trump Accounts claimed",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4098,
-  "title": "Democrats demand halt to any future military action in Cuba",
-  "description": "Democrats demand halt to any future military action in Cuba（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-30T01:07:14+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/policy/defense/6306095-democrats-demand-halt-cuba-strikes/",
-    "fact": "Democrats demand halt to any future military action in Cuba",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4099,
-  "title": "Landtagswahl in NRW: CDU-Vorsprung auf AfD in Nordrhein-Westfalen schrumpft",
-  "description": "Landtagswahl in NRW: CDU-Vorsprung auf AfD in Nordrhein-Westfalen schrumpft（來源：Zeit Online (Politik)，原文語言：de）",
-  "started_at": "2026-12-30T01:14:42+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.zeit.de/politik/deutschland/2026-12/landtagswahl-nrw-umfrage-cdu-afd-forsa",
-    "fact": "Landtagswahl in NRW: CDU-Vorsprung auf AfD in Nordrhein-Westfalen schrumpft",
-    "lang": "de",
-    "source": "Zeit Online (Politik)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4100,
-  "title": "Israel: Netanjahu will Staatsresidenz vorerst nicht für Eisenkot räumen",
-  "description": "Israel: Netanjahu will Staatsresidenz vorerst nicht für Eisenkot räumen（來源：Zeit Online (Politik)，原文語言：de）",
-  "started_at": "2026-12-30T01:09:57+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "IL"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.zeit.de/politik/ausland/2026-12/benjamin-netanjahu-residenz-ministerpraesident-israel-gadi-eisenkot-jerusalem",
-    "fact": "Israel: Netanjahu will Staatsresidenz vorerst nicht für Eisenkot räumen",
-    "lang": "de",
-    "source": "Zeit Online (Politik)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4101,
-  "title": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
-  "description": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt（來源：Zeit Online (Politik)，原文語言：de）",
-  "started_at": "2026-12-30T00:57:47+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.zeit.de/politik/ausland/2026-12/machtelite-kuba-regierung-usa-donald-trump",
-    "fact": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
-    "lang": "de",
-    "source": "Zeit Online (Politik)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4102,
-  "title": "REPLAY : réunion du Conseil de sécurité de l'ONU après les frappes sur Cuba",
-  "description": "REPLAY : réunion du Conseil de sécurité de l'ONU après les frappes sur Cuba（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T01:20:02+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-replay-r%C3%A9union-du-conseil-de-s%C3%A9curit%C3%A9-de-l-onu-apr%C3%A8s-les-frappes-sur-cuba",
-    "fact": "REPLAY : réunion du Conseil de sécurité de l'ONU après les frappes sur Cuba",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4103,
-  "title": "Cuba : \"Nous n'engageons pas de dialogue sous la pression\"",
-  "description": "Cuba : \"Nous n'engageons pas de dialogue sous la pression\"（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T01:15:32+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-cuba-nous-n-engageons-pas-de-dialogue-sous-la-pression",
-    "fact": "Cuba : \"Nous n'engageons pas de dialogue sous la pression\"",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4104,
-  "title": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
-  "description": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T01:13:35+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "energy",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice",
-    "fact": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4105,
-  "title": "Frappes à Cuba : qui est le dirigeant de l'île, Miguel Diaz-Canel ?",
-  "description": "Frappes à Cuba : qui est le dirigeant de l'île, Miguel Diaz-Canel ?（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T01:22:54+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-frappes-%C3%A0-cuba-qui-est-le-dirigeant-de-l-%C3%AEle-miguel-diaz-canel",
-    "fact": "Frappes à Cuba : qui est le dirigeant de l'île, Miguel Diaz-Canel ?",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4106,
-  "title": "Quel est le coût économique du changement climatique ?",
-  "description": "Quel est le coût économique du changement climatique ?（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T01:18:06+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-quel-est-le-co%C3%BBt-%C3%A9conomique-du-changement-climatique",
-    "fact": "Quel est le coût économique du changement climatique ?",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4107,
-  "title": "États-Unis : quelles règles encadrent l'action américaine à Cuba ?",
-  "description": "États-Unis : quelles règles encadrent l'action américaine à Cuba ?（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T01:16:41+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/vid%C3%A9o/20261229-%C3%A9tats-unis-quelles-r%C3%A8gles-encadrent-l-action-am%C3%A9ricaine-%C3%A0-cuba",
-    "fact": "États-Unis : quelles règles encadrent l'action américaine à Cuba ?",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4108,
-  "title": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-  "description": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route（來源：The New York Times (World)，原文語言：en）",
-  "started_at": "2026-12-30T01:27:07+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nytimes.com/2026/12/29/business/trump-cuba-strikes-us-oil-gas-shipping.html",
-    "fact": "Cuba Strike Threatens Key U.S. Oil and Gas Shipping Route",
-    "lang": "en",
-    "source": "The New York Times (World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4109,
-  "title": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
-  "description": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies（來源：NBC News，原文語言：en）",
-  "started_at": "2026-12-30T01:21:43+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "MX"
-  ],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nbcnews.com/news/latino/ana-gabriela-esparza-flores-wife-mexican-soccer-star-julian-quinones-d-rcna616917",
-    "fact": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
-    "lang": "en",
-    "source": "NBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4110,
-  "title": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-  "description": "Cuba strikes expose divisions among potential 2028 presidential candidates（來源：NBC News，原文語言：en）",
-  "started_at": "2026-12-30T01:26:06+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nbcnews.com/politics/2028-election/cuba-strikes-2028-presidential-candidates-rcna616906",
-    "fact": "Cuba strikes expose divisions among potential 2028 presidential candidates",
-    "lang": "en",
-    "source": "NBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4111,
-  "title": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
-  "description": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes（來源：TIME，原文語言：en）",
-  "started_at": "2026-12-30T01:03:07+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://time.com/article/2026/12/29/-we-can-t-support-it-world-leaders-including-u-s-allies-continue-to-criticize-strikes-on-cuba/",
-    "fact": "‘We Can’t Support It’: Trump Faces Growing International Backlash Over Cuba Strikes",
-    "lang": "en",
-    "source": "TIME",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4112,
-  "title": "Kate's perfect princess mask has slipped for the first time and revealed what really lies underneath... and I'm delighted: CLARE FOGES",
-  "description": "Kate's perfect princess mask has slipped for the first time and revealed what really lies underneath... and I'm delighted: CLARE FOGES（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T01:14:31+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/opinion/uk/article-16399999/Kates-perfect-princess-mask-slipped-time-revealed-really-lies-underneath-Im-delighted-CLARE-FOGES.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Kate's perfect princess mask has slipped for the first time and revealed what really lies underneath... and I'm delighted: CLARE FOGES",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4113,
-  "title": "Yellowstone star Marlin 'Boots' Southerland's cause of death revealed",
-  "description": "Yellowstone star Marlin 'Boots' Southerland's cause of death revealed（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T01:04:40+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/tvshowbiz/article-16400011/Yellowstone-Marlin-Boots-Southerland-cause-death-revealed.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Yellowstone star Marlin 'Boots' Southerland's cause of death revealed",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4114,
-  "title": "Words spoken by Jesus after the resurrection discovered in ancient text",
-  "description": "Words spoken by Jesus after the resurrection discovered in ancient text（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T01:03:38+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "EG"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/sciencetech/article-16399667/jesus-resurrection-words-bible.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Words spoken by Jesus after the resurrection discovered in ancient text",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4115,
-  "title": "Five members of the same Cheshire family charged with kidnap and GBH over Boxing Day 'attack' on boy, 17",
-  "description": "Five members of the same Cheshire family charged with kidnap and GBH over Boxing Day 'attack' on boy, 17（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T01:01:35+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "JO"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16399997/Five-members-family-charged-kidnap-GBH-Boxing-Day-attack.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "Five members of the same Cheshire family charged with kidnap and GBH over Boxing Day 'attack' on boy, 17",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4116,
-  "title": "My devoted husband's secret affairs... with a string of gay lovers: We've been married for 21 years and share two children but this is the sordid double life he was hiding from me - and moment I realised something wasn't right",
-  "description": "My devoted husband's secret affairs... with a string of gay lovers: We've been married for 21 years and share two children but this is the sordid double life he was hiding from me - and moment I realised something wasn't right（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T01:00:18+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/lifestyle/family-parenting/article-16399905/devoted-husbands-secret-affairs-string-gay-lovers.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "My devoted husband's secret affairs... with a string of gay lovers: We've been married for 21 years and share two children but this is the sordid double life he was hiding from me - and moment I realised something wasn't right",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4117,
-  "title": "How to protect YOUR savings from pension Armageddon as fears of cyber attacks grow",
-  "description": "How to protect YOUR savings from pension Armageddon as fears of cyber attacks grow（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T00:55:32+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/money/beatthescammers/article-16392999/protect-savings-pension-Armageddon.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "How to protect YOUR savings from pension Armageddon as fears of cyber attacks grow",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4118,
-  "title": "New York Times' latest Jacky Liang story says most violent attacks against Asians are carried out by white people, as it blames 'right-wing bad actor groups' for subway stomping outrage",
-  "description": "New York Times' latest Jacky Liang story says most violent attacks against Asians are carried out by white people, as it blames 'right-wing bad actor groups' for subway stomping outrage（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T00:48:10+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/news/article-16399485/New-York-Times-Jacky-Liang.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "New York Times' latest Jacky Liang story says most violent attacks against Asians are carried out by white people, as it blames 'right-wing bad actor groups' for subway stomping outrage",
-    "lang": "en",
-    "source": "Daily Mail",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4119,
-  "title": "What your husband's gifts to you say about the state of your marriage: Relationships expert NATASHA SILVERMAN reveals hidden meaning behind your presents... including red flag item that suggests divorce may be looming",
-  "description": "What your husband's gifts to you say about the state of your marriage: Relationships expert NATASHA SILVERMAN reveals hidden meaning behind your presents... including red flag item that suggests divorce may be looming（來源：Daily Mail，原文語言：en）",
-  "started_at": "2026-12-30T01:17:18+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "category": "society",
-  "importance": 1,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.dailymail.com/lifestyle/love-sex/article-16395889/husband-gifts-state-marriage.html?ns_mchannel=rss&ns_campaign=1490&ito=1490",
-    "fact": "What your husband's gifts to you say about the state of your marriage: Relationships expert NATASHA SILVERMAN reveals hidden meaning behind your presents... including red flag item that suggests divorce may be looming",
     "lang": "en",
     "source": "Daily Mail",
     "status": "reported"

@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1539,
+  "n": 1564,
   "countries": 3,
-  "avg_imp": 2.146198830409357,
+  "avg_imp": 2.1464194373401533,
   "top_events": [
    {
     "event_id": 1298,
@@ -69,7 +69,7 @@
     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
     "importance": 5,
     "status": "developing",
-    "article_count": 10,
+    "article_count": 11,
     "countries": [
      "BD",
      "IN"
@@ -81,7 +81,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 72,
+    "article_count": 73,
     "countries": [
      "AR",
      "BR",
@@ -108,9 +108,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 516,
+  "n": 530,
   "countries": 1,
-  "avg_imp": 2.2209302325581395,
+  "avg_imp": 2.2264150943396226,
   "top_events": [
    {
     "event_id": 2058,
@@ -142,24 +142,11 @@
     "category": "military"
    },
    {
-    "event_id": 2456,
-    "title": "Unclear What Comes Next For Cuba’s Leaders",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "CU",
-     "US",
-     "VE"
-    ],
-    "category": "politics"
-   },
-   {
     "event_id": 2092,
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 9,
+    "article_count": 12,
     "countries": [
      "BY",
      "CN",
@@ -170,6 +157,19 @@
      "TW",
      "UA",
      "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 2456,
+    "title": "Unclear What Comes Next For Cuba’s Leaders",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "CU",
+     "US",
+     "VE"
     ],
     "category": "politics"
    },
@@ -199,9 +199,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 451,
+  "n": 452,
   "countries": 3,
-  "avg_imp": 2.0620842572062084,
+  "avg_imp": 2.061946902654867,
   "top_events": [
    {
     "event_id": 2220,
@@ -405,9 +405,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 69,
+  "n": 70,
   "countries": 1,
-  "avg_imp": 2.4057971014492754,
+  "avg_imp": 2.4285714285714284,
   "top_events": [
    {
     "event_id": 1547,
@@ -475,80 +475,6 @@
      "AU"
     ],
     "category": "military"
-   }
-  ]
- },
- "ME": {
-  "region": "ME",
-  "n": 41,
-  "countries": 1,
-  "avg_imp": 2.682926829268293,
-  "top_events": [
-   {
-    "event_id": 3668,
-    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1335,
-    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1338,
-    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1347,
-    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1346,
-    "title": "Can Sudan’s war finally end in 2027?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SD"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2335,
-    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
    }
   ]
  },
@@ -629,11 +555,85 @@
    }
   ]
  },
+ "ME": {
+  "region": "ME",
+  "n": 40,
+  "countries": 1,
+  "avg_imp": 2.65,
+  "top_events": [
+   {
+    "event_id": 3668,
+    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1335,
+    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1338,
+    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "QA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1347,
+    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1346,
+    "title": "Can Sudan’s war finally end in 2027?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2335,
+    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
  "SA": {
   "region": "SA",
-  "n": 27,
+  "n": 30,
   "countries": 1,
-  "avg_imp": 2.7037037037037037,
+  "avg_imp": 2.6666666666666665,
   "top_events": [
    {
     "event_id": 3675,

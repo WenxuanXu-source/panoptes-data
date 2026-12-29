@@ -4,7 +4,7 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
   "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
   "region": "EU",
   "countries": [
    "AR",
@@ -60,11 +60,117 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 72,
+  "article_count": 73,
   "source_countries": {
    "DE": 2,
    "FR": 28,
-   "GB": 42
+   "GB": 43
+  }
+ },
+ {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T21:06:30+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
+    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "FR": 3,
+    "GB": 5
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "DE": 1,
+   "FR": 5,
+   "GB": 5
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
+  "started_at": "2026-12-29T01:42:39+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "NA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
+    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
+    "lang": "en",
+    "source": "The Hill",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 8,
+   "source_countries": {
+    "US": 8
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 12,
+  "source_countries": {
+   "US": 12
   }
  },
  {
@@ -192,57 +298,6 @@
   }
  },
  {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T21:06:30+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "EU",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-    "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n本事件涉及被革職的孟加拉國前總理希亞扎·哈西納（Sheikh Hasina）拒絕進入孟加拉國。根據報導，她被禁止入境並可能在返回時遭到逮捕。\n\n### ②各方共識：\n1. 希扎·哈西納被認為是孟加拉國的前領導人。\n2. 她被禁止進入孟加拉國。\n3. 孟加拉國政府對此表示了強烈反對，擔心她可能返回並試圖恢復權力。\n\n### ③各方分歧：\n1. **英國**：《The Guardian》報導指出，哈西納可能會在周一遭到逮捕。這表明孟加拉國政府對她的回國行動持敵視態度。\n2. **法國**：法國媒體報道稱，孟加拉國指控印度當局參與了哈西納返回的計劃。這顯示出孟加拉國和印度之間可能存在的緊張關係。\n\n### ④缺席觀點：\n目前台灣地區並未提供相關報導，因此無法得知其對此事件的看法。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T15:31:32.176204+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "FR": 3,
-    "GB": 5
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 10,
-  "source_countries": {
-   "DE": 1,
-   "FR": 4,
-   "GB": 5
-  }
- },
- {
   "event_id": 1679,
   "title": "SARS outbreak contained worldwide",
   "description": "SARS outbreak contained worldwide（來源：WHO，原文語言：en）",
@@ -294,61 +349,6 @@
    "CH": 1,
    "DE": 4,
    "GB": 6
-  }
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
-  "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T00:46:32.167046+08:00",
-  "region": "NA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-    "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-    "lang": "en",
-    "source": "The Hill",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及美国总统特朗普对美联储的看法，他认为美联储比中国和俄罗斯更威胁美国。这一观点在美国媒体中得到了广泛报道，并且在国际上也引起了一定的关注。\n\n### ②各方共識：\n特朗普认为美联储是美国最大的敌人之一的观点，在美国国内以及部分国际媒体中获得了共识。普遍认为这一言论可能会影响中美俄之间的关系，尤其是与台湾的关系。\n\n### ③各方分歧：\n在其他国家的报道中，并没有发现对特朗普此观点的广泛支持或反对意见。例如，英国、日本和韩国等国的媒体并未就此事发表相关评论。此外，澳大利亚和加拿大的媒体也没有提及这一事件。\n\n### ④缺席觀點：\n在此次事件中，台湾地区以及相关的国际媒体（如欧洲国家的主流媒体）均未对特朗普的观点进行报道或评论，这表明该观点在美国之外并未获得广泛认可。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 8,
-   "source_countries": {
-    "US": 8
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 9,
-  "source_countries": {
-   "US": 9
   }
  },
  {
@@ -458,23 +458,17 @@
   }
  },
  {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
-   "CN",
    "CU",
-   "HK",
-   "JP",
+   "KP",
    "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
+   "MX",
    "US"
   ],
   "organizations": [],
@@ -484,10 +478,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
+    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -499,10 +493,11 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 9,
+  "article_count": 21,
   "source_countries": {
-   "KR": 7,
-   "TW": 2
+   "JP": 1,
+   "KR": 17,
+   "TW": 3
   }
  },
  {
@@ -554,49 +549,6 @@
   }
  },
  {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CU",
-   "KP",
-   "KR",
-   "MX",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
-    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-    "lang": "en",
-    "source": "The Korea Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 21,
-  "source_countries": {
-   "JP": 1,
-   "KR": 17,
-   "TW": 3
-  }
- },
- {
   "event_id": 2218,
   "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
   "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
@@ -643,6 +595,54 @@
    "JP": 3,
    "KR": 13,
    "TW": 4
+  }
+ },
+ {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 9,
+  "source_countries": {
+   "KR": 7,
+   "TW": 2
   }
  },
  {
@@ -909,89 +909,11 @@
   }
  },
  {
-  "event_id": 1493,
-  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-28T23:53:23+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "FR",
-   "IN",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
-    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 6,
-  "source_countries": {
-   "IN": 6
-  }
- },
- {
-  "event_id": 1543,
-  "title": "Trump can’t bomb Cuba into becoming a democracy",
-  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-28T19:10:00+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
-  "region": "OC",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Trump can’t bomb Cuba into becoming a democracy",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 4,
-  "source_countries": {
-   "AU": 4
-  }
- },
- {
-  "event_id": 4235,
-  "title": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
-  "description": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht（來源：Süddeutsche Zeitung，原文語言：de）",
-  "started_at": "2026-12-29T22:18:46+08:00",
-  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "event_id": 4270,
+  "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
+  "description": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T02:16:40+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
   "region": "EU",
   "countries": [
    "DE"
@@ -1003,10 +925,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.sueddeutsche.de/wirtschaft/bertelsmann-thomas-rabe-rtl-konzernchef-uebergabe-li.3589864",
-    "fact": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
+    "url": "https://www.faz.net/aktuell/sport/fussball/vorsatz-fuer-2027-seien-wir-selbst-oefter-unser-eigener-juergen-klopp-201808101.html",
+    "fact": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
     "lang": "de",
-    "source": "Süddeutsche Zeitung",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],
@@ -1021,6 +943,119 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
+  }
+ },
+ {
+  "event_id": 4260,
+  "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
+  "description": "Anthropic disables hidden Claude fraud test after spyware accusations（來源：Financial Times，原文語言：en）",
+  "started_at": "2026-12-30T01:50:04+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+    "fact": "Anthropic disables hidden Claude fraud test after spyware accusations",
+    "lang": "en",
+    "source": "Financial Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
+  }
+ },
+ {
+  "event_id": 1554,
+  "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+  "description": "Ukraine fears Russia planning large-scale attack between ceasefires（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-27T16:08:51+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "OC",
+  "countries": [
+   "FI",
+   "RU",
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Ukraine fears Russia planning large-scale attack between ceasefires",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 6,
+  "source_countries": {
+   "AU": 6
+  }
+ },
+ {
+  "event_id": 4278,
+  "title": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+  "description": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes（來源：Libération，原文語言：fr）",
+  "started_at": "2026-12-30T02:05:46+08:00",
+  "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.liberation.fr/societe/police-justice/joseph-menconi-figure-du-grand-banditisme-corse-abattu-a-cannes-20261229_L2FAJTYHWBDXFIHMQFHACWBIUM/",
+    "fact": "Joseph Menconi, figure du grand banditisme corse, abattu à Cannes",
+    "lang": "fr",
+    "source": "Libération",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
   }
  },
  {
@@ -1064,6 +1099,158 @@
   }
  },
  {
+  "event_id": 1543,
+  "title": "Trump can’t bomb Cuba into becoming a democracy",
+  "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-28T19:10:00+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "region": "OC",
+  "countries": [
+   "CU",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Trump can’t bomb Cuba into becoming a democracy",
+    "lang": "en",
+    "source": "The Sydney Morning Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 4,
+  "source_countries": {
+   "AU": 4
+  }
+ },
+ {
+  "event_id": 1493,
+  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-28T23:53:23+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "region": "SA",
+  "countries": [
+   "CU",
+   "FR",
+   "IN",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 6,
+  "source_countries": {
+   "IN": 6
+  }
+ },
+ {
+  "event_id": 4235,
+  "title": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
+  "description": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht（來源：Süddeutsche Zeitung，原文語言：de）",
+  "started_at": "2026-12-29T22:18:46+08:00",
+  "updated_at": "2026-12-30T02:16:32.163770+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.sueddeutsche.de/wirtschaft/bertelsmann-thomas-rabe-rtl-konzernchef-uebergabe-li.3589864",
+    "fact": "Medien: Rastlos und unvollendet: Warum der Bertelsmann-Chef geht",
+    "lang": "de",
+    "source": "Süddeutsche Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4101,
+  "title": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
+  "description": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt（來源：Zeit Online (Politik)，原文語言：de）",
+  "started_at": "2026-12-30T00:57:47+08:00",
+  "updated_at": "2026-12-30T01:46:32.158516+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.zeit.de/politik/ausland/2026-12/machtelite-kuba-regierung-usa-donald-trump",
+    "fact": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
+    "lang": "de",
+    "source": "Zeit Online (Politik)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
   "event_id": 4096,
   "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
   "description": "Inside Finland's nuclear bunkers that double as gyms and playgrounds（來源：CBS News，原文語言：en）",
@@ -1098,80 +1285,6 @@
   "article_count": 1,
   "source_countries": {
    "US": 1
-  }
- },
- {
-  "event_id": 4091,
-  "title": "Gaza: Holding on to joy in an act of defiance",
-  "description": "Gaza: Holding on to joy in an act of defiance（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T01:04:58+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261229-gaza-holding-on-to-joy-in-an-act-of-defiance",
-    "fact": "Gaza: Holding on to joy in an act of defiance",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 4167,
-  "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-  "description": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme（來源：Nature，原文語言：en）",
-  "started_at": "2026-12-23T08:00:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "science",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nature.com/articles/d41586-026-04096-7",
-    "fact": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-    "lang": "en",
-    "source": "Nature",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
   }
  },
  {
@@ -1212,80 +1325,6 @@
   }
  },
  {
-  "event_id": 4146,
-  "title": "Scientists vow to protect academic freedom after far-right win in Germany",
-  "description": "Scientists vow to protect academic freedom after far-right win in Germany（來源：Nature，原文語言：en）",
-  "started_at": "2026-12-17T08:00:00+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nature.com/articles/d41586-026-04053-4",
-    "fact": "Scientists vow to protect academic freedom after far-right win in Germany",
-    "lang": "en",
-    "source": "Nature",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 4127,
-  "title": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
-  "description": "Feuerwerk: Warum manche Händler keine Böller verkaufen（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T01:25:26+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/rhein-main/wirtschaft/boeller-und-raketen-warum-manche-haendler-bewusst-auf-den-verkauf-verzichten-201811702.html",
-    "fact": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
   "event_id": 2082,
   "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
   "description": "McEntee: Cuba attack ‘makes more sense than Iran’（來源：The Hill，原文語言：en）",
@@ -1322,43 +1361,6 @@
   "article_count": 6,
   "source_countries": {
    "US": 6
-  }
- },
- {
-  "event_id": 4090,
-  "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-  "description": "Why has Trump accused Cuba of funding Black Lives Matter?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T01:04:51+08:00",
-  "updated_at": "2026-12-30T01:46:32.158516+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
-    "fact": "Why has Trump accused Cuba of funding Black Lives Matter?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
   }
  }
 ]
