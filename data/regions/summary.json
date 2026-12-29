@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 293,
+  "n": 294,
   "countries": 4,
-  "avg_imp": 2.675767918088737,
+  "avg_imp": 2.6768707482993195,
   "top_events": [
    {
     "event_id": 1298,
@@ -311,6 +311,80 @@
    }
   ]
  },
+ "ME": {
+  "region": "ME",
+  "n": 32,
+  "countries": 1,
+  "avg_imp": 2.625,
+  "top_events": [
+   {
+    "event_id": 1335,
+    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1338,
+    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "QA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1347,
+    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1346,
+    "title": "Can Sudan’s war finally end in 2027?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1355,
+    "title": "China warns of countermeasures over proposed US AI chip restrictions",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1796,
+    "title": "Major airlines halt flights to Cuba after US air strikes",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   }
+  ]
+ },
  "AF": {
   "region": "AF",
   "n": 31,
@@ -384,80 +458,6 @@
      "SO"
     ],
     "category": "politics"
-   }
-  ]
- },
- "ME": {
-  "region": "ME",
-  "n": 30,
-  "countries": 1,
-  "avg_imp": 2.6,
-  "top_events": [
-   {
-    "event_id": 1335,
-    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1338,
-    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1347,
-    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1346,
-    "title": "Can Sudan’s war finally end in 2027?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SD"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1355,
-    "title": "China warns of countermeasures over proposed US AI chip restrictions",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1796,
-    "title": "Major airlines halt flights to Cuba after US air strikes",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
    }
   ]
  },

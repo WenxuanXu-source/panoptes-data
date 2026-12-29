@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 223,
+  "n": 226,
   "top_events": [
    {
     "event_id": 1298,
@@ -120,7 +120,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 179,
+  "n": 181,
   "top_events": [
    {
     "event_id": 1227,
@@ -469,6 +469,18 @@
   "n": 32,
   "top_events": [
    {
+    "event_id": 1348,
+    "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "FI",
+     "RU",
+     "UA"
+    ]
+   },
+   {
     "event_id": 1311,
     "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
     "importance": 2,
@@ -476,17 +488,6 @@
     "article_count": 1,
     "countries": [
      "GB"
-    ]
-   },
-   {
-    "event_id": 1348,
-    "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "RU",
-     "UA"
     ]
    },
    {
