@@ -1,16 +1,16 @@
 {
  "EU": {
   "region": "EU",
-  "n": 318,
+  "n": 321,
   "countries": 4,
-  "avg_imp": 2.7138364779874213,
+  "avg_imp": 2.716510903426791,
   "top_events": [
    {
     "event_id": 1371,
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 12,
+    "article_count": 13,
     "countries": [
      "AR",
      "BR",
@@ -249,6 +249,83 @@
    }
   ]
  },
+ "AF": {
+  "region": "AF",
+  "n": 71,
+  "countries": 1,
+  "avg_imp": 1.1971830985915493,
+  "top_events": [
+   {
+    "event_id": 1845,
+    "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "NG"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1843,
+    "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "NE",
+     "NG"
+    ],
+    "category": "society"
+   },
+   {
+    "event_id": 1833,
+    "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "CU",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1861,
+    "title": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ZA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1557,
+    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ZA"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 1562,
+    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ET",
+     "SD"
+    ],
+    "category": "military"
+   }
+  ]
+ },
  "SA": {
   "region": "SA",
   "n": 61,
@@ -321,83 +398,6 @@
      "CU"
     ],
     "category": "politics"
-   }
-  ]
- },
- "AF": {
-  "region": "AF",
-  "n": 60,
-  "countries": 1,
-  "avg_imp": 1.2,
-  "top_events": [
-   {
-    "event_id": 1845,
-    "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "NG"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1843,
-    "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "NE",
-     "NG"
-    ],
-    "category": "society"
-   },
-   {
-    "event_id": 1833,
-    "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "CU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1557,
-    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ZA"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1562,
-    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ET",
-     "SD"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1575,
-    "title": "Nigeria: In Kwara, Atiku Pledges to Tackle Insecurity, Restore Subsidies If Elected",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "NG"
-    ],
-    "category": "military"
    }
   ]
  },

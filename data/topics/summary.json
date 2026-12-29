@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 286,
+  "n": 288,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 250,
+  "n": 253,
   "top_events": [
    {
     "event_id": 1298,
@@ -119,14 +119,14 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 201,
+  "n": 211,
   "top_events": [
    {
     "event_id": 1371,
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 12,
+    "article_count": 13,
     "countries": [
      "AR",
      "BR",
@@ -189,7 +189,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 91,
+  "n": 93,
   "top_events": [
    {
     "event_id": 1624,
@@ -212,6 +212,16 @@
     ]
    },
    {
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CA"
+    ]
+   },
+   {
     "event_id": 1302,
     "title": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
     "importance": 2,
@@ -230,22 +240,12 @@
     "countries": [
      "DE"
     ]
-   },
-   {
-    "event_id": 1421,
-    "title": "Why your parking spot could soon cost more in Germany",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
    }
   ]
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 66,
+  "n": 69,
   "top_events": [
    {
     "event_id": 1819,
@@ -306,7 +306,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 59,
+  "n": 61,
   "top_events": [
    {
     "event_id": 1243,
@@ -364,7 +364,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 49,
+  "n": 50,
   "top_events": [
    {
     "event_id": 1618,
@@ -415,6 +415,64 @@
     "article_count": 1,
     "countries": [
      "CN"
+    ]
+   }
+  ]
+ },
+ "economics": {
+  "topic": "economics",
+  "n": 36,
+  "top_events": [
+   {
+    "event_id": 1348,
+    "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "FI",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 1804,
+    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1311,
+    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1446,
+    "title": "How China's WTO membership changed global trade forever",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ]
+   },
+   {
+    "event_id": 1452,
+    "title": "Soaring prices: Can central banks bring inflation under control?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
     ]
    }
   ]
@@ -476,67 +534,9 @@
    }
   ]
  },
- "economics": {
-  "topic": "economics",
-  "n": 32,
-  "top_events": [
-   {
-    "event_id": 1348,
-    "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "FI",
-     "RU",
-     "UA"
-    ]
-   },
-   {
-    "event_id": 1804,
-    "title": "Poundstretcher nears administration, putting thousands of jobs at risk",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1311,
-    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1446,
-    "title": "How China's WTO membership changed global trade forever",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   },
-   {
-    "event_id": 1452,
-    "title": "Soaring prices: Can central banks bring inflation under control?",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
-   }
-  ]
- },
  "finance": {
   "topic": "finance",
-  "n": 30,
+  "n": 31,
   "top_events": [
    {
     "event_id": 1475,
@@ -592,7 +592,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 21,
+  "n": 22,
   "top_events": [
    {
     "event_id": 1803,
@@ -649,7 +649,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 17,
+  "n": 18,
   "top_events": [
    {
     "event_id": 1303,

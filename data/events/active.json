@@ -4,7 +4,7 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
   "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
+  "updated_at": "2026-12-29T21:08:20.558508+08:00",
   "region": "EU",
   "countries": [
    "AR",
@@ -41,7 +41,7 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 12
+  "article_count": 13
  },
  {
   "event_id": 1313,
@@ -153,6 +153,40 @@
   "article_count": 9
  },
  {
+  "event_id": 1853,
+  "title": "A decade at the helm of the UN: Assessing Guterres's legacy",
+  "description": "A decade at the helm of the UN: Assessing Guterres's legacy（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T20:43:53+08:00",
+  "updated_at": "2026-12-29T21:08:20.558508+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/video/20261229-a-decade-at-the-helm-of-the-un-assessing-guterres-s-legacy",
+    "fact": "A decade at the helm of the UN: Assessing Guterres's legacy",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 1321,
   "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
   "description": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh（來源：The Guardian，原文語言：en）",
@@ -225,40 +259,6 @@
   "article_count": 1
  },
  {
-  "event_id": 1850,
-  "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-  "description": "Afghanistan faces deepening humanitarian crisis in 2027（來源：UN News，原文語言：en）",
-  "started_at": "2026-12-28T20:00:00+08:00",
-  "updated_at": "2026-12-29T20:27:45.218634+08:00",
-  "region": "NA",
-  "countries": [
-   "AF"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
-    "fact": "Afghanistan faces deepening humanitarian crisis in 2027",
-    "lang": "en",
-    "source": "UN News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
   "event_id": 1817,
   "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
   "description": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo（來源：France 24，原文語言：en）",
@@ -280,6 +280,40 @@
     "fact": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
     "lang": "en",
     "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1850,
+  "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+  "description": "Afghanistan faces deepening humanitarian crisis in 2027（來源：UN News，原文語言：en）",
+  "started_at": "2026-12-28T20:00:00+08:00",
+  "updated_at": "2026-12-29T20:27:45.218634+08:00",
+  "region": "NA",
+  "countries": [
+   "AF"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169082",
+    "fact": "Afghanistan faces deepening humanitarian crisis in 2027",
+    "lang": "en",
+    "source": "UN News",
     "status": "reported"
    }
   ],
@@ -362,40 +396,6 @@
   "article_count": 1
  },
  {
-  "event_id": 1328,
-  "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-  "description": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T22:15:21+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "GB"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
-    "fact": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
   "event_id": 1236,
   "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
   "description": "Cuba won’t give up on its sovereign right to self-defense after US strike — president（來源：TASS，原文語言：en）",
@@ -429,6 +429,40 @@
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 6
+ },
+ {
+  "event_id": 1335,
+  "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+  "description": "Death toll in Israel’s genocidal war on Gaza rises to 75,000（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T19:53:44+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "ME",
+  "countries": [
+   "IL"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
+    "fact": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
  },
  {
   "event_id": 1338,
@@ -465,12 +499,12 @@
   "article_count": 1
  },
  {
-  "event_id": 1347,
-  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-  "description": "How months of oil blockades, rhetoric preceded the US strikes on Cuba（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:33:25+08:00",
+  "event_id": 1360,
+  "title": "Seen and heard in Havana after US strikes on Cuba",
+  "description": "Seen and heard in Havana after US strikes on Cuba（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-28T21:47:40+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "ME",
+  "region": "EU",
   "countries": [
    "CU"
   ],
@@ -481,42 +515,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
-    "fact": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1365,
-  "title": "Cuba: Trump issues stark warning after US airstrikes",
-  "description": "Cuba: Trump issues stark warning after US airstrikes（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T00:38:37+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
-    "fact": "Cuba: Trump issues stark warning after US airstrikes",
+    "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
+    "fact": "Seen and heard in Havana after US strikes on Cuba",
     "lang": "en",
     "source": "France 24",
     "status": "reported"
@@ -567,6 +567,74 @@
   "article_count": 1
  },
  {
+  "event_id": 1347,
+  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+  "description": "How months of oil blockades, rhetoric preceded the US strikes on Cuba（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:33:25+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/how-months-of-oil-blockades-rhetoric-preceded-the-us-strikes-on-cuba?traffic_source=rss",
+    "fact": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1328,
+  "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+  "description": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T22:15:21+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EU",
+  "countries": [
+   "GB"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+    "fact": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 1310,
   "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
   "description": "Cyclone threat passes as heavy rain lashes far north Queensland（來源：The Guardian，原文語言：en）",
@@ -601,45 +669,10 @@
   "article_count": 1
  },
  {
-  "event_id": 1319,
-  "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-  "description": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T02:18:58+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "IL",
-   "LB"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
-    "fact": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1296,
-  "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-  "description": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-29T00:52:09+08:00",
+  "event_id": 1365,
+  "title": "Cuba: Trump issues stark warning after US airstrikes",
+  "description": "Cuba: Trump issues stark warning after US airstrikes（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-29T00:38:37+08:00",
   "updated_at": "2026-12-29T01:19:50.961605+08:00",
   "region": "EU",
   "countries": [
@@ -652,10 +685,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-    "fact": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+    "url": "https://www.france24.com/en/video/20261228-cuba-trump-issues-stark-warning-after-us-airstrikes",
+    "fact": "Cuba: Trump issues stark warning after US airstrikes",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "France 24",
     "status": "reported"
    }
   ],
@@ -688,74 +721,6 @@
    {
     "url": "https://www.theguardian.com/uk-news/2026/dec/27/northern-ireland-leave-uk-nio-simon-harris-reunification",
     "fact": "‘No basis’ to suggest majority in Northern Ireland wish to leave union, says UK government",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1335,
-  "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-  "description": "Death toll in Israel’s genocidal war on Gaza rises to 75,000（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T19:53:44+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "ME",
-  "countries": [
-   "IL"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss",
-    "fact": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1318,
-  "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-  "description": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T14:40:12+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "IL"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
-    "fact": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
     "lang": "en",
     "source": "The Guardian",
     "status": "reported"
@@ -808,6 +773,40 @@
   "article_count": 4
  },
  {
+  "event_id": 1318,
+  "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+  "description": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T14:40:12+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EU",
+  "countries": [
+   "IL"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/28/monday-briefing-it-doesnt-feel-like-a-ceasefire-the-reality-of-daily-life-in-gaza",
+    "fact": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 1307,
   "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
   "description": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation（來源：The Guardian，原文語言：en）",
@@ -829,142 +828,6 @@
     "fact": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
     "lang": "en",
     "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1355,
-  "title": "China warns of countermeasures over proposed US AI chip restrictions",
-  "description": "China warns of countermeasures over proposed US AI chip restrictions（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T21:11:35+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "ME",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-    "fact": "China warns of countermeasures over proposed US AI chip restrictions",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1206,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>（來源：Xinhua，原文語言：en）",
-  "started_at": "2017-03-30T08:00:00+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm",
-    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-    "lang": "en",
-    "source": "Xinhua",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1360,
-  "title": "Seen and heard in Havana after US strikes on Cuba",
-  "description": "Seen and heard in Havana after US strikes on Cuba（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T21:47:40+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/americas/20261228-seen-and-heard-in-havana-after-us-strikes-on-cuba",
-    "fact": "Seen and heard in Havana after US strikes on Cuba",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 1367,
-  "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
-  "description": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-28T23:29:07+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces",
-    "fact": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
-    "lang": "en",
-    "source": "France 24",
     "status": "reported"
    }
   ],
@@ -1013,6 +876,109 @@
   "article_count": 1
  },
  {
+  "event_id": 1296,
+  "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+  "description": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-29T00:52:09+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
+    "fact": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1319,
+  "title": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+  "description": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-28T02:18:58+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EU",
+  "countries": [
+   "IL",
+   "LB"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah",
+    "fact": "Israel escalates military action in Lebanon with airstrikes aimed at Hezbollah",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 1206,
+  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+  "description": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>（來源：Xinhua，原文語言：en）",
+  "started_at": "2017-03-30T08:00:00+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm",
+    "fact": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+    "lang": "en",
+    "source": "Xinhua",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 1234,
   "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
   "description": "US attack on Cuba could be precursor to new strikes against Iran, expert says（來源：TASS，原文語言：en）",
@@ -1047,5 +1013,39 @@
   "forecasts": [],
   "confidence": 0.4,
   "article_count": 4
+ },
+ {
+  "event_id": 1355,
+  "title": "China warns of countermeasures over proposed US AI chip restrictions",
+  "description": "China warns of countermeasures over proposed US AI chip restrictions（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T21:11:35+08:00",
+  "updated_at": "2026-12-29T01:19:50.961605+08:00",
+  "region": "ME",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
+    "fact": "China warns of countermeasures over proposed US AI chip restrictions",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1
  }
 ]

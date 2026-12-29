@@ -18,7 +18,7 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 12,
+  "article_count": 13,
   "lat": 23.8,
   "lon": -27.9,
   "approx": true
@@ -203,6 +203,20 @@
   "article_count": 6,
   "lat": 31.0,
   "lon": -79.7,
+  "approx": true
+ },
+ {
+  "event_id": 1853,
+  "title": "A decade at the helm of the UN: Assessing Guterres's legacy",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "FR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 48.9,
+  "lon": 2.4,
   "approx": true
  },
  {
@@ -1142,20 +1156,6 @@
   "article_count": 1,
   "lat": -17.5,
   "lon": 82.0,
-  "approx": true
- },
- {
-  "event_id": 1633,
-  "title": "More than 150 countries engaged in COVID-19 vaccine global access facility",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "GB"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 51.5,
-  "lon": -0.1,
   "approx": true
  }
 ]
