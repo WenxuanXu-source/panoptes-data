@@ -1,5 +1,170 @@
 [
  {
+  "alert_id": 137,
+  "event_id": 2000,
+  "title": "Putin admits Russian missile crossed into Finland in an 'unintentional' incident",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2000：Putin admits Russian missile crossed into Finland in an 'unintentional' incident；區域：NA；類別：politics；獨立來源數：4；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 130,
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2092：Trump says Fed a bigger enemy to US than China, Russia；區域：NA；類別：politics；獨立來源數：5；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 131,
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2220：N. Korea touts regional development campaign as year-end parliamentary session nears；區域：EA；類別：politics；獨立來源數：4；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 132,
+  "event_id": 1366,
+  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1366：Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says；區域：EU；類別：politics；獨立來源數：6；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 133,
+  "event_id": 2291,
+  "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2291：Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial；區域：EA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 134,
+  "event_id": 1819,
+  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1819：Sudan hits out at Ethiopia over RSF cross-border attacks；區域：EU；類別：diplomacy；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 135,
+  "event_id": 1554,
+  "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1554：Ukraine fears Russia planning large-scale attack between ceasefires；區域：OC；類別：military；獨立來源數：3；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 136,
+  "event_id": 1543,
+  "title": "Trump can’t bomb Cuba into becoming a democracy",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1543：Trump can’t bomb Cuba into becoming a democracy；區域：OC；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 144,
+  "event_id": 2751,
+  "title": "Binyamin Netanyahu is the big winner from the Iran war, for now",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2751：Binyamin Netanyahu is the big winner from the Iran war, for now；區域：EU；類別：military；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 143,
+  "event_id": 1411,
+  "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1411：Germany calls for 'safe sea routes' amid Ukraine, Iran wars；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 142,
+  "event_id": 2498,
+  "title": "The Political Aftermath of This Year’s Energy Shock",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2498：The Political Aftermath of This Year’s Energy Shock；區域：NA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 141,
+  "event_id": 2090,
+  "title": "Taiwan asserts autonomy after Trump refers to island as ‘China’",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2090：Taiwan asserts autonomy after Trump refers to island as ‘China’；區域：NA；類別：politics；獨立來源數：4；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 140,
+  "event_id": 2127,
+  "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2127：Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report；區域：NA；類別：military；獨立來源數：3；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 139,
+  "event_id": 2456,
+  "title": "Unclear What Comes Next For Cuba’s Leaders",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2456：Unclear What Comes Next For Cuba’s Leaders；區域：NA；類別：politics；獨立來源數：5；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 138,
+  "event_id": 2082,
+  "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2082：McEntee: Cuba attack ‘makes more sense than Iran’；區域：NA；類別：military；獨立來源數：3；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 129,
   "event_id": 2055,
   "title": "Russia targeting U.K. banks could impact Americans, experts warn",
@@ -99,17 +264,6 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 119,
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "severity": "critical",
-  "confirmed": false,
-  "initial_confidence": 0.5,
-  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T21:36:30.528823+08:00",
-  "delivered_to_argus": false
- },
- {
   "alert_id": 120,
   "event_id": 1243,
   "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
@@ -121,14 +275,14 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 118,
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "severity": "major",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #1321：Ousted prime minister Sheikh Hasina denied entry into Bangladesh；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "alert_id": 119,
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T21:36:30.528823+08:00",
   "delivered_to_argus": false
  },
  {
@@ -143,13 +297,24 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 114,
-  "event_id": 1227,
-  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+  "alert_id": 118,
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1321：Ousted prime minister Sheikh Hasina denied entry into Bangladesh；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 115,
+  "event_id": 1298,
+  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
   "severity": "critical",
-  "confirmed": false,
-  "initial_confidence": 0.5,
-  "body": "事件 #1227：Russian lawmakers condemn US strikes on Cuba — Duma speaker；區域：RC；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1298：Cuban Americans in Miami hail Trump and celebrate US strikes on the island；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
   "created_at": "2026-12-29T01:20:48.510030+08:00",
   "delivered_to_argus": false
  },
@@ -165,13 +330,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 115,
-  "event_id": 1298,
-  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "alert_id": 114,
+  "event_id": 1227,
+  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
   "severity": "critical",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #1298：Cuban Americans in Miami hail Trump and celebrate US strikes on the island；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1227：Russian lawmakers condemn US strikes on Cuba — Duma speaker；區域：RC；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T01:20:48.510030+08:00",
   "delivered_to_argus": false
  }

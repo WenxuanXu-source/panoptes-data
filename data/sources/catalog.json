@@ -116,9 +116,24 @@
    "url": "https://www.ecb.europa.eu",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:25.063136+08:00",
+   "last_collected_at": "2026-12-29T22:35:24.608508+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
+  },
+  {
+   "source_id": "economist",
+   "name": "The Economist (International)",
+   "country": "GB",
+   "region": "EU",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.economist.com/international",
+   "reliability": 5,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:18.643396+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "fed",
@@ -131,9 +146,24 @@
    "url": "https://www.federalreserve.gov",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:25.057378+08:00",
+   "last_collected_at": "2026-12-29T22:35:24.600572+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
+  },
+  {
+   "source_id": "ft",
+   "name": "Financial Times",
+   "country": "GB",
+   "region": "EU",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.ft.com",
+   "reliability": 5,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:18.622134+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "iiss",
@@ -162,8 +192,23 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 12,
+   "consecutive_failures": 13,
    "notes": "RSS 穩定"
+  },
+  {
+   "source_id": "lemonde",
+   "name": "Le Monde",
+   "country": "FR",
+   "region": "EU",
+   "language": "fr",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.lemonde.fr",
+   "reliability": 5,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.592335+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "nature",
@@ -177,8 +222,23 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 12,
+   "consecutive_failures": 13,
    "notes": "RSS 穩定"
+  },
+  {
+   "source_id": "nyt_world",
+   "name": "The New York Times (World)",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.nytimes.com/section/world",
+   "reliability": 5,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:09.243637+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "rand",
@@ -236,9 +296,24 @@
    "url": "https://news.un.org",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:25.029865+08:00",
+   "last_collected_at": "2026-12-29T22:35:20.836141+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
+  },
+  {
+   "source_id": "wapo_world",
+   "name": "The Washington Post (World)",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.washingtonpost.com/world/",
+   "reliability": 5,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:18.416768+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "who",
@@ -251,9 +326,24 @@
    "url": "https://www.who.int/news",
    "reliability": 5,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:25.036280+08:00",
+   "last_collected_at": "2026-12-29T22:35:22.127700+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
+  },
+  {
+   "source_id": "abc_au_world",
+   "name": "ABC News (Australia, World)",
+   "country": "AU",
+   "region": "OC",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.abc.net.au/news/world",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": null,
+   "consecutive_failures": 1,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "abc_news",
@@ -266,7 +356,7 @@
    "url": "https://abcnews.go.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:06.664180+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.123556+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -296,8 +386,8 @@
    "url": "https://www.aljazeera.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T02:55:20.245608+08:00",
-   "consecutive_failures": 11,
+   "last_collected_at": "2026-12-29T22:35:08.920828+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -326,9 +416,39 @@
    "url": "https://www.bbc.com/news",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": null,
-   "consecutive_failures": 12,
+   "last_collected_at": "2026-12-29T22:35:08.790796+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 穩定"
+  },
+  {
+   "source_id": "bbc_asia",
+   "name": "BBC News (Asia)",
+   "country": "GB",
+   "region": "EU",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.bbc.com/news/world/asia",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": null,
+   "consecutive_failures": 1,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "bbc_europe",
+   "name": "BBC News (Europe)",
+   "country": "GB",
+   "region": "EU",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.bbc.com/news/world/europe",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:19.183086+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "cbs_news",
@@ -341,7 +461,7 @@
    "url": "https://www.cbsnews.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:09.128621+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.138333+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -372,7 +492,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -386,7 +506,7 @@
    "url": "https://www.defensenews.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:09.251686+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.167640+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -401,9 +521,24 @@
    "url": "https://www.dw.com/en",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T02:55:20.257324+08:00",
-   "consecutive_failures": 11,
+   "last_collected_at": "2026-12-29T22:35:08.962189+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
+  },
+  {
+   "source_id": "dw_de",
+   "name": "Deutsche Welle (Deutsch)",
+   "country": "DE",
+   "region": "EU",
+   "language": "de",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.dw.com/de",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:19.547441+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "eu_eeas",
@@ -436,6 +571,36 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "faz",
+   "name": "Frankfurter Allgemeine Zeitung",
+   "country": "DE",
+   "region": "EU",
+   "language": "de",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.faz.net",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:19.750943+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "foreignpolicy",
+   "name": "Foreign Policy",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://foreignpolicy.com",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:09.316023+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "france24",
    "name": "France 24",
    "country": "FR",
@@ -447,7 +612,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T22:26:59.524756+08:00",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -461,7 +626,7 @@
    "url": "https://www.france24.com/fr/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:10.854742+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.187699+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -491,8 +656,8 @@
    "url": "https://www.theguardian.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T02:55:20.237235+08:00",
-   "consecutive_failures": 11,
+   "last_collected_at": "2026-12-29T22:35:08.867809+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
   {
@@ -507,7 +672,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.288782+08:00",
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -526,6 +691,21 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "japantimes",
+   "name": "The Japan Times",
+   "country": "JP",
+   "region": "EA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.japantimes.co.jp",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.706392+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "koreaherald",
    "name": "The Korea Herald",
    "country": "KR",
@@ -536,7 +716,7 @@
    "url": "https://www.koreaherald.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:02.765899+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.014245+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -556,6 +736,21 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "latimes_world",
+   "name": "Los Angeles Times (World)",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.latimes.com/world",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": null,
+   "consecutive_failures": 1,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "lefigaro",
    "name": "Le Figaro",
    "country": "FR",
@@ -567,7 +762,37 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
+   "notes": "直連已驗證 2026-12-29；經代理回 403"
+  },
+  {
+   "source_id": "liberation",
+   "name": "Libération",
+   "country": "FR",
+   "region": "EU",
+   "language": "fr",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.liberation.fr",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.646395+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "ltn",
+   "name": "自由時報",
+   "country": "TW",
+   "region": "EA",
+   "language": "zh",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://news.ltn.com.tw",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.747502+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -631,6 +856,21 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "nbc_news",
+   "name": "NBC News",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.nbcnews.com",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:09.294755+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "nhk",
    "name": "NHK World",
    "country": "JP",
@@ -641,8 +881,8 @@
    "url": "https://www3.nhk.or.jp/nhkworld/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T02:55:20.281698+08:00",
-   "consecutive_failures": 11,
+   "last_collected_at": "2026-12-29T22:35:09.009308+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -656,7 +896,7 @@
    "url": "https://www.npr.org/sections/national/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:05.978504+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.120498+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -671,7 +911,7 @@
    "url": "https://www.npr.org/sections/world/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:05.968750+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.117409+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -691,6 +931,36 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "rfi_en",
+   "name": "RFI (English)",
+   "country": "FR",
+   "region": "EU",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.rfi.fr/en",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": null,
+   "consecutive_failures": 1,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "rfi_fr",
+   "name": "RFI (Français)",
+   "country": "FR",
+   "region": "EU",
+   "language": "fr",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.rfi.fr/fr",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.619986+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "rnz",
    "name": "RNZ (Radio New Zealand)",
    "country": "NZ",
@@ -702,7 +972,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 12,
+   "consecutive_failures": 13,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -716,8 +986,8 @@
    "url": "https://www.sbs.com.au/news",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": null,
-   "consecutive_failures": 1,
+   "last_collected_at": "2026-12-29T22:35:09.198118+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29（直連）"
   },
   {
@@ -731,7 +1001,7 @@
    "url": "https://www.sciencedaily.com",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:25.068250+08:00",
+   "last_collected_at": "2026-12-29T22:35:25.310130+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定"
   },
@@ -761,7 +1031,7 @@
    "url": "https://news.sky.com/world",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:09.262015+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.171519+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -777,8 +1047,23 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-29T02:55:20.299575+08:00",
-   "consecutive_failures": 11,
+   "consecutive_failures": 12,
    "notes": "RSS 穩定性未驗證"
+  },
+  {
+   "source_id": "spiegel",
+   "name": "Der Spiegel (Schlagzeilen)",
+   "country": "DE",
+   "region": "EU",
+   "language": "de",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.spiegel.de",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:19.727921+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
   },
   {
    "source_id": "state_dept",
@@ -792,7 +1077,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 12,
+   "consecutive_failures": 13,
    "notes": "WordPress feed"
   },
   {
@@ -811,6 +1096,36 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "sueddeutsche",
+   "name": "Süddeutsche Zeitung",
+   "country": "DE",
+   "region": "EU",
+   "language": "de",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.sueddeutsche.de",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": null,
+   "consecutive_failures": 1,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "taipeitimes",
+   "name": "Taipei Times",
+   "country": "TW",
+   "region": "EA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.taipeitimes.com",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.791140+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "telegraph",
    "name": "The Telegraph",
    "country": "GB",
@@ -822,7 +1137,67 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 1,
+   "consecutive_failures": 2,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "theage_world",
+   "name": "The Age (World)",
+   "country": "AU",
+   "region": "OC",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.theage.com.au/world",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.690624+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "theatlantic",
+   "name": "The Atlantic",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.theatlantic.com",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:09.340567+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "time",
+   "name": "TIME",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://time.com",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:18.448916+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "udn",
+   "name": "聯合新聞網",
+   "country": "TW",
+   "region": "EA",
+   "language": "zh",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://udn.com/news/index",
+   "reliability": 4,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.789966+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -837,7 +1212,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 12,
+   "consecutive_failures": 13,
    "notes": "WordPress feed"
   },
   {
@@ -852,7 +1227,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 12,
+   "consecutive_failures": 13,
    "notes": "RSS 穩定（部落格聚合）"
   },
   {
@@ -881,7 +1256,7 @@
    "url": "http://www.xinhuanet.com/english/",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:26:54.746013+08:00",
+   "last_collected_at": "2026-12-29T22:34:54.355338+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證；GDELT 兜底"
   },
@@ -896,8 +1271,8 @@
    "url": "https://en.yna.co.kr",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": null,
-   "consecutive_failures": 1,
+   "last_collected_at": "2026-12-29T22:35:09.024627+08:00",
+   "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -911,7 +1286,7 @@
    "url": "https://www.zeit.de/english",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:10.840861+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.183397+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -926,7 +1301,7 @@
    "url": "https://www.zeit.de/politik",
    "reliability": 4,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:10.828007+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.179331+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -941,7 +1316,7 @@
    "url": "https://allafrica.com",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:05.957829+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.109965+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 穩定性未驗證"
   },
@@ -959,6 +1334,36 @@
    "last_collected_at": null,
    "consecutive_failures": 0,
    "notes": "經 GDELT 覆蓋"
+  },
+  {
+   "source_id": "axios",
+   "name": "Axios",
+   "country": "US",
+   "region": "NA",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.axios.com",
+   "reliability": 3,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:18.480666+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
+   "source_id": "dailymail",
+   "name": "Daily Mail",
+   "country": "GB",
+   "region": "EU",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.dailymail.co.uk",
+   "reliability": 3,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:19.223550+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29；小報，僅作觀點廣度"
   },
   {
    "source_id": "dailynews_egypt",
@@ -1046,7 +1451,7 @@
    "url": "https://inews.co.uk",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:10.766938+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.174713+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1076,7 +1481,7 @@
    "url": "https://www.koreatimes.co.kr",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:24.890541+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.220672+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },
@@ -1126,6 +1531,21 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "ntv",
+   "name": "n-tv.de",
+   "country": "DE",
+   "region": "EU",
+   "language": "de",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.n-tv.de",
+   "reliability": 3,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:20.167763+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "premiumtimes",
    "name": "Premium Times (Nigeria)",
    "country": "NG",
@@ -1171,6 +1591,21 @@
    "notes": "經 GDELT 覆蓋"
   },
   {
+   "source_id": "standard",
+   "name": "Evening Standard",
+   "country": "GB",
+   "region": "EU",
+   "language": "en",
+   "category": "regional_media",
+   "source_type": "rss",
+   "url": "https://www.standard.co.uk",
+   "reliability": 3,
+   "enabled": true,
+   "last_collected_at": "2026-12-29T22:35:19.421494+08:00",
+   "consecutive_failures": 0,
+   "notes": "RSS 已驗證 2026-12-29"
+  },
+  {
    "source_id": "tass",
    "name": "TASS",
    "country": "RU",
@@ -1182,7 +1617,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-29T22:26:57.211935+08:00",
-   "consecutive_failures": 0,
+   "consecutive_failures": 1,
    "notes": "官方通訊社；RSS 穩定性未驗證"
   },
   {
@@ -1196,7 +1631,7 @@
    "url": "https://thehill.com",
    "reliability": 3,
    "enabled": true,
-   "last_collected_at": "2026-12-29T22:27:09.163492+08:00",
+   "last_collected_at": "2026-12-29T22:35:09.146058+08:00",
    "consecutive_failures": 0,
    "notes": "RSS 已驗證 2026-12-29"
   },

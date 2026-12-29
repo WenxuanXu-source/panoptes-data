@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 393,
+  "n": 1431,
   "countries": 4,
-  "avg_imp": 2.623409669211196,
+  "avg_imp": 2.285814116002795,
   "top_events": [
    {
     "event_id": 1298,
@@ -24,20 +24,50 @@
     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
     "importance": 5,
     "status": "developing",
-    "article_count": 10,
+    "article_count": 21,
     "countries": [
+     "AM",
+     "AZ",
      "GE",
+     "RU",
+     "SE",
+     "UA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1366,
+    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "FI",
      "RU",
      "UA"
     ],
     "category": "politics"
    },
    {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ],
+    "category": "military"
+   },
+   {
     "event_id": 1371,
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 16,
+    "article_count": 66,
     "countries": [
      "AR",
      "BR",
@@ -46,8 +76,14 @@
      "CO",
      "CU",
      "FR",
+     "GB",
+     "IN",
      "IR",
+     "JP",
+     "KP",
+     "MN",
      "MX",
+     "PS",
      "RU",
      "US"
     ],
@@ -63,49 +99,57 @@
      "CU"
     ],
     "category": "politics"
-   },
-   {
-    "event_id": 1817,
-    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AE",
-     "FR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1819,
-    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CD",
-     "ET",
-     "NG",
-     "SD"
-    ],
-    "category": "diplomacy"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 292,
+  "n": 559,
   "countries": 1,
-  "avg_imp": 2.202054794520548,
+  "avg_imp": 2.211091234347048,
   "top_events": [
    {
     "event_id": 2058,
     "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
     "importance": 5,
     "status": "developing",
+    "article_count": 20,
+    "countries": [
+     "CU",
+     "US"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2092,
+    "title": "Trump says Fed a bigger enemy to US than China, Russia",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 8,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "IR",
+     "RU",
+     "TW",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 2055,
+    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+    "importance": 5,
+    "status": "developing",
     "article_count": 11,
     "countries": [
      "CU",
+     "GB",
+     "MD",
+     "PL",
+     "RU",
+     "UA",
      "US"
     ],
     "category": "military"
@@ -118,22 +162,6 @@
     "article_count": 1,
     "countries": [
      "AF"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2055,
-    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "GB",
-     "MD",
-     "PL",
-     "RU",
-     "UA",
-     "US"
     ],
     "category": "military"
    },
@@ -158,17 +186,123 @@
      "UA"
     ],
     "category": "military"
+   }
+  ]
+ },
+ "EA": {
+  "region": "EA",
+  "n": 376,
+  "countries": 4,
+  "avg_imp": 2.0824468085106385,
+  "top_events": [
+   {
+    "event_id": 2220,
+    "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 21,
+    "countries": [
+     "CU",
+     "KP",
+     "KR",
+     "MX",
+     "US"
+    ],
+    "category": "politics"
    },
    {
-    "event_id": 1593,
-    "title": "UN envoy urges stronger protection for children caught in armed conflict",
+    "event_id": 1955,
+    "title": "Culture minister calls for speed and caution in reopening China to K-content",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "JP",
+     "KR",
+     "NL",
+     "PH",
+     "SG",
+     "TH",
+     "TW",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1949,
+    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 12,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KH",
+     "KR",
+     "LA",
+     "MX",
+     "PH",
+     "PK",
+     "RU",
+     "TW",
+     "UA",
+     "US",
+     "VE",
+     "VN"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 2218,
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 20,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "HK",
+     "JP",
+     "KP",
+     "KR",
+     "NL",
+     "RU",
+     "TW",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1196,
+    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "US"
+     "KR"
     ],
-    "category": "diplomacy"
+    "category": "military"
+   },
+   {
+    "event_id": 1206,
+    "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ],
+    "category": "politics"
    }
   ]
  },
@@ -259,107 +393,6 @@
    }
   ]
  },
- "EA": {
-  "region": "EA",
-  "n": 180,
-  "countries": 3,
-  "avg_imp": 1.9166666666666667,
-  "top_events": [
-   {
-    "event_id": 2218,
-    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "CN",
-     "CU",
-     "FR",
-     "JP",
-     "KP",
-     "KR",
-     "NL",
-     "RU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1949,
-    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KH",
-     "KR",
-     "LA",
-     "MX",
-     "PH",
-     "PK",
-     "RU",
-     "TW",
-     "UA",
-     "US",
-     "VE",
-     "VN"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1196,
-    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1206,
-    "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1958,
-    "title": "Business group chiefs warn exports alone cannot sustain growth",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1959,
-    "title": "Korea&apos;s nuclear submarine plan: Build now, fuel later",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ],
-    "category": "politics"
-   }
-  ]
- },
  "AF": {
   "region": "AF",
   "n": 71,
@@ -432,6 +465,81 @@
     "countries": [
      "ET",
      "SD"
+    ],
+    "category": "military"
+   }
+  ]
+ },
+ "OC": {
+  "region": "OC",
+  "n": 62,
+  "countries": 1,
+  "avg_imp": 2.7096774193548385,
+  "top_events": [
+   {
+    "event_id": 1547,
+    "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1546,
+    "title": "Fears of Middle East escalation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1549,
+    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN",
+     "IR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1556,
+    "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 2415,
+    "title": "'Economic asphyxiation': US unveils sweeping new sanctions campaign in attempt to isolate Iran",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IR"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 2428,
+    "title": "'Alarm bells': How Australia ended up back where it started",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
     ],
     "category": "military"
    }
@@ -515,9 +623,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 32,
+  "n": 57,
   "countries": 1,
-  "avg_imp": 2.625,
+  "avg_imp": 2.6842105263157894,
   "top_events": [
    {
     "event_id": 1335,
@@ -564,99 +672,24 @@
     "category": "military"
    },
    {
-    "event_id": 1355,
-    "title": "China warns of countermeasures over proposed US AI chip restrictions",
+    "event_id": 2335,
+    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CN"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1796,
-    "title": "Major airlines halt flights to Cuba after US air strikes",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   }
-  ]
- },
- "OC": {
-  "region": "OC",
-  "n": 20,
-  "countries": 1,
-  "avg_imp": 2.85,
-  "top_events": [
-   {
-    "event_id": 1547,
-    "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1546,
-    "title": "Fears of Middle East escalation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1549,
-    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN",
-     "IR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1556,
-    "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
+     "MY"
     ],
     "category": "politics"
    },
    {
-    "event_id": 1542,
-    "title": "US attacks Cuba LIVE updates: Trump claims Cuba posed ‘direct threat’ to US and threatens ‘overwhelming attack’ if it retaliates; UN chief says strike ‘is in violation of international law’",
-    "importance": 3,
+    "event_id": 2337,
+    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+    "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1544,
-    "title": "US launches strikes on Cuba in a major escalation",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
+     "QA"
     ],
     "category": "military"
    }
