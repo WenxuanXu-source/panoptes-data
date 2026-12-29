@@ -92,85 +92,11 @@
    }
   ]
  },
- "NA": {
-  "region": "NA",
-  "n": 113,
-  "countries": 1,
-  "avg_imp": 2.3185840707964602,
-  "top_events": [
-   {
-    "event_id": 1850,
-    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AF"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1588,
-    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1587,
-    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "UA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1593,
-    "title": "UN envoy urges stronger protection for children caught in armed conflict",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1600,
-    "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "UA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1602,
-    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SD"
-    ],
-    "category": "military"
-   }
-  ]
- },
  "RC": {
   "region": "RC",
-  "n": 105,
+  "n": 205,
   "countries": 1,
-  "avg_imp": 1.5333333333333332,
+  "avg_imp": 1.4682926829268292,
   "top_events": [
    {
     "event_id": 1227,
@@ -244,6 +170,80 @@
     "article_count": 1,
     "countries": [
      "CU"
+    ],
+    "category": "military"
+   }
+  ]
+ },
+ "NA": {
+  "region": "NA",
+  "n": 113,
+  "countries": 1,
+  "avg_imp": 2.3185840707964602,
+  "top_events": [
+   {
+    "event_id": 1850,
+    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AF"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1588,
+    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1587,
+    "title": "Childhood goes underground in Ukraine as fifth Christmas of full-scale war nears",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1593,
+    "title": "UN envoy urges stronger protection for children caught in armed conflict",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 1600,
+    "title": "Making Christmas miracles possible in Ukraine’s frontline communities",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1602,
+    "title": "War-torn Sudan launches polio vaccine drive in 12 states",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
     ],
     "category": "military"
    }

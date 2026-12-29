@@ -1259,6 +1259,14 @@
    "kind": "market_signal",
    "counterparty": "ARGUS",
    "status": "ok",
+   "created_at": "2026-12-29T21:23:53.222459+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
    "created_at": "2026-12-29T02:18:47.259282+08:00",
    "error": null
   },
@@ -1565,17 +1573,49 @@
    "status": "ok",
    "created_at": "2026-12-29T01:15:08.413858+08:00",
    "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "argus_response",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:15:07.881892+08:00",
-   "error": null
   }
  ],
  "market_signals": [
+  {
+   "ts": "2026-12-29T21:23:53.250205+08:00",
+   "kind": "market_context",
+   "source": "ARGUS",
+   "payload": {
+    "schema": "argus.market_signal.v1",
+    "payload": {
+     "SP500": {
+      "as_of": "2026-12-23",
+      "title": "S&P 500",
+      "value": 7378.44
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-24",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 14.82
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-18",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.8799
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-28",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3605.89990234375
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-29",
+      "title": "总市值",
+      "value": 1788729310265.45
+     }
+    }
+   }
+  },
   {
    "ts": "2026-12-29T02:18:47.258008+08:00",
    "kind": "market_context",
