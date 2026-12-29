@@ -1,10 +1,31 @@
 {
  "EU": {
   "region": "EU",
-  "n": 294,
+  "n": 318,
   "countries": 4,
-  "avg_imp": 2.6768707482993195,
+  "avg_imp": 2.7138364779874213,
   "top_events": [
+   {
+    "event_id": 1371,
+    "title": "US launches long-threatened attack on Cuban military targets",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 12,
+    "countries": [
+     "AR",
+     "BR",
+     "CA",
+     "CN",
+     "CO",
+     "CU",
+     "FR",
+     "IR",
+     "MX",
+     "RU",
+     "US"
+    ],
+    "category": "politics"
+   },
    {
     "event_id": 1298,
     "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
@@ -24,7 +45,7 @@
     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
     "importance": 5,
     "status": "developing",
-    "article_count": 9,
+    "article_count": 10,
     "countries": [
      "GE",
      "RU",
@@ -44,47 +65,50 @@
     "category": "politics"
    },
    {
-    "event_id": 1296,
-    "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
+    "event_id": 1817,
+    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1307,
-    "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU",
-     "CU"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1310,
-    "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
+     "AE",
+     "FR"
     ],
     "category": "military"
+   },
+   {
+    "event_id": 1819,
+    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CD",
+     "ET",
+     "NG",
+     "SD"
+    ],
+    "category": "diplomacy"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 110,
+  "n": 113,
   "countries": 1,
-  "avg_imp": 2.3,
+  "avg_imp": 2.3185840707964602,
   "top_events": [
+   {
+    "event_id": 1850,
+    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AF"
+    ],
+    "category": "military"
+   },
    {
     "event_id": 1588,
     "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
@@ -139,17 +163,6 @@
      "SD"
     ],
     "category": "military"
-   },
-   {
-    "event_id": 1603,
-    "title": "UN urges ratification of cybercrime treaty as threat grows",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ],
-    "category": "diplomacy"
    }
   ]
  },
@@ -311,6 +324,83 @@
    }
   ]
  },
+ "AF": {
+  "region": "AF",
+  "n": 60,
+  "countries": 1,
+  "avg_imp": 1.2,
+  "top_events": [
+   {
+    "event_id": 1845,
+    "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "NG"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1843,
+    "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "NE",
+     "NG"
+    ],
+    "category": "society"
+   },
+   {
+    "event_id": 1833,
+    "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "CU",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1557,
+    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ZA"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 1562,
+    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ET",
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1575,
+    "title": "Nigeria: In Kwara, Atiku Pledges to Tackle Insecurity, Restore Subsidies If Elected",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "NG"
+    ],
+    "category": "military"
+   }
+  ]
+ },
  "ME": {
   "region": "ME",
   "n": 32,
@@ -382,82 +472,6 @@
      "CU"
     ],
     "category": "military"
-   }
-  ]
- },
- "AF": {
-  "region": "AF",
-  "n": 31,
-  "countries": 1,
-  "avg_imp": 1.1935483870967742,
-  "top_events": [
-   {
-    "event_id": 1557,
-    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ZA"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1562,
-    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ET",
-     "SD"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1575,
-    "title": "Nigeria: In Kwara, Atiku Pledges to Tackle Insecurity, Restore Subsidies If Elected",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "NG"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1809,
-    "title": "Somalia: Trump Says He Is Preparing Order to Ban Money Transfers From Us to Somalia",
-    "importance": 1,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SO",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1558,
-    "title": "Africa: 12 Reasons to Be Optimistic About Global Health in 2026",
-    "importance": 1,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ZA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1559,
-    "title": "Somalia: Galmudug Leader Signs Security Laws and Approves 2027 Budget",
-    "importance": 1,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SO"
-    ],
-    "category": "politics"
    }
   ]
  },

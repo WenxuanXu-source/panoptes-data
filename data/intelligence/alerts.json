@@ -1,5 +1,27 @@
 [
  {
+  "alert_id": 117,
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1371：US launches long-threatened attack on Cuban military targets；區域：EU；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 118,
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1321：Ousted prime minister Sheikh Hasina denied entry into Bangladesh；區域：EU；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T20:27:45.834274+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 114,
   "event_id": 1227,
   "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",

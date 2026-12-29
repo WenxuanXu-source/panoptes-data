@@ -1,5 +1,29 @@
 [
  {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "AR",
+   "BR",
+   "CA",
+   "CN",
+   "CO",
+   "CU",
+   "FR",
+   "IR",
+   "MX",
+   "RU",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 12,
+  "lat": 23.8,
+  "lon": -27.9,
+  "approx": true
+ },
+ {
   "event_id": 1227,
   "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
   "importance": 5,
@@ -43,7 +67,7 @@
    "UA"
   ],
   "category": "politics",
-  "article_count": 9,
+  "article_count": 10,
   "lat": 49.3,
   "lon": 37.6,
   "approx": true
@@ -105,6 +129,38 @@
   "approx": true
  },
  {
+  "event_id": 1817,
+  "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "AE",
+   "FR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 36.7,
+  "lon": 28.4,
+  "approx": true
+ },
+ {
+  "event_id": 1819,
+  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CD",
+   "ET",
+   "NG",
+   "SD"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 7.3,
+  "lon": 23.5,
+  "approx": true
+ },
+ {
   "event_id": 1231,
   "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
   "importance": 4,
@@ -118,6 +174,20 @@
   "article_count": 4,
   "lat": 46.5,
   "lon": 37.5,
+  "approx": true
+ },
+ {
+  "event_id": 1850,
+  "title": "Afghanistan faces deepening humanitarian crisis in 2027",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "AF"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 34.5,
+  "lon": 69.2,
   "approx": true
  },
  {
@@ -247,7 +317,7 @@
    "IN"
   ],
   "category": "politics",
-  "article_count": 3,
+  "article_count": 4,
   "lat": 26.2,
   "lon": 83.8,
   "approx": true
@@ -390,21 +460,6 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "FR"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 36.0,
-  "lon": -40.0,
   "approx": true
  },
  {
@@ -1101,48 +1156,6 @@
   "article_count": 1,
   "lat": 51.5,
   "lon": -0.1,
-  "approx": true
- },
- {
-  "event_id": 1634,
-  "title": "WHO and UNICEF warn of a decline in vaccinations during COVID-19",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1635,
-  "title": "As more go hungry and malnutrition persists, achieving Zero Hunger by 2030 in doubt, UN report warns",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1637,
-  "title": "UN Public Service Day",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CH"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
   "approx": true
  }
 ]

@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 260,
+  "n": 286,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 226,
+  "n": 250,
   "top_events": [
    {
     "event_id": 1298,
@@ -83,6 +83,17 @@
     ]
    },
    {
+    "event_id": 1817,
+    "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AE",
+     "FR"
+    ]
+   },
+   {
     "event_id": 1231,
     "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
     "importance": 4,
@@ -95,33 +106,41 @@
     ]
    },
    {
-    "event_id": 1234,
-    "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 4,
-    "countries": [
-     "CU",
-     "IR",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1310,
-    "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
+    "event_id": 1850,
+    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "AU"
+     "AF"
     ]
    }
   ]
  },
  "politics": {
   "topic": "politics",
-  "n": 181,
+  "n": 201,
   "top_events": [
+   {
+    "event_id": 1371,
+    "title": "US launches long-threatened attack on Cuban military targets",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 12,
+    "countries": [
+     "AR",
+     "BR",
+     "CA",
+     "CN",
+     "CO",
+     "CU",
+     "FR",
+     "IR",
+     "MX",
+     "RU",
+     "US"
+    ]
+   },
    {
     "event_id": 1227,
     "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
@@ -139,7 +158,7 @@
     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
     "importance": 5,
     "status": "developing",
-    "article_count": 9,
+    "article_count": 10,
     "countries": [
      "GE",
      "RU",
@@ -165,22 +184,12 @@
     "countries": [
      "CU"
     ]
-   },
-   {
-    "event_id": 1206,
-    "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ]
    }
   ]
  },
  "science": {
   "topic": "science",
-  "n": 90,
+  "n": 91,
   "top_events": [
    {
     "event_id": 1624,
@@ -236,8 +245,21 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 63,
+  "n": 66,
   "top_events": [
+   {
+    "event_id": 1819,
+    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CD",
+     "ET",
+     "NG",
+     "SD"
+    ]
+   },
    {
     "event_id": 1368,
     "title": "US-Cuba: A history of tensions between two neighbours",
@@ -279,22 +301,12 @@
     "countries": [
      "US"
     ]
-   },
-   {
-    "event_id": 1603,
-    "title": "UN urges ratification of cybercrime treaty as threat grows",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
    }
   ]
  },
  "energy": {
   "topic": "energy",
-  "n": 57,
+  "n": 59,
   "top_events": [
    {
     "event_id": 1243,
@@ -352,7 +364,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 47,
+  "n": 49,
   "top_events": [
    {
     "event_id": 1618,
@@ -409,7 +421,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 34,
+  "n": 35,
   "top_events": [
    {
     "event_id": 1628,
@@ -524,7 +536,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 28,
+  "n": 30,
   "top_events": [
    {
     "event_id": 1475,
@@ -534,6 +546,16 @@
     "article_count": 1,
     "countries": [
      "DE"
+    ]
+   },
+   {
+    "event_id": 1385,
+    "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
     ]
    },
    {
@@ -557,16 +579,6 @@
     ]
    },
    {
-    "event_id": 1385,
-    "title": "India news: Banks face cyberattacks, Saraswat Bank latest hit",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ]
-   },
-   {
     "event_id": 1700,
     "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
     "importance": 2,
@@ -580,7 +592,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 18,
+  "n": 21,
   "top_events": [
    {
     "event_id": 1803,
@@ -614,18 +626,18 @@
     ]
    },
    {
-    "event_id": 1389,
-    "title": "Are plastic-free coffee pods better for the planet or just marketing?",
+    "event_id": 1834,
+    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "DE"
+     "SO"
     ]
    },
    {
-    "event_id": 1435,
-    "title": "Is green flying a myth or a real possibility",
+    "event_id": 1389,
+    "title": "Are plastic-free coffee pods better for the planet or just marketing?",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
@@ -637,7 +649,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 15,
+  "n": 17,
   "top_events": [
    {
     "event_id": 1303,
