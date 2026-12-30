@@ -1,116 +1,9 @@
 {
- "EU": {
-  "region": "EU",
-  "n": 242,
-  "countries": 3,
-  "avg_imp": 1.84297520661157,
-  "top_events": [
-   {
-    "event_id": 1313,
-    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 24,
-    "countries": [
-     "AM",
-     "AZ",
-     "FR",
-     "GE",
-     "RU",
-     "SE",
-     "UA"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1366,
-    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "FI",
-     "PL",
-     "RU",
-     "UA"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1371,
-    "title": "US launches long-threatened attack on Cuban military targets",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 88,
-    "countries": [
-     "AR",
-     "BR",
-     "CA",
-     "CN",
-     "CO",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KP",
-     "MG",
-     "MN",
-     "MX",
-     "PS",
-     "RU",
-     "SO",
-     "UA",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1321,
-    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "BD",
-     "IN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "AU",
-     "CN",
-     "TW",
-     "US"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 4792,
-    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "UA"
-    ],
-    "category": "military"
-   }
-  ]
- },
  "EA": {
   "region": "EA",
-  "n": 215,
+  "n": 214,
   "countries": 3,
-  "avg_imp": 2.1348837209302327,
+  "avg_imp": 2.135514018691589,
   "top_events": [
    {
     "event_id": 1949,
@@ -226,11 +119,118 @@
    }
   ]
  },
+ "EU": {
+  "region": "EU",
+  "n": 212,
+  "countries": 3,
+  "avg_imp": 1.8113207547169812,
+  "top_events": [
+   {
+    "event_id": 1313,
+    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 24,
+    "countries": [
+     "AM",
+     "AZ",
+     "FR",
+     "GE",
+     "RU",
+     "SE",
+     "UA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1366,
+    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "FI",
+     "PL",
+     "RU",
+     "UA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1371,
+    "title": "US launches long-threatened attack on Cuban military targets",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 88,
+    "countries": [
+     "AR",
+     "BR",
+     "CA",
+     "CN",
+     "CO",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KP",
+     "MG",
+     "MN",
+     "MX",
+     "PS",
+     "RU",
+     "SO",
+     "UA",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1321,
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "BD",
+     "IN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 4792,
+    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ],
+    "category": "military"
+   }
+  ]
+ },
  "NA": {
   "region": "NA",
-  "n": 113,
+  "n": 104,
   "countries": 1,
-  "avg_imp": 2.265486725663717,
+  "avg_imp": 2.269230769230769,
   "top_events": [
    {
     "event_id": 2058,
@@ -321,9 +321,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 39,
+  "n": 28,
   "countries": 1,
-  "avg_imp": 2.3076923076923075,
+  "avg_imp": 2.25,
   "top_events": [
    {
     "event_id": 2430,
@@ -399,9 +399,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 26,
+  "n": 22,
   "countries": 1,
-  "avg_imp": 2.6153846153846154,
+  "avg_imp": 2.590909090909091,
   "top_events": [
    {
     "event_id": 3668,
