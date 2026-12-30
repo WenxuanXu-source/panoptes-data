@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1717,
+  "n": 1732,
   "countries": 3,
-  "avg_imp": 2.1362842166569598,
+  "avg_imp": 2.1333718244803697,
   "top_events": [
    {
     "event_id": 1298,
@@ -55,7 +55,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 82,
+    "article_count": 83,
     "countries": [
      "AR",
      "BR",
@@ -111,9 +111,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 623,
+  "n": 627,
   "countries": 1,
-  "avg_imp": 2.229534510433387,
+  "avg_imp": 2.229665071770335,
   "top_events": [
    {
     "event_id": 2058,
@@ -204,9 +204,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 530,
+  "n": 538,
   "countries": 3,
-  "avg_imp": 2.0735849056603772,
+  "avg_imp": 2.0724907063197024,
   "top_events": [
    {
     "event_id": 2220,
@@ -270,7 +270,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 52,
+    "article_count": 54,
     "countries": [
      "BY",
      "CN",
@@ -411,9 +411,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 102,
+  "n": 105,
   "countries": 1,
-  "avg_imp": 2.4019607843137254,
+  "avg_imp": 2.3904761904761904,
   "top_events": [
    {
     "event_id": 1547,
@@ -486,9 +486,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 56,
+  "n": 59,
   "countries": 1,
-  "avg_imp": 2.625,
+  "avg_imp": 2.6779661016949152,
   "top_events": [
    {
     "event_id": 3668,
@@ -637,9 +637,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 35,
+  "n": 37,
   "countries": 1,
-  "avg_imp": 2.742857142857143,
+  "avg_imp": 2.7027027027027026,
   "top_events": [
    {
     "event_id": 3675,

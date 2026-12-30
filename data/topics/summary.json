@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1480,
+  "n": 1494,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 949,
+  "n": 960,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 713,
+  "n": 723,
   "top_events": [
    {
     "event_id": 1227,
@@ -201,7 +201,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 270,
+  "n": 273,
   "top_events": [
    {
     "event_id": 1618,
@@ -259,7 +259,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 185,
+  "n": 186,
   "top_events": [
    {
     "event_id": 1243,
@@ -317,7 +317,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 170,
+  "n": 173,
   "top_events": [
    {
     "event_id": 1624,
@@ -394,7 +394,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 52,
+    "article_count": 54,
     "countries": [
      "BY",
      "CN",
@@ -513,14 +513,14 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 113,
+  "n": 114,
   "top_events": [
    {
     "event_id": 1348,
     "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "importance": 4,
     "status": "developing",
-    "article_count": 5,
+    "article_count": 6,
     "countries": [
      "FI",
      "RU",
@@ -571,7 +571,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 108,
+  "n": 109,
   "top_events": [
    {
     "event_id": 1475,
