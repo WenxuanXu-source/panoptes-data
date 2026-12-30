@@ -1,9 +1,9 @@
 {
  "EA": {
   "region": "EA",
-  "n": 182,
+  "n": 165,
   "countries": 3,
-  "avg_imp": 2.1263736263736264,
+  "avg_imp": 2.1454545454545455,
   "top_events": [
    {
     "event_id": 1949,
@@ -121,9 +121,9 @@
  },
  "EU": {
   "region": "EU",
-  "n": 119,
+  "n": 107,
   "countries": 3,
-  "avg_imp": 1.6134453781512605,
+  "avg_imp": 1.560747663551402,
   "top_events": [
    {
     "event_id": 1313,
@@ -228,9 +228,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 54,
+  "n": 40,
   "countries": 1,
-  "avg_imp": 2.240740740740741,
+  "avg_imp": 2.225,
   "top_events": [
    {
     "event_id": 2058,
@@ -319,11 +319,86 @@
    }
   ]
  },
+ "SA": {
+  "region": "SA",
+  "n": 12,
+  "countries": 1,
+  "avg_imp": 2.6666666666666665,
+  "top_events": [
+   {
+    "event_id": 3675,
+    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU",
+     "IR"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3676,
+    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3677,
+    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3679,
+    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 3690,
+    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3691,
+    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
  "ME": {
   "region": "ME",
-  "n": 13,
+  "n": 11,
   "countries": 1,
-  "avg_imp": 2.6923076923076925,
+  "avg_imp": 2.6363636363636362,
   "top_events": [
    {
     "event_id": 3668,
@@ -395,86 +470,11 @@
    }
   ]
  },
- "SA": {
-  "region": "SA",
-  "n": 13,
-  "countries": 1,
-  "avg_imp": 2.6153846153846154,
-  "top_events": [
-   {
-    "event_id": 3675,
-    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU",
-     "IR"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3676,
-    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3677,
-    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3679,
-    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 3690,
-    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3691,
-    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   }
-  ]
- },
  "OC": {
   "region": "OC",
-  "n": 10,
+  "n": 9,
   "countries": 1,
-  "avg_imp": 2.4,
+  "avg_imp": 2.3333333333333335,
   "top_events": [
    {
     "event_id": 2430,
