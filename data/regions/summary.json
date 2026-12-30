@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 287,
+  "n": 268,
   "countries": 3,
-  "avg_imp": 1.8885017421602788,
+  "avg_imp": 1.876865671641791,
   "top_events": [
    {
     "event_id": 1298,
@@ -111,9 +111,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 217,
+  "n": 216,
   "countries": 3,
-  "avg_imp": 2.133640552995392,
+  "avg_imp": 2.134259259259259,
   "top_events": [
    {
     "event_id": 1949,
@@ -231,9 +231,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 130,
+  "n": 127,
   "countries": 1,
-  "avg_imp": 2.292307692307692,
+  "avg_imp": 2.283464566929134,
   "top_events": [
    {
     "event_id": 2058,
@@ -324,9 +324,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 41,
+  "n": 40,
   "countries": 1,
-  "avg_imp": 2.341463414634146,
+  "avg_imp": 2.35,
   "top_events": [
    {
     "event_id": 2430,
@@ -402,9 +402,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 28,
+  "n": 27,
   "countries": 1,
-  "avg_imp": 2.607142857142857,
+  "avg_imp": 2.5925925925925926,
   "top_events": [
    {
     "event_id": 3668,
@@ -478,9 +478,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 19,
+  "n": 18,
   "countries": 1,
-  "avg_imp": 2.6842105263157894,
+  "avg_imp": 2.7222222222222223,
   "top_events": [
    {
     "event_id": 3675,
