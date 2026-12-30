@@ -6,8 +6,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 40439
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 41837
  },
  {
   "entity_id": 15,
@@ -16,8 +16,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 39244
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 40756
  },
  {
   "entity_id": 27,
@@ -26,8 +26,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 36754
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 38030
  },
  {
   "entity_id": 119,
@@ -36,8 +36,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 34107
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 35229
  },
  {
   "entity_id": 28,
@@ -46,8 +46,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 17796
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 18316
  },
  {
   "entity_id": 6,
@@ -56,8 +56,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 13848
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 14366
  },
  {
   "entity_id": 5,
@@ -66,8 +66,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 12568
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 13000
  },
  {
   "entity_id": 49,
@@ -76,8 +76,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 12048
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 12500
  },
  {
   "entity_id": 506,
@@ -86,8 +86,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 11448
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 12018
  },
  {
   "entity_id": 24,
@@ -96,8 +96,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 8926
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 9204
  },
  {
   "entity_id": 655,
@@ -106,8 +106,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 6114
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 6252
  },
  {
   "entity_id": 71,
@@ -116,18 +116,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 5772
- },
- {
-  "entity_id": 41,
-  "name": "IN",
-  "entity_type": "country",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 5054
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 5970
  },
  {
   "entity_id": 2,
@@ -136,8 +126,18 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 5049
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 5243
+ },
+ {
+  "entity_id": 41,
+  "name": "IN",
+  "entity_type": "country",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 5206
  },
  {
   "entity_id": 1,
@@ -146,8 +146,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 5009
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 5171
  },
  {
   "entity_id": 4,
@@ -156,8 +156,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 3596
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 3720
  },
  {
   "entity_id": 627,
@@ -166,8 +166,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 3367
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 3441
  },
  {
   "entity_id": 169,
@@ -176,8 +176,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 2872
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 2954
  },
  {
   "entity_id": 9,
@@ -186,8 +186,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 2804
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 2890
  },
  {
   "entity_id": 181,
@@ -196,8 +196,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 2644
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 2718
  },
  {
   "entity_id": 123,
@@ -206,8 +206,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 2538
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 2628
  },
  {
   "entity_id": 591,
@@ -216,8 +216,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 1852
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1904
  },
  {
   "entity_id": 253,
@@ -226,8 +226,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 1836
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1888
  },
  {
   "entity_id": 274,
@@ -236,8 +236,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 1630
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1686
  },
  {
   "entity_id": 246,
@@ -246,8 +246,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 1297
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1343
  },
  {
   "entity_id": 175,
@@ -256,8 +256,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 1209
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1241
  },
  {
   "entity_id": 595,
@@ -266,8 +266,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 1140
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1184
  },
  {
   "entity_id": 526,
@@ -276,18 +276,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 999
- },
- {
-  "entity_id": 31785,
-  "name": "OpenAI",
-  "entity_type": "corporation",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 966
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1035
  },
  {
   "entity_id": 31784,
@@ -296,8 +286,18 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 964
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1016
+ },
+ {
+  "entity_id": 31785,
+  "name": "OpenAI",
+  "entity_type": "corporation",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T22:27:26.786879+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 1004
  },
  {
   "entity_id": 279,
@@ -306,8 +306,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 956
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 992
  },
  {
   "entity_id": 221,
@@ -316,8 +316,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 915
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 941
  },
  {
   "entity_id": 293,
@@ -326,8 +326,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 841
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 865
  },
  {
   "entity_id": 402,
@@ -336,8 +336,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 814
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 840
  },
  {
   "entity_id": 508,
@@ -346,8 +346,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 797
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 823
  },
  {
   "entity_id": 22,
@@ -356,8 +356,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 793
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 823
  },
  {
   "entity_id": 445,
@@ -366,8 +366,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 778
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 810
  },
  {
   "entity_id": 252,
@@ -376,8 +376,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 752
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 774
  },
  {
   "entity_id": 179,
@@ -386,8 +386,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 749
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 769
  },
  {
   "entity_id": 106,
@@ -396,8 +396,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 663
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 681
  },
  {
   "entity_id": 209,
@@ -406,8 +406,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 663
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 681
  },
  {
   "entity_id": 539,
@@ -416,8 +416,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 662
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 680
  },
  {
   "entity_id": 21353,
@@ -426,8 +426,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T20:27:45.438200+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 656
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 678
  },
  {
   "entity_id": 32183,
@@ -436,8 +436,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 607
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 629
  },
  {
   "entity_id": 16,
@@ -446,8 +446,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 606
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 620
  },
  {
   "entity_id": 427,
@@ -456,8 +456,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 593
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 609
  },
  {
   "entity_id": 343,
@@ -466,8 +466,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 586
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 604
  },
  {
   "entity_id": 132,
@@ -476,8 +476,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 561
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 577
  },
  {
   "entity_id": 120,
@@ -486,8 +486,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 543
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 559
  },
  {
   "entity_id": 198,
@@ -496,8 +496,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 531
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 547
  },
  {
   "entity_id": 310,
@@ -506,8 +506,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 509
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 523
  },
  {
   "entity_id": 12,
@@ -516,8 +516,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 457
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 469
  },
  {
   "entity_id": 31831,
@@ -526,8 +526,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 445
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 461
  },
  {
   "entity_id": 26706,
@@ -536,8 +536,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T21:36:29.948568+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 396
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 412
  },
  {
   "entity_id": 13,
@@ -546,8 +546,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 394
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 406
  },
  {
   "entity_id": 650,
@@ -556,8 +556,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 394
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 406
  },
  {
   "entity_id": 121,
@@ -566,18 +566,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 385
- },
- {
-  "entity_id": 632,
-  "name": "SS",
-  "entity_type": "country",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 366
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 395
  },
  {
   "entity_id": 32161,
@@ -586,8 +576,18 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 363
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 379
+ },
+ {
+  "entity_id": 632,
+  "name": "SS",
+  "entity_type": "country",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 376
  },
  {
   "entity_id": 538,
@@ -596,8 +596,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 358
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 368
  },
  {
   "entity_id": 661,
@@ -606,8 +606,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 342
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 352
  },
  {
   "entity_id": 260,
@@ -616,8 +616,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 333
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 341
  },
  {
   "entity_id": 333,
@@ -626,8 +626,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 318
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 328
  },
  {
   "entity_id": 26776,
@@ -636,8 +636,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T21:36:29.948568+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 313
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 325
  },
  {
   "entity_id": 18,
@@ -646,8 +646,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 311
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 321
  },
  {
   "entity_id": 183,
@@ -656,8 +656,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 307
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 317
  },
  {
   "entity_id": 31765,
@@ -666,8 +666,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 298
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 308
  },
  {
   "entity_id": 446,
@@ -676,8 +676,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 290
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 302
  },
  {
   "entity_id": 19,
@@ -686,8 +686,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 262
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 270
  },
  {
   "entity_id": 271,
@@ -696,28 +696,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 248
- },
- {
-  "entity_id": 3,
-  "name": "HU",
-  "entity_type": "country",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 246
- },
- {
-  "entity_id": 58,
-  "name": "SK",
-  "entity_type": "country",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 246
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 256
  },
  {
   "entity_id": 549,
@@ -726,8 +706,28 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 245
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 253
+ },
+ {
+  "entity_id": 58,
+  "name": "SK",
+  "entity_type": "country",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 252
+ },
+ {
+  "entity_id": 3,
+  "name": "HU",
+  "entity_type": "country",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 252
  },
  {
   "entity_id": 419,
@@ -736,8 +736,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 241
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 247
  },
  {
   "entity_id": 34214,
@@ -746,8 +746,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:35:31.160450+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 231
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 239
  },
  {
   "entity_id": 210,
@@ -756,8 +756,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 227
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 235
  },
  {
   "entity_id": 689,
@@ -766,8 +766,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 220
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 226
  },
  {
   "entity_id": 704,
@@ -776,8 +776,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 210
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 218
  },
  {
   "entity_id": 408,
@@ -786,8 +786,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 209
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 215
  },
  {
   "entity_id": 466,
@@ -796,8 +796,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 207
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 213
  },
  {
   "entity_id": 32205,
@@ -806,8 +806,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 204
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 212
  },
  {
   "entity_id": 741,
@@ -816,18 +816,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 200
- },
- {
-  "entity_id": 5427,
-  "name": "GR",
-  "entity_type": "country",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:46:35.033877+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 197
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 206
  },
  {
   "entity_id": 21396,
@@ -836,8 +826,18 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T20:27:45.438200+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 197
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 203
+ },
+ {
+  "entity_id": 5427,
+  "name": "GR",
+  "entity_type": "country",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:46:35.033877+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 203
  },
  {
   "entity_id": 21351,
@@ -846,48 +846,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T20:27:45.438200+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 188
- },
- {
-  "entity_id": 416,
-  "name": "WTO",
-  "entity_type": "organization",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 182
- },
- {
-  "entity_id": 375,
-  "name": "ECB",
-  "entity_type": "organization",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 182
- },
- {
-  "entity_id": 262,
-  "name": "UG",
-  "entity_type": "country",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 182
- },
- {
-  "entity_id": 432,
-  "name": "WEF",
-  "entity_type": "organization",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 182
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 194
  },
  {
   "entity_id": 791,
@@ -896,8 +856,18 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 182
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 186
+ },
+ {
+  "entity_id": 416,
+  "name": "WTO",
+  "entity_type": "organization",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 186
  },
  {
   "entity_id": 407,
@@ -906,8 +876,38 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 182
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 186
+ },
+ {
+  "entity_id": 432,
+  "name": "WEF",
+  "entity_type": "organization",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 186
+ },
+ {
+  "entity_id": 262,
+  "name": "UG",
+  "entity_type": "country",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 186
+ },
+ {
+  "entity_id": 375,
+  "name": "ECB",
+  "entity_type": "organization",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 186
  },
  {
   "entity_id": 31961,
@@ -916,8 +916,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T22:27:26.786879+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 178
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 184
  },
  {
   "entity_id": 21359,
@@ -926,8 +926,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T20:27:45.438200+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 175
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 181
  },
  {
   "entity_id": 14,
@@ -936,28 +936,8 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 151
- },
- {
-  "entity_id": 862,
-  "name": "BRICS",
-  "entity_type": "organization",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 150
- },
- {
-  "entity_id": 240,
-  "name": "IMF",
-  "entity_type": "organization",
-  "region": null,
-  "aliases": [],
-  "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 150
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 155
  },
  {
   "entity_id": 503,
@@ -966,8 +946,18 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 150
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 154
+ },
+ {
+  "entity_id": 862,
+  "name": "BRICS",
+  "entity_type": "organization",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 154
  },
  {
   "entity_id": 521,
@@ -976,18 +966,18 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 150
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 154
  },
  {
-  "entity_id": 185,
-  "name": "TD",
-  "entity_type": "country",
+  "entity_id": 240,
+  "name": "IMF",
+  "entity_type": "organization",
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 147
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 154
  },
  {
   "entity_id": 703,
@@ -996,7 +986,17 @@
   "region": null,
   "aliases": [],
   "first_seen": "2026-12-29T01:09:47.469601+08:00",
-  "last_seen": "2026-12-30T12:54:42.899446+08:00",
-  "mentions": 147
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 151
+ },
+ {
+  "entity_id": 185,
+  "name": "TD",
+  "entity_type": "country",
+  "region": null,
+  "aliases": [],
+  "first_seen": "2026-12-29T01:09:47.469601+08:00",
+  "last_seen": "2026-12-30T13:24:42.869710+08:00",
+  "mentions": 151
  }
 ]
