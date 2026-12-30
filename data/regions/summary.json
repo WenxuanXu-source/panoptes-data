@@ -322,93 +322,6 @@
    }
   ]
  },
- "RC": {
-  "region": "RC",
-  "n": 111,
-  "countries": 1,
-  "avg_imp": 1.4054054054054055,
-  "top_events": [
-   {
-    "event_id": 1227,
-    "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "CU",
-     "RU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1220,
-    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "RU",
-     "US"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1243,
-    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 8,
-    "countries": [
-     "CN",
-     "IN",
-     "RU"
-    ],
-    "category": "energy"
-   },
-   {
-    "event_id": 1231,
-    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 13,
-    "countries": [
-     "IQ",
-     "RU",
-     "UA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1236,
-    "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 6,
-    "countries": [
-     "CU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1234,
-    "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 7,
-    "countries": [
-     "CU",
-     "IR",
-     "US"
-    ],
-    "category": "military"
-   }
-  ]
- },
  "OC": {
   "region": "OC",
   "n": 109,
@@ -630,6 +543,93 @@
      "IN"
     ],
     "category": "politics"
+   }
+  ]
+ },
+ "RC": {
+  "region": "RC",
+  "n": 9,
+  "countries": 1,
+  "avg_imp": 1.5555555555555556,
+  "top_events": [
+   {
+    "event_id": 1227,
+    "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 9,
+    "countries": [
+     "CU",
+     "RU",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1220,
+    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "RU",
+     "US"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 1243,
+    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 8,
+    "countries": [
+     "CN",
+     "IN",
+     "RU"
+    ],
+    "category": "energy"
+   },
+   {
+    "event_id": 1231,
+    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 13,
+    "countries": [
+     "IQ",
+     "RU",
+     "UA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1236,
+    "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 6,
+    "countries": [
+     "CU",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1234,
+    "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 7,
+    "countries": [
+     "CU",
+     "IR",
+     "US"
+    ],
+    "category": "military"
    }
   ]
  },

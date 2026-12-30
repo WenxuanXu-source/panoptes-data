@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1594,
+  "n": 1577,
   "top_events": [
    {
     "event_id": 1661,
@@ -73,7 +73,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 971,
+  "n": 919,
   "top_events": [
    {
     "event_id": 1298,
@@ -144,7 +144,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 738,
+  "n": 712,
   "top_events": [
    {
     "event_id": 1227,
@@ -217,7 +217,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 288,
+  "n": 283,
   "top_events": [
    {
     "event_id": 1618,
@@ -275,7 +275,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 190,
+  "n": 182,
   "top_events": [
    {
     "event_id": 1243,
@@ -333,7 +333,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 185,
+  "n": 178,
   "top_events": [
    {
     "event_id": 1624,
@@ -389,7 +389,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 169,
+  "n": 146,
   "top_events": [
    {
     "event_id": 1220,
@@ -472,7 +472,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 132,
+  "n": 130,
   "top_events": [
    {
     "event_id": 1676,
@@ -527,9 +527,65 @@
    }
   ]
  },
+ "finance": {
+  "topic": "finance",
+  "n": 112,
+  "top_events": [
+   {
+    "event_id": 1985,
+    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 2363,
+    "title": "Seoul shares fall over 2 pct on chip export curb woes",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 3928,
+    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1475,
+    "title": "US green energy booms, defying Trump rollbacks",
+    "importance": 3,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 2299,
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   }
+  ]
+ },
  "economics": {
   "topic": "economics",
-  "n": 118,
+  "n": 110,
   "top_events": [
    {
     "event_id": 1348,
@@ -585,65 +641,9 @@
    }
   ]
  },
- "finance": {
-  "topic": "finance",
-  "n": 114,
-  "top_events": [
-   {
-    "event_id": 1985,
-    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 2363,
-    "title": "Seoul shares fall over 2 pct on chip export curb woes",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 3928,
-    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1475,
-    "title": "US green energy booms, defying Trump rollbacks",
-    "importance": 3,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "event_id": 2299,
-    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   }
-  ]
- },
  "history": {
   "topic": "history",
-  "n": 61,
+  "n": 59,
   "top_events": [
    {
     "event_id": 2234,
@@ -702,7 +702,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 57,
+  "n": 56,
   "top_events": [
    {
     "event_id": 1803,
