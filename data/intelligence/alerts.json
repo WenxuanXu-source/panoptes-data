@@ -1,5 +1,16 @@
 [
  {
+  "alert_id": 154,
+  "event_id": 4705,
+  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #4705：Arrest warrant sought for man suspected of AI cheating on university transfer exam；區域：EA；類別：military；獨立來源數：1；已確認（多源/驗證）。",
+  "created_at": "2026-12-30T09:46:32.179048+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 153,
   "event_id": 4423,
   "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
@@ -44,17 +55,6 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 149,
-  "event_id": 2749,
-  "title": "How America and Israel built vast military targeting machines",
-  "severity": "major",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #2749：How America and Israel built vast military targeting machines；區域：EU；類別：military；獨立來源數：2；已確認（多源/驗證）。",
-  "created_at": "2026-12-30T00:31:32.226368+08:00",
-  "delivered_to_argus": false
- },
- {
   "alert_id": 148,
   "event_id": 2436,
   "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
@@ -62,6 +62,17 @@
   "confirmed": true,
   "initial_confidence": 0.85,
   "body": "事件 #2436：Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria；區域：NA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-30T00:31:32.226368+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 149,
+  "event_id": 2749,
+  "title": "How America and Israel built vast military targeting machines",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2749：How America and Israel built vast military targeting machines；區域：EU；類別：military；獨立來源數：2；已確認（多源/驗證）。",
   "created_at": "2026-12-30T00:31:32.226368+08:00",
   "delivered_to_argus": false
  },
@@ -99,13 +110,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 134,
-  "event_id": 1819,
-  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "alert_id": 139,
+  "event_id": 2456,
+  "title": "Unclear What Comes Next For Cuba’s Leaders",
   "severity": "major",
   "confirmed": true,
   "initial_confidence": 0.85,
-  "body": "事件 #1819：Sudan hits out at Ethiopia over RSF cross-border attacks；區域：EU；類別：diplomacy；獨立來源數：2；已確認（多源/驗證）。",
+  "body": "事件 #2456：Unclear What Comes Next For Cuba’s Leaders；區域：NA；類別：politics；獨立來源數：5；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -154,6 +165,17 @@
   "delivered_to_argus": false
  },
  {
+  "alert_id": 134,
+  "event_id": 1819,
+  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1819：Sudan hits out at Ethiopia over RSF cross-border attacks；區域：EU；類別：diplomacy；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:35:33.464123+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 135,
   "event_id": 1554,
   "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
@@ -194,17 +216,6 @@
   "confirmed": true,
   "initial_confidence": 0.85,
   "body": "事件 #2082：McEntee: Cuba attack ‘makes more sense than Iran’；區域：NA；類別：military；獨立來源數：3；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T22:35:33.464123+08:00",
-  "delivered_to_argus": false
- },
- {
-  "alert_id": 139,
-  "event_id": 2456,
-  "title": "Unclear What Comes Next For Cuba’s Leaders",
-  "severity": "major",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #2456：Unclear What Comes Next For Cuba’s Leaders；區域：NA；類別：politics；獨立來源數：5；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -261,17 +272,6 @@
   "initial_confidence": 0.85,
   "body": "事件 #2751：Binyamin Netanyahu is the big winner from the Iran war, for now；區域：EU；類別：military；獨立來源數：2；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
-  "delivered_to_argus": false
- },
- {
-  "alert_id": 124,
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "severity": "critical",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #2058：American Airlines, Delta cancel Cuba flights after U.S. strikes；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
-  "created_at": "2026-12-29T22:27:28.388194+08:00",
   "delivered_to_argus": false
  },
  {
@@ -352,14 +352,14 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 119,
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "alert_id": 124,
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
   "severity": "critical",
-  "confirmed": false,
-  "initial_confidence": 0.5,
-  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T21:36:30.528823+08:00",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2058：American Airlines, Delta cancel Cuba flights after U.S. strikes；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
   "delivered_to_argus": false
  },
  {
@@ -381,6 +381,17 @@
   "confirmed": false,
   "initial_confidence": 0.5,
   "body": "事件 #1220：China calls on US to immediately cease hostilities against Cuba — Foreign Ministry；區域：RC；類別：diplomacy；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "created_at": "2026-12-29T21:36:30.528823+08:00",
+  "delivered_to_argus": false
+ },
+ {
+  "alert_id": 119,
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "severity": "critical",
+  "confirmed": false,
+  "initial_confidence": 0.5,
+  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T21:36:30.528823+08:00",
   "delivered_to_argus": false
  },
@@ -407,6 +418,17 @@
   "delivered_to_argus": false
  },
  {
+  "alert_id": 115,
+  "event_id": 1298,
+  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #1298：Cuban Americans in Miami hail Trump and celebrate US strikes on the island；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T01:20:48.510030+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 116,
   "event_id": 1313,
   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -425,17 +447,6 @@
   "confirmed": false,
   "initial_confidence": 0.5,
   "body": "事件 #1227：Russian lawmakers condemn US strikes on Cuba — Duma speaker；區域：RC；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T01:20:48.510030+08:00",
-  "delivered_to_argus": false
- },
- {
-  "alert_id": 115,
-  "event_id": 1298,
-  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-  "severity": "critical",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #1298：Cuban Americans in Miami hail Trump and celebrate US strikes on the island；區域：EU；類別：military；獨立來源數：3；已確認（多源/驗證）。",
   "created_at": "2026-12-29T01:20:48.510030+08:00",
   "delivered_to_argus": false
  }
