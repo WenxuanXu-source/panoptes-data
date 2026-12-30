@@ -1312,6 +1312,14 @@
    "kind": "market_signal",
    "counterparty": "ARGUS",
    "status": "ok",
+   "created_at": "2026-12-30T14:23:53.272673+08:00",
+   "error": null
+  },
+  {
+   "direction": "in",
+   "kind": "market_signal",
+   "counterparty": "ARGUS",
+   "status": "ok",
    "created_at": "2026-12-30T13:23:53.273254+08:00",
    "error": null
   },
@@ -1618,17 +1626,49 @@
    "status": "ok",
    "created_at": "2026-12-29T01:20:49.224290+08:00",
    "error": null
-  },
-  {
-   "direction": "in",
-   "kind": "argus_response",
-   "counterparty": "ARGUS",
-   "status": "ok",
-   "created_at": "2026-12-29T01:19:48.620357+08:00",
-   "error": null
   }
  ],
  "market_signals": [
+  {
+   "ts": "2026-12-30T14:23:53.274973+08:00",
+   "kind": "market_context",
+   "source": "ARGUS",
+   "payload": {
+    "schema": "argus.market_signal.v1",
+    "payload": {
+     "SP500": {
+      "as_of": "2026-12-29",
+      "title": "S&P 500",
+      "value": 7393.4
+     },
+     "VIXCLS": {
+      "as_of": "2026-12-28",
+      "title": "CBOE Volatility Index: VIX",
+      "value": 15.43
+     },
+     "DTWEXBGS": {
+      "as_of": "2026-12-24",
+      "title": "Nominal Broad U.S. Dollar Index",
+      "value": 125.3748
+     },
+     "DCOILWTICO": {
+      "as_of": "2026-12-22",
+      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
+      "value": 86.64
+     },
+     "GOLD_PRICE_USD": {
+      "as_of": "2026-12-29",
+      "title": "Gold Futures Price (COMEX GC=F)",
+      "value": 3601.699951171875
+     },
+     "CRYPTO_TOTAL_MCAP": {
+      "as_of": "2026-12-30",
+      "title": "总市值",
+      "value": 1785888401050.6072
+     }
+    }
+   }
+  },
   {
    "ts": "2026-12-30T13:23:53.274361+08:00",
    "kind": "market_context",
@@ -1786,113 +1826,6 @@
       "title": "总市值",
       "value": 1785888401050.6072
      }
-    }
-   }
-  },
-  {
-   "ts": "2026-12-30T09:31:40.552381+08:00",
-   "kind": "market_context",
-   "source": "ARGUS",
-   "payload": {
-    "macro": {
-     "SP500": {
-      "as_of": "2026-12-23",
-      "title": "S&P 500",
-      "value": 7378.44
-     },
-     "VIXCLS": {
-      "as_of": "2026-12-24",
-      "title": "CBOE Volatility Index: VIX",
-      "value": 14.82
-     },
-     "DTWEXBGS": {
-      "as_of": "2026-12-18",
-      "title": "Nominal Broad U.S. Dollar Index",
-      "value": 125.8799
-     },
-     "DCOILWTICO": {
-      "as_of": "2026-12-22",
-      "title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
-      "value": 86.64
-     },
-     "GOLD_PRICE_USD": {
-      "as_of": "2026-12-29",
-      "title": "Gold Futures Price (COMEX GC=F)",
-      "value": 3601.699951171875
-     }
-    },
-    "crypto": [
-     {
-      "last": 460.1,
-      "symbol": "BNBUSDT",
-      "chg_1d_pct": 0.5463
-     },
-     {
-      "last": 48377.2,
-      "symbol": "BTCUSDT",
-      "chg_1d_pct": -0.3237
-     },
-     {
-      "last": 1551.56,
-      "symbol": "ETHUSDT",
-      "chg_1d_pct": 0.8155
-     },
-     {
-      "last": 59.71,
-      "symbol": "SOLUSDT",
-      "chg_1d_pct": 1.3236
-     },
-     {
-      "last": 0.7547,
-      "symbol": "XRPUSDT",
-      "chg_1d_pct": -1.1008
-     }
-    ],
-    "equity": [
-     {
-      "last": 267.4700012207031,
-      "symbol": "IWM",
-      "chg_1d_pct": -0.2238
-     },
-     {
-      "last": 674.4749755859375,
-      "symbol": "QQQ",
-      "chg_1d_pct": -0.9349
-     },
-     {
-      "last": 735.9000244140625,
-      "symbol": "SPY",
-      "chg_1d_pct": -0.5849
-     },
-     {
-      "last": 50374.53125,
-      "symbol": "^DJI",
-      "chg_1d_pct": -0.3257
-     },
-     {
-      "last": 7389.5400390625,
-      "symbol": "^GSPC",
-      "chg_1d_pct": -0.557
-     },
-     {
-      "last": 24943.24609375,
-      "symbol": "^IXIC",
-      "chg_1d_pct": -0.9684
-     },
-     {
-      "last": 2694.65087890625,
-      "symbol": "^RUT",
-      "chg_1d_pct": -0.2498
-     },
-     {
-      "last": 16.989999771118164,
-      "symbol": "^VIX",
-      "chg_1d_pct": 14.6424
-     }
-    ],
-    "argus_health": {
-     "status": "ok",
-     "checked_at": "2026-12-30T01:31:40.551204+00:00"
     }
    }
   }
