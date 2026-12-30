@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1709,
+  "n": 1717,
   "countries": 3,
-  "avg_imp": 2.1369221767115274,
+  "avg_imp": 2.1362842166569598,
   "top_events": [
    {
     "event_id": 1298,
@@ -55,7 +55,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 81,
+    "article_count": 82,
     "countries": [
      "AR",
      "BR",
@@ -111,9 +111,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 612,
+  "n": 623,
   "countries": 1,
-  "avg_imp": 2.2336601307189543,
+  "avg_imp": 2.229534510433387,
   "top_events": [
    {
     "event_id": 2058,
@@ -162,7 +162,7 @@
     "title": "Trump says Fed a bigger enemy to US than China, Russia",
     "importance": 5,
     "status": "developing",
-    "article_count": 23,
+    "article_count": 24,
     "countries": [
      "BY",
      "CN",
@@ -204,9 +204,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 505,
+  "n": 530,
   "countries": 3,
-  "avg_imp": 2.0693069306930694,
+  "avg_imp": 2.0735849056603772,
   "top_events": [
    {
     "event_id": 2220,
@@ -270,7 +270,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 48,
+    "article_count": 52,
     "countries": [
      "BY",
      "CN",
@@ -282,6 +282,7 @@
      "IR",
      "JP",
      "KH",
+     "KP",
      "KR",
      "LA",
      "MX",
@@ -485,9 +486,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 55,
+  "n": 56,
   "countries": 1,
-  "avg_imp": 2.6363636363636362,
+  "avg_imp": 2.625,
   "top_events": [
    {
     "event_id": 3668,
@@ -559,9 +560,9 @@
  },
  "AF": {
   "region": "AF",
-  "n": 41,
+  "n": 43,
   "countries": 1,
-  "avg_imp": 1.1951219512195121,
+  "avg_imp": 1.2093023255813953,
   "top_events": [
    {
     "event_id": 1845,
@@ -636,9 +637,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 33,
+  "n": 35,
   "countries": 1,
-  "avg_imp": 2.7272727272727275,
+  "avg_imp": 2.742857142857143,
   "top_events": [
    {
     "event_id": 3675,

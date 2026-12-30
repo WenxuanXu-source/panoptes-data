@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1457,
+  "n": 1480,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 939,
+  "n": 949,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 700,
+  "n": 713,
   "top_events": [
    {
     "event_id": 1227,
@@ -201,7 +201,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 267,
+  "n": 270,
   "top_events": [
    {
     "event_id": 1618,
@@ -259,7 +259,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 184,
+  "n": 185,
   "top_events": [
    {
     "event_id": 1243,
@@ -317,7 +317,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 166,
+  "n": 170,
   "top_events": [
    {
     "event_id": 1624,
@@ -360,9 +360,9 @@
     ]
    },
    {
-    "event_id": 4257,
-    "title": "This popular space-saving walking pad is 60% off",
-    "importance": 2,
+    "event_id": 4599,
+    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+    "importance": 3,
     "status": "developing",
     "article_count": 1,
     "countries": [
@@ -373,7 +373,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 163,
+  "n": 167,
   "top_events": [
    {
     "event_id": 1220,
@@ -394,7 +394,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 48,
+    "article_count": 52,
     "countries": [
      "BY",
      "CN",
@@ -406,6 +406,7 @@
      "IR",
      "JP",
      "KH",
+     "KP",
      "KR",
      "LA",
      "MX",
@@ -455,7 +456,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 124,
+  "n": 126,
   "top_events": [
    {
     "event_id": 1628,
@@ -512,7 +513,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 110,
+  "n": 113,
   "top_events": [
    {
     "event_id": 1348,
@@ -570,7 +571,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 106,
+  "n": 108,
   "top_events": [
    {
     "event_id": 1475,
@@ -686,7 +687,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 54,
+  "n": 55,
   "top_events": [
    {
     "event_id": 1803,

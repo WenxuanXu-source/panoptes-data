@@ -1,5 +1,16 @@
 [
  {
+  "alert_id": 153,
+  "event_id": 4423,
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "severity": "major",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #4423：U.S. and Cuban diplomats spar at United Nations over airstrikes；區域：SA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-30T08:01:32.185402+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 152,
   "event_id": 2745,
   "title": "The War Room newsletter: The war that shaped modern Iran",
@@ -88,13 +99,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 133,
-  "event_id": 2291,
-  "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+  "alert_id": 134,
+  "event_id": 1819,
+  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
   "severity": "major",
   "confirmed": true,
   "initial_confidence": 0.85,
-  "body": "事件 #2291：Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial；區域：EA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
+  "body": "事件 #1819：Sudan hits out at Ethiopia over RSF cross-border attacks；區域：EU；類別：diplomacy；獨立來源數：2；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -132,13 +143,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 134,
-  "event_id": 1819,
-  "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+  "alert_id": 133,
+  "event_id": 2291,
+  "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
   "severity": "major",
   "confirmed": true,
   "initial_confidence": 0.85,
-  "body": "事件 #1819：Sudan hits out at Ethiopia over RSF cross-border attacks；區域：EU；類別：diplomacy；獨立來源數：2；已確認（多源/驗證）。",
+  "body": "事件 #2291：Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial；區域：EA；類別：politics；獨立來源數：2；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:35:33.464123+08:00",
   "delivered_to_argus": false
  },
@@ -253,6 +264,17 @@
   "delivered_to_argus": false
  },
  {
+  "alert_id": 124,
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "severity": "critical",
+  "confirmed": true,
+  "initial_confidence": 0.85,
+  "body": "事件 #2058：American Airlines, Delta cancel Cuba flights after U.S. strikes；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
+  "created_at": "2026-12-29T22:27:28.388194+08:00",
+  "delivered_to_argus": false
+ },
+ {
   "alert_id": 122,
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
@@ -271,17 +293,6 @@
   "confirmed": false,
   "initial_confidence": 0.5,
   "body": "事件 #2218：US strikes Cuba in major escalation leading to diplomatic rupture；區域：EA；類別：politics；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
-  "created_at": "2026-12-29T22:27:28.388194+08:00",
-  "delivered_to_argus": false
- },
- {
-  "alert_id": 124,
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "severity": "critical",
-  "confirmed": true,
-  "initial_confidence": 0.85,
-  "body": "事件 #2058：American Airlines, Delta cancel Cuba flights after U.S. strikes；區域：NA；類別：military；獨立來源數：2；已確認（多源/驗證）。",
   "created_at": "2026-12-29T22:27:28.388194+08:00",
   "delivered_to_argus": false
  },
@@ -341,13 +352,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 121,
-  "event_id": 1220,
-  "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+  "alert_id": 119,
+  "event_id": 1231,
+  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
   "severity": "critical",
   "confirmed": false,
   "initial_confidence": 0.5,
-  "body": "事件 #1220：China calls on US to immediately cease hostilities against Cuba — Foreign Ministry；區域：RC；類別：diplomacy；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T21:36:30.528823+08:00",
   "delivered_to_argus": false
  },
@@ -363,13 +374,13 @@
   "delivered_to_argus": false
  },
  {
-  "alert_id": 119,
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+  "alert_id": 121,
+  "event_id": 1220,
+  "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "severity": "critical",
   "confirmed": false,
   "initial_confidence": 0.5,
-  "body": "事件 #1231：Russian troops liberate two communities in Ukraine operation over past day — top brass；區域：RC；類別：military；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
+  "body": "事件 #1220：China calls on US to immediately cease hostilities against Cuba — Foreign Ministry；區域：RC；類別：diplomacy；獨立來源數：1；發展中報導（未經多源確認的資訊保持標記，不視為事實）。",
   "created_at": "2026-12-29T21:36:30.528823+08:00",
   "delivered_to_argus": false
  },
