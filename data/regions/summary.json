@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1779,
+  "n": 669,
   "countries": 3,
-  "avg_imp": 2.089938167509837,
+  "avg_imp": 1.9715994020926757,
   "top_events": [
    {
     "event_id": 1298,
@@ -111,9 +111,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 667,
+  "n": 318,
   "countries": 3,
-  "avg_imp": 2.085457271364318,
+  "avg_imp": 2.09748427672956,
   "top_events": [
    {
     "event_id": 1949,
@@ -231,9 +231,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 640,
+  "n": 194,
   "countries": 1,
-  "avg_imp": 2.2296875,
+  "avg_imp": 2.3350515463917527,
   "top_events": [
    {
     "event_id": 2058,
@@ -324,9 +324,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 109,
+  "n": 67,
   "countries": 1,
-  "avg_imp": 2.385321100917431,
+  "avg_imp": 2.2388059701492535,
   "top_events": [
    {
     "event_id": 1547,
@@ -394,80 +394,6 @@
      "AU"
     ],
     "category": "military"
-   }
-  ]
- },
- "ME": {
-  "region": "ME",
-  "n": 66,
-  "countries": 1,
-  "avg_imp": 2.6363636363636362,
-  "top_events": [
-   {
-    "event_id": 3668,
-    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1335,
-    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1338,
-    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1347,
-    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1346,
-    "title": "Can Sudan’s war finally end in 2027?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SD"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2335,
-    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
    }
   ]
  },
@@ -546,6 +472,80 @@
    }
   ]
  },
+ "ME": {
+  "region": "ME",
+  "n": 41,
+  "countries": 1,
+  "avg_imp": 2.5609756097560976,
+  "top_events": [
+   {
+    "event_id": 3668,
+    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1335,
+    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1338,
+    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "QA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1347,
+    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1346,
+    "title": "Can Sudan’s war finally end in 2027?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2335,
+    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
  "AF": {
   "region": "AF",
   "n": 3,
@@ -618,93 +618,6 @@
     "countries": [
      "ET",
      "SD"
-    ],
-    "category": "military"
-   }
-  ]
- },
- "RC": {
-  "region": "RC",
-  "n": 2,
-  "countries": 1,
-  "avg_imp": 1.0,
-  "top_events": [
-   {
-    "event_id": 1227,
-    "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "CU",
-     "RU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1220,
-    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "RU",
-     "US"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1243,
-    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 8,
-    "countries": [
-     "CN",
-     "IN",
-     "RU"
-    ],
-    "category": "energy"
-   },
-   {
-    "event_id": 1231,
-    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 13,
-    "countries": [
-     "IQ",
-     "RU",
-     "UA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1236,
-    "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 6,
-    "countries": [
-     "CU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1234,
-    "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 7,
-    "countries": [
-     "CU",
-     "IR",
-     "US"
     ],
     "category": "military"
    }
