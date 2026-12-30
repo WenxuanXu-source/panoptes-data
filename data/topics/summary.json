@@ -1,63 +1,79 @@
 {
  "society": {
   "topic": "society",
-  "n": 1592,
+  "n": 1622,
   "top_events": [
-   {
-    "event_id": 1619,
-    "title": "COVID-19 disrupting mental health services in most countries, WHO survey",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1623,
-    "title": "In WHO global pulse survey, 90% of countries report disruptions to essential health services since COVID-19 pandemic",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1626,
-    "title": "World Humanitarian Day 2020: A tribute to aid workers on the front lines",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
    {
     "event_id": 1661,
     "title": "WHO reports fivefold increase in cyber attacks, urges vigilance",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "CH"
     ]
    },
    {
-    "event_id": 1667,
-    "title": "Joint Leaders' statement - Violence against children: A hidden crisis of the COVID-19 pandemic",
+    "event_id": 2844,
+    "title": "How to fight the next pandemic, without America",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
-     "CH"
+     "US"
+    ]
+   },
+   {
+    "event_id": 2750,
+    "title": "India has much to lose from a world in chaos",
+    "importance": 4,
+    "status": "stale",
+    "article_count": 4,
+    "countries": [
+     "CN",
+     "IN",
+     "RU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1440,
+    "title": "FIFA Women's World Cup draw: USA face Sweden rematch",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 4,
+    "countries": [
+     "BR",
+     "CN",
+     "DE",
+     "ES",
+     "IL",
+     "IR",
+     "KP",
+     "MW",
+     "NO",
+     "RU",
+     "SE",
+     "US"
+    ]
+   },
+   {
+    "event_id": 2345,
+    "title": "What ties does Cuba have to Russia and China, and could they act?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "CN",
+     "CU",
+     "RU"
     ]
    }
   ]
  },
  "military": {
   "topic": "military",
-  "n": 991,
+  "n": 998,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +144,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 761,
+  "n": 768,
   "top_events": [
    {
     "event_id": 1227,
@@ -201,13 +217,13 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 286,
+  "n": 291,
   "top_events": [
    {
     "event_id": 1618,
     "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "CH"
@@ -217,7 +233,7 @@
     "event_id": 1621,
     "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "CH"
@@ -259,7 +275,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 193,
+  "n": 194,
   "top_events": [
    {
     "event_id": 1243,
@@ -284,16 +300,6 @@
     ]
    },
    {
-    "event_id": 1417,
-    "title": "Can Peruvians force a German energy giant to pay for climate risks?",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
     "event_id": 2483,
     "title": "Deadly Nor’easter Impacts Post-Holiday Travel for Millions",
     "importance": 3,
@@ -312,18 +318,28 @@
     "countries": [
      "US"
     ]
+   },
+   {
+    "event_id": 4086,
+    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
    }
   ]
  },
  "science": {
   "topic": "science",
-  "n": 183,
+  "n": 188,
   "top_events": [
    {
     "event_id": 1624,
     "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "CH"
@@ -343,20 +359,10 @@
     "event_id": 4167,
     "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "GB"
-    ]
-   },
-   {
-    "event_id": 1638,
-    "title": "WHO experts to travel to China",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
     ]
    },
    {
@@ -367,6 +373,16 @@
     "article_count": 1,
     "countries": [
      "US"
+    ]
+   },
+   {
+    "event_id": 1638,
+    "title": "WHO experts to travel to China",
+    "importance": 3,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "CN"
     ]
    }
   ]
@@ -394,7 +410,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 64,
+    "article_count": 70,
     "countries": [
      "BY",
      "CN",
@@ -422,6 +438,16 @@
     ]
    },
    {
+    "event_id": 1637,
+    "title": "UN Public Service Day",
+    "importance": 4,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
     "event_id": 1368,
     "title": "US-Cuba: A history of tensions between two neighbours",
     "importance": 4,
@@ -435,57 +461,47 @@
     "event_id": 1434,
     "title": "EU sanctions bar Russia's flag and anthem at sports events",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 2,
     "countries": [
      "DE",
      "RU"
-    ]
-   },
-   {
-    "event_id": 2377,
-    "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
     ]
    }
   ]
  },
  "trade": {
   "topic": "trade",
-  "n": 132,
+  "n": 133,
   "top_events": [
-   {
-    "event_id": 1628,
-    "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
    {
     "event_id": 1676,
     "title": "Ensuring continuity of TB services during the COVID-19 pandemic",
     "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "CH"
     ]
    },
    {
-    "event_id": 1304,
-    "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
+    "event_id": 1628,
+    "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
+    "importance": 4,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "CH"
+    ]
+   },
+   {
+    "event_id": 4806,
+    "title": "漢翔攜手氫谷動能 啟動國產氫巴供應鏈",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CN"
+     "TW"
     ]
    },
    {
@@ -513,7 +529,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 121,
+  "n": 122,
   "top_events": [
    {
     "event_id": 1348,
@@ -558,31 +574,21 @@
     ]
    },
    {
-    "event_id": 2619,
-    "title": "The U.S. economy may not be in a recession, but the housing market is",
+    "event_id": 4060,
+    "title": "Economy to grow 13.62%, Academia Sinica forecasts",
     "importance": 3,
     "status": "developing",
-    "article_count": 1,
+    "article_count": 2,
     "countries": [
-     "US"
+     "TW"
     ]
    }
   ]
  },
  "finance": {
   "topic": "finance",
-  "n": 115,
+  "n": 117,
   "top_events": [
-   {
-    "event_id": 1475,
-    "title": "US green energy booms, defying Trump rollbacks",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
    {
     "event_id": 1985,
     "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
@@ -614,6 +620,16 @@
     ]
    },
    {
+    "event_id": 1475,
+    "title": "US green energy booms, defying Trump rollbacks",
+    "importance": 3,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
     "event_id": 2299,
     "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
     "importance": 2,
@@ -621,6 +637,65 @@
     "article_count": 1,
     "countries": [
      "GB"
+    ]
+   }
+  ]
+ },
+ "history": {
+  "topic": "history",
+  "n": 64,
+  "top_events": [
+   {
+    "event_id": 2234,
+    "title": "Conductor Hong Seok-won to lead Gyeonggi Philharmonic",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "DE",
+     "FR",
+     "KR",
+     "US"
+    ]
+   },
+   {
+    "event_id": 2532,
+    "title": "Can Americans Still Talk About History?",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   },
+   {
+    "event_id": 4809,
+    "title": "黃金又大跌！今年慘摔「這麼多」 2027預估價出爐",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "TW"
+    ]
+   },
+   {
+    "event_id": 1378,
+    "title": "Beau Greaves: History-making darts player aiming for world title",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 4816,
+    "title": "元旦連假高雄佛陀紀念館、義大世界湧人潮  停車與交通管制一次看",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "TW"
     ]
    }
   ]
@@ -661,83 +736,23 @@
     ]
    },
    {
-    "event_id": 2194,
-    "title": "Heat: It’s Enough to Make Your Overheated Head Spin",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
     "event_id": 3761,
     "title": "DRC: Kinshasa floods leave at least 115 dead",
     "importance": 3,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "CD"
     ]
-   }
-  ]
- },
- "history": {
-  "topic": "history",
-  "n": 61,
-  "top_events": [
+   },
    {
-    "event_id": 2234,
-    "title": "Conductor Hong Seok-won to lead Gyeonggi Philharmonic",
+    "event_id": 4524,
+    "title": "15 <em>Atlantic</em> Stories You Might Have Missed",
     "importance": 3,
     "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "DE",
-     "FR",
-     "KR",
-     "US"
-    ]
-   },
-   {
-    "event_id": 2532,
-    "title": "Can Americans Still Talk About History?",
-    "importance": 2,
-    "status": "developing",
     "article_count": 1,
     "countries": [
      "US"
-    ]
-   },
-   {
-    "event_id": 1303,
-    "title": "Singapore police fatally shoot bus driver after expressway rampage injures 21 people",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN",
-     "SG"
-    ]
-   },
-   {
-    "event_id": 1378,
-    "title": "Beau Greaves: History-making darts player aiming for world title",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "event_id": 1442,
-    "title": "Nazis in video games: What they can teach us about history",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
     ]
    }
   ]

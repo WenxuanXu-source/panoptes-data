@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1797,
+  "n": 1806,
   "countries": 3,
-  "avg_imp": 2.106288258208125,
+  "avg_imp": 2.1057585825027685,
   "top_events": [
    {
     "event_id": 1298,
@@ -109,6 +109,126 @@
    }
   ]
  },
+ "EA": {
+  "region": "EA",
+  "n": 667,
+  "countries": 3,
+  "avg_imp": 2.085457271364318,
+  "top_events": [
+   {
+    "event_id": 1949,
+    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 70,
+    "countries": [
+     "BY",
+     "CN",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KH",
+     "KP",
+     "KR",
+     "LA",
+     "MX",
+     "MY",
+     "PH",
+     "PK",
+     "RU",
+     "TW",
+     "UA",
+     "US",
+     "VE",
+     "VN"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 2220,
+    "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 21,
+    "countries": [
+     "CU",
+     "KP",
+     "KR",
+     "MX",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 2218,
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 20,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "HK",
+     "JP",
+     "KP",
+     "KR",
+     "NL",
+     "RU",
+     "TW",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1955,
+    "title": "Culture minister calls for speed and caution in reopening China to K-content",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "JP",
+     "KR",
+     "NL",
+     "PH",
+     "SG",
+     "TH",
+     "TW",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1196,
+    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
+    "importance": 4,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 4804,
+    "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "JP"
+    ],
+    "category": "military"
+   }
+  ]
+ },
  "NA": {
   "region": "NA",
   "n": 643,
@@ -190,135 +310,15 @@
     "category": "military"
    },
    {
-    "event_id": 1588,
-    "title": "Worsening conditions in Gaza, West Bank require $4.6 billion in aid: UN",
+    "event_id": 1593,
+    "title": "UN envoy urges stronger protection for children caught in armed conflict",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
      "US"
-    ],
-    "category": "military"
-   }
-  ]
- },
- "EA": {
-  "region": "EA",
-  "n": 622,
-  "countries": 3,
-  "avg_imp": 2.0868167202572345,
-  "top_events": [
-   {
-    "event_id": 2220,
-    "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 21,
-    "countries": [
-     "CU",
-     "KP",
-     "KR",
-     "MX",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 2218,
-    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 20,
-    "countries": [
-     "CN",
-     "CU",
-     "FR",
-     "HK",
-     "JP",
-     "KP",
-     "KR",
-     "NL",
-     "RU",
-     "TW",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1955,
-    "title": "Culture minister calls for speed and caution in reopening China to K-content",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "JP",
-     "KR",
-     "NL",
-     "PH",
-     "SG",
-     "TH",
-     "TW",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1949,
-    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 64,
-    "countries": [
-     "BY",
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KH",
-     "KP",
-     "KR",
-     "LA",
-     "MX",
-     "MY",
-     "PH",
-     "PK",
-     "RU",
-     "TW",
-     "UA",
-     "US",
-     "VE",
-     "VN"
     ],
     "category": "diplomacy"
-   },
-   {
-    "event_id": 1196,
-    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1206,
-    "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ],
-    "category": "politics"
    }
   ]
  },
@@ -411,9 +411,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 108,
+  "n": 109,
   "countries": 1,
-  "avg_imp": 2.388888888888889,
+  "avg_imp": 2.385321100917431,
   "top_events": [
    {
     "event_id": 1547,
@@ -450,30 +450,30 @@
     "category": "military"
    },
    {
-    "event_id": 1556,
-    "title": "Israel’s latest anti-government protest turns violent as new leader warns against incitement",
+    "event_id": 2430,
+    "title": "Trump pledged support for fossil fuels. Now his war in Iran is fast-tracking renewables",
     "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 2415,
-    "title": "'Economic asphyxiation': US unveils sweeping new sanctions campaign in attempt to isolate Iran",
-    "importance": 4,
-    "status": "developing",
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "IR"
     ],
-    "category": "diplomacy"
+    "category": "politics"
    },
    {
-    "event_id": 2428,
-    "title": "'Alarm bells': How Australia ended up back where it started",
+    "event_id": 3779,
+    "title": "Firebugs could be forced to pay cost of firefighting efforts",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 4323,
+    "title": "Was 2026 the year the energy transition went mainstream?",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
@@ -560,9 +560,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 44,
+  "n": 45,
   "countries": 1,
-  "avg_imp": 2.7045454545454546,
+  "avg_imp": 2.7111111111111112,
   "top_events": [
    {
     "event_id": 3675,

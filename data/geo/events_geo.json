@@ -51,6 +51,42 @@
   "approx": true
  },
  {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KP",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "article_count": 70,
+  "lat": 31.6,
+  "lon": 51.1,
+  "approx": true
+ },
+ {
   "event_id": 1243,
   "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
   "importance": 5,
@@ -327,46 +363,10 @@
   "approx": true
  },
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KP",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "article_count": 64,
-  "lat": 31.6,
-  "lon": 51.1,
-  "approx": true
- },
- {
   "event_id": 1196,
   "title": "U.S. nuke-powered submarine makes port call in S. Korea",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "KR"
   ],
@@ -374,6 +374,20 @@
   "article_count": 1,
   "lat": 37.6,
   "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 4792,
+  "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "UA"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 50.5,
+  "lon": 30.5,
   "approx": true
  },
  {
@@ -405,17 +419,17 @@
   "approx": true
  },
  {
-  "event_id": 1206,
-  "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest ex-president Park</a>",
+  "event_id": 1637,
+  "title": "UN Public Service Day",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
-   "KR"
+   "CH"
   ],
-  "category": "politics",
+  "category": "diplomacy",
   "article_count": 1,
-  "lat": 37.6,
-  "lon": 127.0,
+  "lat": 46.9,
+  "lon": 7.4,
   "approx": true
  },
  {
@@ -445,6 +459,20 @@
   "article_count": 1,
   "lat": 36.7,
   "lon": 28.4,
+  "approx": true
+ },
+ {
+  "event_id": 4804,
+  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "JP"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 35.7,
+  "lon": 139.7,
   "approx": true
  },
  {
@@ -635,7 +663,7 @@
   "event_id": 2188,
   "title": "The Centerpiece is »Lavender«",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "DE"
   ],
@@ -901,20 +929,6 @@
   "approx": true
  },
  {
-  "event_id": 1393,
-  "title": "Why the AfD wants to unravel the COVID debate again",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
   "event_id": 1234,
   "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
   "importance": 4,
@@ -928,20 +942,6 @@
   "article_count": 7,
   "lat": 32.6,
   "lon": -36.0,
-  "approx": true
- },
- {
-  "event_id": 1402,
-  "title": "Buying salmon? Here's what the label doesn't tell you",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
   "approx": true
  },
  {
@@ -962,7 +962,7 @@
   "event_id": 1414,
   "title": "How much power does Germany's first AfD state premier have?",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "DE"
   ],
@@ -970,34 +970,6 @@
   "article_count": 1,
   "lat": 52.5,
   "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 1418,
-  "title": "ECB raises interest rates again amid Iran war energy inflation",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IR"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 35.7,
-  "lon": 51.4,
-  "approx": true
- },
- {
-  "event_id": 1423,
-  "title": "Ukraine wants to boost mobilization despite war fatigue",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "UA"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 50.5,
-  "lon": 30.5,
   "approx": true
  },
  {
@@ -1032,21 +1004,7 @@
   "event_id": 1427,
   "title": "AfD control of eastern state tests postwar consensus in Germany",
   "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 1433,
-  "title": "International Criminal Court receives EU's Sakharov Prize",
-  "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "DE"
   ],
@@ -1071,52 +1029,10 @@
   "approx": true
  },
  {
-  "event_id": 1462,
-  "title": "African leaders push to end reliance on outside money",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 1464,
-  "title": "Bitcoin, crypto shares tumble after AI giants' encryption warning",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 1468,
-  "title": "Can a SpaceX-Tesla merger help Elon Musk achieve the impossible?",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
   "event_id": 1434,
   "title": "EU sanctions bar Russia's flag and anthem at sports events",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "DE",
    "RU"
@@ -1125,34 +1041,6 @@
   "article_count": 2,
   "lat": 54.1,
   "lon": 25.5,
-  "approx": true
- },
- {
-  "event_id": 1470,
-  "title": "What is looksmaxxing? Risks, bonesmashing and warning signs",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 1473,
-  "title": "Warren Buffett: Oracle of Omaha dies",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
   "approx": true
  },
  {
@@ -1168,20 +1056,6 @@
   "article_count": 4,
   "lat": 50.6,
   "lon": -19.1,
-  "approx": true
- },
- {
-  "event_id": 1474,
-  "title": "'Slopaganda' is named the Oxford Word of the Year, reflecting AI disinformation fears and awareness",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
   "approx": true
  },
  {
@@ -1239,6 +1113,135 @@
   "article_count": 1,
   "lat": 32.5,
   "lon": 119.0,
+  "approx": true
+ },
+ {
+  "event_id": 1504,
+  "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 28.6,
+  "lon": 77.2,
+  "approx": true
+ },
+ {
+  "event_id": 1490,
+  "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 7,
+  "lat": 26.2,
+  "lon": 83.8,
+  "approx": true
+ },
+ {
+  "event_id": 1506,
+  "title": "Six injured in shooting at gurdwara in California; one arrested",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "FR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 48.9,
+  "lon": 2.4,
+  "approx": true
+ },
+ {
+  "event_id": 1518,
+  "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1497,
+  "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "RU",
+   "UA"
+  ],
+  "category": "military",
+  "article_count": 3,
+  "lat": 53.1,
+  "lon": 34.0,
+  "approx": true
+ },
+ {
+  "event_id": 2291,
+  "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "article_count": 5,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 2377,
+  "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "KR"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1531,
+  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "IQ",
+   "IR"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 34.5,
+  "lon": 47.9,
+  "approx": true
+ },
+ {
+  "event_id": 1958,
+  "title": "Business group chiefs warn exports alone cannot sustain growth",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "KR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
   "approx": true
  }
 ]

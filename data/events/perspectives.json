@@ -4,7 +4,8 @@
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "article_count": 70,
   "by_country": {
    "KR": [
     {
@@ -29,24 +30,146 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "NBA》明星賽首週票選出爐 斑馬、字母哥位居龍頭",
+     "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "荷姆茲海峽又出事！ 國際油價不漲反跌",
+     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "川普打古巴惹盟友反彈！安理會交鋒 英法罕見拒挺美國",
+     "title": "「台灣坊主」現蹤了！雙低壓恐合體成大型溫帶氣旋 元旦台灣急凍",
      "lang": "zh",
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-30T08:01:35+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "(URGENT) Seoul shares open lower on Cuba strikes, chip curbs",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261230001400320"
+   },
+   {
+    "t": "2026-12-30T08:02:44+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "Seoul shares open lower on Cuba strikes, chip curbs",
+    "verification": "verified",
+    "url": "https://en.yna.co.kr/view/AEN20261230001500320"
+   },
+   {
+    "t": "2026-12-30T08:19:07+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "(LEAD) Seoul shares open lower on Cuba strikes, chip curbs",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261230001551320"
+   },
+   {
+    "t": "2026-12-30T08:27:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Washington and Seoul can't afford to keep fighting in public",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/opinion/20261230/washington-and-seoul-cant-afford-to-keep-fighting-in-public?utm_source=rss"
+   },
+   {
+    "t": "2026-12-30T08:29:59+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "川普打古巴惹盟友反彈！安理會交鋒 英法罕見拒挺美國",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687456"
+   },
+   {
+    "t": "2026-12-30T08:31:27+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "川普空襲古巴牽動台海！專家揭中國盤算 台面臨2大隱憂",
+    "verification": "reported",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687445"
+   },
+   {
+    "t": "2026-12-30T08:33:21+08:00",
+    "source": "The Korea Herald",
+    "country": "KR",
+    "title": "N. Korea&apos;s Kim says has &apos;good feelings&apos; toward Trump, denounces US strike on Cuba",
+    "verification": "reported",
+    "url": "https://www.koreaherald.com/article/10983682"
+   },
+   {
+    "t": "2026-12-30T09:09:22+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "NBA》明星賽首週票選出爐 斑馬、字母哥位居龍頭",
+    "verification": "reported",
+    "url": "https://sports.ltn.com.tw/news/breakingnews/5687475"
+   },
+   {
+    "t": "2026-12-30T09:16:26+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "荷姆茲海峽又出事！ 國際油價不漲反跌",
+    "verification": "reported",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687508"
+   },
+   {
+    "t": "2026-12-30T09:30:50+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687440"
+   },
+   {
+    "t": "2026-12-30T09:36:04+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687534"
+   },
+   {
+    "t": "2026-12-30T09:39:05+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "趁國會休會期間出手？美襲古巴時機引議員質疑",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687494"
+   },
+   {
+    "t": "2026-12-30T09:39:30+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "「台灣坊主」現蹤了！雙低壓恐合體成大型溫帶氣旋 元旦台灣急凍",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/life/breakingnews/5687498"
+   },
+   {
+    "t": "2026-12-30T09:54:03+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687554"
+   },
+   {
+    "t": "2026-12-30T09:54:04+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687556"
+   }
+  ]
  },
  {
   "event_id": 2092,
@@ -54,6 +177,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "article_count": 26,
   "by_country": {
    "US": [
     {
@@ -75,7 +199,129 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-30T02:16:21+08:00",
+    "source": "TIME",
+    "country": "US",
+    "title": "How Americans Feel About the U.S. Striking Cuba, According to Early Polls",
+    "verification": "reported",
+    "url": "https://time.com/article/2026/12/29/americans-us-cuba-strike-attack-polls/"
+   },
+   {
+    "t": "2026-12-30T03:13:50+08:00",
+    "source": "The Hill",
+    "country": "US",
+    "title": "Cuban president speaks with Putin following US strikes, discusses strengthening ties",
+    "verification": "reported",
+    "url": "https://thehill.com/policy/international/6306346-cuba-russia-miguel-diaz-canel-vladimir-putin/"
+   },
+   {
+    "t": "2026-12-30T03:30:26+08:00",
+    "source": "Axios",
+    "country": "US",
+    "title": "U.S. allies and foes unite at UN against Trump's Cuba strikes",
+    "verification": "reported",
+    "url": "https://www.axios.com/2026/12/29/trump-cuba-strikes-un-security-council-mike-waltz"
+   },
+   {
+    "t": "2026-12-30T03:45:16+08:00",
+    "source": "Foreign Policy",
+    "country": "US",
+    "title": "What Trump’s Cuba Attack Means for 2027",
+    "verification": "reported",
+    "url": "https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027/"
+   },
+   {
+    "t": "2026-12-30T04:36:47+08:00",
+    "source": "The Hill",
+    "country": "US",
+    "title": "Greene rips Trump over Cuba strikes: ‘We didn’t vote for imperialism’",
+    "verification": "reported",
+    "url": "https://thehill.com/policy/defense/6306541-greene-criticizes-trump-cuba-strikes/"
+   },
+   {
+    "t": "2026-12-30T04:42:31+08:00",
+    "source": "The New York Times (World)",
+    "country": "US",
+    "title": "Ripple Effects From the Cuba Strikes",
+    "verification": "reported",
+    "url": "https://www.nytimes.com/2026/12/29/world/cuba-strikes-taiwan-china-iran.html"
+   },
+   {
+    "t": "2026-12-30T05:26:26+08:00",
+    "source": "Foreign Policy",
+    "country": "US",
+    "title": "Trump’s Cuba Strike Raises Taiwan Fears",
+    "verification": "reported",
+    "url": "https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/"
+   },
+   {
+    "t": "2026-12-30T06:01:12+08:00",
+    "source": "The Atlantic",
+    "country": "US",
+    "title": "The Russia-Size Hole in Trump’s Cuba Strategy",
+    "verification": "reported",
+    "url": "https://www.theatlantic.com/national-security/2026/12/russia-cuba-trump-putin/689991/?utm_source=feed"
+   },
+   {
+    "t": "2026-12-30T06:14:02+08:00",
+    "source": "NBC News",
+    "country": "US",
+    "title": "Amb. Waltz says ‘all options’ remain on the table after U.S. strikes on Cuba",
+    "verification": "reported",
+    "url": "https://www.nbcnews.com/meet-the-press/video/amb-waltz-says-all-options-remain-on-the-table-after-u-s-strikes-on-cuba-276055621735"
+   },
+   {
+    "t": "2026-12-30T06:32:24+08:00",
+    "source": "The New York Times (World)",
+    "country": "US",
+    "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+    "verification": "reported",
+    "url": "https://www.nytimes.com/2026/12/29/world/americas/congress-military-action-cuba.html"
+   },
+   {
+    "t": "2026-12-30T06:46:28+08:00",
+    "source": "CBS News",
+    "country": "US",
+    "title": "State of the humanitarian situation in Cuba",
+    "verification": "reported",
+    "url": "https://www.cbsnews.com/video/state-of-the-humanitarian-situation-in-cuba/"
+   },
+   {
+    "t": "2026-12-30T06:48:51+08:00",
+    "source": "The Hill",
+    "country": "US",
+    "title": "FAA loosens flight restrictions over Cuba following US military strikes",
+    "verification": "reported",
+    "url": "https://thehill.com/policy/transportation/6306956-faa-eases-cuba-flight-restrictions/"
+   },
+   {
+    "t": "2026-12-30T06:56:00+08:00",
+    "source": "CBS News",
+    "country": "US",
+    "title": "U.N. Security Council holds emergency meeting on U.S. strikes against Cuba",
+    "verification": "reported",
+    "url": "https://www.cbsnews.com/video/united-nations-security-council-holds-emergency-meeting-on-us-strikes-on-cuba/"
+   },
+   {
+    "t": "2026-12-30T08:14:24+08:00",
+    "source": "CBS News",
+    "country": "US",
+    "title": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
+    "verification": "reported",
+    "url": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/"
+   },
+   {
+    "t": "2026-12-30T09:13:03+08:00",
+    "source": "The New York Times (World)",
+    "country": "US",
+    "title": "U.S. Cites Cuba’s Ties to Russia and China, but Trump Befriends Their Leaders",
+    "verification": "reported",
+    "url": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html"
+   }
+  ]
  },
  {
   "event_id": 1371,
@@ -83,6 +329,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "article_count": 88,
   "by_country": {
    "FR": [
     {
@@ -99,7 +346,7 @@
     },
     {
      "source": "France 24",
-     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
      "lang": "en",
      "verification": "reported"
     }
@@ -119,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "A UN vote on Palestine underlines America’s weakening clout",
+     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
      "lang": "en",
      "verification": "reported"
     }
@@ -138,7 +385,129 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-30T01:40:47+08:00",
+    "source": "Daily Mail",
+    "country": "GB",
+    "title": "French & Saunders star Jennifer claims BBC 'doesn't have the will or the money for sketch comedy today'",
+    "verification": "reported",
+    "url": "https://www.dailymail.com/tvshowbiz/article-16399955/French-Saunders-star-Jennifer-BBC-doesnt-money-sketch-comedy.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   },
+   {
+    "t": "2026-12-30T02:55:49+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response"
+   },
+   {
+    "t": "2026-12-30T03:06:27+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "US isolated as UN security council members condemn attack on Cuba",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+   },
+   {
+    "t": "2026-12-30T03:08:03+08:00",
+    "source": "Daily Mail",
+    "country": "GB",
+    "title": "Russia's 'Doomsday Radio' blasts new message sparking claims of impending 'mega strike'",
+    "verification": "reported",
+    "url": "https://www.dailymail.com/sciencetech/article-16400091/russia-doomsday-radio-message-moscow.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   },
+   {
+    "t": "2026-12-30T03:49:09+08:00",
+    "source": "Daily Mail",
+    "country": "GB",
+    "title": "Russian banker who claimed he left Britain 14 years ago is caught out in £2million court battle after his Porsche and Aston Martin are spotted in Surrey",
+    "verification": "reported",
+    "url": "https://www.dailymail.com/news/article-16389387/Russian-banker-left-Britain-setback-court-battle-Surrey.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   },
+   {
+    "t": "2026-12-30T03:53:33+08:00",
+    "source": "BBC News",
+    "country": "GB",
+    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-30T05:03:34+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+   },
+   {
+    "t": "2026-12-30T05:44:47+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Trump plans to ban money transfers from the US to Somalia",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
+   },
+   {
+    "t": "2026-12-30T06:53:18+08:00",
+    "source": "Financial Times",
+    "country": "GB",
+    "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
+    "verification": "reported",
+    "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1"
+   },
+   {
+    "t": "2026-12-30T07:49:46+08:00",
+    "source": "Daily Mail",
+    "country": "GB",
+    "title": "I left Britain for Cuba 10 years ago - life is getting harder over here, but coming home is Plan D",
+    "verification": "reported",
+    "url": "https://www.dailymail.com/news/article-16400241/Britain-Cuba-blackouts-Havana-US-Strikes-Donald-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   },
+   {
+    "t": "2026-12-30T08:01:57+08:00",
+    "source": "Evening Standard",
+    "country": "GB",
+    "title": "Rival protesters clash during demonstrations over Cuba after Trump airstrikes",
+    "verification": "reported",
+    "url": "https://www.standard.co.uk/news/politics/cuba-andy-burnham-trump-edinburgh-london-b1310579.html"
+   },
+   {
+    "t": "2026-12-30T08:25:02+08:00",
+    "source": "Daily Mail",
+    "country": "GB",
+    "title": "What it's like to be a British inmate in one of America's toughest jails: How a man locked up for the cold-blooded murder of his wife's lover survives a supermax...from gangs and beatings to rules of the prison yard",
+    "verification": "reported",
+    "url": "https://www.dailymail.com/crime-desk/article-16280553/What-like-British-inmate-one-Americas-toughest-jails-man-locked-cold-blooded-murder-wifes-lover-survives-supermax-gangs-beatings-rules-prison-yard.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   },
+   {
+    "t": "2026-12-30T08:25:14+08:00",
+    "source": "Daily Mail",
+    "country": "GB",
+    "title": "The 'Made in Britain' fish finger... after a 30,000-mile round trip: How cod caught off Scotland is sent to CHINA before they're shipped back to UK and sold in supermarkets",
+    "verification": "reported",
+    "url": "https://www.dailymail.com/news/article-16344653/Britain-fish-finger-30-000-mile-round-trip.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   },
+   {
+    "t": "2026-12-30T08:35:06+08:00",
+    "source": "Daily Mail",
+    "country": "GB",
+    "title": "US says it was 'damn right' to attack Cuba: As usual suspects at the UN round on America, defiant envoy calls Cuba the 'Houthis of the Caribbean'",
+    "verification": "reported",
+    "url": "https://www.dailymail.com/news/article-16400627/US-damn-right-attack-Cuba.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
+   },
+   {
+    "t": "2026-12-30T08:59:52+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+   }
+  ]
  },
  {
   "event_id": 1955,
@@ -146,6 +515,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "article_count": 11,
   "by_country": {
    "KR": [
     {
@@ -187,7 +557,97 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-29T12:01:06+08:00",
+    "source": "The Korea Herald",
+    "country": "KR",
+    "title": "Musinsa Standard to open about 40 new stores in 2027",
+    "verification": "reported",
+    "url": "https://www.koreaherald.com/article/10982921"
+   },
+   {
+    "t": "2026-12-29T14:46:27+08:00",
+    "source": "The Korea Herald",
+    "country": "KR",
+    "title": "Culture minister calls for speed and caution in reopening China to K-content",
+    "verification": "reported",
+    "url": "https://www.koreaherald.com/article/10983218"
+   },
+   {
+    "t": "2026-12-29T21:54:07+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
+    "verification": "reported",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687311"
+   },
+   {
+    "t": "2026-12-29T22:03:24+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687321"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "How new US chip export curbs could affect China and the world",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/others/20261229/cheong-wa-dae-coordinating-lee-takaichi-meeting-in-japan-next-month?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Seoul stocks rise, shrugging off US strikes on Cuba",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/economy/20261229/seoul-stocks-rise-shrugging-off-us-strikes-on-cuba?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "K-pop acts join New Year's countdown shows around world",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "NCT Wish caps breakout year with sold-out Gocheok Dome shows",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/nct-wish-caps-breakout-year-with-sold-out-gocheok-dome-shows?utm_source=rss"
+   },
+   {
+    "t": "2026-12-30T08:05:24+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "高市「台灣有事」拒讓步！矢板明夫揭「李登輝訪日秘辛」：日本更強大了",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687441"
+   },
+   {
+    "t": "2026-12-30T08:09:07+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "資安前段班也失守！業者揭金融案量Q4暴增15倍  破口竟在「這盲區」",
+    "verification": "reported",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687416"
+   }
+  ]
  },
  {
   "event_id": 1321,
@@ -195,17 +655,18 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-30T02:46:32.154487+08:00",
+  "article_count": 11,
   "by_country": {
    "GB": [
     {
      "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
      "lang": "en",
      "verification": "reported"
     },
@@ -244,7 +705,97 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-27T15:15:17+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor"
+   },
+   {
+    "t": "2026-12-28T04:20:13+08:00",
+    "source": "RFI (English)",
+    "country": "FR",
+    "title": "Ousted Bangladesh PM Hasina says blocked from returning home",
+    "verification": "reported",
+    "url": "https://www.rfi.fr/en/international/20261227-ousted-bangladesh-pm-hasina-says-blocked-from-returning-home"
+   },
+   {
+    "t": "2026-12-28T14:25:00+08:00",
+    "source": "Sky News (World)",
+    "country": "GB",
+    "title": "Ousted PM vows to try again after failed attempt to return to Bangladesh",
+    "verification": "reported",
+    "url": "https://news.sky.com/story/ousted-bangladeshi-leader-threatened-with-death-penalty-blocked-from-crossing-border-to-home-country-13627998"
+   },
+   {
+    "t": "2026-12-28T14:27:01+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/world/2026/dec/28/sheikh-hasina-arrives-india-bangladesh-border-return"
+   },
+   {
+    "t": "2026-12-28T21:06:30+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh"
+   },
+   {
+    "t": "2026-12-29T08:02:30+08:00",
+    "source": "BBC News",
+    "country": "GB",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-29T14:00:03+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Bangladesh accuses Indian authorities of role in ousted leader Hasina's return bid",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
+   },
+   {
+    "t": "2026-12-29T19:34:15+08:00",
+    "source": "RFI (Français)",
+    "country": "FR",
+    "title": "Bangladesh: «On ne peut pas interdire un parti qui a mené l’indépendance», estime le fils de Sheikh Hasina",
+    "verification": "reported",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-bangladesh-on-ne-peut-pas-interdire-un-parti-qui-a-men%C3%A9-l-ind%C3%A9pendance-estime-le-fils-de-sheikh-hasina"
+   },
+   {
+    "t": "2026-12-29T23:30:01+08:00",
+    "source": "Le Monde",
+    "country": "FR",
+    "title": "Bangladesh : « L’ex-dirigeante Sheikh Hasina a fini par parasiter l’ensemble de la relation bilatérale de Dacca et Delhi »",
+    "verification": "reported",
+    "url": "https://www.lemonde.fr/international/article/2026/12/29/bangladesh-l-ex-dirigeante-sheikh-hasina-a-fini-par-parasiter-l-ensemble-de-la-relation-bilaterale-de-dacca-et-delhi_6826274_3210.html"
+   },
+   {
+    "t": "2026-12-29T23:51:00+08:00",
+    "source": "Deutsche Welle",
+    "country": "DE",
+    "title": "What did Hasina achieve by trying to enter Bangladesh?",
+    "verification": "reported",
+    "url": "https://www.dw.com/en/what-did-hasina-achieve-by-trying-to-enter-bangladesh/a-80315739?maca=en-rss-en-all-1573-rdf"
+   },
+   {
+    "t": "2026-12-30T00:38:34+08:00",
+    "source": "RFI (Français)",
+    "country": "FR",
+    "title": "Le Bangladesh accuse l'Inde d'avoir facilité la venue de Sheikh Hasina à sa frontière, New Delhi dément",
+    "verification": "reported",
+    "url": "https://www.rfi.fr/fr/asie-pacifique/20261229-le-bangladesh-accuse-l-inde-d-avoir-facilit%C3%A9-la-venue-de-sheikh-hasina-%C3%A0-sa-fronti%C3%A8re-new-delhi-d%C3%A9ment"
+   }
+  ]
  },
  {
   "event_id": 1366,
@@ -252,6 +803,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "article_count": 11,
   "by_country": {
    "FR": [
     {
@@ -288,7 +840,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "lang": "en",
      "verification": "reported"
     }
@@ -301,7 +853,97 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2024-11-17T01:35:19+08:00",
+    "source": "The Economist (International)",
+    "country": "GB",
+    "title": "The perils of appeasing a warlike Russia",
+    "verification": "reported",
+    "url": "https://www.economist.com/international/2024/11/16/the-perils-of-appeasing-a-warlike-russia"
+   },
+   {
+    "t": "2026-12-16T23:10:00+08:00",
+    "source": "Sky News (World)",
+    "country": "GB",
+    "title": "Russian ​military aircraft suspected ‌of violating ​Finnish airspace",
+    "verification": "reported",
+    "url": "https://news.sky.com/story/russian-military-aircraft-suspected-of-violating-finnish-airspace-13624507"
+   },
+   {
+    "t": "2026-12-22T02:35:49+08:00",
+    "source": "BBC News (Europe)",
+    "country": "GB",
+    "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-23T22:08:12+08:00",
+    "source": "BBC News (Europe)",
+    "country": "GB",
+    "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-27T00:48:08+08:00",
+    "source": "BBC News (Europe)",
+    "country": "GB",
+    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-29T00:27:24+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
+   },
+   {
+    "t": "2026-12-29T03:26:00+08:00",
+    "source": "Deutsche Welle",
+    "country": "DE",
+    "title": "Putin 'apologizes' to Finland for Russian missile incursion",
+    "verification": "reported",
+    "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf"
+   },
+   {
+    "t": "2026-12-29T19:28:48+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Putin admits 'responsibility' for missile entering Finland",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
+   },
+   {
+    "t": "2026-12-29T20:08:45+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+   },
+   {
+    "t": "2026-12-29T23:54:55+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
+   },
+   {
+    "t": "2026-12-30T00:44:33+08:00",
+    "source": "BBC News",
+    "country": "GB",
+    "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
+   }
+  ]
  },
  {
   "event_id": 1679,
@@ -309,6 +951,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-30T00:46:32.167046+08:00",
+  "article_count": 11,
   "by_country": {
    "DE": [
     {
@@ -339,13 +982,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "title": "Taiwan thinks the unthinkable: resisting China without America",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "Taking Taiwan’s democracy hostage",
+     "title": "China’s stunning new campaign to turn the world against Taiwan",
      "lang": "en",
      "verification": "reported"
     }
@@ -358,7 +1001,97 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2020-03-18T15:47:43+08:00",
+    "source": "WHO",
+    "country": "CH",
+    "title": "SARS outbreak contained worldwide",
+    "verification": "reported",
+    "url": "https://www.who.int/news/item/05-07-2003-sars-outbreak-contained-worldwide"
+   },
+   {
+    "t": "2025-02-10T01:28:17+08:00",
+    "source": "The Economist (International)",
+    "country": "GB",
+    "title": "China’s stunning new campaign to turn the world against Taiwan",
+    "verification": "reported",
+    "url": "https://www.economist.com/international/2025/02/09/chinas-stunning-new-campaign-to-turn-the-world-against-taiwan"
+   },
+   {
+    "t": "2025-02-19T04:10:49+08:00",
+    "source": "The Economist (International)",
+    "country": "GB",
+    "title": "Australia prepares for a lonelier, harsher world",
+    "verification": "reported",
+    "url": "https://www.economist.com/international/2025/02/18/australia-prepares-for-a-lonelier-harsher-world"
+   },
+   {
+    "t": "2025-04-30T05:07:45+08:00",
+    "source": "The Economist (International)",
+    "country": "GB",
+    "title": "Donald Trump picks the wrong trade fight with China",
+    "verification": "reported",
+    "url": "https://www.economist.com/international/2025/04/29/donald-trump-picks-the-wrong-trade-fight-with-china"
+   },
+   {
+    "t": "2025-06-11T03:08:48+08:00",
+    "source": "The Economist (International)",
+    "country": "GB",
+    "title": "Taiwan thinks the unthinkable: resisting China without America",
+    "verification": "reported",
+    "url": "https://www.economist.com/international/2025/06/10/taiwan-thinks-the-unthinkable-resisting-china-without-america"
+   },
+   {
+    "t": "2026-08-11T21:38:59+08:00",
+    "source": "The Economist (International)",
+    "country": "GB",
+    "title": "Taking Taiwan’s democracy hostage",
+    "verification": "reported",
+    "url": "https://www.economist.com/international/2026/08/11/taking-taiwans-democracy-hostage"
+   },
+   {
+    "t": "2026-12-28T08:24:00+08:00",
+    "source": "Sky News (World)",
+    "country": "GB",
+    "title": "Trump refuses to sign AI chip export bill - as he calls Taiwan part of China",
+    "verification": "reported",
+    "url": "https://news.sky.com/story/trump-wont-sign-ai-chip-export-bill-over-china-concerns-but-it-will-become-law-anyway-13627980"
+   },
+   {
+    "t": "2026-12-29T17:47:45+08:00",
+    "source": "Süddeutsche Zeitung",
+    "country": "DE",
+    "title": "US-Angriff auf Kuba: Warum China beharrlich zu Kuba hält",
+    "verification": "reported",
+    "url": "https://www.sueddeutsche.de/politik/usa-angriff-kuba-china-taiwan-spionage-li.3602129"
+   },
+   {
+    "t": "2026-12-29T18:31:09+08:00",
+    "source": "Zeit Online (Politik)",
+    "country": "DE",
+    "title": "Taiwan: Taiwan weist Äußerungen Trumps über Zugehörigkeit zu China zurück",
+    "verification": "reported",
+    "url": "https://www.zeit.de/politik/ausland/2026-12/donald-trump-taiwan-china-halbleiter-gxe"
+   },
+   {
+    "t": "2026-12-29T21:08:13+08:00",
+    "source": "n-tv.de",
+    "country": "DE",
+    "title": "Fatales Signal an China?: Warum der Kuba-Angriff Taiwan gefährlich werden könnte",
+    "verification": "reported",
+    "url": "https://www.n-tv.de/politik/Warum-der-Kuba-Angriff-Taiwan-gefaehrlich-werden-koennte-id31686603.html"
+   },
+   {
+    "t": "2026-12-30T00:12:00+08:00",
+    "source": "Der Spiegel (Schlagzeilen)",
+    "country": "DE",
+    "title": "USA und China: Im Schatten seines Kuba-Angriffs verrät Donald Trump Taiwan",
+    "verification": "reported",
+    "url": "https://www.spiegel.de/ausland/usa-und-china-im-schatten-seines-kuba-angriffs-verraet-donald-trump-taiwan-a-f403dbf4-8061-4950-975d-eae94acac28a#ref=rss"
+   }
+  ]
  },
  {
   "event_id": 2456,
@@ -366,6 +1099,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-30T00:16:32.150168+08:00",
+  "article_count": 9,
   "by_country": {
    "US": [
     {
@@ -387,7 +1121,81 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-28T03:21:15+08:00",
+    "source": "The Atlantic",
+    "country": "US",
+    "title": "The Questions Trump Needs to Ask Before Invading Cuba",
+    "verification": "reported",
+    "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba/689981/?utm_source=feed"
+   },
+   {
+    "t": "2026-12-28T22:47:52+08:00",
+    "source": "Axios",
+    "country": "US",
+    "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
+    "verification": "reported",
+    "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
+   },
+   {
+    "t": "2026-12-29T03:30:56+08:00",
+    "source": "The New York Times (World)",
+    "country": "US",
+    "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
+    "verification": "reported",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html"
+   },
+   {
+    "t": "2026-12-29T05:02:41+08:00",
+    "source": "The New York Times (World)",
+    "country": "US",
+    "title": "Unclear What Comes Next For Cuba’s Leaders",
+    "verification": "reported",
+    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html"
+   },
+   {
+    "t": "2026-12-29T08:18:30+08:00",
+    "source": "The Washington Post (World)",
+    "country": "US",
+    "title": "Cuba could be the next Venezuela, Trump warns. But it’s a vastly different foe.",
+    "verification": "reported",
+    "url": "https://www.washingtonpost.com/world/2026/12/28/cuba-could-be-next-venezuela-trump-warns-its-vastly-different-foe/"
+   },
+   {
+    "t": "2026-12-29T18:30:07+08:00",
+    "source": "Axios",
+    "country": "US",
+    "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
+    "verification": "reported",
+    "url": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change"
+   },
+   {
+    "t": "2026-12-29T20:00:00+08:00",
+    "source": "UN News",
+    "country": "US",
+    "title": "Security Council LIVE: US attack on Cuba",
+    "verification": "reported",
+    "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
+   },
+   {
+    "t": "2026-12-29T21:12:52+08:00",
+    "source": "NBC News",
+    "country": "US",
+    "title": "Bipartisan lawmakers question justification for strike on Cuba",
+    "verification": "reported",
+    "url": "https://www.today.com/video/bipartisan-lawmakers-question-justification-for-strike-on-cuba-276019269998"
+   },
+   {
+    "t": "2026-12-29T23:32:00+08:00",
+    "source": "CBS News",
+    "country": "US",
+    "title": "Lawmakers pressure Trump to prove claim that Cuba posed \"direct threat\" to U.S.",
+    "verification": "reported",
+    "url": "https://www.cbsnews.com/video/lawmakers-pressure-trump-to-prove-claim-that-cuba-posed-direct-threat-to-us/"
+   }
+  ]
  },
  {
   "event_id": 1313,
@@ -395,6 +1203,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-29T23:16:32.147205+08:00",
+  "article_count": 24,
   "by_country": {
    "FR": [
     {
@@ -445,18 +1254,140 @@
     },
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-23T21:17:00+08:00",
+    "source": "Deutsche Welle",
+    "country": "DE",
+    "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
+    "verification": "reported",
+    "url": "https://www.dw.com/en/could-russia-ukraine-christmas-truce-lead-to-a-longer-ceasefire/a-80281193?maca=en-rss-en-all-1573-rdf"
+   },
+   {
+    "t": "2026-12-24T20:22:55+08:00",
+    "source": "BBC News (Europe)",
+    "country": "GB",
+    "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-25T18:51:00+08:00",
+    "source": "Deutsche Welle",
+    "country": "DE",
+    "title": "Georgia's surrogacy industry is booming but at what cost?",
+    "verification": "reported",
+    "url": "https://www.dw.com/en/georgia-s-surrogacy-industry-is-booming-but-at-what-cost/a-79629971?maca=en-rss-en-all-1573-rdf"
+   },
+   {
+    "t": "2026-12-26T21:05:14+08:00",
+    "source": "BBC News (Europe)",
+    "country": "GB",
+    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-27T00:03:00+08:00",
+    "source": "Deutsche Welle",
+    "country": "DE",
+    "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+    "verification": "reported",
+    "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-all-1573-rdf"
+   },
+   {
+    "t": "2026-12-27T01:10:00+08:00",
+    "source": "Deutsche Welle",
+    "country": "DE",
+    "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+    "verification": "reported",
+    "url": "https://www.dw.com/en/ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-year/live-80297150?maca=en-rss-en-all-1573-rdf"
+   },
+   {
+    "t": "2026-12-27T20:44:01+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv"
+   },
+   {
+    "t": "2026-12-28T01:38:00+08:00",
+    "source": "Deutsche Welle",
+    "country": "DE",
+    "title": "Ukraine strikes Russia with domestic ballistic missiles for first time",
+    "verification": "reported",
+    "url": "https://www.dw.com/en/ukraine-strikes-russia-with-domestic-ballistic-missiles-for-first-time/a-80301714?maca=en-rss-en-all-1573-rdf"
+   },
+   {
+    "t": "2026-12-28T01:52:56+08:00",
+    "source": "RFI (English)",
+    "country": "FR",
+    "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
+    "verification": "reported",
+    "url": "https://www.rfi.fr/en/international/20261227-ukraine-warns-of-massive-russian-strikes-ahead-of-new-year-truce"
+   },
+   {
+    "t": "2026-12-28T07:05:52+08:00",
+    "source": "BBC News (Europe)",
+    "country": "GB",
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "verification": "reported",
+    "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+   },
+   {
+    "t": "2026-12-29T01:07:01+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Russian strikes on Ukraine kill at least 4, cut power in Kyiv ahead of planned holiday ceasefire",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+   },
+   {
+    "t": "2026-12-29T12:30:06+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Russia and Ukraine set to swap hundreds more POWs, Moscow lawmaker says",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/europe/20261229-russia-and-ukraine-set-to-swap-hundreds-more-pows-moscow-lawmaker-says"
+   },
+   {
+    "t": "2026-12-29T14:00:42+08:00",
+    "source": "The Guardian",
+    "country": "GB",
+    "title": "Ukraine on track to connect most renewable energy in almost five years",
+    "verification": "reported",
+    "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power"
+   },
+   {
+    "t": "2026-12-29T22:43:12+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
+   },
+   {
+    "t": "2026-12-29T22:47:37+08:00",
+    "source": "France 24",
+    "country": "FR",
+    "title": "Russian strikes kill three in battered southern Ukrainian city",
+    "verification": "reported",
+    "url": "https://www.france24.com/en/video/20261229-russian-strikes-kill-three-in-battered-southern-ukrainian-city"
+   }
+  ]
  },
  {
   "event_id": 2055,
@@ -464,6 +1395,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "article_count": 11,
   "by_country": {
    "US": [
     {
@@ -485,7 +1417,289 @@
      "verification": "reported"
     }
    ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-20T20:00:24+08:00",
+    "source": "Axios",
+    "country": "US",
+    "title": "Democrats target SpaceX in final days of Congress",
+    "verification": "reported",
+    "url": "https://www.axios.com/2026/12/20/democrats-target-spacex-starlink-starshield"
+   },
+   {
+    "t": "2026-12-24T03:19:02+08:00",
+    "source": "Axios",
+    "country": "US",
+    "title": "Exclusive: Zelensky says he warned Trump hours before massive Russian attack",
+    "verification": "reported",
+    "url": "https://www.axios.com/2026/12/23/zelensky-warned-trump-russian-attack-ceasefire"
+   },
+   {
+    "t": "2026-12-24T08:11:14+08:00",
+    "source": "Axios",
+    "country": "US",
+    "title": "SpaceX admits to throttling Ukraine's Starlink, hampering its defenses",
+    "verification": "reported",
+    "url": "https://www.axios.com/2026/12/24/spacex-admits-throttling-ukraine-starlink"
+   },
+   {
+    "t": "2026-12-25T19:00:00+08:00",
+    "source": "TIME",
+    "country": "US",
+    "title": "Christmas in Kyiv",
+    "verification": "reported",
+    "url": "https://time.com/article/2026/12/24/christmas-kyiv-ukraine-russia-war-putin/"
+   },
+   {
+    "t": "2026-12-27T21:13:49+08:00",
+    "source": "The Hill",
+    "country": "US",
+    "title": "Russian strikes kill 10 in Ukraine as Poland, Moldova report drone incursions",
+    "verification": "reported",
+    "url": "https://thehill.com/policy/defense/6302918-russia-strikes-ukraine-kill-10/"
+   },
+   {
+    "t": "2026-12-28T02:07:13+08:00",
+    "source": "The New York Times (World)",
+    "country": "US",
+    "title": "Ukraine Calls Strike Using Homegrown Ballistic Missiles a Milestone",
+    "verification": "reported",
+    "url": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-ballistic-missiles.html"
+   },
+   {
+    "t": "2026-12-28T19:00:36+08:00",
+    "source": "Foreign Policy",
+    "country": "US",
+    "title": "How the Russia-Ukraine War Has Shifted",
+    "verification": "reported",
+    "url": "https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/"
+   },
+   {
+    "t": "2026-12-29T02:43:24+08:00",
+    "source": "Axios",
+    "country": "US",
+    "title": "Trump's Cuba strikes draw Republican cheers and rebukes",
+    "verification": "reported",
+    "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
+   },
+   {
+    "t": "2026-12-29T15:25:23+08:00",
+    "source": "CBS News",
+    "country": "US",
+    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+    "verification": "reported",
+    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/"
+   },
+   {
+    "t": "2026-12-29T18:01:46+08:00",
+    "source": "The New York Times (World)",
+    "country": "US",
+    "title": "‘Make It Impossible’: How Ukraine’s Strikes Isolated Russian-Held Crimea",
+    "verification": "reported",
+    "url": "https://www.nytimes.com/2026/12/29/world/europe/crimea-isolation-bridge-strikes.html"
+   },
+   {
+    "t": "2026-12-29T20:42:37+08:00",
+    "source": "The Washington Post (World)",
+    "country": "US",
+    "title": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
+    "verification": "reported",
+    "url": "https://www.washingtonpost.com/world/2026/12/29/russia-us-strikes-cuba-quickly-become-talking-point-ukraine-war/"
+   }
+  ]
+ },
+ {
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "article_count": 20,
+  "by_country": {
+   "JP": [
+    {
+     "source": "The Japan Times",
+     "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "KR": [
+    {
+     "source": "The Korea Times",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "Leaders around the globe criticize US attack on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "Taipei Times",
+     "title": "MOFA rejects Trump claim Taiwan is China",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  },
+  "timeline": [
+   {
+    "t": "2026-12-29T17:37:00+08:00",
+    "source": "The Japan Times",
+    "country": "JP",
+    "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+    "verification": "reported",
+    "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/"
+   },
+   {
+    "t": "2026-12-29T21:36:03+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687309"
+   },
+   {
+    "t": "2026-12-29T21:40:21+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687220"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Leaders around the globe criticize US attack on Cuba",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/leaders-around-the-globe-criticize-us-attack-on-cuba?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "US strike on Cuba was almost certainly a violation of int'l law, experts say",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strike-on-cuba-was-almost-certainly-a-violation-of-intl-law-experts-say?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "9 out of 10 S. Koreans feel proud of nationality: survey",
+    "verification": "verified",
+    "url": "https://www.koreatimes.co.kr/southkorea/20261229/9-out-of-10-s-koreans-feel-proud-of-nationality-survey?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "World condemns Trump's strikes on Cuba",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/world-condemns-trumps-strikes-on-cuba?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Hyundai Rotem wins $278 mil. deal to supply ROK Marine Corps' first K2 tanks",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261229/hyundai-rotem-wins-278-mil-deal-to-supply-marine-corps-first-k2-tanks?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "China's potential rare earth retaliation threatens Korea's chip industry",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Gyeonggi Province makes child development services more accessible to foreign families",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/southkorea/others/20261229/gyeonggi-province-makes-child-development-services-more-accessible-to-foreign-families?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "China scoops up US soybeans, nears 25-million-ton purchase target",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/china-scoops-up-us-soybeans-nears-25-million-ton-purchase-target?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "From K-content to K-everything else",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/opinion/20261229/from-k-content-to-k-everything-else?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:25:20+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
+    "verification": "reported",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687329"
+   }
+  ]
  },
  {
   "event_id": 2220,
@@ -493,6 +1707,7 @@
   "importance": 5,
   "status": "developing",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "article_count": 21,
   "by_country": {
    "JP": [
     {
@@ -505,19 +1720,19 @@
    "KR": [
     {
      "source": "Yonhap News",
+     "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
      "title": "(2nd LD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
+     "title": "(LEAD) Seoul shares open higher despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -542,75 +1757,128 @@
      "verification": "reported"
     }
    ]
-  }
- },
- {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "JP": [
-    {
-     "source": "The Japan Times",
-     "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "Taipei Times",
-     "title": "MOFA rejects Trump claim Taiwan is China",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
-     "lang": "zh",
-     "verification": "reported"
-    }
-   ]
-  }
+  },
+  "timeline": [
+   {
+    "t": "2026-12-29T10:21:02+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "(LEAD) N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261229001351315"
+   },
+   {
+    "t": "2026-12-29T14:33:05+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261229006000320"
+   },
+   {
+    "t": "2026-12-29T14:34:17+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261229006100320"
+   },
+   {
+    "t": "2026-12-29T14:53:31+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261229006151320"
+   },
+   {
+    "t": "2026-12-29T15:09:43+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261229006600315"
+   },
+   {
+    "t": "2026-12-29T15:40:25+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "(2nd LD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261229006152320"
+   },
+   {
+    "t": "2026-12-29T15:49:48+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261229007800315"
+   },
+   {
+    "t": "2026-12-29T16:33:00+08:00",
+    "source": "The Japan Times",
+    "country": "JP",
+    "title": "Trump’s Cuba strikes test U.S. primacy and split the hemisphere",
+    "verification": "reported",
+    "url": "https://www.japantimes.co.jp/news/2026/12/29/world/trump-cuba-strikes-news-analysis/"
+   },
+   {
+    "t": "2026-12-29T21:06:04+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687291"
+   },
+   {
+    "t": "2026-12-29T21:36:42+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687307"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Seoul's tougher antitrust push risks tit-for-tat with Washington",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Cuba strikes will deepen N. Korea's distrust of US: ex-NK diplomat",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/cuba-strikes-will-deepen-n-koreas-distrust-of-us-ex-nk-diplomat?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "verification": "verified",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:25:19+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/world/breakingnews/5687330"
+   }
+  ]
  }
 ]

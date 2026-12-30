@@ -1,86 +1,12 @@
 {
  "active": [
   {
-   "forecast_id": 45,
+   "forecast_id": 46,
    "agent": "forecasting",
-   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 90d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "90d",
-   "target_date": "2027-03-29",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T17:55:27.656345+08:00"
-  },
-  {
-   "forecast_id": 44,
-   "agent": "forecasting",
-   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 30d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "30d",
-   "target_date": "2027-01-28",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T17:55:27.656345+08:00"
-  },
-  {
-   "forecast_id": 43,
-   "agent": "forecasting",
-   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 7d 後仍處於進行中（developing）狀態",
-   "probability": 0.969,
+   "statement": "事件「US launches long-threatened attack on Cuban military targets」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 0.005,
    "horizon": "7d",
-   "target_date": "2027-01-05",
+   "target_date": "2027-01-06",
    "evidence": [
     {
      "kind": "event_status",
@@ -88,7 +14,7 @@
     },
     {
      "kind": "importance",
-     "value": 4
+     "value": 5
     },
     {
      "kind": "article_count",
@@ -96,7 +22,7 @@
     },
     {
      "kind": "base_rate_7d_persistence",
-     "value": 0.9693486590038314
+     "value": 0.004790419161676647
     }
    ],
    "assumptions": [
@@ -114,131 +40,15 @@
     }
    ],
    "confidence": "low",
-   "created_at": "2026-12-29T17:55:27.656345+08:00"
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
   },
   {
-   "forecast_id": 42,
+   "forecast_id": 60,
    "agent": "forecasting",
-   "statement": "事件「Cuba won’t give up on its sovereign right to self-defense after US strike — president」在 90d 後仍處於進行中（developing）狀態",
+   "statement": "事件「N. Korea touts regional development campaign as year-end parliamentary session nears」在 90d 後仍處於進行中（developing）狀態",
    "probability": null,
    "horizon": "90d",
-   "target_date": "2027-03-29",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T17:55:27.656345+08:00"
-  },
-  {
-   "forecast_id": 41,
-   "agent": "forecasting",
-   "statement": "事件「Cuba won’t give up on its sovereign right to self-defense after US strike — president」在 30d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "30d",
-   "target_date": "2027-01-28",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T17:55:27.656345+08:00"
-  },
-  {
-   "forecast_id": 40,
-   "agent": "forecasting",
-   "statement": "事件「Cuba won’t give up on its sovereign right to self-defense after US strike — president」在 7d 後仍處於進行中（developing）狀態",
-   "probability": 0.969,
-   "horizon": "7d",
-   "target_date": "2027-01-05",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    },
-    {
-     "kind": "base_rate_7d_persistence",
-     "value": 0.9693486590038314
-    }
-   ],
-   "assumptions": [
-    "事件動態近似平穩",
-    "無結構性外生衝擊"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "low",
-   "created_at": "2026-12-29T17:55:27.656345+08:00"
-  },
-  {
-   "forecast_id": 39,
-   "agent": "forecasting",
-   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 90d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "90d",
-   "target_date": "2027-03-29",
+   "target_date": "2027-03-30",
    "evidence": [
     {
      "kind": "event_status",
@@ -267,7 +77,508 @@
     }
    ],
    "confidence": "insufficient_data",
-   "created_at": "2026-12-29T17:55:27.656345+08:00"
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 59,
+   "agent": "forecasting",
+   "statement": "事件「N. Korea touts regional development campaign as year-end parliamentary session nears」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 58,
+   "agent": "forecasting",
+   "statement": "事件「N. Korea touts regional development campaign as year-end parliamentary session nears」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 0.005,
+   "horizon": "7d",
+   "target_date": "2027-01-06",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 0.004790419161676647
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 57,
+   "agent": "forecasting",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-30",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 56,
+   "agent": "forecasting",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 55,
+   "agent": "forecasting",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 0.005,
+   "horizon": "7d",
+   "target_date": "2027-01-06",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 0.004790419161676647
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 54,
+   "agent": "forecasting",
+   "statement": "事件「Trump says Fed a bigger enemy to US than China, Russia」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-30",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 53,
+   "agent": "forecasting",
+   "statement": "事件「Trump says Fed a bigger enemy to US than China, Russia」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 52,
+   "agent": "forecasting",
+   "statement": "事件「Trump says Fed a bigger enemy to US than China, Russia」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 0.005,
+   "horizon": "7d",
+   "target_date": "2027-01-06",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 0.004790419161676647
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 51,
+   "agent": "forecasting",
+   "statement": "事件「Inside Cuba&apos;s tiny Korean community after US airstrikes」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-30",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 50,
+   "agent": "forecasting",
+   "statement": "事件「Inside Cuba&apos;s tiny Korean community after US airstrikes」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 49,
+   "agent": "forecasting",
+   "statement": "事件「Inside Cuba&apos;s tiny Korean community after US airstrikes」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 0.005,
+   "horizon": "7d",
+   "target_date": "2027-01-06",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 0.004790419161676647
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 48,
+   "agent": "forecasting",
+   "statement": "事件「US launches long-threatened attack on Cuban military targets」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-30",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
+  },
+  {
+   "forecast_id": 47,
+   "agent": "forecasting",
+   "statement": "事件「US launches long-threatened attack on Cuban military targets」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-30T10:11:47.393953+08:00"
   },
   {
    "forecast_id": 38,
@@ -307,9 +618,9 @@
    "created_at": "2026-12-29T17:55:27.656345+08:00"
   },
   {
-   "forecast_id": 37,
+   "forecast_id": 31,
    "agent": "forecasting",
-   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 7d 後仍處於進行中（developing）狀態",
+   "statement": "事件「Russian lawmakers condemn US strikes on Cuba — Duma speaker」在 7d 後仍處於進行中（developing）狀態",
    "probability": 0.969,
    "horizon": "7d",
    "target_date": "2027-01-05",
@@ -349,12 +660,12 @@
    "created_at": "2026-12-29T17:55:27.656345+08:00"
   },
   {
-   "forecast_id": 36,
+   "forecast_id": 32,
    "agent": "forecasting",
-   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 90d 後仍處於進行中（developing）狀態",
+   "statement": "事件「Russian lawmakers condemn US strikes on Cuba — Duma speaker」在 30d 後仍處於進行中（developing）狀態",
    "probability": null,
-   "horizon": "90d",
-   "target_date": "2027-03-29",
+   "horizon": "30d",
+   "target_date": "2027-01-28",
    "evidence": [
     {
      "kind": "event_status",
@@ -386,12 +697,12 @@
    "created_at": "2026-12-29T17:55:27.656345+08:00"
   },
   {
-   "forecast_id": 35,
+   "forecast_id": 33,
    "agent": "forecasting",
-   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 30d 後仍處於進行中（developing）狀態",
+   "statement": "事件「Russian lawmakers condemn US strikes on Cuba — Duma speaker」在 90d 後仍處於進行中（developing）狀態",
    "probability": null,
-   "horizon": "30d",
-   "target_date": "2027-01-28",
+   "horizon": "90d",
+   "target_date": "2027-03-29",
    "evidence": [
     {
      "kind": "event_status",
@@ -465,9 +776,83 @@
    "created_at": "2026-12-29T17:55:27.656345+08:00"
   },
   {
-   "forecast_id": 31,
+   "forecast_id": 35,
    "agent": "forecasting",
-   "statement": "事件「Russian lawmakers condemn US strikes on Cuba — Duma speaker」在 7d 後仍處於進行中（developing）狀態",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T17:55:27.656345+08:00"
+  },
+  {
+   "forecast_id": 36,
+   "agent": "forecasting",
+   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 5
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T17:55:27.656345+08:00"
+  },
+  {
+   "forecast_id": 37,
+   "agent": "forecasting",
+   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 7d 後仍處於進行中（developing）狀態",
    "probability": 0.969,
    "horizon": "7d",
    "target_date": "2027-01-05",
@@ -507,9 +892,9 @@
    "created_at": "2026-12-29T17:55:27.656345+08:00"
   },
   {
-   "forecast_id": 33,
+   "forecast_id": 39,
    "agent": "forecasting",
-   "statement": "事件「Russian lawmakers condemn US strikes on Cuba — Duma speaker」在 90d 後仍處於進行中（developing）狀態",
+   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 90d 後仍處於進行中（developing）狀態",
    "probability": null,
    "horizon": "90d",
    "target_date": "2027-03-29",
@@ -544,9 +929,51 @@
    "created_at": "2026-12-29T17:55:27.656345+08:00"
   },
   {
-   "forecast_id": 32,
+   "forecast_id": 40,
    "agent": "forecasting",
-   "statement": "事件「Russian lawmakers condemn US strikes on Cuba — Duma speaker」在 30d 後仍處於進行中（developing）狀態",
+   "statement": "事件「Cuba won’t give up on its sovereign right to self-defense after US strike — president」在 7d 後仍處於進行中（developing）狀態",
+   "probability": 0.969,
+   "horizon": "7d",
+   "target_date": "2027-01-05",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    },
+    {
+     "kind": "base_rate_7d_persistence",
+     "value": 0.9693486590038314
+    }
+   ],
+   "assumptions": [
+    "事件動態近似平穩",
+    "無結構性外生衝擊"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "low",
+   "created_at": "2026-12-29T17:55:27.656345+08:00"
+  },
+  {
+   "forecast_id": 41,
+   "agent": "forecasting",
+   "statement": "事件「Cuba won’t give up on its sovereign right to self-defense after US strike — president」在 30d 後仍處於進行中（developing）狀態",
    "probability": null,
    "horizon": "30d",
    "target_date": "2027-01-28",
@@ -557,7 +984,7 @@
     },
     {
      "kind": "importance",
-     "value": 5
+     "value": 4
     },
     {
      "kind": "article_count",
@@ -581,10 +1008,47 @@
    "created_at": "2026-12-29T17:55:27.656345+08:00"
   },
   {
-   "forecast_id": 28,
+   "forecast_id": 42,
+   "agent": "forecasting",
+   "statement": "事件「Cuba won’t give up on its sovereign right to self-defense after US strike — president」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T17:55:27.656345+08:00"
+  },
+  {
+   "forecast_id": 43,
    "agent": "forecasting",
    "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 7d 後仍處於進行中（developing）狀態",
-   "probability": 1.0,
+   "probability": 0.969,
    "horizon": "7d",
    "target_date": "2027-01-05",
    "evidence": [
@@ -602,7 +1066,7 @@
     },
     {
      "kind": "base_rate_7d_persistence",
-     "value": 1.0
+     "value": 0.9693486590038314
     }
    ],
    "assumptions": [
@@ -620,6 +1084,117 @@
     }
    ],
    "confidence": "low",
+   "created_at": "2026-12-29T17:55:27.656345+08:00"
+  },
+  {
+   "forecast_id": 44,
+   "agent": "forecasting",
+   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T17:55:27.656345+08:00"
+  },
+  {
+   "forecast_id": 45,
+   "agent": "forecasting",
+   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T17:55:27.656345+08:00"
+  },
+  {
+   "forecast_id": 30,
+   "agent": "forecasting",
+   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 90d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "90d",
+   "target_date": "2027-03-29",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
    "created_at": "2026-12-29T01:46:58.562957+08:00"
   },
   {
@@ -1087,83 +1662,9 @@
    "created_at": "2026-12-29T01:46:58.562957+08:00"
   },
   {
-   "forecast_id": 29,
+   "forecast_id": 28,
    "agent": "forecasting",
-   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 30d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "30d",
-   "target_date": "2027-01-28",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:46:58.562957+08:00"
-  },
-  {
-   "forecast_id": 30,
-   "agent": "forecasting",
-   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 90d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "90d",
-   "target_date": "2027-03-29",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:46:58.562957+08:00"
-  },
-  {
-   "forecast_id": 1,
-   "agent": "forecasting",
-   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 7d 後仍處於進行中（developing）狀態",
+   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 7d 後仍處於進行中（developing）狀態",
    "probability": 1.0,
    "horizon": "7d",
    "target_date": "2027-01-05",
@@ -1200,7 +1701,44 @@
     }
    ],
    "confidence": "low",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
+   "created_at": "2026-12-29T01:46:58.562957+08:00"
+  },
+  {
+   "forecast_id": 29,
+   "agent": "forecasting",
+   "statement": "事件「Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official」在 30d 後仍處於進行中（developing）狀態",
+   "probability": null,
+   "horizon": "30d",
+   "target_date": "2027-01-28",
+   "evidence": [
+    {
+     "kind": "event_status",
+     "value": "developing"
+    },
+    {
+     "kind": "importance",
+     "value": 4
+    },
+    {
+     "kind": "article_count",
+     "value": null
+    }
+   ],
+   "assumptions": [
+    "歷史基線不足（<3 個可比較事件）"
+   ],
+   "scenarios": [
+    {
+     "basis": "基線持續率",
+     "scenario": "事件持續"
+    },
+    {
+     "basis": "對立情景",
+     "scenario": "事件結束/降級"
+    }
+   ],
+   "confidence": "insufficient_data",
+   "created_at": "2026-12-29T01:46:58.562957+08:00"
   },
   {
    "forecast_id": 15,
@@ -1391,359 +1929,11 @@
    ],
    "confidence": "insufficient_data",
    "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 10,
-   "agent": "forecasting",
-   "statement": "事件「Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv」在 7d 後仍處於進行中（developing）狀態",
-   "probability": 1.0,
-   "horizon": "7d",
-   "target_date": "2027-01-05",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    },
-    {
-     "kind": "base_rate_7d_persistence",
-     "value": 1.0
-    }
-   ],
-   "assumptions": [
-    "事件動態近似平穩",
-    "無結構性外生衝擊"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "low",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 9,
-   "agent": "forecasting",
-   "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 90d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "90d",
-   "target_date": "2027-03-29",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 8,
-   "agent": "forecasting",
-   "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 30d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "30d",
-   "target_date": "2027-01-28",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 7,
-   "agent": "forecasting",
-   "statement": "事件「Ousted prime minister Sheikh Hasina denied entry into Bangladesh」在 7d 後仍處於進行中（developing）狀態",
-   "probability": 1.0,
-   "horizon": "7d",
-   "target_date": "2027-01-05",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    },
-    {
-     "kind": "base_rate_7d_persistence",
-     "value": 1.0
-    }
-   ],
-   "assumptions": [
-    "事件動態近似平穩",
-    "無結構性外生衝擊"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "low",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 6,
-   "agent": "forecasting",
-   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 90d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "90d",
-   "target_date": "2027-03-29",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 5,
-   "agent": "forecasting",
-   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 30d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "30d",
-   "target_date": "2027-01-28",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 4,
-   "agent": "forecasting",
-   "statement": "事件「Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv」在 7d 後仍處於進行中（developing）狀態",
-   "probability": 1.0,
-   "horizon": "7d",
-   "target_date": "2027-01-05",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    },
-    {
-     "kind": "base_rate_7d_persistence",
-     "value": 1.0
-    }
-   ],
-   "assumptions": [
-    "事件動態近似平穩",
-    "無結構性外生衝擊"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "low",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 3,
-   "agent": "forecasting",
-   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 90d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "90d",
-   "target_date": "2027-03-29",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
-  },
-  {
-   "forecast_id": 2,
-   "agent": "forecasting",
-   "statement": "事件「Cuban Americans in Miami hail Trump and celebrate US strikes on the island」在 30d 後仍處於進行中（developing）狀態",
-   "probability": null,
-   "horizon": "30d",
-   "target_date": "2027-01-28",
-   "evidence": [
-    {
-     "kind": "event_status",
-     "value": "developing"
-    },
-    {
-     "kind": "importance",
-     "value": 4
-    },
-    {
-     "kind": "article_count",
-     "value": null
-    }
-   ],
-   "assumptions": [
-    "歷史基線不足（<3 個可比較事件）"
-   ],
-   "scenarios": [
-    {
-     "basis": "基線持續率",
-     "scenario": "事件持續"
-    },
-    {
-     "basis": "對立情景",
-     "scenario": "事件結束/降級"
-    }
-   ],
-   "confidence": "insufficient_data",
-   "created_at": "2026-12-29T01:09:54.613600+08:00"
   }
  ],
  "evaluated": [],
  "accuracy": {
-  "total": 45,
+  "total": 60,
   "evaluated": 0,
   "correct": 0,
   "hit_rate": null,
