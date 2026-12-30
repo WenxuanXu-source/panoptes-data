@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 227,
+  "n": 213,
   "top_events": [
    {
     "event_id": 2844,
@@ -73,7 +73,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 111,
+  "n": 101,
   "top_events": [
    {
     "event_id": 1231,
@@ -141,7 +141,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 110,
+  "n": 98,
   "top_events": [
    {
     "event_id": 1313,
@@ -222,7 +222,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 35,
+  "n": 34,
   "top_events": [
    {
     "event_id": 2209,
@@ -279,7 +279,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 33,
+  "n": 32,
   "top_events": [
    {
     "event_id": 3979,
@@ -335,7 +335,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 25,
+  "n": 24,
   "top_events": [
    {
     "event_id": 1220,
@@ -420,7 +420,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 18,
+  "n": 16,
   "top_events": [
    {
     "event_id": 1243,
@@ -472,62 +472,6 @@
     "article_count": 1,
     "countries": [
      "GB"
-    ]
-   }
-  ]
- },
- "finance": {
-  "topic": "finance",
-  "n": 16,
-  "top_events": [
-   {
-    "event_id": 1985,
-    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 2363,
-    "title": "Seoul shares fall over 2 pct on chip export curb woes",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 3928,
-    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 2299,
-    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 4802,
-    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
     ]
    }
   ]
@@ -590,9 +534,65 @@
    }
   ]
  },
+ "finance": {
+  "topic": "finance",
+  "n": 15,
+  "top_events": [
+   {
+    "event_id": 1985,
+    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 2363,
+    "title": "Seoul shares fall over 2 pct on chip export curb woes",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 3928,
+    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 2299,
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 4802,
+    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ]
+   }
+  ]
+ },
  "trade": {
   "topic": "trade",
-  "n": 14,
+  "n": 13,
   "top_events": [
    {
     "event_id": 4806,
@@ -704,7 +704,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 7,
+  "n": 6,
   "top_events": [
    {
     "event_id": 2234,

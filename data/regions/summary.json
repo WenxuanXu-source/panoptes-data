@@ -1,9 +1,9 @@
 {
  "EA": {
   "region": "EA",
-  "n": 203,
+  "n": 201,
   "countries": 3,
-  "avg_imp": 2.1330049261083746,
+  "avg_imp": 2.129353233830846,
   "top_events": [
    {
     "event_id": 1949,
@@ -121,9 +121,9 @@
  },
  "EU": {
   "region": "EU",
-  "n": 153,
+  "n": 141,
   "countries": 3,
-  "avg_imp": 1.712418300653595,
+  "avg_imp": 1.680851063829787,
   "top_events": [
    {
     "event_id": 1313,
@@ -228,9 +228,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 78,
+  "n": 67,
   "countries": 1,
-  "avg_imp": 2.1538461538461537,
+  "avg_imp": 2.1492537313432836,
   "top_events": [
    {
     "event_id": 2058,
@@ -319,11 +319,87 @@
    }
   ]
  },
+ "ME": {
+  "region": "ME",
+  "n": 17,
+  "countries": 1,
+  "avg_imp": 2.588235294117647,
+  "top_events": [
+   {
+    "event_id": 3668,
+    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2335,
+    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 2337,
+    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "QA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2340,
+    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "CU",
+     "IR"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2346,
+    "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN",
+     "TW"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2349,
+    "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
  "OC": {
   "region": "OC",
-  "n": 19,
+  "n": 15,
   "countries": 1,
-  "avg_imp": 2.263157894736842,
+  "avg_imp": 2.2666666666666666,
   "top_events": [
    {
     "event_id": 2430,
@@ -397,87 +473,11 @@
    }
   ]
  },
- "ME": {
-  "region": "ME",
-  "n": 18,
-  "countries": 1,
-  "avg_imp": 2.555555555555556,
-  "top_events": [
-   {
-    "event_id": 3668,
-    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2335,
-    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 2337,
-    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2340,
-    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "CU",
-     "IR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2346,
-    "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN",
-     "TW"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2349,
-    "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "politics"
-   }
-  ]
- },
  "SA": {
   "region": "SA",
-  "n": 15,
+  "n": 14,
   "countries": 1,
-  "avg_imp": 2.8,
+  "avg_imp": 2.7142857142857144,
   "top_events": [
    {
     "event_id": 3675,
