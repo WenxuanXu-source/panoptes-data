@@ -1,81 +1,10 @@
 [
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T16:49:57+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EA",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KP",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "diplomacy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983361",
-    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n隨著美國對古巴進行空襲的消息傳開，古巴的韓國社區成為焦點。這場事件引起了國際社會的高度關注，特別是對於韓國在古巴社區中的影響和其後果。\n\n### ②各方共識：\n- 多數報導均指出，美國對古巴的空襲行動引發了韓國社區的擔憂。\n- 韓國媒體普遍認為，此次事件可能導致韓國社區內的經濟問題，尤其是食品價格上漲的可能性。\n\n### ③各方分歧：\n- 對於美國空襲後是否會有韓國人受到傷亡的報告尚未得到確認。部分報導稱沒有韓國人在這次行動中受傷。\n- 韩國媒體對此事件的看法存在分歧，有的認為這是轉移國際焦點的手段，而另一些則擔心這可能會削弱國際支援烏克蘭的能力。\n\n### ④缺席觀點：\n- 台灣地區並未提供相關報導。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
-   "article_count": 37,
-   "source_countries": {
-    "KR": 14,
-    "TW": 23
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 54,
-  "source_countries": {
-   "KR": 19,
-   "TW": 35
-  }
- },
- {
   "event_id": 1371,
   "title": "US launches long-threatened attack on Cuban military targets",
   "description": "US launches long-threatened attack on Cuban military targets（來源：France 24，原文語言：en）",
   "started_at": "2026-12-28T23:02:35+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
   "region": "EU",
   "countries": [
    "AR",
@@ -134,11 +63,130 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 83,
+  "article_count": 86,
   "source_countries": {
    "DE": 2,
    "FR": 29,
-   "GB": 52
+   "GB": 55
+  }
+ },
+ {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T14:46:27+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983218",
+    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "KR": 7,
+   "TW": 4
+  }
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "description": "Inside Cuba&apos;s tiny Korean community after US airstrikes（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T16:49:57+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EA",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KP",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "diplomacy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983361",
+    "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n隨著美國對古巴進行空襲的消息傳開，古巴的韓國社區成為焦點。這場事件引起了國際社會的高度關注，特別是對於韓國在古巴社區中的影響和其後果。\n\n### ②各方共識：\n- 多數報導均指出，美國對古巴的空襲行動引發了韓國社區的擔憂。\n- 韓國媒體普遍認為，此次事件可能導致韓國社區內的經濟問題，尤其是食品價格上漲的可能性。\n\n### ③各方分歧：\n- 對於美國空襲後是否會有韓國人受到傷亡的報告尚未得到確認。部分報導稱沒有韓國人在這次行動中受傷。\n- 韩國媒體對此事件的看法存在分歧，有的認為這是轉移國際焦點的手段，而另一些則擔心這可能會削弱國際支援烏克蘭的能力。\n\n### ④缺席觀點：\n- 台灣地區並未提供相關報導。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
+   "article_count": 37,
+   "source_countries": {
+    "KR": 14,
+    "TW": 23
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.8,
+  "article_count": 59,
+  "source_countries": {
+   "KR": 23,
+   "TW": 36
   }
  },
  {
@@ -146,7 +194,7 @@
   "title": "Trump says Fed a bigger enemy to US than China, Russia",
   "description": "Trump says Fed a bigger enemy to US than China, Russia（來源：The Hill，原文語言：en）",
   "started_at": "2026-12-29T01:42:39+08:00",
-  "updated_at": "2026-12-30T07:46:32.178775+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
   "region": "NA",
   "countries": [
    "BY",
@@ -193,9 +241,9 @@
   },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 24,
+  "article_count": 25,
   "source_countries": {
-   "US": 24
+   "US": 25
   }
  },
  {
@@ -465,55 +513,6 @@
   }
  },
  {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "HK",
-   "JP",
-   "KP",
-   "KR",
-   "NL",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
-    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "lang": "en",
-    "source": "The Korea Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 20,
-  "source_countries": {
-   "JP": 3,
-   "KR": 13,
-   "TW": 4
-  }
- },
- {
   "event_id": 2058,
   "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
   "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
@@ -605,22 +604,22 @@
   }
  },
  {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "description": "Culture minister calls for speed and caution in reopening China to K-content（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T14:46:27+08:00",
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
   "region": "EA",
   "countries": [
    "CN",
    "CU",
+   "FR",
    "HK",
    "JP",
+   "KP",
    "KR",
    "NL",
-   "PH",
-   "SG",
-   "TH",
+   "RU",
    "TW",
    "US"
   ],
@@ -631,10 +630,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983218",
-    "fact": "Culture minister calls for speed and caution in reopening China to K-content",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
+    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "The Korea Times",
     "status": "reported"
    }
   ],
@@ -646,10 +645,11 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 9,
+  "article_count": 20,
   "source_countries": {
-   "KR": 7,
-   "TW": 2
+   "JP": 3,
+   "KR": 13,
+   "TW": 4
   }
  },
  {
@@ -916,6 +916,155 @@
   }
  },
  {
+  "event_id": 4644,
+  "title": "U.S. flu cases on the rise amid holiday gatherings",
+  "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:23:21+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
+    "fact": "U.S. flu cases on the rise amid holiday gatherings",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4632,
+  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T08:05:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EU",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
+  }
+ },
+ {
+  "event_id": 4633,
+  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T08:00:00+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "ME",
+  "countries": [
+   "IR",
+   "YE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
+  }
+ },
+ {
+  "event_id": 4645,
+  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:17:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
   "event_id": 4601,
   "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
   "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
@@ -955,6 +1104,43 @@
   }
  },
  {
+  "event_id": 4623,
+  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T07:00:57+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
+    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+    "lang": "fr",
+    "source": "RFI (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
   "event_id": 1348,
   "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
   "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
@@ -991,43 +1177,6 @@
   "article_count": 6,
   "source_countries": {
    "QA": 6
-  }
- },
- {
-  "event_id": 4623,
-  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T07:00:57+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
-    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
   }
  },
  {
@@ -1206,154 +1355,6 @@
     "fact": "[Graphic News] South Korea’s top 10 sports stars of 2026",
     "lang": "en",
     "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
-  }
- },
- {
-  "event_id": 4506,
-  "title": "Cuba warns UN Security Council that US strikes threaten regional security",
-  "description": "Cuba warns UN Security Council that US strikes threaten regional security（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T02:50:03+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-    "fact": "Cuba warns UN Security Council that US strikes threaten regional security",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 4503,
-  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T06:09:49+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "EU",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 4505,
-  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T05:44:57+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
-  }
- },
- {
-  "event_id": 4473,
-  "title": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA",
-  "description": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA（來源：Yonhap News，原文語言：en）",
-  "started_at": "2026-12-30T05:31:17+08:00",
-  "updated_at": "2026-12-30T06:16:32.157976+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://en.yna.co.kr/view/AEN20261230000400315",
-    "fact": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA",
-    "lang": "en",
-    "source": "Yonhap News",
     "status": "reported"
    }
   ],

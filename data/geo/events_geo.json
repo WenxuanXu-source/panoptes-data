@@ -189,30 +189,6 @@
   "approx": true
  },
  {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "JP",
-   "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 9,
-  "lat": 27.7,
-  "lon": 71.8,
-  "approx": true
- },
- {
   "event_id": 2218,
   "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
   "importance": 5,
@@ -265,7 +241,7 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 83,
+  "article_count": 86,
   "lat": 26.7,
   "lon": 16.0,
   "approx": true
@@ -321,7 +297,7 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 24,
+  "article_count": 25,
   "lat": 40.5,
   "lon": 31.1,
   "approx": true
@@ -357,9 +333,33 @@
    "VN"
   ],
   "category": "diplomacy",
-  "article_count": 54,
+  "article_count": 59,
   "lat": 31.6,
   "lon": 51.1,
+  "approx": true
+ },
+ {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 11,
+  "lat": 27.7,
+  "lon": 71.8,
   "approx": true
  },
  {

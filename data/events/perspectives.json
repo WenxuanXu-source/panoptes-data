@@ -4,7 +4,7 @@
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
   "by_country": {
    "KR": [
     {
@@ -20,13 +20,19 @@
      "verification": "reported"
     },
     {
-     "source": "The Korea Times",
-     "title": "N. Korea's Kim slams US strikes on Cuba as 'crossing red line' again",
+     "source": "Yonhap News",
+     "title": "Seoul shares open lower on Cuba strikes, chip curbs",
      "lang": "en",
-     "verification": "reported"
+     "verification": "verified"
     }
    ],
    "TW": [
+    {
+     "source": "自由時報",
+     "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
+     "lang": "zh",
+     "verification": "reported"
+    },
     {
      "source": "自由時報",
      "title": "12/30 各報重點新聞一覽",
@@ -38,11 +44,34 @@
      "title": "獨家》「想想論壇」中國觀測報告將公布 蔡英文：AI成大國競爭核心 台灣是關鍵",
      "lang": "zh",
      "verification": "reported"
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "by_country": {
+   "US": [
+    {
+     "source": "The New York Times (World)",
+     "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+     "lang": "en",
+     "verification": "reported"
     },
     {
-     "source": "自由時報",
-     "title": "川普為何攻古巴？以色列情報曝「伊朗提供無人機」：鎖定海湖莊園",
-     "lang": "zh",
+     "source": "The Washington Post (World)",
+     "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "ABC News",
+     "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+     "lang": "en",
      "verification": "reported"
     }
    ]
@@ -53,7 +82,7 @@
   "title": "US launches long-threatened attack on Cuban military targets",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
   "by_country": {
    "GB": [
     {
@@ -70,7 +99,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "title": "Hurricane Trump threatens to blow China off course",
      "lang": "en",
      "verification": "reported"
     }
@@ -112,29 +141,49 @@
   }
  },
  {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T07:46:32.178775+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
   "by_country": {
-   "US": [
+   "KR": [
     {
-     "source": "The New York Times (World)",
-     "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+     "source": "The Korea Times",
+     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
      "lang": "en",
      "verification": "reported"
     },
     {
-     "source": "The Washington Post (World)",
-     "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
+     "source": "The Korea Times",
+     "title": "How new US chip export curbs could affect China and the world",
      "lang": "en",
      "verification": "reported"
     },
     {
-     "source": "ABC News",
-     "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+     "source": "The Korea Times",
+     "title": "Seoul stocks rise, shrugging off US strikes on Cuba",
      "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "自由時報",
+     "title": "高市「台灣有事」拒讓步！矢板明夫揭「李登輝訪日秘辛」：日本更強大了",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "資安前段班也失守！業者揭金融案量Q4暴增15倍  破口竟在「這盲區」",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+     "lang": "zh",
      "verification": "reported"
     }
    ]
@@ -239,7 +288,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "lang": "en",
      "verification": "reported"
     }
@@ -296,7 +345,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Taiwan thinks the unthinkable: resisting China without America",
+     "title": "Taking Taiwan’s democracy hostage",
      "lang": "en",
      "verification": "reported"
     }
@@ -390,7 +439,7 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
      "lang": "en",
      "verification": "reported"
     },
@@ -402,7 +451,7 @@
     },
     {
      "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     }
@@ -474,13 +523,13 @@
     },
     {
      "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "title": "Leaders around the globe criticize US attack on Cuba",
      "lang": "en",
      "verification": "reported"
     }
@@ -525,6 +574,12 @@
    "KR": [
     {
      "source": "Yonhap News",
+     "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
      "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
      "lang": "en",
      "verification": "reported"
@@ -534,21 +589,9 @@
      "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
     }
    ],
    "TW": [
-    {
-     "source": "自由時報",
-     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
-     "lang": "zh",
-     "verification": "reported"
-    },
     {
      "source": "自由時報",
      "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
@@ -560,34 +603,11 @@
      "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
-    }
-   ]
-  }
- },
- {
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "by_country": {
-   "US": [
-    {
-     "source": "The New York Times (World)",
-     "title": "Strikes on Cuba Highlight Latin America’s Split Over U.S. Policy",
-     "lang": "en",
-     "verification": "reported"
     },
     {
-     "source": "The New York Times (World)",
-     "title": "Live Updates: World Leaders Question U.S. Rationale in Cuba Attack",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The New York Times (World)",
-     "title": "Here’s the latest.",
-     "lang": "en",
+     "source": "自由時報",
+     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+     "lang": "zh",
      "verification": "reported"
     }
    ]
