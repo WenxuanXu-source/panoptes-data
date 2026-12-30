@@ -1,24 +1,10 @@
 {
  "EU": {
   "region": "EU",
-  "n": 268,
+  "n": 242,
   "countries": 3,
-  "avg_imp": 1.876865671641791,
+  "avg_imp": 1.84297520661157,
   "top_events": [
-   {
-    "event_id": 1298,
-    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "BR",
-     "CU",
-     "GB",
-     "US"
-    ],
-    "category": "military"
-   },
    {
     "event_id": 1313,
     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -106,14 +92,25 @@
      "US"
     ],
     "category": "military"
+   },
+   {
+    "event_id": 4792,
+    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ],
+    "category": "military"
    }
   ]
  },
  "EA": {
   "region": "EA",
-  "n": 216,
+  "n": 215,
   "countries": 3,
-  "avg_imp": 2.134259259259259,
+  "avg_imp": 2.1348837209302327,
   "top_events": [
    {
     "event_id": 1949,
@@ -231,9 +228,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 127,
+  "n": 113,
   "countries": 1,
-  "avg_imp": 2.283464566929134,
+  "avg_imp": 2.265486725663717,
   "top_events": [
    {
     "event_id": 2058,
@@ -324,9 +321,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 40,
+  "n": 39,
   "countries": 1,
-  "avg_imp": 2.35,
+  "avg_imp": 2.3076923076923075,
   "top_events": [
    {
     "event_id": 2430,
@@ -402,9 +399,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 27,
+  "n": 26,
   "countries": 1,
-  "avg_imp": 2.5925925925925926,
+  "avg_imp": 2.6153846153846154,
   "top_events": [
    {
     "event_id": 3668,
@@ -478,9 +475,9 @@
  },
  "SA": {
   "region": "SA",
-  "n": 18,
+  "n": 15,
   "countries": 1,
-  "avg_imp": 2.7222222222222223,
+  "avg_imp": 2.8,
   "top_events": [
    {
     "event_id": 3675,

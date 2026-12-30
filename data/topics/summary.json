@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 328,
+  "n": 304,
   "top_events": [
    {
     "event_id": 2844,
@@ -73,21 +73,8 @@
  },
  "military": {
   "topic": "military",
-  "n": 177,
+  "n": 162,
   "top_events": [
-   {
-    "event_id": 1298,
-    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "BR",
-     "CU",
-     "GB",
-     "US"
-    ]
-   },
    {
     "event_id": 1231,
     "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
@@ -139,12 +126,22 @@
      "TW",
      "US"
     ]
+   },
+   {
+    "event_id": 4792,
+    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ]
    }
   ]
  },
  "politics": {
   "topic": "politics",
-  "n": 150,
+  "n": 144,
   "top_events": [
    {
     "event_id": 1313,
@@ -225,7 +222,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 51,
+  "n": 50,
   "top_events": [
    {
     "event_id": 2209,
@@ -282,7 +279,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 41,
+  "n": 40,
   "top_events": [
    {
     "event_id": 3979,
@@ -338,7 +335,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 33,
+  "n": 32,
   "top_events": [
    {
     "event_id": 1220,
@@ -423,7 +420,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 30,
+  "n": 29,
   "top_events": [
    {
     "event_id": 1243,
@@ -481,7 +478,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 23,
+  "n": 21,
   "top_events": [
    {
     "event_id": 1348,
@@ -539,7 +536,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 20,
+  "n": 19,
   "top_events": [
    {
     "event_id": 1985,
@@ -595,7 +592,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 20,
+  "n": 19,
   "top_events": [
    {
     "event_id": 4806,
@@ -651,18 +648,8 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 14,
+  "n": 13,
   "top_events": [
-   {
-    "event_id": 1803,
-    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
    {
     "event_id": 3761,
     "title": "DRC: Kinshasa floods leave at least 115 dead",
@@ -701,6 +688,16 @@
     "article_count": 1,
     "countries": [
      "DE"
+    ]
+   },
+   {
+    "event_id": 1834,
+    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SO"
     ]
    }
   ]
