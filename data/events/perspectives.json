@@ -30,7 +30,7 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
+     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
      "lang": "zh",
      "verification": "reported"
     },
@@ -42,7 +42,7 @@
     },
     {
      "source": "自由時報",
-     "title": "「台灣坊主」現蹤了！雙低壓恐合體成大型溫帶氣旋 元旦台灣急凍",
+     "title": "趁國會休會期間出手？美襲古巴時機引議員質疑",
      "lang": "zh",
      "verification": "reported"
     }
@@ -346,7 +346,7 @@
     },
     {
      "source": "France 24",
-     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
      "lang": "en",
      "verification": "reported"
     }
@@ -366,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Cold war deterrence doesn’t work any more",
+     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
      "lang": "en",
      "verification": "reported"
     }
@@ -552,7 +552,7 @@
     },
     {
      "source": "自由時報",
-     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
+     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
      "lang": "zh",
      "verification": "reported"
     }
@@ -660,13 +660,13 @@
    "GB": [
     {
      "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
      "lang": "en",
      "verification": "reported"
     },
@@ -988,7 +988,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Taking Taiwan’s democracy hostage",
+     "title": "China’s stunning new campaign to turn the world against Taiwan",
      "lang": "en",
      "verification": "reported"
     }
@@ -1510,198 +1510,6 @@
   ]
  },
  {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "article_count": 20,
-  "by_country": {
-   "JP": [
-    {
-     "source": "The Japan Times",
-     "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Japan Times",
-     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "KR": [
-    {
-     "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "Taipei Times",
-     "title": "MOFA rejects Trump claim Taiwan is China",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
-     "lang": "zh",
-     "verification": "reported"
-    }
-   ]
-  },
-  "timeline": [
-   {
-    "t": "2026-12-29T17:37:00+08:00",
-    "source": "The Japan Times",
-    "country": "JP",
-    "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-    "verification": "reported",
-    "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/"
-   },
-   {
-    "t": "2026-12-29T21:36:03+08:00",
-    "source": "自由時報",
-    "country": "TW",
-    "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
-    "verification": "reported",
-    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687309"
-   },
-   {
-    "t": "2026-12-29T21:40:21+08:00",
-    "source": "自由時報",
-    "country": "TW",
-    "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
-    "verification": "reported",
-    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687220"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "Leaders around the globe criticize US attack on Cuba",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/leaders-around-the-globe-criticize-us-attack-on-cuba?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "US strike on Cuba was almost certainly a violation of int'l law, experts say",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strike-on-cuba-was-almost-certainly-a-violation-of-intl-law-experts-say?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "9 out of 10 S. Koreans feel proud of nationality: survey",
-    "verification": "verified",
-    "url": "https://www.koreatimes.co.kr/southkorea/20261229/9-out-of-10-s-koreans-feel-proud-of-nationality-survey?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "World condemns Trump's strikes on Cuba",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/world-condemns-trumps-strikes-on-cuba?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "Hyundai Rotem wins $278 mil. deal to supply ROK Marine Corps' first K2 tanks",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261229/hyundai-rotem-wins-278-mil-deal-to-supply-marine-corps-first-k2-tanks?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "From K-content to K-everything else",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/opinion/20261229/from-k-content-to-k-everything-else?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "China's potential rare earth retaliation threatens Korea's chip industry",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "Gyeonggi Province makes child development services more accessible to foreign families",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/southkorea/others/20261229/gyeonggi-province-makes-child-development-services-more-accessible-to-foreign-families?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "China scoops up US soybeans, nears 25-million-ton purchase target",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/china-scoops-up-us-soybeans-nears-25-million-ton-purchase-target?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:25:20+08:00",
-    "source": "自由時報",
-    "country": "TW",
-    "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
-    "verification": "reported",
-    "url": "https://ec.ltn.com.tw/article/breakingnews/5687329"
-   }
-  ]
- },
- {
   "event_id": 2220,
   "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
   "importance": 5,
@@ -1720,19 +1528,19 @@
    "KR": [
     {
      "source": "Yonhap News",
+     "title": "S. Korea issues travel alert for all of Cuba amid U.S. strike",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
      "title": "U.S. strike on Cuba expected to have limited impact on S. Korean companies: gov't",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "Seoul shares open higher despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
+     "title": "No S. Korean casualties reported in Cuba after U.S. strikes; concerns grow over possible price hikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -1746,13 +1554,13 @@
     },
     {
      "source": "自由時報",
-     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
      "lang": "zh",
      "verification": "reported"
     }
@@ -1878,6 +1686,198 @@
     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
     "verification": "reported",
     "url": "https://news.ltn.com.tw/news/world/breakingnews/5687330"
+   }
+  ]
+ },
+ {
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "article_count": 20,
+  "by_country": {
+   "JP": [
+    {
+     "source": "The Japan Times",
+     "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Japan Times",
+     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "KR": [
+    {
+     "source": "The Korea Times",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
+     "title": "Leaders around the globe criticize US attack on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "Taipei Times",
+     "title": "MOFA rejects Trump claim Taiwan is China",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
+     "lang": "zh",
+     "verification": "reported"
+    }
+   ]
+  },
+  "timeline": [
+   {
+    "t": "2026-12-29T17:37:00+08:00",
+    "source": "The Japan Times",
+    "country": "JP",
+    "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
+    "verification": "reported",
+    "url": "https://www.japantimes.co.jp/news/2026/12/29/japan/politics/japan-us-cuba-trump-response/"
+   },
+   {
+    "t": "2026-12-29T21:36:03+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687309"
+   },
+   {
+    "t": "2026-12-29T21:40:21+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+    "verification": "reported",
+    "url": "https://news.ltn.com.tw/news/politics/breakingnews/5687220"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Leaders around the globe criticize US attack on Cuba",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/leaders-around-the-globe-criticize-us-attack-on-cuba?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "US strike on Cuba was almost certainly a violation of int'l law, experts say",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strike-on-cuba-was-almost-certainly-a-violation-of-intl-law-experts-say?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "9 out of 10 S. Koreans feel proud of nationality: survey",
+    "verification": "verified",
+    "url": "https://www.koreatimes.co.kr/southkorea/20261229/9-out-of-10-s-koreans-feel-proud-of-nationality-survey?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "World condemns Trump's strikes on Cuba",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/world-condemns-trumps-strikes-on-cuba?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "China scoops up US soybeans, nears 25-million-ton purchase target",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/world/20261229/china-scoops-up-us-soybeans-nears-25-million-ton-purchase-target?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Hyundai Rotem wins $278 mil. deal to supply ROK Marine Corps' first K2 tanks",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261229/hyundai-rotem-wins-278-mil-deal-to-supply-marine-corps-first-k2-tanks?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "From K-content to K-everything else",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/opinion/20261229/from-k-content-to-k-everything-else?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "China's potential rare earth retaliation threatens Korea's chip industry",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/business/companies/20261229/chinas-potential-rare-earth-retaliation-threatens-koreas-chip-industry?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Gyeonggi Province makes child development services more accessible to foreign families",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/southkorea/others/20261229/gyeonggi-province-makes-child-development-services-more-accessible-to-foreign-families?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:25:20+08:00",
+    "source": "自由時報",
+    "country": "TW",
+    "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
+    "verification": "reported",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687329"
    }
   ]
  }

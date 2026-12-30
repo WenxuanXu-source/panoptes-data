@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1782,
+  "n": 1779,
   "countries": 3,
-  "avg_imp": 2.091470258136925,
+  "avg_imp": 2.089938167509837,
   "top_events": [
    {
     "event_id": 1298,
@@ -635,9 +635,9 @@
  },
  "AF": {
   "region": "AF",
-  "n": 14,
+  "n": 3,
   "countries": 1,
-  "avg_imp": 1.2142857142857142,
+  "avg_imp": 1.3333333333333333,
   "top_events": [
    {
     "event_id": 1845,
