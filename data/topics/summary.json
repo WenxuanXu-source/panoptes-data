@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 475,
+  "n": 412,
   "top_events": [
    {
     "event_id": 1661,
@@ -73,7 +73,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 229,
+  "n": 211,
   "top_events": [
    {
     "event_id": 1298,
@@ -144,7 +144,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 190,
+  "n": 174,
   "top_events": [
    {
     "event_id": 1227,
@@ -217,7 +217,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 86,
+  "n": 74,
   "top_events": [
    {
     "event_id": 1618,
@@ -331,7 +331,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 44,
+  "n": 39,
   "top_events": [
    {
     "event_id": 1243,
@@ -389,7 +389,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 40,
+  "n": 37,
   "top_events": [
    {
     "event_id": 1220,
@@ -472,7 +472,7 @@
  },
  "economics": {
   "topic": "economics",
-  "n": 30,
+  "n": 28,
   "top_events": [
    {
     "event_id": 1348,
@@ -528,9 +528,65 @@
    }
   ]
  },
+ "finance": {
+  "topic": "finance",
+  "n": 24,
+  "top_events": [
+   {
+    "event_id": 1985,
+    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 2363,
+    "title": "Seoul shares fall over 2 pct on chip export curb woes",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 3928,
+    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1475,
+    "title": "US green energy booms, defying Trump rollbacks",
+    "importance": 3,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 2299,
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   }
+  ]
+ },
  "trade": {
   "topic": "trade",
-  "n": 26,
+  "n": 22,
   "top_events": [
    {
     "event_id": 1676,
@@ -581,62 +637,6 @@
     "countries": [
      "ET",
      "KE"
-    ]
-   }
-  ]
- },
- "finance": {
-  "topic": "finance",
-  "n": 25,
-  "top_events": [
-   {
-    "event_id": 1985,
-    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 2363,
-    "title": "Seoul shares fall over 2 pct on chip export curb woes",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 3928,
-    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1475,
-    "title": "US green energy booms, defying Trump rollbacks",
-    "importance": 3,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "event_id": 2299,
-    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
     ]
    }
   ]
@@ -700,7 +700,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 15,
+  "n": 11,
   "top_events": [
    {
     "event_id": 2234,

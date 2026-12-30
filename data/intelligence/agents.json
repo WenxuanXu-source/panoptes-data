@@ -249,8 +249,8 @@
    "agent_id": "chief_intelligence",
    "task": "全球情報綜合督導",
    "status": "ok",
-   "started_at": "2026-12-30T01:00:00.068335+08:00",
-   "finished_at": "2026-12-30T01:01:33.461839+08:00",
+   "started_at": "2026-12-31T01:00:00.039340+08:00",
+   "finished_at": "2026-12-31T01:01:52.894572+08:00",
    "narrative": null,
    "facts": {},
    "llm_used": false
@@ -1253,116 +1253,116 @@
    "agent_id": "region_ea",
    "task": "東亞區域情報",
    "status": "ok",
-   "started_at": "2026-12-30T01:05:36.967481+08:00",
-   "finished_at": "2026-12-30T01:06:58.982924+08:00",
-   "narrative": "東亞地區在政治、經濟和安全方面呈現出複雜的面貌。美國、英國、德國、法國、澳洲、日本、韓國、台灣以及當事國媒體均關注了該區域內多個重要議題。\n\n首先，韓國與美國之間的緊張關係持續發展，尤其是在2017年美國對古巴進行軍事行動後。韓國政府表示將迅速制定與美國就導入核動力潛艦燃料供應協議，顯示出雙方在安全問題上的合作進展。\n\n其次，台灣地區正在考慮授予美國參議員楊安濟總統榮譽。這表明了該地區對美國支持的認可和感謝，也反映了兩國之間的政治聯繫。\n\n此外，韓國政府警告稱，有關國家領導人的言論可能為虛假信息。這一問題在韓國受到高度關注，因為隨著現代社會中數字媒體的普及，網絡欺詐和信息散播變得更加普遍。\n\n韓國文化部長官也指出，中國等東亞國家需在開放內容市場方面保持審慎與速度。這表明了該地區對文化交流和知識產權保護之間平衡的需求。\n\n總體而言，東亞地區在政治、經濟和安全方面均面臨著挑戰，各個國家需要在多邊合作的基礎上處理這些問題，以應對全球化的挑戰並維護區域穩定。",
+   "started_at": "2026-12-31T01:05:13.618579+08:00",
+   "finished_at": "2026-12-31T01:06:35.564299+08:00",
+   "narrative": "東亞地區在2026年年末，政治與軍事動態頻繁。美國對古巴的空襲導致外交關係緊張，並引發了多國關注和報道。中國則繼續擴展其核武庫規模，受到美軍高層的高度關注。韓國歌手BTS成員在音樂平台上創下新里程碑，成為當年的一大話題。此外，一項涉及人工智能作弊的案件正在韓國進行調查。\n\n政治方面，古巴空襲後，多個國家對中國文化內容重返市場持保留態度，並呼吁在開放過程中保持謹慎。另一方面，朝鮮則積極宣傳其地區發展計劃，以迎接年底議會會議的召開。\n\n軍事領域，美國聯邦準備系統（Fed）開始減少透明度，而烏克蘭方面對人工智能在戰鬥中的應用表示擔憂。韓國則有一項涉及AI作弊的案件正在調查中。\n\n這些事件展示了東亞地區在2026年年末的政治緊張、軍事發展以及文化交流等方面的複雜情況。各國之間的關係和政策取決於多種因素，包括經濟利益、地緣政治考量以及技術發展等。",
    "facts": {
     "_empty": false,
     "region": "東亞",
     "headlines": [
      {
-      "title": "CIB warns scams using iMessage are increasing",
-      "source": "Taipei Times",
-      "published": "2026-12-30 08:00:00+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Iran dismisses US overture as psychological warfare",
-      "source": "Taipei Times",
-      "published": "2026-12-29 08:00:00+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Taiwan to award presidential honor to US congresswoman Young Kim",
-      "source": "Taipei Times",
-      "published": "2026-12-29 08:00:00+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "NSB warns against Beijing politicizing religion",
-      "source": "Taipei Times",
-      "published": "2026-12-29 08:00:00+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Experts warn against kids’ excessive smartphone use during winter break",
+      "title": "Even as policy challenges mount, the Fed is retreating from transparency",
       "source": "The Japan Times",
-      "published": "2026-12-29 19:11:00+08:00",
+      "published": "2026-12-30 09:49:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Global insecurity is being driven by four elements",
+      "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
       "source": "The Japan Times",
-      "published": "2026-12-29 13:35:00+08:00",
+      "published": "2026-12-30 09:29:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
+      "title": "BTS’ Jungkook, V hit new Spotify milestones",
+      "source": "The Korea Herald",
+      "published": "2026-12-30 09:21:33+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+      "source": "The Japan Times",
+      "published": "2026-12-30 08:50:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+      "source": "The Japan Times",
+      "published": "2026-12-30 08:47:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
       "source": "Yonhap News",
-      "published": "2026-12-29 15:22:29+08:00",
+      "published": "2026-12-30 08:39:51+08:00",
+      "importance": 4,
+      "verification": "verified"
+     },
+     {
+      "title": "N. Korea&apos;s Kim says has &apos;good feelings&apos; toward Trump, denounces US strike on Cuba",
+      "source": "The Korea Herald",
+      "published": "2026-12-30 08:33:21+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Presidential office warns against fake news about president's remarks",
+      "title": "(LEAD) N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba",
       "source": "Yonhap News",
-      "published": "2026-12-28 15:09:00+08:00",
+      "published": "2026-12-30 07:26:59+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Korea&apos;s nuclear submarine plan: Build now, fuel later",
+      "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
       "source": "The Korea Herald",
-      "published": "2026-12-29 14:26:02+08:00",
+      "published": "2026-12-30 07:00:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "War in Gaza death toll reaches 75,000: Health Ministry",
+      "title": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA",
+      "source": "Yonhap News",
+      "published": "2026-12-30 05:31:17+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "[Kim Seong-kon] Adieu 2026 and welcome 2027",
       "source": "The Korea Herald",
-      "published": "2026-12-29 11:48:43+08:00",
+      "published": "2026-12-30 04:30:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Thousands of Cubans march in Havana to oppose US attack",
-      "source": "The Korea Herald",
-      "published": "2026-12-29 11:37:18+08:00",
-      "importance": 4,
+      "title": "Hyundai, Kia pay $80 mil. to settle US engine fire probe",
+      "source": "The Korea Times",
+      "published": "2026-12-30 09:57:03+08:00",
+      "importance": 3,
       "verification": "reported"
      },
      {
-      "title": "Business group chiefs warn exports alone cannot sustain growth",
-      "source": "The Korea Herald",
-      "published": "2026-12-29 14:26:21+08:00",
-      "importance": 4,
+      "title": "Yena turns 2026 into breakout year with hits, global tour and awards",
+      "source": "The Korea Times",
+      "published": "2026-12-30 09:27:02+08:00",
+      "importance": 3,
       "verification": "reported"
      },
      {
-      "title": "Hwang Hee-chan wins Bundesliga Goal of the Month",
-      "source": "The Korea Herald",
-      "published": "2026-12-29 12:43:56+08:00",
-      "importance": 4,
+      "title": "Congress should put an end to megabill madness",
+      "source": "The Korea Times",
+      "published": "2026-12-30 08:27:03+08:00",
+      "importance": 3,
       "verification": "reported"
      },
      {
-      "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-      "source": "Xinhua",
-      "published": "2017-10-13 08:00:00+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "<a href=\"http://news.xinhuanet.com/english/2017-03/30/c_136171360.htm\" target=\"_blank\">S.Korean court ends longest-ever hearing on warrant to arrest e",
-      "source": "Xinhua",
-      "published": "2017-03-30 08:00:00+08:00",
-      "importance": 4,
+      "title": "(LEAD) Seoul shares open lower on Cuba strikes, chip curbs",
+      "source": "Yonhap News",
+      "published": "2026-12-30 08:19:07+08:00",
+      "importance": 3,
       "verification": "reported"
      }
     ],
@@ -1371,8 +1371,9 @@
       "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
       "importance": 5,
       "status": "developing",
-      "articles": 27,
+      "articles": 70,
       "countries": [
+       "BY",
        "CN",
        "CU",
        "FR",
@@ -1382,6 +1383,7 @@
        "IR",
        "JP",
        "KH",
+       "KP",
        "KR",
        "LA",
        "MX",
@@ -1398,24 +1400,10 @@
       "category": "diplomacy"
      },
      {
-      "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-      "importance": 5,
-      "status": "developing",
-      "articles": 21,
-      "countries": [
-       "CU",
-       "KP",
-       "KR",
-       "MX",
-       "US"
-      ],
-      "category": "politics"
-     },
-     {
       "title": "Culture minister calls for speed and caution in reopening China to K-content",
       "importance": 5,
       "status": "developing",
-      "articles": 9,
+      "articles": 11,
       "countries": [
        "CN",
        "CU",
@@ -1452,47 +1440,21 @@
       "category": "politics"
      },
      {
-      "title": "Taiwan to award presidential honor to US congresswoman Young Kim",
-      "importance": 4,
+      "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+      "importance": 5,
       "status": "developing",
-      "articles": 1,
+      "articles": 21,
       "countries": [
-       "TW"
+       "CU",
+       "KP",
+       "KR",
+       "MX",
+       "US"
       ],
       "category": "politics"
      },
      {
-      "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "KR"
-      ],
-      "category": "diplomacy"
-     },
-     {
-      "title": "(2nd LD) Lee reiterates push for balanced development, says nation's fate depends on it",
-      "importance": 4,
-      "status": "developing",
-      "articles": 4,
-      "countries": [
-       "KR"
-      ],
-      "category": "politics"
-     },
-     {
-      "title": "Presidential office warns against fake news about president's remarks",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "KR"
-      ],
-      "category": "politics"
-     },
-     {
-      "title": "Global insecurity is being driven by four elements",
+      "title": "Even as policy challenges mount, the Fed is retreating from transparency",
       "importance": 4,
       "status": "developing",
       "articles": 1,
@@ -1502,12 +1464,54 @@
       "category": "military"
      },
      {
-      "title": "Experts warn against kids’ excessive smartphone use during winter break",
+      "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "JP"
+       "UA"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "BTS’ Jungkook, V hit new Spotify milestones",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KR"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CN"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+      "importance": 4,
+      "status": "developing",
+      "articles": 5,
+      "countries": [
+       "FI",
+       "PL",
+       "RU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "KR"
       ],
       "category": "military"
      }
@@ -1519,120 +1523,174 @@
    "agent_id": "region_eu",
    "task": "歐洲區域情報",
    "status": "ok",
-   "started_at": "2026-12-30T01:02:57.925079+08:00",
-   "finished_at": "2026-12-30T01:04:21.973450+08:00",
-   "narrative": "根據提供的新聞文章和事件列表，可以得出以下幾個主要趨勢：\n\n1. **美國對古巴軍事目標發動攻擊**：這是當前一個重要且發展中的事件，涉及多個國家，顯示了國際政治的緊張局勢。\n\n2. **古巴裔美利堅人對特朗普的支持和慶祝**：這表明某些古巴裔社區可能支持或至少接受美國對古巴軍事行動的看法。\n\n3. **文學代理人Lianne Kolf出售代理業務的消息**：這是一個發展中的事件，涉及德國。\n\n4. **德國媒體對於古巴攻擊的批評文章**：顯示了不同國家和地區之間在這個問題上的觀點差異。\n\n5. **古巴攻擊對家庭生活可能產生影響的文章**：表明該行動可能對古巴家庭造成影響，特別是那些有孩子的人。\n\n6. **全球SARS疫情得到控制的消息**：這是一個過去的事件，顯示了國際合作在應對公共衛生挑戰方面的成功。\n\n這些趨勢反映了當前國際政治局勢、地區性衝突以及不同社會和文化背景下的反應。",
+   "started_at": "2026-12-31T01:03:11.553753+08:00",
+   "finished_at": "2026-12-31T01:04:26.630425+08:00",
+   "narrative": "根據提供的信息，目前在國際事態中，美國對古巴軍事目標發動的攻擊是最為突出和發展中的事件。此外，烏克蘭的第二次停火被爆炸聲打亂的情況也在不斷發展之中。其他事件如菲律賓李女士去世、法國一家餐廳的事實介紹以及澳大利亞作家涉嫌大量使用生成式AI創作等，目前尚處於發展階段或尚未形成明確的趨勢。這些信息表明，全球範圍內的政治和軍事動態依然較為活躍。",
    "facts": {
     "_empty": false,
     "region": "歐洲",
     "headlines": [
      {
-      "title": "Rückführung aus München: Was ist das eigentlich für eine Familie, die ihr kleines Kind zum Faustpfand macht?",
-      "source": "Süddeutsche Zeitung",
-      "published": "2026-12-29 21:17:55+08:00",
+      "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+      "source": "Zeit Online (Politik)",
+      "published": "2026-12-30 09:56:33+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "US-Cuba: UN chief warns against further escalation",
+      "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
       "source": "France 24",
-      "published": "2026-12-30 00:34:54+08:00",
+      "published": "2026-12-30 08:59:52+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt",
-      "source": "Frankfurter Allgemeine Zeitung",
-      "published": "2026-12-30 00:21:18+08:00",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+      "source": "The Guardian",
+      "published": "2026-12-30 08:05:50+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
-      "source": "Der Spiegel (Schlagzeilen)",
-      "published": "2026-12-30 00:17:00+08:00",
+      "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+      "source": "RFI (Français)",
+      "published": "2026-12-30 07:00:57+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
-      "source": "France 24 (Français)",
-      "published": "2026-12-30 00:09:50+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
-      "source": "Frankfurter Allgemeine Zeitung",
-      "published": "2026-12-29 23:30:21+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
-      "source": "Frankfurter Allgemeine Zeitung",
-      "published": "2026-12-29 23:39:41+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
-      "source": "Der Spiegel (Schlagzeilen)",
-      "published": "2026-12-29 23:47:00+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "KI-Probleme in der Arbeitswelt: Warum Firmen von KI ernüchtert sind",
-      "source": "Der Spiegel (Schlagzeilen)",
-      "published": "2026-12-29 01:13:00+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Poland's Tusk warns of Russian attempts to divide NATO with airspace violations",
+      "title": "Cuba warns UN Security Council that US strikes threaten regional security",
       "source": "France 24",
-      "published": "2026-12-29 23:54:55+08:00",
+      "published": "2026-12-30 02:50:03+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
-      "source": "Libération",
-      "published": "2026-12-29 23:05:47+08:00",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+      "source": "The Guardian",
+      "published": "2026-12-30 06:09:49+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
-      "source": "Süddeutsche Zeitung",
-      "published": "2026-12-29 22:11:48+08:00",
+      "title": "F.A.Z.-Jahresrückblick: Die besten Theaterabende des Jahres 2026",
+      "source": "Frankfurter Allgemeine Zeitung",
+      "published": "2026-12-23 17:49:12+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
-      "source": "Süddeutsche Zeitung",
-      "published": "2026-12-29 19:30:24+08:00",
+      "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+      "source": "Frankfurter Allgemeine Zeitung",
+      "published": "2026-12-30 05:09:20+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo",
+      "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+      "source": "Der Spiegel (Schlagzeilen)",
+      "published": "2026-12-30 04:58:00+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+      "source": "Le Monde",
+      "published": "2026-12-30 04:38:08+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
       "source": "France 24 (Français)",
-      "published": "2026-12-29 23:12:04+08:00",
+      "published": "2026-12-30 04:43:57+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
-      "source": "RFI (English)",
-      "published": "2026-12-28 01:52:56+08:00",
+      "title": "Politischer Neustart nach dem Krieg: Warum der „Ochsensepp“ nicht Ministerpräsident wurde",
+      "source": "Süddeutsche Zeitung",
+      "published": "2026-12-29 21:04:56+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Raclette aus dem Ofen: Mit diesem Gerät wurde ich zum besseren Genießer",
+      "source": "Frankfurter Allgemeine Zeitung",
+      "published": "2026-12-30 03:59:07+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "F.A.Z.-Jahresrückblick: Das sind die Romane des Jahres 2026",
+      "source": "Frankfurter Allgemeine Zeitung",
+      "published": "2026-12-22 20:45:31+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
+      "source": "The Guardian",
+      "published": "2026-12-30 04:16:21+08:00",
       "importance": 4,
       "verification": "reported"
      }
     ],
     "events": [
+     {
+      "title": "US launches long-threatened attack on Cuban military targets",
+      "importance": 5,
+      "status": "developing",
+      "articles": 88,
+      "countries": [
+       "AR",
+       "BR",
+       "CA",
+       "CN",
+       "CO",
+       "CU",
+       "FR",
+       "GB",
+       "IL",
+       "IN",
+       "IR",
+       "JP",
+       "KP",
+       "MG",
+       "MN",
+       "MX",
+       "PS",
+       "RU",
+       "SO",
+       "UA",
+       "US"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+      "importance": 5,
+      "status": "developing",
+      "articles": 11,
+      "countries": [
+       "BD",
+       "IN"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
+      "importance": 5,
+      "status": "developing",
+      "articles": 11,
+      "countries": [
+       "FI",
+       "PL",
+       "RU",
+       "UA"
+      ],
+      "category": "politics"
+     },
      {
       "title": "SARS outbreak contained worldwide",
       "importance": 5,
@@ -1645,56 +1703,6 @@
        "US"
       ],
       "category": "military"
-     },
-     {
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "importance": 5,
-      "status": "developing",
-      "articles": 9,
-      "countries": [
-       "BD",
-       "IN"
-      ],
-      "category": "politics"
-     },
-     {
-      "title": "US launches long-threatened attack on Cuban military targets",
-      "importance": 5,
-      "status": "developing",
-      "articles": 67,
-      "countries": [
-       "AR",
-       "BR",
-       "CA",
-       "CN",
-       "CO",
-       "CU",
-       "FR",
-       "GB",
-       "IN",
-       "IR",
-       "JP",
-       "KP",
-       "MN",
-       "MX",
-       "PS",
-       "RU",
-       "US"
-      ],
-      "category": "politics"
-     },
-     {
-      "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-      "importance": 5,
-      "status": "developing",
-      "articles": 10,
-      "countries": [
-       "FI",
-       "PL",
-       "RU",
-       "UA"
-      ],
-      "category": "politics"
      },
      {
       "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -1726,42 +1734,42 @@
       "category": "military"
      },
      {
-      "title": "Literaturagentin Lianne Kolf: Warum sie ihre Agentur verkauft hat",
+      "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "DE"
+       "UA"
       ],
       "category": "military"
      },
      {
-      "title": "Angriff auf Kuba: Warum sich MAGA von Trump betrogen fühlt",
+      "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "DE"
+       "US"
       ],
-      "category": "military"
+      "category": "politics"
      },
      {
-      "title": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
+      "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
        "FR"
       ],
-      "category": "military"
+      "category": "politics"
      },
      {
-      "title": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
+      "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "DE"
+       "AU"
       ],
       "category": "military"
      }
@@ -1773,8 +1781,8 @@
    "agent_id": "region_la",
    "task": "拉丁美洲區域情報",
    "status": "ok",
-   "started_at": "2026-12-30T01:02:57.916574+08:00",
-   "finished_at": "2026-12-30T01:02:57.922826+08:00",
+   "started_at": "2026-12-31T01:03:11.545002+08:00",
+   "finished_at": "2026-12-31T01:03:11.550518+08:00",
    "narrative": null,
    "facts": {
     "_empty": true,
@@ -1788,125 +1796,148 @@
    "agent_id": "region_me",
    "task": "中東區域情報",
    "status": "ok",
-   "started_at": "2026-12-30T01:08:17.190710+08:00",
-   "finished_at": "2026-12-30T01:09:31.656920+08:00",
-   "narrative": "中東地區近期新聞事件反映出該區域複雜的政治、軍事與人道主義局勢。美國總統特朗普對中國和台灣的立場以及伊朗對美聯大戰的反擊，顯示了國際關係中的緊張狀態。以色列對加薩的長期侵略行動導致嚴重的人道主義災難，而印度地區則因雪崩造成人員傷亡。此外，中東國家之間的外交互動，如馬來西亞對內政的調整，也影響著區域穩定。\n\n各國媒體普遍關注軍事衝突與人道救援問題，例如美國對古巴的軍事行動、伊朗對美聯大戰的反擊以及以色列對加薩的侵略。這些事件反映出中東地區持續存在的緊張局勢和安全風險。同時，國際社會如中國、日本等國也關注區域內的衝突與人道救援問題。\n\n值得注意的是，中東地區各國之間的政治變革，例如馬來西亞首相安瓦爾對副總理扎希德的態度調整，顯示了該地區政治生態的變化。然而，這些事件仍未能消除當前存在的緊張局勢和安全風險。",
+   "started_at": "2026-12-31T01:07:51.469781+08:00",
+   "finished_at": "2026-12-31T01:09:10.900627+08:00",
+   "narrative": "中東地區現有複雜的政治、經濟與軍事情勢，美國、英國、德國、法國、澳洲、日本、韓國及台灣等國家均關注該區域的動態。伊朗和阿拉伯聯合酋長國之間的緊張關係持續存在，且涉及伊朗對以色列的威脅。美伊雙方因核問題而產生的矛盾依然沒有得到解決。此外，美國與古巴之間的衝突也是一大焦點。韓國則關注伊朗對韓國的軍事警告和伊朗對美國的支持。\n\n在經濟方面，俄羅斯繼續在烏克蘭進行攻擊行動，並影響當地經濟。古巴與中國和俄羅斯之間的關係亦是重要議題之一。此外，突尼斯共和國監獄內發生了至少69人死亡的事件，引起了國際社會的高度關注。\n\n各國對此事態的看法存在分歧。例如，美國、英國、德國、法國及日本均表示支持古巴，但韓國和台灣則持中立態度。另一方面，伊朗方面聲稱古巴對黑人民權運動的支持是一個“緊急和平安全威脅”。此外，美國還指控古巴支持尼加拉瓜的革命者。\n\n總體而言，中東地區的軍事衝突、經濟問題以及政治動盪使得該區域的安全形勢依然嚴峻。各國需密切關注並積極尋求解決方案以維護地區穩定。",
    "facts": {
     "_empty": false,
     "region": "中東",
     "headlines": [
      {
-      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
       "source": "Al Jazeera",
-      "published": "2026-12-29 22:41:51+08:00",
+      "published": "2026-12-30 08:00:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
       "source": "Al Jazeera",
-      "published": "2026-12-29 21:49:17+08:00",
+      "published": "2026-12-30 07:24:49+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
       "source": "Al Jazeera",
-      "published": "2026-12-29 15:52:57+08:00",
+      "published": "2026-12-30 07:42:03+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
       "source": "Al Jazeera",
-      "published": "2026-12-29 21:01:13+08:00",
+      "published": "2026-12-30 05:44:57+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
       "source": "Al Jazeera",
-      "published": "2026-12-29 17:08:44+08:00",
+      "published": "2026-12-30 03:15:05+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Russian attacks kill three in Ukraine’s Zaporizhzhia before prisoner swap",
+      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
       "source": "Al Jazeera",
-      "published": "2026-12-29 21:11:16+08:00",
+      "published": "2026-12-30 02:43:30+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
       "source": "Al Jazeera",
-      "published": "2026-12-29 19:34:46+08:00",
+      "published": "2026-12-30 01:04:51+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
+      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
       "source": "Al Jazeera",
-      "published": "2026-12-29 17:43:25+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
-      "source": "Al Jazeera",
-      "published": "2026-12-29 18:59:24+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-      "source": "Al Jazeera",
-      "published": "2026-12-28 22:33:25+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Can Sudan’s war finally end in 2027?",
-      "source": "Al Jazeera",
-      "published": "2026-12-28 22:37:38+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-      "source": "Al Jazeera",
-      "published": "2026-12-28 19:53:44+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "China warns of countermeasures over proposed US AI chip restrictions",
-      "source": "Al Jazeera",
-      "published": "2026-12-28 21:11:35+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-      "source": "Al Jazeera",
-      "published": "2026-12-29 00:53:12+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
-      "source": "Al Jazeera",
-      "published": "2026-12-30 00:47:17+08:00",
+      "published": "2026-12-30 07:44:52+08:00",
       "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Why has Trump attacked Cuba now?",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 04:42:46+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "‘Hands off Cuba’: Protests continue over US air strikes",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 04:01:36+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "US envoy likens Cuba to Houthis at emergency UN meeting",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 02:52:52+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "UK PM ‘can’t support’ but avoids condemning US attack on Cuba",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 01:43:02+08:00",
+      "importance": 3,
+      "verification": "reported"
+     },
+     {
+      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 08:56:56+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 09:13:25+08:00",
+      "importance": 2,
+      "verification": "reported"
+     },
+     {
+      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "source": "Al Jazeera",
+      "published": "2026-12-30 08:45:12+08:00",
+      "importance": 2,
       "verification": "reported"
      }
     ],
     "events": [
      {
+      "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IR",
+       "YE"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IR",
+       "KR",
+       "OM"
+      ],
+      "category": "politics"
+     },
+     {
       "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
       "importance": 4,
       "status": "developing",
-      "articles": 4,
+      "articles": 6,
       "countries": [
        "FI",
        "RU",
@@ -1915,7 +1946,7 @@
       "category": "economics"
      },
      {
-      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
       "importance": 4,
       "status": "developing",
       "articles": 1,
@@ -1925,23 +1956,44 @@
       "category": "military"
      },
      {
-      "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
+      "title": "What ties does Cuba have to Russia and China, and could they act?",
+      "importance": 4,
+      "status": "developing",
+      "articles": 3,
+      "countries": [
+       "CN",
+       "CU",
+       "RU"
+      ],
+      "category": "society"
+     },
+     {
+      "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "QA"
+       "SD"
       ],
       "category": "military"
      },
      {
-      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "CN",
-       "TW"
+       "CU"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
       ],
       "category": "military"
      },
@@ -1957,52 +2009,13 @@
       "category": "military"
      },
      {
-      "title": "Gaza tents flood as officials warn storm poses ‘extreme danger’",
+      "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "QA"
-      ],
-      "category": "military"
-     },
-     {
-      "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "IN"
-      ],
-      "category": "politics"
-     },
-     {
-      "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "QA"
-      ],
-      "category": "military"
-     },
-     {
-      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "MY"
-      ],
-      "category": "politics"
-     },
-     {
-      "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "IL"
+       "CN",
+       "TW"
       ],
       "category": "military"
      }
@@ -2014,115 +2027,115 @@
    "agent_id": "region_na",
    "task": "北美區域情報",
    "status": "ok",
-   "started_at": "2026-12-30T01:01:33.508659+08:00",
-   "finished_at": "2026-12-30T01:02:57.907624+08:00",
-   "narrative": "北美地區在政治、經濟和安全層面呈現出複雜的態勢。美國與中國、俄羅斯之間的緊張關係持續存在，尤其是在伊朗戰爭後暴露了美國軍事對抗中國的脆弱性。英國、德國、法國及日本等西方國家對於美國採取行動的立場多數持保留態度，並關注其可能對全球安全環境產生的影響。\n\n加拿大和香港則表示支持美國的決定，認為這是應對地區不穩定因素的一種方式。此外，台灣地區對美國針對中國的行為表達了強烈反對，擔心這會引發更多衝突。另一方面，美國在該地區的盟友如英國、德國和法國，以及日本均持保留態度，認為應該尋求更多的協商與合作。\n\n經濟方面，能源價格波動帶來的影響仍然存在，並可能進一步加劇全球經濟不穩定性。此外，人工智能技術的發展也在重塑全球秩序，但具體影響仍需觀察。\n\n在安全層面，美國針對古巴採取行動後，古巴領導人的情況和未來走向成為關注焦點。同時，美國對伊朗戰爭的反思也促使其他國家重新評估其軍事策略。此外，古巴地區的動物行為異常事件被視為一個發展中的問題。\n\n總體而言，北美地區在多個領域都面臨著挑戰與機遇並存的局面。各方需保持高度警覺，尋求平衡各國利益和維護全球穩定的方法。",
+   "started_at": "2026-12-31T01:01:52.912714+08:00",
+   "finished_at": "2026-12-31T01:03:11.542242+08:00",
+   "narrative": "北美地區現今處於多變的政治、軍事與經濟環境之中。美國與英國之間的緊張局勢，以及美國對古巴可能採取軍事行動的警告，顯示出兩國在古巴問題上存在分歧。另一方面，德國、法國和日本等國家則關注著俄羅斯對英國銀行業的攻擊行為及其可能對美國產生的影響。\n\n古巴方面，Fidel Castro的女兒警告美國不要低估古巴的情報與防衛能力，這表明了古巴在軍事與外交上的自信。同時，美國與古巴之間的緊張局勢也反映出了雙方在如何處理與古巴關係上的分歧。\n\n此外，多個事件如美國流感病例上升、美國航空和達美航空取消古巴航班等發展中的情況顯示出美國國內健康問題及對外政策的變動。而德國、法國、日本等國家則關注著俄羅斯對英國銀行業的攻擊行為及其可能對美國產生的影響。\n\n總體而言，北美地區在軍事防衛、經濟聯盟以及與古巴和俄羅斯之間的關係上均存在多種變數。各國需密切關注這些發展動態並適時調整其政策以應對未來的可能性變化。",
    "facts": {
     "_empty": false,
     "region": "北美",
     "headlines": [
      {
-      "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-      "source": "Science Daily",
-      "published": "2026-12-29 14:46:46+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-      "source": "Science Daily",
-      "published": "2026-12-29 20:31:37+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Stock market sinks after U.S. airstrikes against Cuba",
+      "title": "U.S. lawmakers warn Trump against military action in Cuba",
       "source": "CBS News",
-      "published": "2026-12-29 06:22:00+08:00",
+      "published": "2026-12-28 08:11:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Why Trump Would Risk a War to Win a News Cycle",
-      "source": "TIME",
-      "published": "2026-12-29 23:50:00+08:00",
+      "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+      "source": "CBS News",
+      "published": "2026-12-30 08:17:50+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "‘We’re Not Finished’: Trump Seeks to Justify U.S. Strikes on Cuba, Warning Against Retaliation",
-      "source": "TIME",
-      "published": "2026-12-29 01:36:16+08:00",
+      "title": "U.S. flu cases on the rise amid holiday gatherings",
+      "source": "CBS News",
+      "published": "2026-12-30 08:23:21+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Trump Announces U.S. Strike on Cuba",
-      "source": "TIME",
-      "published": "2026-12-27 00:41:32+08:00",
+      "title": "WATCH:  Which stars will dominate the Grammys in 2027?",
+      "source": "ABC News",
+      "published": "2026-12-29 23:59:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Cuba could be the next Venezuela, Trump warns. But it’s a vastly different foe.",
+      "title": "Congress Plans to Vote Next Week on Halting Military Action in Cuba",
+      "source": "The New York Times (World)",
+      "published": "2026-12-30 06:32:24+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "source": "Defense News",
+      "published": "2026-12-30 04:32:48+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "J&J moves forward with $5.5 billion talc settlement",
+      "source": "CBS News",
+      "published": "2026-12-30 04:16:12+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Dirtier Air, Dirtier Water",
+      "source": "The New York Times (World)",
+      "published": "2026-12-30 03:53:48+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "How high could the Federal Reserve push interest rates in 2027?",
+      "source": "CBS News",
+      "published": "2026-12-30 03:29:14+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Inside a new defense startup as U.S. engages in its own arms race",
+      "source": "CBS News",
+      "published": "2026-12-30 03:41:23+08:00",
+      "importance": 4,
+      "verification": "reported"
+     },
+     {
+      "title": "Trump hails final stages of Ukraine-Russia prisoner swap, holiday ceasefire",
       "source": "The Washington Post (World)",
-      "published": "2026-12-29 08:18:30+08:00",
+      "published": "2026-12-30 02:00:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Taiwan admonishes Trump for reference to island as part of China",
-      "source": "The Washington Post (World)",
-      "published": "2026-12-29 00:30:00+08:00",
+      "title": "Russia and Ukraine set to swap 700 POWs as Kyiv braces for a major missile strike",
+      "source": "ABC News",
+      "published": "2026-12-29 20:02:25+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "In Russia, U.S. strikes on Cuba quickly become talking point for the Ukraine war",
-      "source": "The Washington Post (World)",
-      "published": "2026-12-29 20:42:37+08:00",
+      "title": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
+      "source": "NBC News",
+      "published": "2026-12-30 01:21:43+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "The Pro-Netanyahu Mobs Are Sending a Message to Trump",
-      "source": "The Atlantic",
-      "published": "2026-12-29 21:59:09+08:00",
+      "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
+      "source": "CBS News",
+      "published": "2026-12-30 01:06:00+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "How the Russia-Ukraine War Has Shifted",
-      "source": "Foreign Policy",
-      "published": "2026-12-28 19:00:36+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "The Political Aftermath of This Year’s Energy Shock",
-      "source": "Foreign Policy",
-      "published": "2026-12-25 20:00:04+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "The Year That AI Warped the Global Order",
-      "source": "Foreign Policy",
-      "published": "2026-12-29 20:00:20+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "What Has Trump’s Trade War Ever Done For Us?",
-      "source": "Foreign Policy",
-      "published": "2026-12-25 19:00:04+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "How the Iran War Upended the World",
-      "source": "Foreign Policy",
-      "published": "2026-12-29 19:00:33+08:00",
+      "title": "Sudan: WFP reaches fewer people as funding falls short",
+      "source": "UN News",
+      "published": "2026-12-29 20:00:00+08:00",
       "importance": 4,
       "verification": "reported"
      }
@@ -2132,11 +2145,13 @@
       "title": "Trump says Fed a bigger enemy to US than China, Russia",
       "importance": 5,
       "status": "developing",
-      "articles": 9,
+      "articles": 26,
       "countries": [
        "BY",
        "CN",
        "CU",
+       "FR",
+       "GB",
        "HK",
        "IR",
        "RU",
@@ -2159,6 +2174,17 @@
       "category": "politics"
      },
      {
+      "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+      "importance": 5,
+      "status": "developing",
+      "articles": 20,
+      "countries": [
+       "CU",
+       "US"
+      ],
+      "category": "military"
+     },
+     {
       "title": "Russia targeting U.K. banks could impact Americans, experts warn",
       "importance": 5,
       "status": "developing",
@@ -2175,77 +2201,57 @@
       "category": "military"
      },
      {
-      "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-      "importance": 5,
-      "status": "developing",
-      "articles": 20,
-      "countries": [
-       "CU",
-       "US"
-      ],
-      "category": "military"
-     },
-     {
-      "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
+      "title": "U.S. lawmakers warn Trump against military action in Cuba",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "MM"
-      ],
-      "category": "science"
-     },
-     {
-      "title": "Secret Air Force study found Iran war exposed US military vulnerabilities against China: Report",
-      "importance": 4,
-      "status": "developing",
-      "articles": 6,
-      "countries": [
-       "CN",
-       "CU",
-       "IR",
-       "TW",
-       "US"
-      ],
-      "category": "military"
-     },
-     {
-      "title": "After decades of unity, the world’s largest chimpanzee community descends into violence",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "US"
-      ],
-      "category": "military"
-     },
-     {
-      "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
-      "importance": 4,
-      "status": "developing",
-      "articles": 5,
-      "countries": [
-       "CU",
-       "IR",
-       "OM"
-      ],
-      "category": "military"
-     },
-     {
-      "title": "Hezbollah Rebuilt With Aid of Ousted Assad’s Regime’s Arms in Syria",
-      "importance": 4,
-      "status": "developing",
-      "articles": 4,
-      "countries": [
-       "IL",
-       "IR",
-       "LB",
-       "SY"
+       "CU"
       ],
       "category": "politics"
      },
      {
-      "title": "Why Trump Would Risk a War to Win a News Cycle",
+      "title": "U.S. flu cases on the rise amid holiday gatherings",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "CU"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "WATCH:  Which stars will dominate the Grammys in 2027?",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "J&J moves forward with $5.5 billion talc settlement",
       "importance": 4,
       "status": "developing",
       "articles": 1,
@@ -2489,119 +2495,13 @@
    "agent_id": "region_rc",
    "task": "俄羅斯與中亞區域情報",
    "status": "ok",
-   "started_at": "2026-12-30T01:04:21.977335+08:00",
-   "finished_at": "2026-12-30T01:05:36.960155+08:00",
-   "narrative": "俄羅斯與中亞地區的現狀呈現出複雜的政治、經濟和安全環境。美國、英國、德國、法國、澳洲、日本、韓國以及台灣等國家在該區域內展開著多邊外交活動，關注能源合作、軍事動態及對外政策調整。\n\n各國之間存在共識，例如中國與俄羅斯在能源領域的合作不斷深化。此外，美國和英國均關切著俄羅斯的軍事動向及其可能對中亞地區安全環境的影響。然而，在某些問題上存在分歧，如美國針對古巴的軍事行動引發了多國的反對。\n\n俄羅斯與中國在能源領域的合作不斷深化，但俄羅斯對其鄰近國家的安全擔憂以及美國針對古巴的軍事行動引起了中亞地區國家的高度關注。此外，俄羅斯和美國之間關於恢復雙邊航空往來的努力也顯示出兩國在某些問題上的分歧。\n\n總體而言，該區域內各國間的合作與競爭並存，未來將繼續受到國際局勢變化的影響。",
+   "started_at": "2026-12-31T01:04:26.633888+08:00",
+   "finished_at": "2026-12-31T01:05:13.616437+08:00",
+   "narrative": "俄羅斯與中亞地區的政治、經濟和外交關係呈現出複雜的互動模式。美國、英國、德國、法國、澳洲、日本、韓國以及台灣對此區域的關注點各有不同，但普遍認同中俄在能源領域的合作日益增強，這項合作的重要性不容忽視。\n\n俄羅斯與中國之間的緊密關係在外交層面也得到了體現。中國外長多次表態支持俄羅斯在烏克蘭問題上的立場，並呼籲美國立即停止對古巴的軍事行動，這些表述表明了中俄間在國際舞台上的一致性。\n\n然而，在其他領域，如美、俄之間的關係則存在分歧。例如，有分析人士指出，美國可能考慮對伊朗實施新的軍事行動，這與中國外長的觀點形成鮮明對比，顯示出在某些問題上兩國之間的立場存在較大差距。\n\n此外，美國對古巴的態度也引發了國際關注，俄羅斯和中國均表示支持古巴的自衛權。而俄羅斯則強調其與鄰近國家的安全環境，特別是在北極地區的情況，這表明俄羅斯在維護自身利益方面仍抱有警惕。\n\n總體而言，雖然俄羅斯與中國之間的合作關係得到了廣泛認可，但美國、日本等國對俄羅斯的態度則存在分歧。各國媒體報導顯示，各方對於俄羅斯與中國合作的評估多數為正面，但在某些特定問題上仍存有爭議。",
    "facts": {
     "_empty": false,
     "region": "俄羅斯與中亞",
-    "headlines": [
-     {
-      "title": "Users cancel Claude subscription after spyware detection — Axios",
-      "source": "TASS",
-      "published": "2026-12-29 21:43:07+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Heads of CIA and US National Intelligence to testify at closed hearings on Cuba in Senate",
-      "source": "TASS",
-      "published": "2026-12-29 08:23:50+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
-      "source": "TASS",
-      "published": "2026-12-29 19:53:17+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Serbia’s PM candidate opposes military supplies to Ukraine",
-      "source": "TASS",
-      "published": "2026-12-29 12:58:49+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Russia, US need to advance efforts toward resuming direct air travel — MFA",
-      "source": "TASS",
-      "published": "2026-12-29 20:07:53+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Hungarian NGO calls on Magyar to withdraw from ‘military Schengen’ agreement",
-      "source": "TASS",
-      "published": "2026-12-29 21:04:41+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Europeans ‘bending over backwards’ to derail Ukraine talks — Russian senior diplomat",
-      "source": "TASS",
-      "published": "2026-12-29 17:50:37+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Russian Embassy in UK warns of inevitable consequences of confiscating Russia’s assets",
-      "source": "TASS",
-      "published": "2026-12-29 19:00:45+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Munich conference chair warns of risk of unintentional escalation in Europe",
-      "source": "TASS",
-      "published": "2026-12-29 17:06:38+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "US strikes four warehouses in Cuba, destroys two — newspaper",
-      "source": "TASS",
-      "published": "2026-12-29 14:06:53+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "US to continue its attempts to destabilize Cuba, including through CIA — activist",
-      "source": "TASS",
-      "published": "2026-12-29 11:39:00+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Putin says he asked Stubb to tell Poland Russian drone was not headed there",
-      "source": "TASS",
-      "published": "2026-12-29 01:54:05+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Trump administration warned Congress about impending attack on Cuba — newspaper",
-      "source": "TASS",
-      "published": "2026-12-28 21:46:10+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "US nuclear submarine base could become target for Cuban retaliatory strike, expert says",
-      "source": "TASS",
-      "published": "2026-12-28 17:34:53+08:00",
-      "importance": 3,
-      "verification": "reported"
-     },
-     {
-      "title": "Rosatom offers layout plan to Turkey for four-unit nuclear plant",
-      "source": "TASS",
-      "published": "2026-12-28 18:51:17+08:00",
-      "importance": 3,
-      "verification": "reported"
-     }
-    ],
+    "headlines": [],
     "events": [
      {
       "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
@@ -2727,139 +2627,167 @@
    "agent_id": "region_sa",
    "task": "南亞區域情報",
    "status": "ok",
-   "started_at": "2026-12-30T01:06:58.985233+08:00",
-   "finished_at": "2026-12-30T01:08:17.184223+08:00",
-   "narrative": "南亞地區在2026年年末的動態主要圍繞著美、中、印等國家之間的政治和軍事關係，以及區域內的緊張局勢。美國與中國之間的外交互動頻繁，尤其是在特朗普政府時期對華政策的影響下，兩國關係一度出現波折，但近期有回暖趨勢。印度在這一過程中表現出較為中立的態度，既表達了對美國行動的擔憂，又表示希望看到美國採取更為克制的措施。\n\n南亞地區的緊張局勢主要由印巴之間的邊界衝突所引發。印度和巴基斯坦均宣稱有數千名士兵在這場戰爭中喪生，而國際社會普遍認為該數據存在高估的可能性。印度對美國對古巴軍事行動表示了強烈擔憂，並敦促美國採取更為克制的態度。\n\n此外，伊朗與其支持者之間的緊張局勢也在不斷升級，這進一步加劇了地區的安全風險。伊拉克也因與伊朗支持者的衝突而面臨著新的挑戰，印度則對此表示關注。\n\n總體而言，南亞地區在2026年年末仍處於較為緊張的情況下，各國之間的外交互動將是影響該地區局勢的重要因素。",
+   "started_at": "2026-12-31T01:06:35.569397+08:00",
+   "finished_at": "2026-12-31T01:07:51.464419+08:00",
+   "narrative": "南亞地區在2026年12月30日的報道中，主要聚焦於美國、印度和北韓之間的緊張關係。美國與古巴的外交爭議持續發展，北韓領導人發言表示將擴大核武庫並譴責美國對古巴空襲行動。此外，南亞地區的軍事衝突也有所報導，包括印度在內多國對美國對古巴的空襲表達關注。\n\n各國媒體普遍認為，美國和古巴之間的緊張關係將影響兩國未來的外交政策走向。北韓與美國之間的核問題仍然是該區域的一個重要議題，但目前尚未有重大突破。此外，中國在南亞地區的影響力也有所提升，尤其是與美國的關係方面。\n\n另一方面，印度對古巴空襲表示關注，並呼籲保持克制。值得注意的是，南亞地區的一些國家如孟加拉國和馬來西亞也在進行內部政治變革，這些變化可能會對該區域的未來形勢產生影響。",
    "facts": {
     "_empty": false,
     "region": "南亞",
     "headlines": [
      {
-      "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+      "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
       "source": "The Hindu",
-      "published": "2026-12-29 12:36:45+08:00",
+      "published": "2026-12-30 08:37:02+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+      "title": "North Korea’s Kim says he has ‘good feelings’ towards Trump, state media reports",
       "source": "The Hindu",
-      "published": "2026-12-29 10:29:20+08:00",
+      "published": "2026-12-30 07:00:18+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+      "title": "J&J moves ahead with $5.5 billion talc settlement",
       "source": "The Hindu",
-      "published": "2026-12-29 13:27:58+08:00",
+      "published": "2026-12-30 03:05:04+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+      "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
       "source": "The Hindu",
-      "published": "2026-12-29 14:58:52+08:00",
+      "published": "2026-12-30 04:28:13+08:00",
       "importance": 4,
       "verification": "reported"
      },
      {
-      "title": "As U.S. bombs hit Cuba, Latin America hears Trump’s drums of war",
+      "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
       "source": "The Hindu",
-      "published": "2026-12-29 18:26:03+08:00",
-      "importance": 4,
+      "published": "2026-12-30 09:34:29+08:00",
+      "importance": 3,
       "verification": "reported"
      },
      {
-      "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+      "title": "Russia fires missiles on Kyiv, hours before New Year truce",
       "source": "The Hindu",
-      "published": "2026-12-29 14:57:57+08:00",
-      "importance": 4,
+      "published": "2026-12-30 08:50:29+08:00",
+      "importance": 3,
       "verification": "reported"
      },
      {
-      "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+      "title": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
       "source": "The Hindu",
-      "published": "2026-12-29 11:59:08+08:00",
-      "importance": 4,
+      "published": "2026-12-30 07:10:57+08:00",
+      "importance": 3,
       "verification": "reported"
      },
      {
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+      "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat, sources say",
       "source": "The Hindu",
-      "published": "2026-12-29 01:05:27+08:00",
-      "importance": 4,
+      "published": "2026-12-30 07:19:03+08:00",
+      "importance": 3,
+      "verification": "verified"
+     },
+     {
+      "title": "28 people killed by strike in Yemeni port: Health Ministry",
+      "source": "The Hindu",
+      "published": "2026-12-30 02:12:27+08:00",
+      "importance": 3,
       "verification": "reported"
      },
      {
-      "title": "U.S. strikes Cuba LIVE updates: Trump warns Cuba of ‘crippling, devastating’ attack if it retaliates",
+      "title": "U.S. President Donald Trump says Rubio having ‘extremely good talks’ with Cuba",
       "source": "The Hindu",
-      "published": "2026-12-29 00:48:03+08:00",
-      "importance": 4,
+      "published": "2026-12-30 09:19:19+08:00",
+      "importance": 2,
       "verification": "reported"
      },
      {
-      "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
+      "title": "Trump likely violates Constitution with Truth Social posts fed first to Wall Street, says Judge",
       "source": "The Hindu",
-      "published": "2026-12-28 09:52:25+08:00",
-      "importance": 4,
+      "published": "2026-12-30 08:45:40+08:00",
+      "importance": 2,
       "verification": "reported"
      },
      {
-      "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
+      "title": "Trump says he wants ‘a free Cuba’; not clear if the country has a leader who agrees with him",
       "source": "The Hindu",
-      "published": "2026-12-28 17:10:28+08:00",
-      "importance": 4,
+      "published": "2026-12-30 08:22:39+08:00",
+      "importance": 2,
       "verification": "reported"
      },
      {
-      "title": "Six injured in shooting at gurdwara in California; one arrested",
+      "title": "Tightening control, an innovation push in China’s year of contestation",
       "source": "The Hindu",
-      "published": "2026-12-28 14:07:36+08:00",
-      "importance": 4,
+      "published": "2026-12-30 00:54:24+08:00",
+      "importance": 2,
       "verification": "reported"
      },
      {
-      "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+      "title": "Yemen’s Houthis say they attacked energy facilities across Saudi Arabia",
       "source": "The Hindu",
-      "published": "2026-12-28 00:01:33+08:00",
-      "importance": 4,
+      "published": "2026-12-30 07:52:09+08:00",
+      "importance": 2,
       "verification": "reported"
      },
      {
-      "title": "Iran says it will continue nuclear activities 'stronger than before'",
+      "title": "Two military jets catch fire after colliding on ground at Tucson International Airport",
       "source": "The Hindu",
-      "published": "2026-12-27 22:42:35+08:00",
-      "importance": 4,
-      "verification": "reported"
-     },
-     {
-      "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
-      "source": "The Hindu",
-      "published": "2026-12-28 14:18:09+08:00",
-      "importance": 4,
+      "published": "2026-12-30 07:55:55+08:00",
+      "importance": 2,
       "verification": "reported"
      }
     ],
     "events": [
      {
-      "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+      "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
       "importance": 4,
       "status": "developing",
-      "articles": 1,
+      "articles": 4,
       "countries": [
-       "CU"
+       "CU",
+       "IR",
+       "KR",
+       "US",
+       "VE"
       ],
       "category": "politics"
      },
      {
-      "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+      "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+      "importance": 4,
+      "status": "developing",
+      "articles": 7,
+      "countries": [
+       "CU",
+       "FR",
+       "IN",
+       "KP",
+       "US"
+      ],
+      "category": "military"
+     },
+     {
+      "title": "J&J moves ahead with $5.5 billion talc settlement",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "CN"
+       "IN"
       ],
-      "category": "politics"
+      "category": "military"
+     },
+     {
+      "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "IN"
+      ],
+      "category": "military"
      },
      {
       "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
@@ -2872,25 +2800,12 @@
       "category": "politics"
      },
      {
-      "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-      "importance": 4,
-      "status": "developing",
-      "articles": 5,
-      "countries": [
-       "CU",
-       "FR",
-       "IN",
-       "US"
-      ],
-      "category": "military"
-     },
-     {
-      "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+      "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "MY"
+       "CU"
       ],
       "category": "politics"
      },
@@ -2906,16 +2821,6 @@
       "category": "politics"
      },
      {
-      "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-      "importance": 4,
-      "status": "developing",
-      "articles": 1,
-      "countries": [
-       "IN"
-      ],
-      "category": "military"
-     },
-     {
       "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
       "importance": 4,
       "status": "developing",
@@ -2927,22 +2832,22 @@
       "category": "politics"
      },
      {
-      "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
-      "importance": 4,
-      "status": "developing",
-      "articles": 2,
-      "countries": [
-       "IL"
-      ],
-      "category": "politics"
-     },
-     {
-      "title": "U.S. launches military strike on Cuba, warns against retaliation",
+      "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
       "importance": 4,
       "status": "developing",
       "articles": 1,
       "countries": [
-       "CU"
+       "CN"
+      ],
+      "category": "politics"
+     },
+     {
+      "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+      "importance": 4,
+      "status": "developing",
+      "articles": 1,
+      "countries": [
+       "MY"
       ],
       "category": "politics"
      }
