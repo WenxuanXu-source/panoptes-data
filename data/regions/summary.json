@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 415,
+  "n": 287,
   "countries": 3,
-  "avg_imp": 1.963855421686747,
+  "avg_imp": 1.8885017421602788,
   "top_events": [
    {
     "event_id": 1298,
@@ -111,9 +111,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 219,
+  "n": 217,
   "countries": 3,
-  "avg_imp": 2.132420091324201,
+  "avg_imp": 2.133640552995392,
   "top_events": [
    {
     "event_id": 1949,
@@ -206,17 +206,6 @@
     "category": "politics"
    },
    {
-    "event_id": 1196,
-    "title": "U.S. nuke-powered submarine makes port call in S. Korea",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ],
-    "category": "military"
-   },
-   {
     "event_id": 4804,
     "title": "Even as policy challenges mount, the Fed is retreating from transparency",
     "importance": 4,
@@ -226,14 +215,25 @@
      "JP"
     ],
     "category": "military"
+   },
+   {
+    "event_id": 2291,
+    "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 5,
+    "countries": [
+     "KR"
+    ],
+    "category": "politics"
    }
   ]
  },
  "NA": {
   "region": "NA",
-  "n": 139,
+  "n": 130,
   "countries": 1,
-  "avg_imp": 2.323741007194245,
+  "avg_imp": 2.292307692307692,
   "top_events": [
    {
     "event_id": 2058,
@@ -329,40 +329,6 @@
   "avg_imp": 2.341463414634146,
   "top_events": [
    {
-    "event_id": 1547,
-    "title": "Open AI’s boss is adding prepper amenities to his house. Should we be worried?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1546,
-    "title": "Fears of Middle East escalation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1549,
-    "title": "US needs up to a decade to rearm for any war against China, secret report warns",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN",
-     "IR"
-    ],
-    "category": "military"
-   },
-   {
     "event_id": 2430,
     "title": "Trump pledged support for fossil fuels. Now his war in Iran is fast-tracking renewables",
     "importance": 4,
@@ -394,14 +360,51 @@
      "AU"
     ],
     "category": "military"
+   },
+   {
+    "event_id": 3554,
+    "title": "A look back at the US-Cuba Cold War standoff",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN",
+     "CU",
+     "RU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3556,
+    "title": "‘We’re not finished’: Trump warns Cuba against retaliating after US attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1543,
+    "title": "Trump can’t bomb Cuba into becoming a democracy",
+    "importance": 4,
+    "status": "confirmed",
+    "article_count": 6,
+    "countries": [
+     "CU",
+     "GB",
+     "US"
+    ],
+    "category": "politics"
    }
   ]
  },
  "ME": {
   "region": "ME",
-  "n": 29,
+  "n": 28,
   "countries": 1,
-  "avg_imp": 2.655172413793103,
+  "avg_imp": 2.607142857142857,
   "top_events": [
    {
     "event_id": 3668,
@@ -415,19 +418,19 @@
     "category": "military"
    },
    {
-    "event_id": 1335,
-    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "event_id": 2335,
+    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "IL"
+     "MY"
     ],
-    "category": "military"
+    "category": "politics"
    },
    {
-    "event_id": 1338,
-    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "event_id": 2337,
+    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
@@ -437,35 +440,37 @@
     "category": "military"
    },
    {
-    "event_id": 1347,
-    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "event_id": 2340,
+    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
     "importance": 4,
     "status": "developing",
-    "article_count": 1,
+    "article_count": 2,
     "countries": [
-     "CU"
+     "CU",
+     "IR"
     ],
     "category": "military"
    },
    {
-    "event_id": 1346,
-    "title": "Can Sudan’s war finally end in 2027?",
+    "event_id": 2346,
+    "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "SD"
+     "CN",
+     "TW"
     ],
     "category": "military"
    },
    {
-    "event_id": 2335,
-    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "event_id": 2349,
+    "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "MY"
+     "IN"
     ],
     "category": "politics"
    }
@@ -523,17 +528,6 @@
     "category": "military"
    },
    {
-    "event_id": 1489,
-    "title": "U.S. launches military strike on Cuba, warns against retaliation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   },
-   {
     "event_id": 3690,
     "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
     "importance": 4,
@@ -541,6 +535,17 @@
     "article_count": 1,
     "countries": [
      "IN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3691,
+    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
     ],
     "category": "politics"
    }
@@ -599,27 +604,27 @@
     "category": "politics"
    },
    {
-    "event_id": 1557,
-    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
-    "importance": 3,
+    "event_id": 1827,
+    "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
+    "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "ZA"
+     "CU",
+     "NG"
     ],
-    "category": "diplomacy"
+    "category": "society"
    },
    {
-    "event_id": 1562,
-    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
-    "importance": 3,
+    "event_id": 1834,
+    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
+    "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "ET",
-     "SD"
+     "SO"
     ],
-    "category": "military"
+    "category": "environment"
    }
   ]
  }

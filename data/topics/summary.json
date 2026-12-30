@@ -1,18 +1,8 @@
 {
  "society": {
   "topic": "society",
-  "n": 412,
+  "n": 340,
   "top_events": [
-   {
-    "event_id": 1661,
-    "title": "WHO reports fivefold increase in cyber attacks, urges vigilance",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
    {
     "event_id": 2844,
     "title": "How to fight the next pandemic, without America",
@@ -68,12 +58,22 @@
      "CU",
      "RU"
     ]
+   },
+   {
+    "event_id": 2731,
+    "title": "Home-schooling is taking off",
+    "importance": 4,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
    }
   ]
  },
  "military": {
   "topic": "military",
-  "n": 211,
+  "n": 187,
   "top_events": [
    {
     "event_id": 1298,
@@ -144,20 +144,8 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 174,
+  "n": 155,
   "top_events": [
-   {
-    "event_id": 1227,
-    "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "CU",
-     "RU",
-     "US"
-    ]
-   },
    {
     "event_id": 1313,
     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
@@ -212,44 +200,33 @@
      "MX",
      "US"
     ]
+   },
+   {
+    "event_id": 2218,
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 20,
+    "countries": [
+     "CN",
+     "CU",
+     "FR",
+     "HK",
+     "JP",
+     "KP",
+     "KR",
+     "NL",
+     "RU",
+     "TW",
+     "US"
+    ]
    }
   ]
  },
  "technology": {
   "topic": "technology",
-  "n": 74,
+  "n": 54,
   "top_events": [
-   {
-    "event_id": 1618,
-    "title": "New WHO technical package to help countries improve health data for COVID-19 response and beyond",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1621,
-    "title": "Managing the COVID-19 infodemic: Promoting healthy behaviours and mitigating the harm from misinformation and disinformation",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1247,
-    "title": "Russia-India ties progressing, despite Western pressure — ambassador",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "IN",
-     "RU"
-    ]
-   },
    {
     "event_id": 2209,
     "title": "En images : 2026, l'année où l'IA est (vraiment) entrée dans nos vies",
@@ -270,23 +247,43 @@
      "CN",
      "TW"
     ]
+   },
+   {
+    "event_id": 2777,
+    "title": "AI is upending the porn industry",
+    "importance": 3,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 4057,
+    "title": "Lai defends Taiwan after Trump text",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "TW"
+    ]
+   },
+   {
+    "event_id": 4805,
+    "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "JP"
+    ]
    }
   ]
  },
  "science": {
   "topic": "science",
-  "n": 69,
+  "n": 41,
   "top_events": [
-   {
-    "event_id": 1624,
-    "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
    {
     "event_id": 3979,
     "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
@@ -318,47 +315,9 @@
     ]
    },
    {
-    "event_id": 1638,
-    "title": "WHO experts to travel to China",
-    "importance": 3,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ]
-   }
-  ]
- },
- "energy": {
-  "topic": "energy",
-  "n": 39,
-  "top_events": [
-   {
-    "event_id": 1243,
-    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 8,
-    "countries": [
-     "CN",
-     "IN",
-     "RU"
-    ]
-   },
-   {
-    "event_id": 1306,
-    "title": "Powerful storms bringing heavy rain and snow to east and west US coasts",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 2483,
-    "title": "Deadly Nor’easter Impacts Post-Holiday Travel for Millions",
-    "importance": 3,
+    "event_id": 4257,
+    "title": "This popular space-saving walking pad is 60% off",
+    "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
@@ -366,30 +325,20 @@
     ]
    },
    {
-    "event_id": 3935,
-    "title": "Nor'easter causes flooding, power outages and major damage",
-    "importance": 3,
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "US"
-    ]
-   },
-   {
-    "event_id": 4086,
-    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
+     "CA"
     ]
    }
   ]
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 37,
+  "n": 34,
   "top_events": [
    {
     "event_id": 1220,
@@ -438,41 +387,101 @@
     ]
    },
    {
-    "event_id": 1637,
-    "title": "UN Public Service Day",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1368,
-    "title": "US-Cuba: A history of tensions between two neighbours",
+    "event_id": 2377,
+    "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
     "importance": 4,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "CU"
+     "KR"
     ]
    },
    {
-    "event_id": 1434,
-    "title": "EU sanctions bar Russia's flag and anthem at sports events",
+    "event_id": 1989,
+    "title": "War in Gaza death toll reaches 75,000: Health Ministry",
     "importance": 4,
-    "status": "stale",
-    "article_count": 2,
+    "status": "developing",
+    "article_count": 1,
     "countries": [
-     "DE",
+     "IL"
+    ]
+   },
+   {
+    "event_id": 1819,
+    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "CD",
+     "ET",
+     "NG",
+     "SD"
+    ]
+   }
+  ]
+ },
+ "energy": {
+  "topic": "energy",
+  "n": 31,
+  "top_events": [
+   {
+    "event_id": 1243,
+    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 8,
+    "countries": [
+     "CN",
+     "IN",
      "RU"
+    ]
+   },
+   {
+    "event_id": 2483,
+    "title": "Deadly Nor’easter Impacts Post-Holiday Travel for Millions",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   },
+   {
+    "event_id": 3935,
+    "title": "Nor'easter causes flooding, power outages and major damage",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   },
+   {
+    "event_id": 4086,
+    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 4333,
+    "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
     ]
    }
   ]
  },
  "economics": {
   "topic": "economics",
-  "n": 28,
+  "n": 23,
   "top_events": [
    {
     "event_id": 1348,
@@ -530,7 +539,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 24,
+  "n": 22,
   "top_events": [
    {
     "event_id": 1985,
@@ -563,16 +572,6 @@
     ]
    },
    {
-    "event_id": 1475,
-    "title": "US green energy booms, defying Trump rollbacks",
-    "importance": 3,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
     "event_id": 2299,
     "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
     "importance": 2,
@@ -581,33 +580,23 @@
     "countries": [
      "GB"
     ]
+   },
+   {
+    "event_id": 4802,
+    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ]
    }
   ]
  },
  "trade": {
   "topic": "trade",
-  "n": 22,
+  "n": 20,
   "top_events": [
-   {
-    "event_id": 1676,
-    "title": "Ensuring continuity of TB services during the COVID-19 pandemic",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
-   {
-    "event_id": 1628,
-    "title": "COVID-19 Emergency Committee highlights need for response efforts over long term",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "CH"
-    ]
-   },
    {
     "event_id": 4806,
     "title": "漢翔攜手氫谷動能 啟動國產氫巴供應鏈",
@@ -619,31 +608,50 @@
     ]
    },
    {
-    "event_id": 1363,
-    "title": "No, Israel isn’t getting ready to ban Christianity",
+    "event_id": 3684,
+    "title": "Trade resumes at South Bengal’s border land ports day after Hasina’s failed bid to return to Bangladesh",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "IL"
+     "BD"
     ]
    },
    {
-    "event_id": 1373,
-    "title": "Can Africa build its own humanoid robots?",
+    "event_id": 2370,
+    "title": "(URGENT) Seoul shares fall over 2 pct lower on chip-export curb woes",
     "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "ET",
-     "KE"
+     "KR"
+    ]
+   },
+   {
+    "event_id": 3744,
+    "title": "En Chine, l’effondrement du marché automobile déroute les experts",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "FR"
+    ]
+   },
+   {
+    "event_id": 2214,
+    "title": "Cuba : scènes de liesse à Miami après les frappes américaines",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
     ]
    }
   ]
  },
  "environment": {
   "topic": "environment",
-  "n": 16,
+  "n": 14,
   "top_events": [
    {
     "event_id": 1803,
@@ -653,27 +661,6 @@
     "article_count": 1,
     "countries": [
      "GB"
-    ]
-   },
-   {
-    "event_id": 1500,
-    "title": "13 dead in Bolivia in El Nino-linked heat wave",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "BO",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1523,
-    "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "EC"
     ]
    },
    {
@@ -695,12 +682,32 @@
     "countries": [
      "US"
     ]
+   },
+   {
+    "event_id": 4711,
+    "title": "Nor'easter leaves several dead, while West braces for a cascade of storms",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   },
+   {
+    "event_id": 2194,
+    "title": "Heat: It’s Enough to Make Your Overheated Head Spin",
+    "importance": 3,
+    "status": "stale",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
    }
   ]
  },
  "history": {
   "topic": "history",
-  "n": 11,
+  "n": 8,
   "top_events": [
    {
     "event_id": 2234,
@@ -736,16 +743,6 @@
     ]
    },
    {
-    "event_id": 1378,
-    "title": "Beau Greaves: History-making darts player aiming for world title",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
     "event_id": 4816,
     "title": "元旦連假高雄佛陀紀念館、義大世界湧人潮  停車與交通管制一次看",
     "importance": 2,
@@ -753,6 +750,16 @@
     "article_count": 1,
     "countries": [
      "TW"
+    ]
+   },
+   {
+    "event_id": 2380,
+    "title": "Today in Korean history",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
     ]
    }
   ]
