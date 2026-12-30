@@ -4,9 +4,15 @@
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
   "status": "developing",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
   "by_country": {
    "KR": [
+    {
+     "source": "The Korea Herald",
+     "title": "N. Korea&apos;s Kim says has &apos;good feelings&apos; toward Trump, denounces US strike on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
     {
      "source": "Yonhap News",
      "title": "(LEAD) N. Korea's Kim says has 'good feelings' toward Trump, denounces U.S. strike on Cuba",
@@ -18,31 +24,88 @@
      "title": "[Kim Seong-kon] Adieu 2026 and welcome 2027",
      "lang": "en",
      "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "Seoul shares open lower on Cuba strikes, chip curbs",
-     "lang": "en",
-     "verification": "verified"
     }
    ],
    "TW": [
     {
      "source": "自由時報",
+     "title": "川普空襲古巴牽動台海！專家揭中國盤算 台面臨2大隱憂",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "川普打古巴惹盟友反彈！安理會交鋒 英法罕見拒挺美國",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
      "title": "金正恩譴責美國攻擊古巴　但表示與川普私交仍佳",
      "lang": "zh",
      "verification": "reported"
-    },
+    }
+   ]
+  }
+ },
+ {
+  "event_id": 1371,
+  "title": "US launches long-threatened attack on Cuban military targets",
+  "importance": 5,
+  "status": "developing",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "by_country": {
+   "FR": [
     {
-     "source": "自由時報",
-     "title": "12/30 各報重點新聞一覽",
-     "lang": "zh",
+     "source": "France 24",
+     "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
+     "lang": "en",
      "verification": "reported"
     },
     {
-     "source": "自由時報",
-     "title": "獨家》「想想論壇」中國觀測報告將公布 蔡英文：AI成大國競爭核心 台灣是關鍵",
-     "lang": "zh",
+     "source": "Libération",
+     "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
+     "lang": "fr",
+     "verification": "reported"
+    },
+    {
+     "source": "France 24",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "GB": [
+    {
+     "source": "The Guardian",
+     "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Financial Times",
+     "title": "Trump’s reckless trifecta of wars of choice",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Economist (International)",
+     "title": "America’s new plan to fight a war with China",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "World leaders condemn US strike on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
+     "lang": "en",
      "verification": "reported"
     }
    ]
@@ -78,69 +141,6 @@
   }
  },
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "by_country": {
-   "GB": [
-    {
-     "source": "The Guardian",
-     "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Financial Times",
-     "title": "Trump’s reckless trifecta of wars of choice",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "Hurricane Trump threatens to blow China off course",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "FR": [
-    {
-     "source": "Libération",
-     "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
-     "lang": "fr",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "World leaders condemn US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  }
- },
- {
   "event_id": 1955,
   "title": "Culture minister calls for speed and caution in reopening China to K-content",
   "importance": 5,
@@ -150,13 +150,13 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
+     "title": "How new US chip export curbs could affect China and the world",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "How new US chip export curbs could affect China and the world",
+     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
      "lang": "en",
      "verification": "reported"
     },
@@ -170,19 +170,19 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "高市「台灣有事」拒讓步！矢板明夫揭「李登輝訪日秘辛」：日本更強大了",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
      "title": "資安前段班也失守！業者揭金融案量Q4暴增15倍  破口竟在「這盲區」",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+     "title": "高市「台灣有事」拒讓步！矢板明夫揭「李登輝訪日秘辛」：日本更強大了",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
      "lang": "zh",
      "verification": "reported"
     }
@@ -288,7 +288,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
+     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -439,7 +439,7 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     },
@@ -451,7 +451,7 @@
     },
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
      "lang": "en",
      "verification": "reported"
     }
@@ -517,6 +517,12 @@
    "KR": [
     {
      "source": "The Korea Times",
+     "title": "Leaders around the globe criticize US attack on Cuba",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "The Korea Times",
      "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
      "lang": "en",
      "verification": "reported"
@@ -524,12 +530,6 @@
     {
      "source": "The Korea Times",
      "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
      "lang": "en",
      "verification": "reported"
     }
@@ -574,19 +574,19 @@
    "KR": [
     {
      "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "All S. Koreans in Cuba safe; none wishes to leave despite U.S. strikes: foreign ministry",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
      "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
      "lang": "en",
      "verification": "reported"
     }

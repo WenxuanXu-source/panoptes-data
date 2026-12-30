@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1770,
+  "n": 1778,
   "countries": 3,
-  "avg_imp": 2.115819209039548,
+  "avg_imp": 2.113048368953881,
   "top_events": [
    {
     "event_id": 1298,
@@ -55,7 +55,7 @@
     "title": "US launches long-threatened attack on Cuban military targets",
     "importance": 5,
     "status": "developing",
-    "article_count": 86,
+    "article_count": 88,
     "countries": [
      "AR",
      "BR",
@@ -111,9 +111,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 634,
+  "n": 640,
   "countries": 1,
-  "avg_imp": 2.2334384858044163,
+  "avg_imp": 2.2375,
   "top_events": [
    {
     "event_id": 2058,
@@ -204,9 +204,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 566,
+  "n": 591,
   "countries": 3,
-  "avg_imp": 2.0742049469964665,
+  "avg_imp": 2.0829103214890017,
   "top_events": [
    {
     "event_id": 2220,
@@ -245,11 +245,32 @@
     "category": "politics"
    },
    {
+    "event_id": 1955,
+    "title": "Culture minister calls for speed and caution in reopening China to K-content",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "JP",
+     "KR",
+     "NL",
+     "PH",
+     "SG",
+     "TH",
+     "TW",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
     "event_id": 1949,
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 59,
+    "article_count": 62,
     "countries": [
      "BY",
      "CN",
@@ -276,27 +297,6 @@
      "VN"
     ],
     "category": "diplomacy"
-   },
-   {
-    "event_id": 1955,
-    "title": "Culture minister calls for speed and caution in reopening China to K-content",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "JP",
-     "KR",
-     "NL",
-     "PH",
-     "SG",
-     "TH",
-     "TW",
-     "US"
-    ],
-    "category": "politics"
    },
    {
     "event_id": 1196,
@@ -486,9 +486,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 63,
+  "n": 64,
   "countries": 1,
-  "avg_imp": 2.6666666666666665,
+  "avg_imp": 2.65625,
   "top_events": [
    {
     "event_id": 3668,
@@ -553,6 +553,81 @@
     "article_count": 1,
     "countries": [
      "MY"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
+ "SA": {
+  "region": "SA",
+  "n": 43,
+  "countries": 1,
+  "avg_imp": 2.7209302325581395,
+  "top_events": [
+   {
+    "event_id": 3675,
+    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU",
+     "IR"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3676,
+    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3677,
+    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3679,
+    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1489,
+    "title": "U.S. launches military strike on Cuba, warns against retaliation",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3690,
+    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
     ],
     "category": "politics"
    }
@@ -632,81 +707,6 @@
      "SD"
     ],
     "category": "military"
-   }
-  ]
- },
- "SA": {
-  "region": "SA",
-  "n": 39,
-  "countries": 1,
-  "avg_imp": 2.6666666666666665,
-  "top_events": [
-   {
-    "event_id": 3675,
-    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU",
-     "IR"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3676,
-    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3677,
-    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3679,
-    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1489,
-    "title": "U.S. launches military strike on Cuba, warns against retaliation",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3690,
-    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "politics"
    }
   ]
  }

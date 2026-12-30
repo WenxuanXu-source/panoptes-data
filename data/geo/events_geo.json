@@ -241,7 +241,7 @@
    "US"
   ],
   "category": "politics",
-  "article_count": 86,
+  "article_count": 88,
   "lat": 26.7,
   "lon": 16.0,
   "approx": true
@@ -303,6 +303,30 @@
   "approx": true
  },
  {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "importance": 5,
+  "status": "developing",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 11,
+  "lat": 27.7,
+  "lon": 71.8,
+  "approx": true
+ },
+ {
   "event_id": 1949,
   "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
   "importance": 5,
@@ -333,33 +357,9 @@
    "VN"
   ],
   "category": "diplomacy",
-  "article_count": 59,
+  "article_count": 62,
   "lat": 31.6,
   "lon": 51.1,
-  "approx": true
- },
- {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "JP",
-   "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 11,
-  "lat": 27.7,
-  "lon": 71.8,
   "approx": true
  },
  {

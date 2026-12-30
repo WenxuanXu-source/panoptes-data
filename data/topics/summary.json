@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1532,
+  "n": 1554,
   "top_events": [
    {
     "event_id": 1619,
@@ -57,7 +57,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 974,
+  "n": 987,
   "top_events": [
    {
     "event_id": 1298,
@@ -128,7 +128,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 745,
+  "n": 754,
   "top_events": [
    {
     "event_id": 1227,
@@ -201,7 +201,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 280,
+  "n": 282,
   "top_events": [
    {
     "event_id": 1618,
@@ -259,7 +259,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 190,
+  "n": 192,
   "top_events": [
    {
     "event_id": 1243,
@@ -317,7 +317,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 174,
+  "n": 176,
   "top_events": [
    {
     "event_id": 1624,
@@ -373,7 +373,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 171,
+  "n": 173,
   "top_events": [
    {
     "event_id": 1220,
@@ -394,7 +394,7 @@
     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
     "importance": 5,
     "status": "developing",
-    "article_count": 59,
+    "article_count": 62,
     "countries": [
      "BY",
      "CN",
@@ -625,6 +625,63 @@
    }
   ]
  },
+ "environment": {
+  "topic": "environment",
+  "n": 61,
+  "top_events": [
+   {
+    "event_id": 1803,
+    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1500,
+    "title": "13 dead in Bolivia in El Nino-linked heat wave",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "BO",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1523,
+    "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "EC"
+    ]
+   },
+   {
+    "event_id": 2194,
+    "title": "Heat: It’s Enough to Make Your Overheated Head Spin",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "DE"
+    ]
+   },
+   {
+    "event_id": 3761,
+    "title": "DRC: Kinshasa floods leave at least 115 dead",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CD"
+    ]
+   }
+  ]
+ },
  "history": {
   "topic": "history",
   "n": 61,
@@ -681,63 +738,6 @@
     "article_count": 1,
     "countries": [
      "DE"
-    ]
-   }
-  ]
- },
- "environment": {
-  "topic": "environment",
-  "n": 59,
-  "top_events": [
-   {
-    "event_id": 1803,
-    "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 1500,
-    "title": "13 dead in Bolivia in El Nino-linked heat wave",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "BO",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1523,
-    "title": "At least six killed as boat capsizes off Ecuador’s coast as heavy rains linked to El Niño lash region",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "EC"
-    ]
-   },
-   {
-    "event_id": 2194,
-    "title": "Heat: It’s Enough to Make Your Overheated Head Spin",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "event_id": 3761,
-    "title": "DRC: Kinshasa floods leave at least 115 dead",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CD"
     ]
    }
   ]
