@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 1622,
+  "n": 1596,
   "top_events": [
    {
     "event_id": 1661,
@@ -73,7 +73,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 998,
+  "n": 974,
   "top_events": [
    {
     "event_id": 1298,
@@ -144,7 +144,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 768,
+  "n": 748,
   "top_events": [
    {
     "event_id": 1227,
@@ -217,7 +217,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 291,
+  "n": 289,
   "top_events": [
    {
     "event_id": 1618,
@@ -275,7 +275,7 @@
  },
  "energy": {
   "topic": "energy",
-  "n": 194,
+  "n": 192,
   "top_events": [
    {
     "event_id": 1243,
@@ -333,7 +333,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 188,
+  "n": 187,
   "top_events": [
    {
     "event_id": 1624,
@@ -389,7 +389,7 @@
  },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 175,
+  "n": 172,
   "top_events": [
    {
     "event_id": 1220,
@@ -472,7 +472,7 @@
  },
  "trade": {
   "topic": "trade",
-  "n": 133,
+  "n": 132,
   "top_events": [
    {
     "event_id": 1676,
@@ -587,7 +587,7 @@
  },
  "finance": {
   "topic": "finance",
-  "n": 117,
+  "n": 115,
   "top_events": [
    {
     "event_id": 1985,
@@ -643,7 +643,7 @@
  },
  "history": {
   "topic": "history",
-  "n": 64,
+  "n": 62,
   "top_events": [
    {
     "event_id": 2234,
@@ -702,7 +702,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 61,
+  "n": 58,
   "top_events": [
    {
     "event_id": 1803,

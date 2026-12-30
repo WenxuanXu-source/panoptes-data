@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 1806,
+  "n": 1782,
   "countries": 3,
-  "avg_imp": 2.1057585825027685,
+  "avg_imp": 2.091470258136925,
   "top_events": [
    {
     "event_id": 1298,
@@ -231,9 +231,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 643,
+  "n": 640,
   "countries": 1,
-  "avg_imp": 2.233281493001555,
+  "avg_imp": 2.2296875,
   "top_events": [
    {
     "event_id": 2058,
@@ -635,9 +635,9 @@
  },
  "AF": {
   "region": "AF",
-  "n": 43,
+  "n": 14,
   "countries": 1,
-  "avg_imp": 1.2093023255813953,
+  "avg_imp": 1.2142857142857142,
   "top_events": [
    {
     "event_id": 1845,
