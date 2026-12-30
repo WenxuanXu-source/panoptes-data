@@ -1,9 +1,9 @@
 {
  "EU": {
   "region": "EU",
-  "n": 669,
+  "n": 592,
   "countries": 3,
-  "avg_imp": 1.9715994020926757,
+  "avg_imp": 1.9391891891891893,
   "top_events": [
    {
     "event_id": 1298,
@@ -111,9 +111,9 @@
  },
  "EA": {
   "region": "EA",
-  "n": 318,
+  "n": 302,
   "countries": 3,
-  "avg_imp": 2.09748427672956,
+  "avg_imp": 2.1026490066225167,
   "top_events": [
    {
     "event_id": 1949,
@@ -231,9 +231,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 194,
+  "n": 190,
   "countries": 1,
-  "avg_imp": 2.3350515463917527,
+  "avg_imp": 2.3421052631578947,
   "top_events": [
    {
     "event_id": 2058,
@@ -324,9 +324,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 67,
+  "n": 41,
   "countries": 1,
-  "avg_imp": 2.2388059701492535,
+  "avg_imp": 2.341463414634146,
   "top_events": [
    {
     "event_id": 1547,
@@ -397,11 +397,85 @@
    }
   ]
  },
+ "ME": {
+  "region": "ME",
+  "n": 38,
+  "countries": 1,
+  "avg_imp": 2.5526315789473686,
+  "top_events": [
+   {
+    "event_id": 3668,
+    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1335,
+    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1338,
+    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "QA"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1347,
+    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 1346,
+    "title": "Can Sudan’s war finally end in 2027?",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "SD"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 2335,
+    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
  "SA": {
   "region": "SA",
-  "n": 45,
+  "n": 19,
   "countries": 1,
-  "avg_imp": 2.7111111111111112,
+  "avg_imp": 2.6842105263157894,
   "top_events": [
    {
     "event_id": 3675,
@@ -467,80 +541,6 @@
     "article_count": 1,
     "countries": [
      "IN"
-    ],
-    "category": "politics"
-   }
-  ]
- },
- "ME": {
-  "region": "ME",
-  "n": 41,
-  "countries": 1,
-  "avg_imp": 2.5609756097560976,
-  "top_events": [
-   {
-    "event_id": 3668,
-    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1335,
-    "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1338,
-    "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1347,
-    "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 1346,
-    "title": "Can Sudan’s war finally end in 2027?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SD"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2335,
-    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
     ],
     "category": "politics"
    }
