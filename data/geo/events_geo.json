@@ -1059,6 +1059,20 @@
   "approx": true
  },
  {
+  "event_id": 2477,
+  "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "PE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": -12.0,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
   "event_id": 1489,
   "title": "U.S. launches military strike on Cuba, warns against retaliation",
   "importance": 4,
@@ -1228,20 +1242,6 @@
   "article_count": 1,
   "lat": 34.5,
   "lon": 47.9,
-  "approx": true
- },
- {
-  "event_id": 1958,
-  "title": "Business group chiefs warn exports alone cannot sustain growth",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "KR"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 37.6,
-  "lon": 127.0,
   "approx": true
  }
 ]

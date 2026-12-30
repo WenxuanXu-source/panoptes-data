@@ -36,13 +36,13 @@
     },
     {
      "source": "自由時報",
-     "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
+     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+     "title": "趁國會休會期間出手？美襲古巴時機引議員質疑",
      "lang": "zh",
      "verification": "reported"
     }
@@ -346,7 +346,7 @@
     },
     {
      "source": "France 24",
-     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
      "lang": "en",
      "verification": "reported"
     }
@@ -366,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Hurricane Trump threatens to blow China off course",
+     "title": "America’s new plan to fight a war with China",
      "lang": "en",
      "verification": "reported"
     }
@@ -540,19 +540,19 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "高市「台灣有事」拒讓步！矢板明夫揭「李登輝訪日秘辛」：日本更強大了",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
      "title": "資安前段班也失守！業者揭金融案量Q4暴增15倍  破口竟在「這盲區」",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+     "title": "高市「台灣有事」拒讓步！矢板明夫揭「李登輝訪日秘辛」：日本更強大了",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
      "lang": "zh",
      "verification": "reported"
     }
@@ -840,7 +840,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "lang": "en",
      "verification": "reported"
     }
@@ -982,13 +982,13 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Australia prepares for a lonelier, harsher world",
+     "title": "Taking Taiwan’s democracy hostage",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "Taking Taiwan’s democracy hostage",
+     "title": "Australia prepares for a lonelier, harsher world",
      "lang": "en",
      "verification": "reported"
     }
@@ -1234,18 +1234,24 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
+     "title": "The Ukraine war is intensifying, expanding and stuck",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "The Ukraine war is intensifying, expanding and stuck",
+     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
      "lang": "en",
      "verification": "reported"
     }
    ],
    "DE": [
+    {
+     "source": "Deutsche Welle",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "lang": "en",
+     "verification": "reported"
+    },
     {
      "source": "Deutsche Welle",
      "title": "Georgia's surrogacy industry is booming but at what cost?",
@@ -1255,12 +1261,6 @@
     {
      "source": "Deutsche Welle",
      "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
      "lang": "en",
      "verification": "reported"
     }
@@ -1540,7 +1540,7 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "Leaders around the globe criticize US attack on Cuba",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
      "lang": "en",
      "verification": "reported"
     },
@@ -1552,7 +1552,7 @@
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "title": "Leaders around the globe criticize US attack on Cuba",
      "lang": "en",
      "verification": "reported"
     }
@@ -1566,7 +1566,7 @@
     },
     {
      "source": "自由時報",
-     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
+     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
      "lang": "zh",
      "verification": "reported"
     },
@@ -1607,9 +1607,9 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Leaders around the globe criticize US attack on Cuba",
+    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/leaders-around-the-globe-criticize-us-attack-on-cuba?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -1623,9 +1623,9 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+    "title": "Leaders around the globe criticize US attack on Cuba",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/leaders-around-the-globe-criticize-us-attack-on-cuba?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -1655,17 +1655,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Hyundai Rotem wins $278 mil. deal to supply ROK Marine Corps' first K2 tanks",
+    "title": "China scoops up US soybeans, nears 25-million-ton purchase target",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261229/hyundai-rotem-wins-278-mil-deal-to-supply-marine-corps-first-k2-tanks?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/china-scoops-up-us-soybeans-nears-25-million-ton-purchase-target?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "From K-content to K-everything else",
+    "title": "Hyundai Rotem wins $278 mil. deal to supply ROK Marine Corps' first K2 tanks",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/opinion/20261229/from-k-content-to-k-everything-else?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/business/companies/20261229/hyundai-rotem-wins-278-mil-deal-to-supply-marine-corps-first-k2-tanks?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -1679,17 +1679,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Gyeonggi Province makes child development services more accessible to foreign families",
+    "title": "From K-content to K-everything else",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/southkorea/others/20261229/gyeonggi-province-makes-child-development-services-more-accessible-to-foreign-families?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/opinion/20261229/from-k-content-to-k-everything-else?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "China scoops up US soybeans, nears 25-million-ton purchase target",
+    "title": "Gyeonggi Province makes child development services more accessible to foreign families",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/china-scoops-up-us-soybeans-nears-25-million-ton-purchase-target?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/southkorea/others/20261229/gyeonggi-province-makes-child-development-services-more-accessible-to-foreign-families?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:25:20+08:00",
@@ -1720,24 +1720,30 @@
    "KR": [
     {
      "source": "Yonhap News",
-     "title": "Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "Seoul shares open higher despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "(LEAD) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "title": "U.S. strike on Cuba expected to have limited impact on S. Korean companies: gov't",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
+     "title": "Cuba strikes will deepen N. Korea's distrust of U.S.: ex-N.K. diplomat",
      "lang": "en",
      "verification": "reported"
     }
    ],
    "TW": [
+    {
+     "source": "自由時報",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+     "lang": "zh",
+     "verification": "reported"
+    },
     {
      "source": "自由時報",
      "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
@@ -1747,12 +1753,6 @@
     {
      "source": "自由時報",
      "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
     }
@@ -1843,9 +1843,9 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Seoul's tougher antitrust push risks tit-for-tat with Washington",
+    "title": "Cuba strikes will deepen N. Korea's distrust of US: ex-NK diplomat",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/cuba-strikes-will-deepen-n-koreas-distrust-of-us-ex-nk-diplomat?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -1859,9 +1859,9 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Cuba strikes will deepen N. Korea's distrust of US: ex-NK diplomat",
+    "title": "Seoul's tougher antitrust push risks tit-for-tat with Washington",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/cuba-strikes-will-deepen-n-koreas-distrust-of-us-ex-nk-diplomat?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
