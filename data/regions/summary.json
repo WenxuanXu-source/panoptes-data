@@ -1,9 +1,9 @@
 {
  "EA": {
   "region": "EA",
-  "n": 201,
+  "n": 200,
   "countries": 3,
-  "avg_imp": 2.129353233830846,
+  "avg_imp": 2.125,
   "top_events": [
    {
     "event_id": 1949,
@@ -121,9 +121,9 @@
  },
  "EU": {
   "region": "EU",
-  "n": 141,
+  "n": 131,
   "countries": 3,
-  "avg_imp": 1.680851063829787,
+  "avg_imp": 1.6412213740458015,
   "top_events": [
    {
     "event_id": 1313,
@@ -228,9 +228,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 67,
+  "n": 61,
   "countries": 1,
-  "avg_imp": 2.1492537313432836,
+  "avg_imp": 2.2131147540983607,
   "top_events": [
    {
     "event_id": 2058,
@@ -321,9 +321,9 @@
  },
  "ME": {
   "region": "ME",
-  "n": 17,
+  "n": 14,
   "countries": 1,
-  "avg_imp": 2.588235294117647,
+  "avg_imp": 2.642857142857143,
   "top_events": [
    {
     "event_id": 3668,
@@ -395,11 +395,86 @@
    }
   ]
  },
+ "SA": {
+  "region": "SA",
+  "n": 13,
+  "countries": 1,
+  "avg_imp": 2.6153846153846154,
+  "top_events": [
+   {
+    "event_id": 3675,
+    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU",
+     "IR"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3676,
+    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3677,
+    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3679,
+    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 3690,
+    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3691,
+    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
  "OC": {
   "region": "OC",
-  "n": 15,
+  "n": 12,
   "countries": 1,
-  "avg_imp": 2.2666666666666666,
+  "avg_imp": 2.3333333333333335,
   "top_events": [
    {
     "event_id": 2430,
@@ -468,81 +543,6 @@
      "CU",
      "GB",
      "US"
-    ],
-    "category": "politics"
-   }
-  ]
- },
- "SA": {
-  "region": "SA",
-  "n": 14,
-  "countries": 1,
-  "avg_imp": 2.7142857142857144,
-  "top_events": [
-   {
-    "event_id": 3675,
-    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU",
-     "IR"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3676,
-    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3677,
-    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3679,
-    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 3690,
-    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3691,
-    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
     ],
     "category": "politics"
    }
