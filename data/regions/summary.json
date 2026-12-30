@@ -546,11 +546,88 @@
    }
   ]
  },
+ "AF": {
+  "region": "AF",
+  "n": 3,
+  "countries": 1,
+  "avg_imp": 1.3333333333333333,
+  "top_events": [
+   {
+    "event_id": 1845,
+    "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "NG"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1843,
+    "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "NE",
+     "NG"
+    ],
+    "category": "society"
+   },
+   {
+    "event_id": 1833,
+    "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "CU",
+     "US"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1861,
+    "title": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ZA"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 1557,
+    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ZA"
+    ],
+    "category": "diplomacy"
+   },
+   {
+    "event_id": 1562,
+    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "ET",
+     "SD"
+    ],
+    "category": "military"
+   }
+  ]
+ },
  "RC": {
   "region": "RC",
-  "n": 9,
+  "n": 2,
   "countries": 1,
-  "avg_imp": 1.5555555555555556,
+  "avg_imp": 1.0,
   "top_events": [
    {
     "event_id": 1227,
@@ -628,83 +705,6 @@
      "CU",
      "IR",
      "US"
-    ],
-    "category": "military"
-   }
-  ]
- },
- "AF": {
-  "region": "AF",
-  "n": 3,
-  "countries": 1,
-  "avg_imp": 1.3333333333333333,
-  "top_events": [
-   {
-    "event_id": 1845,
-    "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "NG"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1843,
-    "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "NE",
-     "NG"
-    ],
-    "category": "society"
-   },
-   {
-    "event_id": 1833,
-    "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "CU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1861,
-    "title": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ZA"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1557,
-    "title": "Africa: UN Envoy Urges Stronger Protection for Children Caught in Armed Conflict",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ZA"
-    ],
-    "category": "diplomacy"
-   },
-   {
-    "event_id": 1562,
-    "title": "Sudan: Sudan Declares Ethiopia 'Aggressor State', Calls for Emergency UN Meeting",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ET",
-     "SD"
     ],
     "category": "military"
    }
