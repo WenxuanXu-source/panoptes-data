@@ -1,9 +1,9 @@
 {
  "EA": {
   "region": "EA",
-  "n": 162,
+  "n": 137,
   "countries": 3,
-  "avg_imp": 2.1358024691358026,
+  "avg_imp": 2.1313868613138687,
   "top_events": [
    {
     "event_id": 1949,
@@ -121,9 +121,9 @@
  },
  "EU": {
   "region": "EU",
-  "n": 97,
+  "n": 89,
   "countries": 3,
-  "avg_imp": 1.556701030927835,
+  "avg_imp": 1.5168539325842696,
   "top_events": [
    {
     "event_id": 1313,
@@ -228,9 +228,9 @@
  },
  "NA": {
   "region": "NA",
-  "n": 31,
+  "n": 20,
   "countries": 1,
-  "avg_imp": 2.225806451612903,
+  "avg_imp": 2.35,
   "top_events": [
    {
     "event_id": 2058,
@@ -319,86 +319,11 @@
    }
   ]
  },
- "SA": {
-  "region": "SA",
-  "n": 12,
-  "countries": 1,
-  "avg_imp": 2.6666666666666665,
-  "top_events": [
-   {
-    "event_id": 3675,
-    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU",
-     "IR"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3676,
-    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3677,
-    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3679,
-    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 3690,
-    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 3691,
-    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "politics"
-   }
-  ]
- },
  "ME": {
   "region": "ME",
-  "n": 11,
+  "n": 10,
   "countries": 1,
-  "avg_imp": 2.6363636363636362,
+  "avg_imp": 2.7,
   "top_events": [
    {
     "event_id": 3668,
@@ -465,6 +390,81 @@
     "article_count": 1,
     "countries": [
      "IN"
+    ],
+    "category": "politics"
+   }
+  ]
+ },
+ "SA": {
+  "region": "SA",
+  "n": 10,
+  "countries": 1,
+  "avg_imp": 2.5,
+  "top_events": [
+   {
+    "event_id": 3675,
+    "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU",
+     "IR"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3676,
+    "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3677,
+    "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "MY"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3679,
+    "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "military"
+   },
+   {
+    "event_id": 3690,
+    "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IN"
+    ],
+    "category": "politics"
+   },
+   {
+    "event_id": 3691,
+    "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CU"
     ],
     "category": "politics"
    }
@@ -545,83 +545,6 @@
      "US"
     ],
     "category": "politics"
-   }
-  ]
- },
- "AF": {
-  "region": "AF",
-  "n": 2,
-  "countries": 1,
-  "avg_imp": 1.5,
-  "top_events": [
-   {
-    "event_id": 1845,
-    "title": "Nigeria: Ex-ACF Spokesperson Warns Against Moves to Stop Atiku From Contesting 2027 Election",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "NG"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1843,
-    "title": "Nigeria: Police Arrest 18 Suspects Over Kidnapping, Fuel Theft, Other Crimes in Niger",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "NE",
-     "NG"
-    ],
-    "category": "society"
-   },
-   {
-    "event_id": 1833,
-    "title": "Africa: How World Leaders Reacted to U.S. Attack On Cuba",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "CU",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1861,
-    "title": "Africa: Epidemic Threat - WAHO Warns West Africa, Demands Increased Funding for Disease Preparedness",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "ZA"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1827,
-    "title": "Nigeria: African Activists, Intellectuals Kick Against U.S. Attack On Cuba",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU",
-     "NG"
-    ],
-    "category": "society"
-   },
-   {
-    "event_id": 1834,
-    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "SO"
-    ],
-    "category": "environment"
    }
   ]
  }

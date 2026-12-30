@@ -36,13 +36,13 @@
     },
     {
      "source": "自由時報",
-     "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
+     "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
+     "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
      "lang": "zh",
      "verification": "reported"
     }
@@ -346,7 +346,7 @@
     },
     {
      "source": "France 24",
-     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
+     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
      "lang": "en",
      "verification": "reported"
     }
@@ -366,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "title": "Cold war deterrence doesn’t work any more",
      "lang": "en",
      "verification": "reported"
     }
@@ -840,7 +840,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
      "lang": "en",
      "verification": "reported"
     }
@@ -982,7 +982,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "title": "Australia prepares for a lonelier, harsher world",
      "lang": "en",
      "verification": "reported"
     },
@@ -1248,7 +1248,7 @@
    "DE": [
     {
      "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
      "lang": "en",
      "verification": "reported"
     },
@@ -1260,7 +1260,7 @@
     },
     {
      "source": "Deutsche Welle",
-     "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     }
@@ -1528,6 +1528,12 @@
    "KR": [
     {
      "source": "Yonhap News",
+     "title": "Seoul shares open higher despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
      "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
@@ -1537,24 +1543,18 @@
      "title": "(LEAD) Seoul shares open higher despite chip curbs, Cuba strikes",
      "lang": "en",
      "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
     }
    ],
    "TW": [
     {
      "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+     "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "古巴遭美軍空襲後火速逮人 異議人士奎斯塔下落不明",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
     },
@@ -1706,13 +1706,13 @@
     },
     {
      "source": "The Japan Times",
-     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Japan Times",
-     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
      "lang": "en",
      "verification": "reported"
     }
@@ -1726,13 +1726,13 @@
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
      "lang": "en",
      "verification": "reported"
     }
@@ -1746,13 +1746,13 @@
     },
     {
      "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
+     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
      "lang": "zh",
      "verification": "reported"
     }
@@ -1795,17 +1795,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",

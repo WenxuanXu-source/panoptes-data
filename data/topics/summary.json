@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 165,
+  "n": 142,
   "top_events": [
    {
     "event_id": 2844,
@@ -73,7 +73,7 @@
  },
  "politics": {
   "topic": "politics",
-  "n": 68,
+  "n": 55,
   "top_events": [
    {
     "event_id": 1313,
@@ -154,7 +154,7 @@
  },
  "military": {
   "topic": "military",
-  "n": 59,
+  "n": 49,
   "top_events": [
    {
     "event_id": 1231,
@@ -222,7 +222,7 @@
  },
  "technology": {
   "topic": "technology",
-  "n": 24,
+  "n": 21,
   "top_events": [
    {
     "event_id": 2209,
@@ -279,7 +279,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 22,
+  "n": 18,
   "top_events": [
    {
     "event_id": 3979,
@@ -333,9 +333,67 @@
    }
   ]
  },
+ "energy": {
+  "topic": "energy",
+  "n": 9,
+  "top_events": [
+   {
+    "event_id": 1243,
+    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 8,
+    "countries": [
+     "CN",
+     "IN",
+     "RU"
+    ]
+   },
+   {
+    "event_id": 2483,
+    "title": "Deadly Nor’easter Impacts Post-Holiday Travel for Millions",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   },
+   {
+    "event_id": 3935,
+    "title": "Nor'easter causes flooding, power outages and major damage",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "US"
+    ]
+   },
+   {
+    "event_id": 4086,
+    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 4333,
+    "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   }
+  ]
+ },
  "economics": {
   "topic": "economics",
-  "n": 12,
+  "n": 9,
   "top_events": [
    {
     "event_id": 1348,
@@ -391,9 +449,65 @@
    }
   ]
  },
+ "finance": {
+  "topic": "finance",
+  "n": 9,
+  "top_events": [
+   {
+    "event_id": 1985,
+    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 2363,
+    "title": "Seoul shares fall over 2 pct on chip export curb woes",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 3928,
+    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 2299,
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 4802,
+    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ]
+   }
+  ]
+ },
  "diplomacy": {
   "topic": "diplomacy",
-  "n": 12,
+  "n": 8,
   "top_events": [
    {
     "event_id": 1220,
@@ -476,123 +590,9 @@
    }
   ]
  },
- "finance": {
-  "topic": "finance",
-  "n": 11,
-  "top_events": [
-   {
-    "event_id": 1985,
-    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 2363,
-    "title": "Seoul shares fall over 2 pct on chip export curb woes",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 3928,
-    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 2299,
-    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 4802,
-    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
-    ]
-   }
-  ]
- },
- "energy": {
-  "topic": "energy",
-  "n": 10,
-  "top_events": [
-   {
-    "event_id": 1243,
-    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 8,
-    "countries": [
-     "CN",
-     "IN",
-     "RU"
-    ]
-   },
-   {
-    "event_id": 2483,
-    "title": "Deadly Nor’easter Impacts Post-Holiday Travel for Millions",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
-   },
-   {
-    "event_id": 3935,
-    "title": "Nor'easter causes flooding, power outages and major damage",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
-   },
-   {
-    "event_id": 4086,
-    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 4333,
-    "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   }
-  ]
- },
  "trade": {
   "topic": "trade",
-  "n": 9,
+  "n": 7,
   "top_events": [
    {
     "event_id": 4806,
@@ -648,7 +648,7 @@
  },
  "environment": {
   "topic": "environment",
-  "n": 7,
+  "n": 6,
   "top_events": [
    {
     "event_id": 3761,
