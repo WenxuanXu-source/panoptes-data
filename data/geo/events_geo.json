@@ -1173,6 +1173,21 @@
   "approx": true
  },
  {
+  "event_id": 1531,
+  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "IQ",
+   "IR"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 34.5,
+  "lon": 47.9,
+  "approx": true
+ },
+ {
   "event_id": 1518,
   "title": "U.S. Democrats, some Republicans warn against Trump attack on Cuba",
   "importance": 4,
@@ -1227,21 +1242,6 @@
   "article_count": 1,
   "lat": 37.6,
   "lon": 127.0,
-  "approx": true
- },
- {
-  "event_id": 1531,
-  "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IQ",
-   "IR"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 34.5,
-  "lon": 47.9,
   "approx": true
  }
 ]
