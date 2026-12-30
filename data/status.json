@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:11:47.415390+00:00",
+ "generated_at": "2026-12-30T02:39:43.036983+00:00",
  "system": "PANOPTES Core",
  "row_counts": {
   "articles": 4170,
@@ -11,9 +11,9 @@
   "sources": 110,
   "knowledge_entities": 151,
   "knowledge_edges": 538,
-  "integration_events": 164,
+  "integration_events": 165,
   "integration_dossiers": 24,
-  "market_signals": 28
+  "market_signals": 29
  },
  "data_sources": {
   "abc_au_world": {
@@ -106,11 +106,11 @@
   },
   "gdelt": {
    "status": "degraded",
-   "checked_at": "2026-12-30T10:10:45.032798+08:00"
+   "checked_at": "2026-12-30T10:39:42.876538+08:00"
   },
   "gdelt_topics": {
    "status": "degraded",
-   "checked_at": "2026-12-30T10:10:45.049197+08:00"
+   "checked_at": "2026-12-30T10:39:42.878984+08:00"
   },
   "guardian": {
    "status": "error",
@@ -308,49 +308,49 @@
    "finished_at": null
   },
   {
-   "kind": "forecast.cycle",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:11:47.411570+08:00"
-  },
-  {
-   "kind": "integration.pull_argus",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:11:47.386035+08:00"
+   "kind": "process.events",
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "intel.alerts",
    "status": "ok",
-   "finished_at": "2026-12-30T10:11:30.867800+08:00"
-  },
-  {
-   "kind": "process.events",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:11:30.860578+08:00"
+   "finished_at": "2026-12-30T10:39:42.942416+08:00"
   },
   {
    "kind": "collect.rss",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:11:26.067961+08:00"
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "collect.gdelt_topics",
    "status": "ok",
-   "finished_at": "2026-12-30T10:10:45.054431+08:00"
+   "finished_at": "2026-12-30T10:39:42.911656+08:00"
   },
   {
    "kind": "collect.gdelt_core",
    "status": "ok",
-   "finished_at": "2026-12-30T10:10:45.042398+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "ok",
-   "finished_at": "2026-12-30T10:01:41.859553+08:00"
+   "finished_at": "2026-12-30T10:39:42.913063+08:00"
   },
   {
    "kind": "intel.alerts",
    "status": "ok",
-   "finished_at": "2026-12-30T10:01:32.204484+08:00"
+   "finished_at": "2026-12-30T10:24:42.934205+08:00"
+  },
+  {
+   "kind": "process.events",
+   "status": "ok",
+   "finished_at": "2026-12-30T10:24:47.369041+08:00"
+  },
+  {
+   "kind": "collect.gdelt_core",
+   "status": "ok",
+   "finished_at": "2026-12-30T10:24:42.860183+08:00"
+  },
+  {
+   "kind": "intel.event_analysis",
+   "status": "ok",
+   "finished_at": "2026-12-30T10:11:56.785745+08:00"
   }
  ]
 }
