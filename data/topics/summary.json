@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 90,
+  "n": 68,
   "top_events": [
    {
     "event_id": 2844,
@@ -71,77 +71,9 @@
    }
   ]
  },
- "military": {
-  "topic": "military",
-  "n": 24,
-  "top_events": [
-   {
-    "event_id": 1231,
-    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 13,
-    "countries": [
-     "IQ",
-     "RU",
-     "UA"
-    ]
-   },
-   {
-    "event_id": 2058,
-    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 20,
-    "countries": [
-     "CU",
-     "US"
-    ]
-   },
-   {
-    "event_id": 2055,
-    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "CU",
-     "GB",
-     "MD",
-     "PL",
-     "RU",
-     "UA",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "AU",
-     "CN",
-     "TW",
-     "US"
-    ]
-   },
-   {
-    "event_id": 4792,
-    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "UA"
-    ]
-   }
-  ]
- },
  "politics": {
   "topic": "politics",
-  "n": 23,
+  "n": 14,
   "top_events": [
    {
     "event_id": 1313,
@@ -222,7 +154,7 @@
  },
  "science": {
   "topic": "science",
-  "n": 14,
+  "n": 12,
   "top_events": [
    {
     "event_id": 3979,
@@ -276,9 +208,77 @@
    }
   ]
  },
+ "military": {
+  "topic": "military",
+  "n": 11,
+  "top_events": [
+   {
+    "event_id": 1231,
+    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 13,
+    "countries": [
+     "IQ",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 2058,
+    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 20,
+    "countries": [
+     "CU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 2055,
+    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "CU",
+     "GB",
+     "MD",
+     "PL",
+     "RU",
+     "UA",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ]
+   },
+   {
+    "event_id": 4792,
+    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ]
+   }
+  ]
+ },
  "technology": {
   "topic": "technology",
-  "n": 11,
+  "n": 9,
   "top_events": [
    {
     "event_id": 2209,
@@ -385,149 +385,6 @@
     "article_count": 1,
     "countries": [
      "AU"
-    ]
-   }
-  ]
- },
- "energy": {
-  "topic": "energy",
-  "n": 4,
-  "top_events": [
-   {
-    "event_id": 1243,
-    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 8,
-    "countries": [
-     "CN",
-     "IN",
-     "RU"
-    ]
-   },
-   {
-    "event_id": 2483,
-    "title": "Deadly Nor’easter Impacts Post-Holiday Travel for Millions",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
-   },
-   {
-    "event_id": 3935,
-    "title": "Nor'easter causes flooding, power outages and major damage",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
-   },
-   {
-    "event_id": 4086,
-    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 4333,
-    "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   }
-  ]
- },
- "diplomacy": {
-  "topic": "diplomacy",
-  "n": 4,
-  "top_events": [
-   {
-    "event_id": 1220,
-    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "RU",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1949,
-    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 70,
-    "countries": [
-     "BY",
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KH",
-     "KP",
-     "KR",
-     "LA",
-     "MX",
-     "MY",
-     "PH",
-     "PK",
-     "RU",
-     "TW",
-     "UA",
-     "US",
-     "VE",
-     "VN"
-    ]
-   },
-   {
-    "event_id": 2377,
-    "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 1989,
-    "title": "War in Gaza death toll reaches 75,000: Health Ministry",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IL"
-    ]
-   },
-   {
-    "event_id": 1819,
-    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "CD",
-     "ET",
-     "NG",
-     "SD"
     ]
    }
   ]
@@ -649,23 +506,25 @@
    }
   ]
  },
- "environment": {
-  "topic": "environment",
+ "energy": {
+  "topic": "energy",
   "n": 2,
   "top_events": [
    {
-    "event_id": 3761,
-    "title": "DRC: Kinshasa floods leave at least 115 dead",
-    "importance": 3,
-    "status": "stale",
-    "article_count": 1,
+    "event_id": 1243,
+    "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 8,
     "countries": [
-     "CD"
+     "CN",
+     "IN",
+     "RU"
     ]
    },
    {
-    "event_id": 4524,
-    "title": "15 <em>Atlantic</em> Stories You Might Have Missed",
+    "event_id": 2483,
+    "title": "Deadly Nor’easter Impacts Post-Holiday Travel for Millions",
     "importance": 3,
     "status": "developing",
     "article_count": 1,
@@ -674,8 +533,8 @@
     ]
    },
    {
-    "event_id": 4711,
-    "title": "Nor'easter leaves several dead, while West braces for a cascade of storms",
+    "event_id": 3935,
+    "title": "Nor'easter causes flooding, power outages and major damage",
     "importance": 3,
     "status": "developing",
     "article_count": 1,
@@ -684,23 +543,108 @@
     ]
    },
    {
-    "event_id": 2194,
-    "title": "Heat: It’s Enough to Make Your Overheated Head Spin",
+    "event_id": 4086,
+    "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
     "importance": 3,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "DE"
-    ]
-   },
-   {
-    "event_id": 1834,
-    "title": "Somalia: EU and WFP Pre-Position Boats in Somalia to Strengthen Flood Preparedness and Humanitarian Access",
-    "importance": 2,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "SO"
+     "GB"
+    ]
+   },
+   {
+    "event_id": 4333,
+    "title": "Three killed as nor’easter hits US east coast while powerful storms target west",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   }
+  ]
+ },
+ "diplomacy": {
+  "topic": "diplomacy",
+  "n": 2,
+  "top_events": [
+   {
+    "event_id": 1220,
+    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 10,
+    "countries": [
+     "CN",
+     "CU",
+     "HK",
+     "RU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1949,
+    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 70,
+    "countries": [
+     "BY",
+     "CN",
+     "CU",
+     "FR",
+     "GB",
+     "IL",
+     "IN",
+     "IR",
+     "JP",
+     "KH",
+     "KP",
+     "KR",
+     "LA",
+     "MX",
+     "MY",
+     "PH",
+     "PK",
+     "RU",
+     "TW",
+     "UA",
+     "US",
+     "VE",
+     "VN"
+    ]
+   },
+   {
+    "event_id": 2377,
+    "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 1989,
+    "title": "War in Gaza death toll reaches 75,000: Health Ministry",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "IL"
+    ]
+   },
+   {
+    "event_id": 1819,
+    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "CD",
+     "ET",
+     "NG",
+     "SD"
     ]
    }
   ]
