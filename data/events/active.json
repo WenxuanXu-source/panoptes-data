@@ -927,43 +927,6 @@
   }
  },
  {
-  "event_id": 4804,
-  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
-  "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T09:49:00+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "JP"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
-    "fact": "Even as policy challenges mount, the Fed is retreating from transparency",
-    "lang": "en",
-    "source": "The Japan Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "JP": 1
-  }
- },
- {
   "event_id": 4792,
   "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
   "description": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe（來源：Zeit Online (Politik)，原文語言：de）",
@@ -998,6 +961,43 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
+  }
+ },
+ {
+  "event_id": 4804,
+  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+  "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T09:49:00+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "JP"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
+    "fact": "Even as policy challenges mount, the Fed is retreating from transparency",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "JP": 1
   }
  },
  {
@@ -1195,6 +1195,80 @@
   }
  },
  {
+  "event_id": 4719,
+  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T08:47:00+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "JP": 1
+  }
+ },
+ {
+  "event_id": 4705,
+  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-30T08:39:51+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
+    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
   "event_id": 1978,
   "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
   "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
@@ -1237,51 +1311,15 @@
   }
  },
  {
-  "event_id": 4705,
-  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
-  "started_at": "2026-12-30T08:39:51+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
+  "event_id": 4633,
+  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T08:00:00+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "ME",
   "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
-    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-    "lang": "en",
-    "source": "Yonhap News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
-  }
- },
- {
-  "event_id": 4709,
-  "title": "U.S. lawmakers warn Trump against military action in Cuba",
-  "description": "U.S. lawmakers warn Trump against military action in Cuba（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-28T08:11:00+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
+   "IR",
+   "YE"
   ],
   "organizations": [],
   "individuals": [],
@@ -1290,10 +1328,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-    "fact": "U.S. lawmakers warn Trump against military action in Cuba",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
     "lang": "en",
-    "source": "CBS News",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1307,44 +1345,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 4719,
-  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T08:47:00+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
-    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-    "lang": "en",
-    "source": "The Japan Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "JP": 1
+   "QA": 1
   }
  },
  {
