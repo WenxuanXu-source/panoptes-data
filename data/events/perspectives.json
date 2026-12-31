@@ -36,13 +36,13 @@
     },
     {
      "source": "自由時報",
-     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
+     "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "「台灣坊主」現蹤了！雙低壓恐合體成大型溫帶氣旋 元旦台灣急凍",
+     "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
      "lang": "zh",
      "verification": "reported"
     }
@@ -346,7 +346,7 @@
     },
     {
      "source": "France 24",
-     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "title": "Live: China warns US strikes on Cuba could 'undermine' peace in Latin America",
      "lang": "en",
      "verification": "reported"
     }
@@ -366,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "A UN vote on Palestine underlines America’s weakening clout",
+     "title": "America risks a nuclear-arms race with China",
      "lang": "en",
      "verification": "reported"
     }
@@ -552,7 +552,7 @@
     },
     {
      "source": "自由時報",
-     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
      "lang": "zh",
      "verification": "reported"
     }
@@ -619,17 +619,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "NCT Wish caps breakout year with sold-out Gocheok Dome shows",
+    "title": "K-pop acts join New Year's countdown shows around world",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/nct-wish-caps-breakout-year-with-sold-out-gocheok-dome-shows?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "K-pop acts join New Year's countdown shows around world",
+    "title": "NCT Wish caps breakout year with sold-out Gocheok Dome shows",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/nct-wish-caps-breakout-year-with-sold-out-gocheok-dome-shows?utm_source=rss"
    },
    {
     "t": "2026-12-30T08:05:24+08:00",
@@ -840,7 +840,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
      "lang": "en",
      "verification": "reported"
     }
@@ -982,7 +982,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "title": "Taking Taiwan’s democracy hostage",
      "lang": "en",
      "verification": "reported"
     },
@@ -1234,24 +1234,18 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
+     "title": "The Ukraine war is intensifying, expanding and stuck",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Economist (International)",
-     "title": "The Ukraine war is intensifying, expanding and stuck",
+     "title": "Putin’s war in Ukraine may cost him control of the south Caucasus",
      "lang": "en",
      "verification": "reported"
     }
    ],
    "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
-     "lang": "en",
-     "verification": "reported"
-    },
     {
      "source": "Deutsche Welle",
      "title": "Georgia's surrogacy industry is booming but at what cost?",
@@ -1261,6 +1255,12 @@
     {
      "source": "Deutsche Welle",
      "title": "Ukraine: Zelenskyy warns of large Russian strikes before New Year",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Deutsche Welle",
+     "title": "Russians snap up new homes built on Ukraine 'graveyard'",
      "lang": "en",
      "verification": "reported"
     }
@@ -1528,6 +1528,12 @@
    "KR": [
     {
      "source": "Yonhap News",
+     "title": "(URGENT) Seoul shares rebound nearly 2 pct despite chip curbs, Cuba strikes",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
      "title": "S. Korea issues travel alert for all of Cuba amid U.S. strike",
      "lang": "en",
      "verification": "reported"
@@ -1537,24 +1543,18 @@
      "title": "U.S. strike on Cuba expected to have limited impact on S. Korean companies: gov't",
      "lang": "en",
      "verification": "reported"
-    },
-    {
-     "source": "Yonhap News",
-     "title": "(URGENT) Seoul shares open higher despite chip curbs, Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
     }
    ],
    "TW": [
     {
      "source": "自由時報",
-     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
+     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "分析指古巴無人機性能有限 專家質疑川普誇大威脅",
+     "title": "美軍空襲古巴哈瓦那港　衛星影像曝至少兩棟建築物被毀",
      "lang": "zh",
      "verification": "reported"
     },
@@ -1651,6 +1651,14 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
+    "title": "Cuba strikes will deepen N. Korea's distrust of US: ex-NK diplomat",
+    "verification": "reported",
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/cuba-strikes-will-deepen-n-koreas-distrust-of-us-ex-nk-diplomat?utm_source=rss"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
     "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
     "verification": "reported",
     "url": "https://www.koreatimes.co.kr/world/20261229/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana?utm_source=rss"
@@ -1662,14 +1670,6 @@
     "title": "Seoul's tougher antitrust push risks tit-for-tat with Washington",
     "verification": "reported",
     "url": "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington?utm_source=rss"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
-    "source": "The Korea Times",
-    "country": "KR",
-    "title": "Cuba strikes will deepen N. Korea's distrust of US: ex-NK diplomat",
-    "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/cuba-strikes-will-deepen-n-koreas-distrust-of-us-ex-nk-diplomat?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -1706,13 +1706,13 @@
     },
     {
      "source": "The Japan Times",
-     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
+     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Japan Times",
-     "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+     "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
      "lang": "en",
      "verification": "reported"
     }
@@ -1720,7 +1720,7 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
      "lang": "en",
      "verification": "reported"
     },
@@ -1732,7 +1732,7 @@
     },
     {
      "source": "The Korea Times",
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+     "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
      "lang": "en",
      "verification": "reported"
     }
@@ -1752,7 +1752,7 @@
     },
     {
      "source": "自由時報",
-     "title": "警耶誕節找上門！香港遭中共通緝議員問明來意  直說感謝",
+     "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
      "lang": "zh",
      "verification": "reported"
     }
@@ -1787,9 +1787,9 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
+    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -1803,9 +1803,9 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "title": "US strikes on Cuba unlikely to shift N. Korea's strategy: experts",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-on-cuba-unlikely-to-shift-n-koreas-strategy-experts?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",

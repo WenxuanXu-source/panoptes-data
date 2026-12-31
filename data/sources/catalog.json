@@ -117,7 +117,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.968941+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -132,7 +132,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.950392+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -147,7 +147,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.960298+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -162,7 +162,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.943773+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -192,7 +192,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 84,
+   "consecutive_failures": 85,
    "notes": "RSS 穩定"
   },
   {
@@ -207,7 +207,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:54.140939+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -222,7 +222,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.981303+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -237,7 +237,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.032764+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -297,7 +297,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.330942+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -312,7 +312,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T09:32:02.660986+08:00",
-   "consecutive_failures": 49,
+   "consecutive_failures": 50,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -327,7 +327,7 @@
    "reliability": 5,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.338582+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -342,7 +342,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.232074+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -357,7 +357,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.831562+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -387,7 +387,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.466831+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -417,7 +417,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.441893+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -432,7 +432,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:52.053864+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -447,7 +447,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:52.062412+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -462,7 +462,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.846185+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -492,7 +492,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 73,
+   "consecutive_failures": 74,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -507,7 +507,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.913078+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -522,7 +522,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.484399+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -537,7 +537,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:53.143140+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -582,7 +582,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:54.038468+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -597,7 +597,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.075367+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -612,7 +612,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.473618+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -627,7 +627,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.939655+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -657,7 +657,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.453973+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -672,7 +672,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.520194+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -702,7 +702,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.277104+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -717,7 +717,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.541013+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -747,7 +747,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 72,
+   "consecutive_failures": 73,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -762,7 +762,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 73,
+   "consecutive_failures": 74,
    "notes": "直連已驗證 2026-12-29；經代理回 403"
   },
   {
@@ -777,7 +777,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T09:32:06.049855+08:00",
-   "consecutive_failures": 49,
+   "consecutive_failures": 50,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -792,7 +792,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.287081+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -867,7 +867,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.056604+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -882,7 +882,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.516370+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -897,7 +897,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.811837+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -912,7 +912,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.806545+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -942,7 +942,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:54.150091+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -957,7 +957,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:54.674546+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -972,7 +972,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 84,
+   "consecutive_failures": 85,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -987,7 +987,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.981186+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29（直連）"
   },
   {
@@ -1002,7 +1002,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:01.026367+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定"
   },
   {
@@ -1032,7 +1032,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.919369+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1047,7 +1047,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.601296+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -1062,7 +1062,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:54.012242+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1077,7 +1077,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 84,
+   "consecutive_failures": 85,
    "notes": "WordPress feed"
   },
   {
@@ -1107,7 +1107,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:54.104696+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1122,7 +1122,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.320382+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1137,7 +1137,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 73,
+   "consecutive_failures": 74,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1152,7 +1152,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.266025+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1167,7 +1167,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.092579+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1182,7 +1182,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.896573+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1197,7 +1197,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:02:00.317406+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1212,7 +1212,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 84,
+   "consecutive_failures": 85,
    "notes": "WordPress feed"
   },
   {
@@ -1227,7 +1227,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": null,
-   "consecutive_failures": 84,
+   "consecutive_failures": 85,
    "notes": "RSS 穩定（部落格聚合）"
   },
   {
@@ -1257,7 +1257,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:34.565330+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證；GDELT 兜底"
   },
   {
@@ -1272,7 +1272,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:49.563936+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1287,7 +1287,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.934530+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1302,7 +1302,7 @@
    "reliability": 4,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.927126+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1317,7 +1317,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.663497+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 穩定性未驗證"
   },
   {
@@ -1347,7 +1347,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.907771+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1362,7 +1362,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:52.072786+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29；小報，僅作觀點廣度"
   },
   {
@@ -1452,7 +1452,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.923067+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1482,7 +1482,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:51.014431+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1542,7 +1542,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:54.114464+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1602,7 +1602,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:52.133803+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
@@ -1617,7 +1617,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-29T22:26:57.211935+08:00",
-   "consecutive_failures": 72,
+   "consecutive_failures": 73,
    "notes": "官方通訊社；RSS 穩定性未驗證"
   },
   {
@@ -1632,7 +1632,7 @@
    "reliability": 3,
    "enabled": true,
    "last_collected_at": "2026-12-30T10:01:50.869707+08:00",
-   "consecutive_failures": 48,
+   "consecutive_failures": 49,
    "notes": "RSS 已驗證 2026-12-29"
   },
   {
