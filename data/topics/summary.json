@@ -1,7 +1,7 @@
 {
  "society": {
   "topic": "society",
-  "n": 68,
+  "n": 30,
   "top_events": [
    {
     "event_id": 2844,
@@ -71,9 +71,77 @@
    }
   ]
  },
+ "military": {
+  "topic": "military",
+  "n": 7,
+  "top_events": [
+   {
+    "event_id": 1231,
+    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 13,
+    "countries": [
+     "IQ",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 2058,
+    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 20,
+    "countries": [
+     "CU",
+     "US"
+    ]
+   },
+   {
+    "event_id": 2055,
+    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "CU",
+     "GB",
+     "MD",
+     "PL",
+     "RU",
+     "UA",
+     "US"
+    ]
+   },
+   {
+    "event_id": 1679,
+    "title": "SARS outbreak contained worldwide",
+    "importance": 5,
+    "status": "developing",
+    "article_count": 11,
+    "countries": [
+     "AU",
+     "CN",
+     "TW",
+     "US"
+    ]
+   },
+   {
+    "event_id": 4792,
+    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+    "importance": 4,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "UA"
+    ]
+   }
+  ]
+ },
  "politics": {
   "topic": "politics",
-  "n": 14,
+  "n": 7,
   "top_events": [
    {
     "event_id": 1313,
@@ -152,133 +220,9 @@
    }
   ]
  },
- "science": {
-  "topic": "science",
-  "n": 12,
-  "top_events": [
-   {
-    "event_id": 3979,
-    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MM"
-    ]
-   },
-   {
-    "event_id": 4167,
-    "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 4599,
-    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
-   },
-   {
-    "event_id": 4257,
-    "title": "This popular space-saving walking pad is 60% off",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "US"
-    ]
-   },
-   {
-    "event_id": 1852,
-    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CA"
-    ]
-   }
-  ]
- },
- "military": {
-  "topic": "military",
-  "n": 11,
-  "top_events": [
-   {
-    "event_id": 1231,
-    "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 13,
-    "countries": [
-     "IQ",
-     "RU",
-     "UA"
-    ]
-   },
-   {
-    "event_id": 2058,
-    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 20,
-    "countries": [
-     "CU",
-     "US"
-    ]
-   },
-   {
-    "event_id": 2055,
-    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "CU",
-     "GB",
-     "MD",
-     "PL",
-     "RU",
-     "UA",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1679,
-    "title": "SARS outbreak contained worldwide",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "AU",
-     "CN",
-     "TW",
-     "US"
-    ]
-   },
-   {
-    "event_id": 4792,
-    "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "UA"
-    ]
-   }
-  ]
- },
  "technology": {
   "topic": "technology",
-  "n": 9,
+  "n": 5,
   "top_events": [
    {
     "event_id": 2209,
@@ -333,101 +277,33 @@
    }
   ]
  },
- "finance": {
-  "topic": "finance",
+ "science": {
+  "topic": "science",
   "n": 5,
   "top_events": [
    {
-    "event_id": 1985,
-    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 2363,
-    "title": "Seoul shares fall over 2 pct on chip export curb woes",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 3,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 3928,
-    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 2299,
-    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "GB"
-    ]
-   },
-   {
-    "event_id": 4802,
-    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
-    "importance": 2,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AU"
-    ]
-   }
-  ]
- },
- "economics": {
-  "topic": "economics",
-  "n": 3,
-  "top_events": [
-   {
-    "event_id": 1348,
-    "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "event_id": 3979,
+    "title": "The Earth didn’t just crack, it curved. And it was caught on camera",
     "importance": 4,
     "status": "developing",
-    "article_count": 6,
+    "article_count": 1,
     "countries": [
-     "FI",
-     "RU",
-     "UA"
+     "MM"
     ]
    },
    {
-    "event_id": 3670,
-    "title": "From wildfires to floods: The growing cost of the climate crisis",
-    "importance": 3,
-    "status": "developing",
+    "event_id": 4167,
+    "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
+    "importance": 4,
+    "status": "stale",
     "article_count": 1,
     "countries": [
      "GB"
     ]
    },
    {
-    "event_id": 1986,
-    "title": "Regional GDP up 4.4% in 2025 on gains in manufacturing, services",
-    "importance": 3,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "KR"
-    ]
-   },
-   {
-    "event_id": 2039,
-    "title": "Is $20,000 in credit card debt enough to consider bankruptcy?",
+    "event_id": 4599,
+    "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
     "importance": 3,
     "status": "developing",
     "article_count": 1,
@@ -436,13 +312,23 @@
     ]
    },
    {
-    "event_id": 4060,
-    "title": "Economy to grow 13.62%, Academia Sinica forecasts",
-    "importance": 3,
+    "event_id": 4257,
+    "title": "This popular space-saving walking pad is 60% off",
+    "importance": 2,
     "status": "developing",
-    "article_count": 2,
+    "article_count": 1,
     "countries": [
-     "TW"
+     "US"
+    ]
+   },
+   {
+    "event_id": 1852,
+    "title": "Two astronauts complete third spacewalk to fix broken ISS pump",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "CA"
     ]
    }
   ]
@@ -506,9 +392,65 @@
    }
   ]
  },
+ "finance": {
+  "topic": "finance",
+  "n": 2,
+  "top_events": [
+   {
+    "event_id": 1985,
+    "title": "Banks&apos; household mortgage lending rates fall for 1st time in 7 months in Nov.",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 2363,
+    "title": "Seoul shares fall over 2 pct on chip export curb woes",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 3,
+    "countries": [
+     "KR"
+    ]
+   },
+   {
+    "event_id": 3928,
+    "title": "‘Those jobs and services are never coming back’: fury in Nottingham over city bankruptcy that never happened",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 2299,
+    "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 4802,
+    "title": "Prosecutor casts doubts on Elizabeth Holmes's fraud appeal",
+    "importance": 2,
+    "status": "developing",
+    "article_count": 1,
+    "countries": [
+     "AU"
+    ]
+   }
+  ]
+ },
  "energy": {
   "topic": "energy",
-  "n": 2,
+  "n": 1,
   "top_events": [
    {
     "event_id": 1243,
@@ -564,94 +506,67 @@
    }
   ]
  },
- "diplomacy": {
-  "topic": "diplomacy",
-  "n": 2,
+ "economics": {
+  "topic": "economics",
+  "n": 1,
   "top_events": [
    {
-    "event_id": 1220,
-    "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 10,
-    "countries": [
-     "CN",
-     "CU",
-     "HK",
-     "RU",
-     "US"
-    ]
-   },
-   {
-    "event_id": 1949,
-    "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 70,
-    "countries": [
-     "BY",
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "IL",
-     "IN",
-     "IR",
-     "JP",
-     "KH",
-     "KP",
-     "KR",
-     "LA",
-     "MX",
-     "MY",
-     "PH",
-     "PK",
-     "RU",
-     "TW",
-     "UA",
-     "US",
-     "VE",
-     "VN"
-    ]
-   },
-   {
-    "event_id": 2377,
-    "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
+    "event_id": 1348,
+    "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "importance": 4,
     "status": "developing",
+    "article_count": 6,
+    "countries": [
+     "FI",
+     "RU",
+     "UA"
+    ]
+   },
+   {
+    "event_id": 3670,
+    "title": "From wildfires to floods: The growing cost of the climate crisis",
+    "importance": 3,
+    "status": "developing",
     "article_count": 1,
+    "countries": [
+     "GB"
+    ]
+   },
+   {
+    "event_id": 1986,
+    "title": "Regional GDP up 4.4% in 2025 on gains in manufacturing, services",
+    "importance": 3,
+    "status": "developing",
+    "article_count": 2,
     "countries": [
      "KR"
     ]
    },
    {
-    "event_id": 1989,
-    "title": "War in Gaza death toll reaches 75,000: Health Ministry",
-    "importance": 4,
+    "event_id": 2039,
+    "title": "Is $20,000 in credit card debt enough to consider bankruptcy?",
+    "importance": 3,
     "status": "developing",
     "article_count": 1,
     "countries": [
-     "IL"
+     "US"
     ]
    },
    {
-    "event_id": 1819,
-    "title": "Sudan hits out at Ethiopia over RSF cross-border attacks",
-    "importance": 4,
+    "event_id": 4060,
+    "title": "Economy to grow 13.62%, Academia Sinica forecasts",
+    "importance": 3,
     "status": "developing",
-    "article_count": 3,
+    "article_count": 2,
     "countries": [
-     "CD",
-     "ET",
-     "NG",
-     "SD"
+     "TW"
     ]
    }
   ]
  },
  "trade": {
   "topic": "trade",
-  "n": 2,
+  "n": 1,
   "top_events": [
    {
     "event_id": 4806,

@@ -1,9 +1,9 @@
 {
  "EA": {
   "region": "EA",
-  "n": 76,
+  "n": 45,
   "countries": 3,
-  "avg_imp": 2.0921052631578947,
+  "avg_imp": 2.0444444444444443,
   "top_events": [
    {
     "event_id": 1949,
@@ -121,9 +121,9 @@
  },
  "EU": {
   "region": "EU",
-  "n": 28,
+  "n": 9,
   "countries": 3,
-  "avg_imp": 1.6428571428571428,
+  "avg_imp": 2.0,
   "top_events": [
    {
     "event_id": 1313,
@@ -228,9 +228,9 @@
  },
  "OC": {
   "region": "OC",
-  "n": 4,
+  "n": 1,
   "countries": 1,
-  "avg_imp": 2.25,
+  "avg_imp": 2.0,
   "top_events": [
    {
     "event_id": 2430,
@@ -304,180 +304,11 @@
    }
   ]
  },
- "NA": {
-  "region": "NA",
-  "n": 3,
-  "countries": 1,
-  "avg_imp": 1.3333333333333333,
-  "top_events": [
-   {
-    "event_id": 2058,
-    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 20,
-    "countries": [
-     "CU",
-     "US"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2055,
-    "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 11,
-    "countries": [
-     "CU",
-     "GB",
-     "MD",
-     "PL",
-     "RU",
-     "UA",
-     "US"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2456,
-    "title": "Unclear What Comes Next For Cuba’s Leaders",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 9,
-    "countries": [
-     "CU",
-     "US",
-     "VE"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 2092,
-    "title": "Trump says Fed a bigger enemy to US than China, Russia",
-    "importance": 5,
-    "status": "developing",
-    "article_count": 26,
-    "countries": [
-     "BY",
-     "CN",
-     "CU",
-     "FR",
-     "GB",
-     "HK",
-     "IR",
-     "RU",
-     "TW",
-     "UA",
-     "US"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 1850,
-    "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "AF"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2477,
-    "title": "Warm Weather Disrupt Peru’s Potato Harvests, Forcing Restaurants to Ration",
-    "importance": 4,
-    "status": "stale",
-    "article_count": 1,
-    "countries": [
-     "PE"
-    ],
-    "category": "military"
-   }
-  ]
- },
- "ME": {
-  "region": "ME",
-  "n": 2,
-  "countries": 1,
-  "avg_imp": 2.0,
-  "top_events": [
-   {
-    "event_id": 3668,
-    "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CU"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2335,
-    "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "MY"
-    ],
-    "category": "politics"
-   },
-   {
-    "event_id": 2337,
-    "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "QA"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2340,
-    "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 2,
-    "countries": [
-     "CU",
-     "IR"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2346,
-    "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "CN",
-     "TW"
-    ],
-    "category": "military"
-   },
-   {
-    "event_id": 2349,
-    "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
-    "importance": 4,
-    "status": "developing",
-    "article_count": 1,
-    "countries": [
-     "IN"
-    ],
-    "category": "politics"
-   }
-  ]
- },
  "SA": {
   "region": "SA",
-  "n": 2,
+  "n": 1,
   "countries": 1,
-  "avg_imp": 2.5,
+  "avg_imp": 3.0,
   "top_events": [
    {
     "event_id": 3675,
