@@ -1145,6 +1145,20 @@
   "approx": true
  },
  {
+  "event_id": 4361,
+  "title": "Inside a new defense startup as U.S. engages in its own arms race",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
   "event_id": 1624,
   "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
   "importance": 4,
@@ -1226,20 +1240,6 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 2317,
-  "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": -35.3,
-  "lon": 149.1,
   "approx": true
  }
 ]

@@ -487,6 +487,43 @@
   }
  },
  {
+  "event_id": 4719,
+  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T08:47:00+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "JP": 1
+  }
+ },
+ {
   "event_id": 1978,
   "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
   "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
@@ -566,26 +603,26 @@
   }
  },
  {
-  "event_id": 4719,
-  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T08:47:00+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
+  "event_id": 4632,
+  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T08:05:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EU",
   "countries": [
-   "CN"
+   "US"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
-    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
     "lang": "en",
-    "source": "The Japan Times",
+    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -599,7 +636,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "JP": 1
+   "GB": 1
   }
  },
  {
@@ -640,26 +677,26 @@
   }
  },
  {
-  "event_id": 4632,
-  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T08:05:50+08:00",
+  "event_id": 4644,
+  "title": "U.S. flu cases on the rise amid holiday gatherings",
+  "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:23:21+08:00",
   "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "EU",
+  "region": "NA",
   "countries": [
    "US"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
+    "fact": "U.S. flu cases on the rise amid holiday gatherings",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "CBS News",
     "status": "reported"
    }
   ],
@@ -673,7 +710,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "US": 1
   }
  },
  {
@@ -712,43 +749,6 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
-  }
- },
- {
-  "event_id": 4644,
-  "title": "U.S. flu cases on the rise amid holiday gatherings",
-  "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:23:21+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
-    "fact": "U.S. flu cases on the rise amid holiday gatherings",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
   }
  },
  {
@@ -791,6 +791,43 @@
   }
  },
  {
+  "event_id": 4623,
+  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T07:00:57+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
+    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+    "lang": "fr",
+    "source": "RFI (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
   "event_id": 1348,
   "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
   "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
@@ -827,43 +864,6 @@
   "article_count": 6,
   "source_countries": {
    "QA": 6
-  }
- },
- {
-  "event_id": 4623,
-  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T07:00:57+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
-    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
   }
  },
  {
@@ -908,43 +908,6 @@
   }
  },
  {
-  "event_id": 4557,
-  "title": "Sophisticated hacking tool found on Grazia website",
-  "description": "Sophisticated hacking tool found on Grazia website（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T06:33:11+08:00",
-  "updated_at": "2026-12-30T07:16:32.152910+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "diplomacy",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
-    "fact": "Sophisticated hacking tool found on Grazia website",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "AU": 1
-  }
- },
- {
   "event_id": 4541,
   "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
   "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
@@ -982,26 +945,26 @@
   }
  },
  {
-  "event_id": 4505,
-  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T05:44:57+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "ME",
+  "event_id": 4557,
+  "title": "Sophisticated hacking tool found on Grazia website",
+  "description": "Sophisticated hacking tool found on Grazia website（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T06:33:11+08:00",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "region": "OC",
   "countries": [
-   "CU"
+   "AU"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "diplomacy",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
+    "fact": "Sophisticated hacking tool found on Grazia website",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "ABC News (Australia, World)",
     "status": "reported"
    }
   ],
@@ -1015,7 +978,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "QA": 1
+   "AU": 1
   }
  },
  {
@@ -1053,6 +1016,43 @@
   "article_count": 1,
   "source_countries": {
    "GB": 1
+  }
+ },
+ {
+  "event_id": 4505,
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:44:57+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
   }
  },
  {
@@ -1167,43 +1167,6 @@
   }
  },
  {
-  "event_id": 4443,
-  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T04:38:08+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
-    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-    "lang": "fr",
-    "source": "Le Monde",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
   "event_id": 4433,
   "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
   "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
@@ -1224,6 +1187,43 @@
     "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
     "lang": "fr",
     "source": "France 24 (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
+  "event_id": 4443,
+  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-30T04:38:08+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+    "lang": "fr",
+    "source": "Le Monde",
     "status": "reported"
    }
   ],
