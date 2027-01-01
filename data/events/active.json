@@ -258,60 +258,6 @@
   }
  },
  {
-  "event_id": 1366,
-  "title": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-  "description": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-29T00:27:24+08:00",
-  "updated_at": "2026-12-30T01:16:32.169773+08:00",
-  "region": "EU",
-  "countries": [
-   "FI",
-   "PL",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says",
-    "fact": "Putin blames 'technical malfunction' for Russian missile in Finland's airspace, president says",
-    "lang": "en",
-    "source": "France 24",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及俄羅斯飛彈進入芬蘭領空，普京歸咎於技術故障。芬蘭總統表示俄方已致歉。該事件在多個西方國家受到關注，尤其是芬蘭、法國和德國的媒體報導均指出俄方對飛彈進入芬蘭領空的責任。\n\n### ②各方共識：\n俄羅斯飛彈進入芬蘭領空一事，普京歸咎於技術故障並向芬蘭總統致歉。芬蘭總統表示已接受俄方的道歉。多國媒體普遍認同此種立場，認為這是一次意外事件。\n\n### ③各方分歧：\n未發現有其他國家或媒體對此事件的歸因方式提出異議或不同見解。法國與德國的報道均支持普京的說法，但芬蘭和英國的報導則更為質疑，指出飛彈進入領空的可能性。\n\n### ④缺席觀點：\n日本、韓國及台灣地區的媒體未對此事件進行報導，無法得知其立場。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T21:31:32.314354+00:00",
-   "article_count": 11,
-   "source_countries": {
-    "DE": 1,
-    "FR": 3,
-    "GB": 7
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "DE": 1,
-   "FR": 3,
-   "GB": 7
-  }
- },
- {
   "event_id": 4792,
   "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
   "description": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe（來源：Zeit Online (Politik)，原文語言：de）",
@@ -464,48 +410,6 @@
   }
  },
  {
-  "event_id": 4423,
-  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T04:28:13+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "IR",
-   "KR",
-   "US",
-   "VE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
-    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 4,
-  "source_countries": {
-   "IN": 3,
-   "KR": 1
-  }
- },
- {
   "event_id": 4743,
   "title": "BTS’ Jungkook, V hit new Spotify milestones",
   "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
@@ -580,26 +484,30 @@
   }
  },
  {
-  "event_id": 4705,
-  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
-  "started_at": "2026-12-30T08:39:51+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
+  "event_id": 4423,
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T04:28:13+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "SA",
   "countries": [
-   "KR"
+   "CU",
+   "IR",
+   "KR",
+   "US",
+   "VE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
-    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
     "lang": "en",
-    "source": "Yonhap News",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -611,8 +519,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 4,
   "source_countries": {
+   "IN": 3,
    "KR": 1
   }
  },
@@ -696,6 +605,81 @@
   }
  },
  {
+  "event_id": 4705,
+  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-30T08:39:51+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
+    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
+  "event_id": 4633,
+  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T08:00:00+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "ME",
+  "countries": [
+   "IR",
+   "YE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
+  }
+ },
+ {
   "event_id": 4645,
   "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
   "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
@@ -770,44 +754,6 @@
   }
  },
  {
-  "event_id": 4633,
-  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T08:00:00+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "ME",
-  "countries": [
-   "IR",
-   "YE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
-  }
- },
- {
   "event_id": 4632,
   "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
   "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
@@ -842,43 +788,6 @@
   "article_count": 1,
   "source_countries": {
    "GB": 1
-  }
- },
- {
-  "event_id": 4623,
-  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T07:00:57+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EU",
-  "countries": [
-   "FR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
-    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
   }
  },
  {
@@ -918,6 +827,43 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
+  }
+ },
+ {
+  "event_id": 4623,
+  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T07:00:57+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
+    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+    "lang": "fr",
+    "source": "RFI (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
   }
  },
  {
@@ -1001,43 +947,6 @@
   }
  },
  {
-  "event_id": 4557,
-  "title": "Sophisticated hacking tool found on Grazia website",
-  "description": "Sophisticated hacking tool found on Grazia website（來源：ABC News (Australia, World)，原文語言：en）",
-  "started_at": "2026-12-30T06:33:11+08:00",
-  "updated_at": "2026-12-30T07:16:32.152910+08:00",
-  "region": "OC",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "diplomacy",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
-    "fact": "Sophisticated hacking tool found on Grazia website",
-    "lang": "en",
-    "source": "ABC News (Australia, World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "AU": 1
-  }
- },
- {
   "event_id": 4541,
   "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
   "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
@@ -1072,6 +981,43 @@
   "article_count": 1,
   "source_countries": {
    "KR": 1
+  }
+ },
+ {
+  "event_id": 4557,
+  "title": "Sophisticated hacking tool found on Grazia website",
+  "description": "Sophisticated hacking tool found on Grazia website（來源：ABC News (Australia, World)，原文語言：en）",
+  "started_at": "2026-12-30T06:33:11+08:00",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "region": "OC",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "diplomacy",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.abc.net.au/news/2026-12-30/iphone-users-on-grazia-website-exposed-to-cyber-attack/107542716",
+    "fact": "Sophisticated hacking tool found on Grazia website",
+    "lang": "en",
+    "source": "ABC News (Australia, World)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "AU": 1
   }
  },
  {
@@ -1257,6 +1203,43 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
+  }
+ },
+ {
+  "event_id": 4453,
+  "title": "J&J moves ahead with $5.5 billion talc settlement",
+  "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T03:05:04+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "SA",
+  "countries": [
+   "IN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
+    "fact": "J&J moves ahead with $5.5 billion talc settlement",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
   }
  }
 ]
