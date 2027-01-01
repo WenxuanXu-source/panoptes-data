@@ -23,7 +23,7 @@
   "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "importance": 5,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CN",
    "CU",
@@ -489,10 +489,24 @@
   "approx": true
  },
  {
+  "event_id": 3281,
+  "title": "Warenhauskette: Galeria-Insolvenz startet zum 1. Januar",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
   "event_id": 2326,
   "title": "US allies’ response to Cuba attack is divided, and wary of causing diplomatic offence",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CU"
   ],
@@ -764,7 +778,7 @@
   "event_id": 1490,
   "title": "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "BD",
    "IN"
@@ -1225,20 +1239,6 @@
   "article_count": 1,
   "lat": 52.5,
   "lon": 13.4,
-  "approx": true
- },
- {
-  "event_id": 2408,
-  "title": "Nissan recalls 197,000 vehicles over rearview camera problem",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "US"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 38.9,
-  "lon": -77.0,
   "approx": true
  }
 ]
