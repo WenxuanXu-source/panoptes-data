@@ -36,7 +36,7 @@
     },
     {
      "source": "自由時報",
-     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
+     "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
      "lang": "zh",
      "verification": "reported"
     },
@@ -366,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "The War Room newsletter: Will America or Iran blink first?",
+     "title": "Cold war deterrence doesn’t work any more",
      "lang": "en",
      "verification": "reported"
     }
@@ -520,13 +520,13 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
+     "title": "How new US chip export curbs could affect China and the world",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "How new US chip export curbs could affect China and the world",
+     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
      "lang": "en",
      "verification": "reported"
     },
@@ -595,17 +595,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
+    "title": "How new US chip export curbs could affect China and the world",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/others/20261229/cheong-wa-dae-coordinating-lee-takaichi-meeting-in-japan-next-month?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "How new US chip export curbs could affect China and the world",
+    "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/others/20261229/cheong-wa-dae-coordinating-lee-takaichi-meeting-in-japan-next-month?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -994,17 +994,47 @@
   ]
  },
  {
-  "event_id": 4719,
-  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+  "event_id": 1978,
+  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
   "importance": 4,
   "status": "developing",
   "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "article_count": 1,
+  "article_count": 5,
   "by_country": {
    "JP": [
     {
      "source": "The Japan Times",
-     "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+     "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "TW": [
+    {
+     "source": "Taipei Times",
+     "title": "Finland to buy radar after Russian missile incursion",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "KR": [
+    {
+     "source": "The Korea Times",
+     "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+     "lang": "en",
+     "verification": "verified"
+    },
+    {
+     "source": "The Korea Herald",
+     "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ],
+   "GB": [
+    {
+     "source": "Sky News (World)",
+     "title": "Putin admits Russian missile crossed into Finland",
      "lang": "en",
      "verification": "reported"
     }
@@ -1012,12 +1042,44 @@
   },
   "timeline": [
    {
-    "t": "2026-12-30T08:47:00+08:00",
+    "t": "2026-12-29T02:39:00+08:00",
+    "source": "Sky News (World)",
+    "country": "GB",
+    "title": "Putin admits Russian missile crossed into Finland",
+    "verification": "reported",
+    "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
+   },
+   {
+    "t": "2026-12-29T12:51:34+08:00",
+    "source": "The Korea Herald",
+    "country": "KR",
+    "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+    "verification": "reported",
+    "url": "https://www.koreaherald.com/article/10983005"
+   },
+   {
+    "t": "2026-12-29T22:22:03+08:00",
+    "source": "The Korea Times",
+    "country": "KR",
+    "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
+    "verification": "verified",
+    "url": "https://www.koreatimes.co.kr/world/20261229/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident?utm_source=rss"
+   },
+   {
+    "t": "2026-12-30T08:00:00+08:00",
+    "source": "Taipei Times",
+    "country": "TW",
+    "title": "Finland to buy radar after Russian missile incursion",
+    "verification": "reported",
+    "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870341"
+   },
+   {
+    "t": "2026-12-30T08:50:00+08:00",
     "source": "The Japan Times",
     "country": "JP",
-    "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
     "verification": "reported",
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/"
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/"
    }
   ]
  }
