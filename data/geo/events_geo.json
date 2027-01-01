@@ -1,5 +1,25 @@
 [
  {
+  "event_id": 2055,
+  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "CU",
+   "GB",
+   "MD",
+   "PL",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 11,
+  "lat": 45.6,
+  "lon": -5.9,
+  "approx": true
+ },
+ {
   "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "importance": 5,
@@ -57,7 +77,7 @@
   "event_id": 1243,
   "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
   "importance": 5,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CN",
    "IN",
@@ -151,26 +171,6 @@
   "article_count": 20,
   "lat": 31.0,
   "lon": -79.7,
-  "approx": true
- },
- {
-  "event_id": 2055,
-  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "GB",
-   "MD",
-   "PL",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "category": "military",
-  "article_count": 11,
-  "lat": 45.6,
-  "lon": -5.9,
   "approx": true
  },
  {
@@ -478,7 +478,7 @@
   "event_id": 1853,
   "title": "A decade at the helm of the UN: Assessing Guterres's legacy",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "FR"
   ],
@@ -636,7 +636,7 @@
   "event_id": 2349,
   "title": "Avalanche kills four soldiers in Indian-administered Kashmir",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "IN"
   ],

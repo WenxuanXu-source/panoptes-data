@@ -524,59 +524,6 @@
   }
  },
  {
-  "event_id": 2055,
-  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-  "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T15:25:23+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "GB",
-   "MD",
-   "PL",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-    "fact": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及俄罗斯对英国银行的攻击可能影响到美国民众，专家警告。CBS News報導了这一消息，并指出该事件与俄乌战争有关。\n\n### ②各方共識：\n所有报道均表明，俄罗斯对英国银行的攻击可能会对美国人产生影响，且有专家对此表示担忧。\n\n### ③各方分歧：\n目前没有发现关于此事件的不同观点或立场。CBS News報導了这一消息，并未提及任何不同意见。\n\n### ④缺席觀點：\n其他国家媒体（如日本、韓國等）未對此事件進行報道，因此無法得知其立場和觀點。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 11,
-   "source_countries": {
-    "US": 11
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "US": 11
-  }
- },
- {
   "event_id": 2218,
   "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
   "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
@@ -766,45 +713,6 @@
   }
  },
  {
-  "event_id": 1243,
-  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-  "description": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:10:40+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
-  "countries": [
-   "CN",
-   "IN",
-   "RU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "energy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242173",
-    "fact": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 8,
-  "source_countries": {
-   "RU": 8
-  }
- },
- {
   "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "description": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry（來源：TASS，原文語言：en）",
@@ -846,43 +754,6 @@
   }
  },
  {
-  "event_id": 4804,
-  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
-  "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T09:49:00+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "JP"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
-    "fact": "Even as policy challenges mount, the Fed is retreating from transparency",
-    "lang": "en",
-    "source": "The Japan Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "JP": 1
-  }
- },
- {
   "event_id": 4792,
   "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
   "description": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe（來源：Zeit Online (Politik)，原文語言：de）",
@@ -917,6 +788,43 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
+  }
+ },
+ {
+  "event_id": 4804,
+  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+  "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T09:49:00+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "JP"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
+    "fact": "Even as policy challenges mount, the Fed is retreating from transparency",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "JP": 1
   }
  },
  {
@@ -1151,6 +1059,43 @@
   }
  },
  {
+  "event_id": 4705,
+  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-30T08:39:51+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
+    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
   "event_id": 1978,
   "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
   "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
@@ -1193,43 +1138,6 @@
   }
  },
  {
-  "event_id": 4705,
-  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
-  "started_at": "2026-12-30T08:39:51+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
-    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-    "lang": "en",
-    "source": "Yonhap News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
-  }
- },
- {
   "event_id": 4633,
   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
   "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
@@ -1265,6 +1173,43 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
+  }
+ },
+ {
+  "event_id": 4632,
+  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T08:05:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EU",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
   }
  },
  {
@@ -1342,14 +1287,55 @@
   }
  },
  {
-  "event_id": 4632,
-  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T08:05:50+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "EU",
+  "event_id": 1348,
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:25:55+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "ME",
   "countries": [
-   "US"
+   "FI",
+   "RU",
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "economics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 6,
+  "source_countries": {
+   "QA": 6
+  }
+ },
+ {
+  "event_id": 4601,
+  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T07:42:03+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "ME",
+  "countries": [
+   "IR",
+   "KR",
+   "OM"
   ],
   "organizations": [],
   "individuals": [],
@@ -1358,10 +1344,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1375,7 +1361,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "QA": 1
   }
  }
 ]
