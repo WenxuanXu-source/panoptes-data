@@ -137,6 +137,21 @@
   "approx": true
  },
  {
+  "event_id": 1321,
+  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "BD",
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 11,
+  "lat": 26.2,
+  "lon": 83.8,
+  "approx": true
+ },
+ {
   "event_id": 1227,
   "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
   "importance": 5,
@@ -283,25 +298,10 @@
   "approx": true
  },
  {
-  "event_id": 1321,
-  "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BD",
-   "IN"
-  ],
-  "category": "politics",
-  "article_count": 11,
-  "lat": 26.2,
-  "lon": 83.8,
-  "approx": true
- },
- {
   "event_id": 1679,
   "title": "SARS outbreak contained worldwide",
   "importance": 5,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "AU",
    "CN",
@@ -976,6 +976,20 @@
   "approx": true
  },
  {
+  "event_id": 3945,
+  "title": "Afrique du Sud : le documentaire \"WireCar Grand Prix\" primé aux Emmy Awards",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "FR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 48.9,
+  "lon": 2.4,
+  "approx": true
+ },
+ {
   "event_id": 1800,
   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
   "importance": 4,
@@ -1223,20 +1237,6 @@
    "CH"
   ],
   "category": "society",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 1662,
-  "title": "Hard fought gains in immunization coverage at risk without critical health services, warns WHO",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
   "article_count": 1,
   "lat": 46.9,
   "lon": 7.4,
