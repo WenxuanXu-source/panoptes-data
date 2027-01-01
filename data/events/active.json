@@ -524,30 +524,27 @@
   }
  },
  {
-  "event_id": 2220,
-  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
-  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T10:50:05+08:00",
   "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
+  "region": "NA",
   "countries": [
    "CU",
-   "KP",
-   "KR",
-   "MX",
    "US"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 5,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
-    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+    "fact": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
     "lang": "en",
-    "source": "The Korea Times",
+    "source": "CBS News",
     "status": "reported"
    }
   ],
@@ -556,14 +553,22 @@
   "economic_implications": null,
   "political_implications": null,
   "security_implications": null,
-  "agent_analysis": {},
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n美國對古巴的軍事行動引發了國際社會的高度關注，多國媒體報道稱，美國航空和達美航空已取消前往古巴的航班。此事件在美國國內引起爭議，同時也反映了世界各主要國家之間在古巴政策上的分歧。\n\n### ②各方共識：\n多數報道指出，美國對古巴的軍事行動導致了國際航線的調整，包括美國航空和達美航空已取消前往古巴的航班。這表明美國的決定受到了全球範圍內的關注與影響。\n\n### ③各方分歧：\n在其他國家方面，日本、韓國和台灣等國媒體未對此事件進行報道或提及相關信息。德國、法國、英國和澳洲的媒體則指出，美國航空和達美航空已取消前往古巴的航班，但對於美國軍事行動的原因與影響，這些國家之間存在分歧。\n\n### ④缺席觀點：\n日本、韓國和台灣未對此事件進行報道或提及相關信息。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 20,
+   "source_countries": {
+    "US": 20
+   }
+  },
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 21,
+  "article_count": 20,
   "source_countries": {
-   "JP": 1,
-   "KR": 17,
-   "TW": 3
+   "US": 20
   }
  },
  {
@@ -613,54 +618,6 @@
    "JP": 3,
    "KR": 13,
    "TW": 4
-  }
- },
- {
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T10:50:05+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
-    "fact": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n美國對古巴的軍事行動引發了國際社會的高度關注，多國媒體報道稱，美國航空和達美航空已取消前往古巴的航班。此事件在美國國內引起爭議，同時也反映了世界各主要國家之間在古巴政策上的分歧。\n\n### ②各方共識：\n多數報道指出，美國對古巴的軍事行動導致了國際航線的調整，包括美國航空和達美航空已取消前往古巴的航班。這表明美國的決定受到了全球範圍內的關注與影響。\n\n### ③各方分歧：\n在其他國家方面，日本、韓國和台灣等國媒體未對此事件進行報道或提及相關信息。德國、法國、英國和澳洲的媒體則指出，美國航空和達美航空已取消前往古巴的航班，但對於美國軍事行動的原因與影響，這些國家之間存在分歧。\n\n### ④缺席觀點：\n日本、韓國和台灣未對此事件進行報道或提及相關信息。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 20,
-   "source_countries": {
-    "US": 20
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 20,
-  "source_countries": {
-   "US": 20
   }
  },
  {
@@ -717,6 +674,49 @@
   }
  },
  {
+  "event_id": 2220,
+  "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+  "description": "N. Korea touts regional development campaign as year-end parliamentary session nears（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CU",
+   "KP",
+   "KR",
+   "MX",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/northkorea/20261229/n-korea-touts-regional-development-campaign-as-year-end-parliamentary-session-nears?utm_source=rss",
+    "fact": "N. Korea touts regional development campaign as year-end parliamentary session nears",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 21,
+  "source_countries": {
+   "JP": 1,
+   "KR": 17,
+   "TW": 3
+  }
+ },
+ {
   "event_id": 1231,
   "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
   "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
@@ -766,6 +766,45 @@
   }
  },
  {
+  "event_id": 1243,
+  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+  "description": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
+  "started_at": "2026-12-28T19:10:40+08:00",
+  "updated_at": "2026-12-29T21:36:29.506402+08:00",
+  "region": "RC",
+  "countries": [
+   "CN",
+   "IN",
+   "RU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "energy",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://tass.com/economy/2242173",
+    "fact": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
+    "lang": "en",
+    "source": "TASS",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 8,
+  "source_countries": {
+   "RU": 8
+  }
+ },
+ {
   "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "description": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry（來源：TASS，原文語言：en）",
@@ -807,68 +846,26 @@
   }
  },
  {
-  "event_id": 1243,
-  "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-  "description": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T19:10:40+08:00",
-  "updated_at": "2026-12-29T21:36:29.506402+08:00",
-  "region": "RC",
+  "event_id": 4804,
+  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+  "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T09:49:00+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
   "countries": [
-   "CN",
-   "IN",
-   "RU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "energy",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/economy/2242173",
-    "fact": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 8,
-  "source_countries": {
-   "RU": 8
-  }
- },
- {
-  "event_id": 1298,
-  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-  "description": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-28T23:49:51+08:00",
-  "updated_at": "2026-12-29T02:18:35.435193+08:00",
-  "region": "EU",
-  "countries": [
-   "BR",
-   "CU",
-   "GB",
-   "US"
+   "JP"
   ],
   "organizations": [],
   "individuals": [],
   "category": "military",
-  "importance": 5,
+  "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-    "fact": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+    "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
+    "fact": "Even as policy challenges mount, the Fed is retreating from transparency",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "The Japan Times",
     "status": "reported"
    }
   ],
@@ -880,50 +877,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 9,
+  "article_count": 1,
   "source_countries": {
-   "DE": 1,
-   "FR": 6,
-   "GB": 2
-  }
- },
- {
-  "event_id": 1227,
-  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
-  "description": "Russian lawmakers condemn US strikes on Cuba — Duma speaker（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:55:00+08:00",
-  "updated_at": "2026-12-29T01:19:50.961605+08:00",
-  "region": "RC",
-  "countries": [
-   "CU",
-   "RU",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242243",
-    "fact": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 9,
-  "source_countries": {
-   "RU": 9
+   "JP": 1
   }
  },
  {
@@ -961,43 +917,6 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
-  }
- },
- {
-  "event_id": 4804,
-  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
-  "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T09:49:00+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "JP"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.japantimes.co.jp/commentary/2026/12/30/world/fed-transparency-retreat/",
-    "fact": "Even as policy challenges mount, the Fed is retreating from transparency",
-    "lang": "en",
-    "source": "The Japan Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "JP": 1
   }
  },
  {
@@ -1079,48 +998,6 @@
   }
  },
  {
-  "event_id": 4423,
-  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T04:28:13+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "IR",
-   "KR",
-   "US",
-   "VE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
-    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 4,
-  "source_countries": {
-   "IN": 3,
-   "KR": 1
-  }
- },
- {
   "event_id": 4764,
   "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
   "description": "Ukraine’s drone chief is getting worried about AI use in warfare（來源：The Japan Times，原文語言：en）",
@@ -1195,26 +1072,30 @@
   }
  },
  {
-  "event_id": 4719,
-  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T08:47:00+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
+  "event_id": 4423,
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T04:28:13+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "SA",
   "countries": [
-   "CN"
+   "CU",
+   "IR",
+   "KR",
+   "US",
+   "VE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
-    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
     "lang": "en",
-    "source": "The Japan Times",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -1226,9 +1107,10 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 4,
   "source_countries": {
-   "JP": 1
+   "IN": 3,
+   "KR": 1
   }
  },
  {
@@ -1311,6 +1193,80 @@
   }
  },
  {
+  "event_id": 4719,
+  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T08:47:00+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "JP": 1
+  }
+ },
+ {
+  "event_id": 4645,
+  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:17:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
   "event_id": 4633,
   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
   "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
@@ -1346,6 +1302,43 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
+  }
+ },
+ {
+  "event_id": 4632,
+  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T08:05:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EU",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
   }
  },
  {

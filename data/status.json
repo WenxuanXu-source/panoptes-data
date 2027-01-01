@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T04:39:42.914925+00:00",
+ "generated_at": "2027-01-01T10:19:31.897106+00:00",
  "system": "PANOPTES Core",
  "row_counts": {
   "articles": 4170,
@@ -18,95 +18,95 @@
  "data_sources": {
   "abc_au_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:13.992668+08:00"
+   "checked_at": "2026-12-31T12:40:14.623579+08:00"
   },
   "abc_news": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:54.006020+08:00"
+   "checked_at": "2026-12-31T12:39:54.047757+08:00"
   },
   "aljazeera": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:46.871391+08:00"
+   "checked_at": "2026-12-31T12:39:46.809011+08:00"
   },
   "allafrica": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:53.904276+08:00"
+   "checked_at": "2026-12-31T12:39:54.029624+08:00"
   },
   "axios": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:06.377762+08:00"
+   "checked_at": "2026-12-31T12:40:07.843106+08:00"
   },
   "bbc": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:46.853785+08:00"
+   "checked_at": "2026-12-31T12:39:46.802089+08:00"
   },
   "bbc_asia": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:07.493450+08:00"
+   "checked_at": "2026-12-31T12:40:07.886117+08:00"
   },
   "bbc_europe": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:07.528726+08:00"
+   "checked_at": "2026-12-31T12:40:07.887932+08:00"
   },
   "cbs_news": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:54.008469+08:00"
+   "checked_at": "2026-12-31T12:39:54.049494+08:00"
   },
   "cnbc_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:57.321744+08:00"
+   "checked_at": "2026-12-31T12:39:57.574790+08:00"
   },
   "dailymail": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:07.642431+08:00"
+   "checked_at": "2026-12-31T12:40:09.434882+08:00"
   },
   "defensenews": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:57.427468+08:00"
+   "checked_at": "2026-12-31T12:39:57.577200+08:00"
   },
   "dw": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:50.117345+08:00"
+   "checked_at": "2026-12-31T12:39:50.377286+08:00"
   },
   "dw_de": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:10.657213+08:00"
+   "checked_at": "2026-12-31T12:40:11.156110+08:00"
   },
   "ecb": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:20.686309+08:00"
+   "checked_at": "2026-12-31T12:40:21.783892+08:00"
   },
   "economist": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:07.478723+08:00"
+   "checked_at": "2026-12-31T12:40:07.856647+08:00"
   },
   "faz": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:10.684725+08:00"
+   "checked_at": "2026-12-31T12:40:11.176938+08:00"
   },
   "fed": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:20.684949+08:00"
+   "checked_at": "2026-12-31T12:40:21.723888+08:00"
   },
   "foreignpolicy": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:04.159036+08:00"
+   "checked_at": "2026-12-31T12:40:04.526365+08:00"
   },
   "france24": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:46.875062+08:00"
+   "checked_at": "2026-12-31T12:39:46.811463+08:00"
   },
   "france24_fr": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:00.774371+08:00"
+   "checked_at": "2026-12-31T12:40:01.085422+08:00"
   },
   "ft": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:07.474828+08:00"
+   "checked_at": "2026-12-31T12:40:07.853937+08:00"
   },
   "gdelt": {
    "status": "degraded",
-   "checked_at": "2026-12-31T12:39:42.868515+08:00"
+   "checked_at": "2026-12-31T12:54:42.866103+08:00"
   },
   "gdelt_topics": {
    "status": "degraded",
@@ -114,191 +114,191 @@
   },
   "guardian": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:46.864018+08:00"
+   "checked_at": "2026-12-31T12:39:46.805153+08:00"
   },
   "hindu": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:50.447253+08:00"
+   "checked_at": "2026-12-31T12:39:50.430998+08:00"
   },
   "imf": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:17.481117+08:00"
+   "checked_at": "2026-12-31T12:40:21.633837+08:00"
   },
   "inews": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:57.452851+08:00"
+   "checked_at": "2026-12-31T12:39:57.594959+08:00"
   },
   "japantimes": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:14.396536+08:00"
+   "checked_at": "2026-12-31T12:40:18.096190+08:00"
   },
   "koreaherald": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:50.449808+08:00"
+   "checked_at": "2026-12-31T12:39:50.433809+08:00"
   },
   "koreatimes": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:00.798782+08:00"
+   "checked_at": "2026-12-31T12:40:01.097569+08:00"
   },
   "latimes_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:04.227898+08:00"
+   "checked_at": "2026-12-31T12:40:04.540213+08:00"
   },
   "lefigaro": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:00.781627+08:00"
+   "checked_at": "2026-12-31T12:40:01.088921+08:00"
   },
   "lemonde": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:11.597846+08:00"
+   "checked_at": "2026-12-31T12:40:14.597661+08:00"
   },
   "liberation": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:13.988236+08:00"
+   "checked_at": "2026-12-31T12:40:14.619460+08:00"
   },
   "ltn": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:17.280695+08:00"
+   "checked_at": "2026-12-31T12:40:18.126745+08:00"
   },
   "nature": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:20.782096+08:00"
+   "checked_at": "2026-12-31T12:40:24.477560+08:00"
   },
   "nbc_news": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:03.642871+08:00"
+   "checked_at": "2026-12-31T12:40:04.511251+08:00"
   },
   "nhk": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:50.391026+08:00"
+   "checked_at": "2026-12-31T12:39:50.425314+08:00"
   },
   "npr_national": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:54.003121+08:00"
+   "checked_at": "2026-12-31T12:39:54.045529+08:00"
   },
   "npr_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:53.990784+08:00"
+   "checked_at": "2026-12-31T12:39:54.039232+08:00"
   },
   "ntv": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:10.778050+08:00"
+   "checked_at": "2026-12-31T12:40:12.073917+08:00"
   },
   "nyt_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:01.438876+08:00"
+   "checked_at": "2026-12-31T12:40:04.025964+08:00"
   },
   "rfi_en": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:13.969066+08:00"
+   "checked_at": "2026-12-31T12:40:14.600475+08:00"
   },
   "rfi_fr": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:13.982184+08:00"
+   "checked_at": "2026-12-31T12:40:14.613801+08:00"
   },
   "rnz": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:53.401552+08:00"
+   "checked_at": "2026-12-31T12:39:53.935839+08:00"
   },
   "sbs": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:00.796157+08:00"
+   "checked_at": "2026-12-31T12:40:01.091628+08:00"
   },
   "science_daily": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:23.261905+08:00"
+   "checked_at": "2026-12-31T12:40:24.526950+08:00"
   },
   "sky_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:57.448870+08:00"
+   "checked_at": "2026-12-31T12:39:57.592447+08:00"
   },
   "smh": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:50.454747+08:00"
+   "checked_at": "2026-12-31T12:39:50.440668+08:00"
   },
   "spiegel": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:10.678553+08:00"
+   "checked_at": "2026-12-31T12:40:11.168077+08:00"
   },
   "standard": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:08.994835+08:00"
+   "checked_at": "2026-12-31T12:40:11.137857+08:00"
   },
   "state_dept": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:20.683611+08:00"
+   "checked_at": "2026-12-31T12:40:21.710087+08:00"
   },
   "sueddeutsche": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:10.699708+08:00"
+   "checked_at": "2026-12-31T12:40:11.183559+08:00"
   },
   "taipeitimes": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:17.322677+08:00"
+   "checked_at": "2026-12-31T12:40:18.132167+08:00"
   },
   "tass": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:46.849537+08:00"
+   "checked_at": "2026-12-31T12:39:46.797334+08:00"
   },
   "telegraph": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:57.439005+08:00"
+   "checked_at": "2026-12-31T12:39:57.579031+08:00"
   },
   "theage_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:14.027702+08:00"
+   "checked_at": "2026-12-31T12:40:14.980620+08:00"
   },
   "theatlantic": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:04.187222+08:00"
+   "checked_at": "2026-12-31T12:40:04.528121+08:00"
   },
   "thehill": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:56.184411+08:00"
+   "checked_at": "2026-12-31T12:39:57.406814+08:00"
   },
   "time": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:04.472494+08:00"
+   "checked_at": "2026-12-31T12:40:06.788783+08:00"
   },
   "udn": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:17.282104+08:00"
+   "checked_at": "2026-12-31T12:40:18.129365+08:00"
   },
   "un_news": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:17.327492+08:00"
+   "checked_at": "2026-12-31T12:40:18.134108+08:00"
   },
   "wapo_world": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:04.225779+08:00"
+   "checked_at": "2026-12-31T12:40:04.529419+08:00"
   },
   "whitehouse": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:20.681937+08:00"
+   "checked_at": "2026-12-31T12:40:21.697273+08:00"
   },
   "who": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:17.348630+08:00"
+   "checked_at": "2026-12-31T12:40:18.266145+08:00"
   },
   "worldbank": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:20.662173+08:00"
+   "checked_at": "2026-12-31T12:40:21.694861+08:00"
   },
   "xinhua": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:46.843698+08:00"
+   "checked_at": "2026-12-31T12:39:46.793692+08:00"
   },
   "yonhap": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:50.452542+08:00"
+   "checked_at": "2026-12-31T12:39:50.437481+08:00"
   },
   "zeit_en": {
    "status": "error",
-   "checked_at": "2026-12-31T12:10:00.542289+08:00"
+   "checked_at": "2026-12-31T12:40:01.082023+08:00"
   },
   "zeit_politik": {
    "status": "error",
-   "checked_at": "2026-12-31T12:09:58.804784+08:00"
+   "checked_at": "2026-12-31T12:40:00.802764+08:00"
   }
  },
  "recent_tasks": [
@@ -308,14 +308,29 @@
    "finished_at": null
   },
   {
-   "kind": "intel.alerts",
+   "kind": "intel.event_analysis",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "integration.pull_argus",
+   "status": "running",
+   "finished_at": null
+  },
+  {
+   "kind": "intel.regional",
    "status": "ok",
-   "finished_at": "2026-12-31T12:39:42.919295+08:00"
+   "finished_at": "2027-01-01T18:19:31.905085+08:00"
   },
   {
    "kind": "process.events",
    "status": "running",
    "finished_at": null
+  },
+  {
+   "kind": "intel.alerts",
+   "status": "ok",
+   "finished_at": "2027-01-01T18:19:31.914562+08:00"
   },
   {
    "kind": "collect.rss",
@@ -324,33 +339,18 @@
   },
   {
    "kind": "collect.gdelt_topics",
-   "status": "ok",
-   "finished_at": "2026-12-31T12:39:42.906387+08:00"
-  },
-  {
-   "kind": "collect.gdelt_core",
-   "status": "ok",
-   "finished_at": "2026-12-31T12:39:42.881479+08:00"
+   "status": "running",
+   "finished_at": null
   },
   {
    "kind": "intel.alerts",
    "status": "ok",
-   "finished_at": "2026-12-31T12:24:42.883671+08:00"
+   "finished_at": "2026-12-31T12:54:42.878392+08:00"
   },
   {
    "kind": "process.events",
    "status": "ok",
-   "finished_at": "2026-12-31T12:24:46.393108+08:00"
-  },
-  {
-   "kind": "collect.gdelt_core",
-   "status": "ok",
-   "finished_at": "2026-12-31T12:25:24.090847+08:00"
-  },
-  {
-   "kind": "system.publish",
-   "status": "error",
-   "finished_at": "2026-12-31T12:12:31.223475+08:00"
+   "finished_at": "2026-12-31T12:54:47.960634+08:00"
   }
  ]
 }

@@ -1,38 +1,5 @@
 [
  {
-  "event_id": 1227,
-  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "RU",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 9,
-  "lat": 39.3,
-  "lon": -40.6,
-  "approx": true
- },
- {
-  "event_id": 1298,
-  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BR",
-   "CU",
-   "GB",
-   "US"
-  ],
-  "category": "military",
-  "article_count": 9,
-  "lat": 24.4,
-  "lon": -51.9,
-  "approx": true
- },
- {
   "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "importance": 5,
@@ -116,6 +83,39 @@
   "article_count": 13,
   "lat": 46.5,
   "lon": 37.5,
+  "approx": true
+ },
+ {
+  "event_id": 1227,
+  "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "CU",
+   "RU",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 9,
+  "lat": 39.3,
+  "lon": -40.6,
+  "approx": true
+ },
+ {
+  "event_id": 1298,
+  "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "BR",
+   "CU",
+   "GB",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 9,
+  "lat": 24.4,
+  "lon": -51.9,
   "approx": true
  },
  {
@@ -408,7 +408,7 @@
   "event_id": 1802,
   "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CU"
   ],
@@ -433,35 +433,6 @@
   "approx": true
  },
  {
-  "event_id": 2303,
-  "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1817,
-  "title": "Kylian Mbappé receives Globe Soccer Award from idol Cristiano Ronaldo",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AE",
-   "FR"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 36.7,
-  "lon": 28.4,
-  "approx": true
- },
- {
   "event_id": 4804,
   "title": "Even as policy challenges mount, the Fed is retreating from transparency",
   "importance": 4,
@@ -473,63 +444,6 @@
   "article_count": 1,
   "lat": 35.7,
   "lon": 139.7,
-  "approx": true
- },
- {
-  "event_id": 2316,
-  "title": "Hawthorn AFL player Jarman Impey dies in boating accident on Murray River",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": -35.3,
-  "lon": 149.1,
-  "approx": true
- },
- {
-  "event_id": 2317,
-  "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": -35.3,
-  "lon": 149.1,
-  "approx": true
- },
- {
-  "event_id": 1850,
-  "title": "Afghanistan faces deepening humanitarian crisis in 2027",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AF"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 34.5,
-  "lon": 69.2,
-  "approx": true
- },
- {
-  "event_id": 1236,
-  "title": "Cuba won’t give up on its sovereign right to self-defense after US strike — president",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 6,
-  "lat": 31.0,
-  "lon": -79.7,
   "approx": true
  },
  {
@@ -564,7 +478,7 @@
   "event_id": 1296,
   "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CU"
   ],
@@ -572,35 +486,6 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1307,
-  "title": "Pro-Cuba rallies planned across Australia after US strikes on Havana amid calls to end Aukus in retaliation",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AU",
-   "CU"
-  ],
-  "category": "politics",
-  "article_count": 2,
-  "lat": -6.1,
-  "lon": 33.3,
-  "approx": true
- },
- {
-  "event_id": 1310,
-  "title": "Cyclone threat passes as heavy rain lashes far north Queensland",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "AU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": -35.3,
-  "lon": 149.1,
   "approx": true
  },
  {
@@ -635,7 +520,7 @@
   "event_id": 2330,
   "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "AU"
   ],
@@ -643,20 +528,6 @@
   "article_count": 1,
   "lat": -35.3,
   "lon": 149.1,
-  "approx": true
- },
- {
-  "event_id": 1318,
-  "title": "Monday briefing: ‘It doesn’t feel like a ceasefire’ – the reality of daily life in Gaza",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IL"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 31.8,
-  "lon": 35.2,
   "approx": true
  },
  {
@@ -677,7 +548,7 @@
   "event_id": 1328,
   "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "GB"
   ],
@@ -685,217 +556,6 @@
   "article_count": 1,
   "lat": 51.5,
   "lon": -0.1,
-  "approx": true
- },
- {
-  "event_id": 1335,
-  "title": "Death toll in Israel’s genocidal war on Gaza rises to 75,000",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IL"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 31.8,
-  "lon": 35.2,
-  "approx": true
- },
- {
-  "event_id": 1338,
-  "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "QA"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 25.3,
-  "lon": 51.5,
-  "approx": true
- },
- {
-  "event_id": 3675,
-  "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in U.S. Congress",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "IR"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 29.4,
-  "lon": -15.5,
-  "approx": true
- },
- {
-  "event_id": 1347,
-  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1346,
-  "title": "Can Sudan’s war finally end in 2027?",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "SD"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 15.6,
-  "lon": 32.5,
-  "approx": true
- },
- {
-  "event_id": 2335,
-  "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "MY"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 3.1,
-  "lon": 101.7,
-  "approx": true
- },
- {
-  "event_id": 2337,
-  "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "QA"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 25.3,
-  "lon": 51.5,
-  "approx": true
- },
- {
-  "event_id": 3676,
-  "title": "Chinese Foreign Minister hails ‘historic’ year in U.S. ties",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CN"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 39.9,
-  "lon": 116.4,
-  "approx": true
- },
- {
-  "event_id": 1355,
-  "title": "China warns of countermeasures over proposed US AI chip restrictions",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CN"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 39.9,
-  "lon": 116.4,
-  "approx": true
- },
- {
-  "event_id": 1360,
-  "title": "Seen and heard in Havana after US strikes on Cuba",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 3677,
-  "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "MY"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 3.1,
-  "lon": 101.7,
-  "approx": true
- },
- {
-  "event_id": 3679,
-  "title": "One dead in California gurdwara shooting; police say altercation hours before attack",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IN"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 28.6,
-  "lon": 77.2,
-  "approx": true
- },
- {
-  "event_id": 1365,
-  "title": "Cuba: Trump issues stark warning after US airstrikes",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1367,
-  "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1368,
-  "title": "US-Cuba: A history of tensions between two neighbours",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
   "approx": true
  },
  {
@@ -1015,20 +675,6 @@
   "approx": true
  },
  {
-  "event_id": 2358,
-  "title": "Berlin: Police locate illegal pyrotechnics warehouse",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
-  "approx": true
- },
- {
   "event_id": 1434,
   "title": "EU sanctions bar Russia's flag and anthem at sports events",
   "importance": 4,
@@ -1047,7 +693,7 @@
   "event_id": 1918,
   "title": "Russia poses no threat to its neighbors, including in Arctic — ambassador to Canada",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CA",
    "RU"
@@ -1076,7 +722,7 @@
   "event_id": 1489,
   "title": "U.S. launches military strike on Cuba, warns against retaliation",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CU"
   ],
@@ -1084,63 +730,6 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 3690,
-  "title": "Thousands of Cubans march in Havana to oppose U.S. attack",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IN"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 28.6,
-  "lon": 77.2,
-  "approx": true
- },
- {
-  "event_id": 3691,
-  "title": "Trump’s Cuba allegations revive Cold War-era accusations against civil rights groups",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CU"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1501,
-  "title": "Taiwan rejects reported Trump remarks on ‘inevitable’ Chinese invasion",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "TW"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 32.5,
-  "lon": 119.0,
-  "approx": true
- },
- {
-  "event_id": 1504,
-  "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "IN"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 28.6,
-  "lon": 77.2,
   "approx": true
  },
  {
@@ -1156,20 +745,6 @@
   "article_count": 7,
   "lat": 26.2,
   "lon": 83.8,
-  "approx": true
- },
- {
-  "event_id": 1506,
-  "title": "Six injured in shooting at gurdwara in California; one arrested",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "FR"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 48.9,
-  "lon": 2.4,
   "approx": true
  },
  {
@@ -1202,21 +777,6 @@
   "approx": true
  },
  {
-  "event_id": 1497,
-  "title": "Russian strikes on Ukraine kill 4 and bring new blackouts in Kyiv",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "RU",
-   "UA"
-  ],
-  "category": "military",
-  "article_count": 3,
-  "lat": 53.1,
-  "lon": 34.0,
-  "approx": true
- },
- {
   "event_id": 2291,
   "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
   "importance": 4,
@@ -1231,10 +791,320 @@
   "approx": true
  },
  {
+  "event_id": 1958,
+  "title": "Business group chiefs warn exports alone cannot sustain growth",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "KR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1533,
+  "title": "Iran says it will continue nuclear activities 'stronger than before'",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "IR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 35.7,
+  "lon": 51.4,
+  "approx": true
+ },
+ {
+  "event_id": 1549,
+  "title": "US needs up to a decade to rearm for any war against China, secret report warns",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CN",
+   "IR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 37.8,
+  "lon": 83.9,
+  "approx": true
+ },
+ {
+  "event_id": 1800,
+  "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "IL"
+  ],
+  "category": "politics",
+  "article_count": 2,
+  "lat": 31.8,
+  "lon": 35.2,
+  "approx": true
+ },
+ {
+  "event_id": 4709,
+  "title": "U.S. lawmakers warn Trump against military action in Cuba",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1346,
+  "title": "Can Sudan’s war finally end in 2027?",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "SD"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 15.6,
+  "lon": 32.5,
+  "approx": true
+ },
+ {
+  "event_id": 3203,
+  "title": "200 Jahre Beethoven: Ein Todestag, der zum Aufbruch wird",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 2011,
+  "title": "WATCH:  Christmas rescue on an icy lake",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
+  "event_id": 1597,
+  "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "SD",
+   "SS"
+  ],
+  "category": "military",
+  "article_count": 2,
+  "lat": 10.2,
+  "lon": 32.0,
+  "approx": true
+ },
+ {
+  "event_id": 2373,
+  "title": "(2nd LD) Lee reiterates push for balanced development, says nation's fate depends on it",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "KR"
+  ],
+  "category": "politics",
+  "article_count": 4,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1624,
+  "title": "172 countries and multiple candidate vaccines engaged in COVID-19 vaccine Global Access Facility",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CH"
+  ],
+  "category": "science",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 1979,
+  "title": "Hwang Hee-chan wins Bundesliga Goal of the Month",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "KR"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 37.6,
+  "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1367,
+  "title": "🔴 Live: Trump says US military objective ‘has been accomplished’, warns Cuba not to retaliate",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 2303,
+  "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1504,
+  "title": "Antonio Guterres leaves behind weaker, more divided UN after decade at helm",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "IN"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 28.6,
+  "lon": 77.2,
+  "approx": true
+ },
+ {
+  "event_id": 1347,
+  "title": "How months of oil blockades, rhetoric preceded the US strikes on Cuba",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 2317,
+  "title": "‘Extremely dangerous’ drug cocktail known as Happy Water seized for first time in Australia",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "AU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": -35.3,
+  "lon": 149.1,
+  "approx": true
+ },
+ {
+  "event_id": 1992,
+  "title": "Thousands of Cubans march in Havana to oppose US attack",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
+  "event_id": 1650,
+  "title": "Stop tobacco industry exploitation of children and young people",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CH"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 2034,
+  "title": "U.S. launches strikes against Cuba, Trump announces",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1661,
+  "title": "WHO reports fivefold increase in cyber attacks, urges vigilance",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CH"
+  ],
+  "category": "society",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 1662,
+  "title": "Hard fought gains in immunization coverage at risk without critical health services, warns WHO",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CH"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
   "event_id": 2377,
   "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "KR"
   ],
@@ -1242,6 +1112,133 @@
   "article_count": 1,
   "lat": 37.6,
   "lon": 127.0,
+  "approx": true
+ },
+ {
+  "event_id": 1360,
+  "title": "Seen and heard in Havana after US strikes on Cuba",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 2052,
+  "title": "British couple jailed in Iran plead for release in letter",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "GB",
+   "IR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 43.6,
+  "lon": 25.6,
+  "approx": true
+ },
+ {
+  "event_id": 1546,
+  "title": "Fears of Middle East escalation",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "IL"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 31.8,
+  "lon": 35.2,
+  "approx": true
+ },
+ {
+  "event_id": 2032,
+  "title": "History of U.S.-Cuba relations driven by fear of foreign influence",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1698,
+  "title": "WHO recommends 29 ways to stop surgical infections and avoid superbugs",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CH"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 46.9,
+  "lon": 7.4,
+  "approx": true
+ },
+ {
+  "event_id": 3241,
+  "title": "CleverReach: Was über den Cyberangriff auf AfD und Union bekannt ist",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 2408,
+  "title": "Nissan recalls 197,000 vehicles over rearview camera problem",
+  "importance": 4,
+  "status": "developing",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
+  "event_id": 1368,
+  "title": "US-Cuba: A history of tensions between two neighbours",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CU"
+  ],
+  "category": "diplomacy",
+  "article_count": 1,
+  "lat": 23.1,
+  "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 1762,
+  "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
   "approx": true
  }
 ]
