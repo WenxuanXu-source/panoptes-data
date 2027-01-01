@@ -157,7 +157,7 @@
   "event_id": 1313,
   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
   "importance": 5,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "AM",
    "AZ",
@@ -394,7 +394,7 @@
   "event_id": 3668,
   "title": "What’s driving Marco Rubio, mastermind behind US strike on Cuba?",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CU"
   ],
@@ -786,6 +786,20 @@
   "article_count": 1,
   "lat": -12.0,
   "lon": -77.0,
+  "approx": true
+ },
+ {
+  "event_id": 3847,
+  "title": "«C’est l’accueil le plus doux qui soit pour une femme» : trentenaires ou octogénaires, elles racontent leur Planning familial",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "FR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 48.9,
+  "lon": 2.4,
   "approx": true
  },
  {
@@ -1225,20 +1239,6 @@
   "article_count": 1,
   "lat": 31.8,
   "lon": 35.2,
-  "approx": true
- },
- {
-  "event_id": 2032,
-  "title": "History of U.S.-Cuba relations driven by fear of foreign influence",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
   "approx": true
  }
 ]
