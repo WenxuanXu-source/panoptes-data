@@ -447,6 +447,20 @@
   "approx": true
  },
  {
+  "event_id": 2485,
+  "title": "Nordstrom’s post-holiday sale is here: Save up to 40% on Le Creuset, Samsonite and more",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "US"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 38.9,
+  "lon": -77.0,
+  "approx": true
+ },
+ {
   "event_id": 4804,
   "title": "Even as policy challenges mount, the Fed is retreating from transparency",
   "importance": 4,
@@ -1225,20 +1239,6 @@
   "article_count": 1,
   "lat": 38.9,
   "lon": -77.0,
-  "approx": true
- },
- {
-  "event_id": 1368,
-  "title": "US-Cuba: A history of tensions between two neighbours",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "CU"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
   "approx": true
  }
 ]
