@@ -534,7 +534,7 @@
   "event_id": 4270,
   "title": "Vorsatz für 2027: Seien wir öfter unser eigener Jürgen Klopp!",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "DE"
   ],
@@ -1004,6 +1004,34 @@
   "approx": true
  },
  {
+  "event_id": 4320,
+  "title": "70 ans du Planning familial : un pilier nécessaire face à un climat délétère",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "FR"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 48.9,
+  "lon": 2.4,
+  "approx": true
+ },
+ {
+  "event_id": 4311,
+  "title": "Darts-Oldie Shumway: „Hessen war immer vorn“",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
   "event_id": 1800,
   "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, says Gaza's Health Ministry",
   "importance": 4,
@@ -1212,34 +1240,6 @@
   "article_count": 1,
   "lat": 38.9,
   "lon": -77.0,
-  "approx": true
- },
- {
-  "event_id": 1650,
-  "title": "Stop tobacco industry exploitation of children and young people",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 2034,
-  "title": "U.S. launches strikes against Cuba, Trump announces",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
   "approx": true
  }
 ]

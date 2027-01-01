@@ -371,82 +371,6 @@
   }
  },
  {
-  "event_id": 1554,
-  "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
-  "description": "Ukraine fears Russia planning large-scale attack between ceasefires（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-27T16:08:51+08:00",
-  "updated_at": "2026-12-30T10:08:45.789634+08:00",
-  "region": "OC",
-  "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "confirmed",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Ukraine fears Russia planning large-scale attack between ceasefires",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 6,
-  "source_countries": {
-   "AU": 6
-  }
- },
- {
-  "event_id": 4743,
-  "title": "BTS’ Jungkook, V hit new Spotify milestones",
-  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T09:21:33+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983810",
-    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
-  }
- },
- {
   "event_id": 4423,
   "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
   "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
@@ -485,6 +409,43 @@
   "article_count": 4,
   "source_countries": {
    "IN": 3,
+   "KR": 1
+  }
+ },
+ {
+  "event_id": 4743,
+  "title": "BTS’ Jungkook, V hit new Spotify milestones",
+  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-30T09:21:33+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983810",
+    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
    "KR": 1
   }
  },
@@ -679,14 +640,15 @@
   }
  },
  {
-  "event_id": 4645,
-  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:17:50+08:00",
+  "event_id": 4633,
+  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T08:00:00+08:00",
   "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
+  "region": "ME",
   "countries": [
-   "CU"
+   "IR",
+   "YE"
   ],
   "organizations": [],
   "individuals": [],
@@ -695,10 +657,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
-    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
     "lang": "en",
-    "source": "CBS News",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -712,7 +674,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "US": 1
+   "QA": 1
   }
  },
  {
@@ -753,15 +715,14 @@
   }
  },
  {
-  "event_id": 4633,
-  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T08:00:00+08:00",
+  "event_id": 4645,
+  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:17:50+08:00",
   "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "ME",
+  "region": "NA",
   "countries": [
-   "IR",
-   "YE"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -770,10 +731,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "CBS News",
     "status": "reported"
    }
   ],
@@ -787,46 +748,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "QA": 1
-  }
- },
- {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "ME",
-  "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "economics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 6,
-  "source_countries": {
-   "QA": 6
+   "US": 1
   }
  },
  {
@@ -903,6 +825,45 @@
   "article_count": 1,
   "source_countries": {
    "FR": 1
+  }
+ },
+ {
+  "event_id": 1348,
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:25:55+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "ME",
+  "countries": [
+   "FI",
+   "RU",
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "economics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 6,
+  "source_countries": {
+   "QA": 6
   }
  },
  {
@@ -1021,43 +982,6 @@
   }
  },
  {
-  "event_id": 4503,
-  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T06:09:49+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "EU",
-  "countries": [
-   "AU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
   "event_id": 4506,
   "title": "Cuba warns UN Security Council that US strikes threaten regional security",
   "description": "Cuba warns UN Security Council that US strikes threaten regional security（來源：France 24，原文語言：en）",
@@ -1092,6 +1016,43 @@
   "article_count": 1,
   "source_countries": {
    "FR": 1
+  }
+ },
+ {
+  "event_id": 4503,
+  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T06:09:49+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
   }
  },
  {
@@ -1240,6 +1201,43 @@
   "article_count": 1,
   "source_countries": {
    "IN": 1
+  }
+ },
+ {
+  "event_id": 4465,
+  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:09:20+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
+    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+    "lang": "de",
+    "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
   }
  }
 ]
