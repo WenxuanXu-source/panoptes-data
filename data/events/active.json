@@ -664,55 +664,6 @@
   }
  },
  {
-  "event_id": 1231,
-  "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-  "description": "Russian troops liberate two communities in Ukraine operation over past day — top brass（來源：TASS，原文語言：en）",
-  "started_at": "2026-12-28T20:24:37+08:00",
-  "updated_at": "2026-12-29T22:16:08.067536+08:00",
-  "region": "RC",
-  "countries": [
-   "IQ",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://tass.com/politics/2242225",
-    "fact": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
-    "lang": "en",
-    "source": "TASS",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n根據PANOPTES資料庫，俄羅斯軍隊在過去一天內解放了烏克蘭兩個社區的消息得到了多國媒體的報道。這項行動由高層官員確認，表明俄羅斯可能正在積極推進其在烏克蘭的戰略。\n\n### ②各方共識：\n俄羅斯軍隊在過去一天內解放了烏克蘭兩個社區的報告，在美國、英國、德國、法國、澳洲、日本、韓國以及台灣媒體中均得到了確認。這表明該消息具有廣泛的可信度，並未被任何國家或媒體批評為虛假。\n\n### ③各方分歧：\n在俄羅斯軍隊解放烏克蘭社區的消息上，沒有發現與其他來源的分歧或異議。所有報道都一致認可了這項行動是由俄羅斯軍隊進行的。\n\n### ④缺席觀點：\n目前未有中國媒體對此事件進行報道，因此無法評估其立場。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:22:18.866064+00:00",
-   "article_count": 13,
-   "source_countries": {
-    "RU": 13
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 13,
-  "source_countries": {
-   "RU": 13
-  }
- },
- {
   "event_id": 4804,
   "title": "Even as policy challenges mount, the Fed is retreating from transparency",
   "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
@@ -787,45 +738,6 @@
   }
  },
  {
-  "event_id": 1554,
-  "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
-  "description": "Ukraine fears Russia planning large-scale attack between ceasefires（來源：The Sydney Morning Herald，原文語言：en）",
-  "started_at": "2026-12-27T16:08:51+08:00",
-  "updated_at": "2026-12-30T10:08:45.789634+08:00",
-  "region": "OC",
-  "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "confirmed",
-  "verified_facts": [
-   {
-    "url": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world",
-    "fact": "Ukraine fears Russia planning large-scale attack between ceasefires",
-    "lang": "en",
-    "source": "The Sydney Morning Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 6,
-  "source_countries": {
-   "AU": 6
-  }
- },
- {
   "event_id": 1543,
   "title": "Trump can’t bomb Cuba into becoming a democracy",
   "description": "Trump can’t bomb Cuba into becoming a democracy（來源：The Sydney Morning Herald，原文語言：en）",
@@ -865,26 +777,28 @@
   }
  },
  {
-  "event_id": 4764,
-  "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
-  "description": "Ukraine’s drone chief is getting worried about AI use in warfare（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T09:29:00+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "EA",
+  "event_id": 1554,
+  "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+  "description": "Ukraine fears Russia planning large-scale attack between ceasefires（來源：The Sydney Morning Herald，原文語言：en）",
+  "started_at": "2026-12-27T16:08:51+08:00",
+  "updated_at": "2026-12-30T10:08:45.789634+08:00",
+  "region": "OC",
   "countries": [
+   "FI",
+   "RU",
    "UA"
   ],
   "organizations": [],
   "individuals": [],
   "category": "military",
   "importance": 4,
-  "status": "developing",
+  "status": "confirmed",
   "verified_facts": [
    {
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/",
-    "fact": "Ukraine’s drone chief is getting worried about AI use in warfare",
+    "url": "https://www.smh.com.au/world/ukraine-fears-russia-planning-large-scale-attack-between-ceasefires-20261227-p61oxk.html?ref=rss&utm_medium=rss&utm_source=rss_world",
+    "fact": "Ukraine fears Russia planning large-scale attack between ceasefires",
     "lang": "en",
-    "source": "The Japan Times",
+    "source": "The Sydney Morning Herald",
     "status": "reported"
    }
   ],
@@ -896,9 +810,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 6,
   "source_countries": {
-   "JP": 1
+   "AU": 6
   }
  },
  {
@@ -981,14 +895,14 @@
   }
  },
  {
-  "event_id": 4705,
-  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
-  "started_at": "2026-12-30T08:39:51+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "event_id": 4764,
+  "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
+  "description": "Ukraine’s drone chief is getting worried about AI use in warfare（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T09:29:00+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
   "region": "EA",
   "countries": [
-   "KR"
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
@@ -997,10 +911,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
-    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/",
+    "fact": "Ukraine’s drone chief is getting worried about AI use in warfare",
     "lang": "en",
-    "source": "Yonhap News",
+    "source": "The Japan Times",
     "status": "reported"
    }
   ],
@@ -1014,7 +928,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "KR": 1
+   "JP": 1
   }
  },
  {
@@ -1097,14 +1011,14 @@
   }
  },
  {
-  "event_id": 4644,
-  "title": "U.S. flu cases on the rise amid holiday gatherings",
-  "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:23:21+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
+  "event_id": 4705,
+  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+  "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
+  "started_at": "2026-12-30T08:39:51+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
   "countries": [
-   "US"
+   "KR"
   ],
   "organizations": [],
   "individuals": [],
@@ -1113,8 +1027,45 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
-    "fact": "U.S. flu cases on the rise amid holiday gatherings",
+    "url": "https://en.yna.co.kr/view/AEN20261230002200315",
+    "fact": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+    "lang": "en",
+    "source": "Yonhap News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
+  "event_id": 4645,
+  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:17:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
     "lang": "en",
     "source": "CBS News",
     "status": "reported"
@@ -1171,43 +1122,6 @@
   }
  },
  {
-  "event_id": 4645,
-  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:17:50+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
-    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
   "event_id": 4633,
   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
   "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
@@ -1243,6 +1157,43 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
+  }
+ },
+ {
+  "event_id": 4644,
+  "title": "U.S. flu cases on the rise amid holiday gatherings",
+  "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:23:21+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
+    "fact": "U.S. flu cases on the rise amid holiday gatherings",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
   }
  },
  {
@@ -1285,6 +1236,43 @@
   }
  },
  {
+  "event_id": 4623,
+  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T07:00:57+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
+    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+    "lang": "fr",
+    "source": "RFI (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
   "event_id": 1348,
   "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
   "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
@@ -1324,26 +1312,30 @@
   }
  },
  {
-  "event_id": 4623,
-  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T07:00:57+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EU",
+  "event_id": 1493,
+  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-28T23:53:23+08:00",
+  "updated_at": "2026-12-30T07:46:32.178775+08:00",
+  "region": "SA",
   "countries": [
-   "FR"
+   "CU",
+   "FR",
+   "IN",
+   "KP",
+   "US"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
-    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-    "lang": "fr",
-    "source": "RFI (Français)",
+    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
+    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+    "lang": "en",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -1355,9 +1347,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 7,
   "source_countries": {
-   "FR": 1
+   "IN": 7
   }
  }
 ]

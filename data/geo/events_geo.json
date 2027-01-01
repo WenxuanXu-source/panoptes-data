@@ -93,7 +93,7 @@
   "event_id": 1231,
   "title": "Russian troops liberate two communities in Ukraine operation over past day — top brass",
   "importance": 5,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "IQ",
    "RU",
@@ -601,6 +601,20 @@
   "approx": true
  },
  {
+  "event_id": 2173,
+  "title": "USA und Kuba: USA verschärfen Reisewarnung für Kuba wegen möglicher »Unruhen«",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CN"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 39.9,
+  "lon": 116.4,
+  "approx": true
+ },
+ {
   "event_id": 2340,
   "title": "Iran officials denounce US attack on Cuba, warn of ‘urgent threat’ to peace",
   "importance": 4,
@@ -619,7 +633,7 @@
   "event_id": 2346,
   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CN",
    "TW"
@@ -1225,20 +1239,6 @@
   "article_count": 1,
   "lat": 46.9,
   "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 3241,
-  "title": "CleverReach: Was über den Cyberangriff auf AfD und Union bekannt ist",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "DE"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 52.5,
-  "lon": 13.4,
   "approx": true
  }
 ]
