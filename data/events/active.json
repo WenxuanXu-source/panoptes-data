@@ -258,43 +258,6 @@
   }
  },
  {
-  "event_id": 4792,
-  "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
-  "description": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe（來源：Zeit Online (Politik)，原文語言：de）",
-  "started_at": "2026-12-30T09:56:33+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EU",
-  "countries": [
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
-    "fact": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
-    "lang": "de",
-    "source": "Zeit Online (Politik)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
   "event_id": 4804,
   "title": "Even as policy challenges mount, the Fed is retreating from transparency",
   "description": "Even as policy challenges mount, the Fed is retreating from transparency（來源：The Japan Times，原文語言：en）",
@@ -329,6 +292,43 @@
   "article_count": 1,
   "source_countries": {
    "JP": 1
+  }
+ },
+ {
+  "event_id": 4792,
+  "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+  "description": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe（來源：Zeit Online (Politik)，原文語言：de）",
+  "started_at": "2026-12-30T09:56:33+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EU",
+  "countries": [
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog",
+    "fact": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+    "lang": "de",
+    "source": "Zeit Online (Politik)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
   }
  },
  {
@@ -791,26 +791,26 @@
   }
  },
  {
-  "event_id": 4601,
-  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T07:42:03+08:00",
+  "event_id": 1348,
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:25:55+08:00",
   "updated_at": "2026-12-30T08:16:32.167586+08:00",
   "region": "ME",
   "countries": [
-   "IR",
-   "KR",
-   "OM"
+   "FI",
+   "RU",
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "economics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "lang": "en",
     "source": "Al Jazeera",
     "status": "reported"
@@ -824,9 +824,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 6,
   "source_countries": {
-   "QA": 1
+   "QA": 6
   }
  },
  {
@@ -867,26 +867,26 @@
   }
  },
  {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
+  "event_id": 4601,
+  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T07:42:03+08:00",
   "updated_at": "2026-12-30T08:16:32.167586+08:00",
   "region": "ME",
   "countries": [
-   "FI",
-   "RU",
-   "UA"
+   "IR",
+   "KR",
+   "OM"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "economics",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
     "lang": "en",
     "source": "Al Jazeera",
     "status": "reported"
@@ -900,9 +900,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 6,
+  "article_count": 1,
   "source_countries": {
-   "QA": 6
+   "QA": 1
   }
  },
  {
@@ -947,43 +947,6 @@
   }
  },
  {
-  "event_id": 4541,
-  "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
-  "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T07:00:00+08:00",
-  "updated_at": "2026-12-30T07:16:32.152910+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983350",
-    "fact": "[Graphic News] South Korea’s top 10 sports stars of 2026",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
-  }
- },
- {
   "event_id": 4557,
   "title": "Sophisticated hacking tool found on Grazia website",
   "description": "Sophisticated hacking tool found on Grazia website（來源：ABC News (Australia, World)，原文語言：en）",
@@ -1021,14 +984,14 @@
   }
  },
  {
-  "event_id": 4503,
-  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T06:09:49+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "EU",
+  "event_id": 4541,
+  "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
+  "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-30T07:00:00+08:00",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "region": "EA",
   "countries": [
-   "AU"
+   "KR"
   ],
   "organizations": [],
   "individuals": [],
@@ -1037,10 +1000,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.koreaherald.com/article/10983350",
+    "fact": "[Graphic News] South Korea’s top 10 sports stars of 2026",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -1054,44 +1017,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
-  }
- },
- {
-  "event_id": 4505,
-  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T05:44:57+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
+   "KR": 1
   }
  },
  {
@@ -1132,6 +1058,80 @@
   }
  },
  {
+  "event_id": 4505,
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:44:57+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "ME",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
+  }
+ },
+ {
+  "event_id": 4503,
+  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T06:09:49+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
+  }
+ },
+ {
   "event_id": 4473,
   "title": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA",
   "description": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA（來源：Yonhap News，原文語言：en）",
@@ -1169,14 +1169,14 @@
   }
  },
  {
-  "event_id": 4462,
-  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T04:58:00+08:00",
+  "event_id": 4465,
+  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
+  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
+  "started_at": "2026-12-30T05:09:20+08:00",
   "updated_at": "2026-12-30T05:46:32.154679+08:00",
   "region": "EU",
   "countries": [
-   "DE"
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
@@ -1185,10 +1185,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
-    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
+    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
     "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
+    "source": "Frankfurter Allgemeine Zeitung",
     "status": "reported"
    }
   ],

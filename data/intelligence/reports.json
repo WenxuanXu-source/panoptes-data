@@ -1,6 +1,15 @@
 {
  "list": [
   {
+   "report_id": 28,
+   "kind": "daily",
+   "title": "每日全球情報報告 2027-01-01",
+   "period": "2027-01-01",
+   "generated_at": "2027-01-02T01:31:46.102535+08:00",
+   "status": "ok",
+   "file_ref": null
+  },
+  {
    "report_id": 27,
    "kind": "daily",
    "title": "每日全球情報報告 2026-12-30",
@@ -247,263 +256,7 @@
  "latest_daily": {
   "kind": "daily",
   "evidence": {
-   "top_events": [
-    {
-     "title": "US launches long-threatened attack on Cuban military targets",
-     "region": "EU",
-     "status": "developing",
-     "category": "politics",
-     "event_id": 1371,
-     "countries": [
-      "AR",
-      "BR",
-      "CA",
-      "CN",
-      "CO",
-      "CU",
-      "FR",
-      "GB",
-      "IL",
-      "IN",
-      "IR",
-      "JP",
-      "KP",
-      "MG",
-      "MN",
-      "MX",
-      "PS",
-      "RU",
-      "SO",
-      "UA",
-      "US"
-     ],
-     "confidence": 0.4,
-     "importance": 5,
-     "updated_at": "2026-12-30T09:16:32.147448+08:00",
-     "article_count": 88,
-     "verified_facts": [
-      {
-       "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets",
-       "fact": "US launches long-threatened attack on Cuban military targets",
-       "lang": "en",
-       "source": "France 24",
-       "status": "reported"
-      }
-     ]
-    },
-    {
-     "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-     "region": "EA",
-     "status": "developing",
-     "category": "diplomacy",
-     "event_id": 1949,
-     "countries": [
-      "BY",
-      "CN",
-      "CU",
-      "FR",
-      "GB",
-      "IL",
-      "IN",
-      "IR",
-      "JP",
-      "KH",
-      "KP",
-      "KR",
-      "LA",
-      "MX",
-      "MY",
-      "PH",
-      "PK",
-      "RU",
-      "TW",
-      "UA",
-      "US",
-      "VE",
-      "VN"
-     ],
-     "confidence": 0.8,
-     "importance": 5,
-     "updated_at": "2026-12-30T10:11:26.073088+08:00",
-     "article_count": 70,
-     "verified_facts": [
-      {
-       "url": "https://www.koreaherald.com/article/10983361",
-       "fact": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-       "lang": "en",
-       "source": "The Korea Herald",
-       "status": "reported"
-      }
-     ]
-    },
-    {
-     "title": "Trump says Fed a bigger enemy to US than China, Russia",
-     "region": "NA",
-     "status": "developing",
-     "category": "politics",
-     "event_id": 2092,
-     "countries": [
-      "BY",
-      "CN",
-      "CU",
-      "FR",
-      "GB",
-      "HK",
-      "IR",
-      "RU",
-      "TW",
-      "UA",
-      "US"
-     ],
-     "confidence": 0.4,
-     "importance": 5,
-     "updated_at": "2026-12-30T09:46:32.173608+08:00",
-     "article_count": 26,
-     "verified_facts": [
-      {
-       "url": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/",
-       "fact": "Trump says Fed a bigger enemy to US than China, Russia",
-       "lang": "en",
-       "source": "The Hill",
-       "status": "reported"
-      }
-     ]
-    },
-    {
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-     "region": "EU",
-     "status": "developing",
-     "category": "politics",
-     "event_id": 1321,
-     "countries": [
-      "BD",
-      "IN"
-     ],
-     "confidence": 0.4,
-     "importance": 5,
-     "updated_at": "2026-12-30T02:46:32.154487+08:00",
-     "article_count": 11,
-     "verified_facts": [
-      {
-       "url": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-       "fact": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-       "lang": "en",
-       "source": "The Guardian",
-       "status": "reported"
-      }
-     ]
-    },
-    {
-     "title": "Culture minister calls for speed and caution in reopening China to K-content",
-     "region": "EA",
-     "status": "developing",
-     "category": "politics",
-     "event_id": 1955,
-     "countries": [
-      "CN",
-      "CU",
-      "HK",
-      "JP",
-      "KR",
-      "NL",
-      "PH",
-      "SG",
-      "TH",
-      "TW",
-      "US"
-     ],
-     "confidence": 0.4,
-     "importance": 5,
-     "updated_at": "2026-12-30T08:46:32.149508+08:00",
-     "article_count": 11,
-     "verified_facts": [
-      {
-       "url": "https://www.koreaherald.com/article/10983218",
-       "fact": "Culture minister calls for speed and caution in reopening China to K-content",
-       "lang": "en",
-       "source": "The Korea Herald",
-       "status": "reported"
-      }
-     ]
-    },
-    {
-     "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-     "region": "SA",
-     "status": "developing",
-     "category": "military",
-     "event_id": 1493,
-     "countries": [
-      "CU",
-      "FR",
-      "IN",
-      "KP",
-      "US"
-     ],
-     "confidence": 0.4,
-     "importance": 4,
-     "updated_at": "2026-12-30T07:46:32.178775+08:00",
-     "article_count": 7,
-     "verified_facts": [
-      {
-       "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
-       "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-       "lang": "en",
-       "source": "The Hindu",
-       "status": "reported"
-      }
-     ]
-    },
-    {
-     "title": "McEntee: Cuba attack ‘makes more sense than Iran’",
-     "region": "NA",
-     "status": "developing",
-     "category": "military",
-     "event_id": 2082,
-     "countries": [
-      "CU",
-      "IR",
-      "OM"
-     ],
-     "confidence": 0.4,
-     "importance": 4,
-     "updated_at": "2026-12-30T01:46:32.158516+08:00",
-     "article_count": 6,
-     "verified_facts": [
-      {
-       "url": "https://thehill.com/policy/international/6304946-mcentee-cuba-attack-sense-iran/",
-       "fact": "McEntee: Cuba attack ‘makes more sense than Iran’",
-       "lang": "en",
-       "source": "The Hill",
-       "status": "reported"
-      }
-     ]
-    },
-    {
-     "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-     "region": "ME",
-     "status": "developing",
-     "category": "economics",
-     "event_id": 1348,
-     "countries": [
-      "FI",
-      "RU",
-      "UA"
-     ],
-     "confidence": 0.4,
-     "importance": 4,
-     "updated_at": "2026-12-30T08:16:32.167586+08:00",
-     "article_count": 6,
-     "verified_facts": [
-      {
-       "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-       "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-       "lang": "en",
-       "source": "Al Jazeera",
-       "status": "reported"
-      }
-     ]
-    }
-   ],
+   "top_events": [],
    "agent_status": {
     "history": "ok",
     "region_af": "ok",
@@ -533,60 +286,11 @@
     "chief_intelligence": "ok",
     "research_evaluation": "ok"
    },
-   "topic_summary": {
-    "trade": 22,
-    "energy": 39,
-    "finance": 24,
-    "history": 11,
-    "science": 69,
-    "society": 412,
-    "military": 211,
-    "politics": 174,
-    "diplomacy": 37,
-    "economics": 28,
-    "technology": 74,
-    "environment": 16
-   },
-   "regional_summary": {
-    "AF": {
-     "articles": 3,
-     "countries": 1,
-     "avg_importance": 1.33
-    },
-    "EA": {
-     "articles": 219,
-     "countries": 3,
-     "avg_importance": 2.13
-    },
-    "EU": {
-     "articles": 415,
-     "countries": 3,
-     "avg_importance": 1.96
-    },
-    "ME": {
-     "articles": 29,
-     "countries": 1,
-     "avg_importance": 2.66
-    },
-    "NA": {
-     "articles": 139,
-     "countries": 1,
-     "avg_importance": 2.32
-    },
-    "OC": {
-     "articles": 41,
-     "countries": 1,
-     "avg_importance": 2.34
-    },
-    "SA": {
-     "articles": 19,
-     "countries": 1,
-     "avg_importance": 2.68
-    }
-   }
+   "topic_summary": {},
+   "regional_summary": {}
   },
   "language": "zh-Hant",
-  "generated_at": "2026-12-30T17:32:48.637883+00:00",
+  "generated_at": "2027-01-01T17:31:46.098103+00:00",
   "PART_XI_forecasts": [
    {
     "horizon": "7d",
@@ -645,219 +349,105 @@
     "target_date": "2027-01-29"
    }
   ],
-  "PART_IV_global_economy": "根據提供的事實數據，全球經濟領域的主要關注點集中在韓國經濟的 contraction 運動、美國房地產市場以及中國在貨運航空器方面的發展。韓國經濟自2022年9月達峰後開始下滑的情況引起了廣泛關注。此外，有報導指出美國經濟可能尚未進入衰退期，但房地產市場卻面臨著挑戰。另一方面，中國的HH-200無人貨運飛機成功完成500公里飛行表明其在航空技術領域的進步。這些事實數據揭示了當前全球經濟領域內多個重要且複雜的情況。",
+  "PART_IV_global_economy": {
+   "topic": "經濟",
+   "_empty": true,
+   "events": [],
+   "articles": []
+  },
   "PART_XII_uncertainties": [
    {
-    "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
-    "source": "Al Jazeera",
-    "importance": 4
-   },
-   {
-    "title": "Inside Finland's nuclear bunkers that double as gyms and playgrounds",
-    "source": "CBS News",
-    "importance": 4
-   },
-   {
-    "title": "Ana Gabriela Esparza Flores, wife of Mexican soccer star Julián Quiñones, dies",
-    "source": "NBC News",
-    "importance": 4
-   },
-   {
-    "title": "Gaza: Holding on to joy in an act of defiance",
-    "source": "France 24",
-    "importance": 4
-   },
-   {
-    "title": "Trump’s reckless trifecta of wars of choice",
-    "source": "Financial Times",
-    "importance": 4
-   },
-   {
-    "title": "Anthropic disables hidden Claude fraud test after spyware accusations",
-    "source": "Financial Times",
-    "importance": 4
-   },
-   {
-    "title": "Machtelite in Kuba: Warum sich Kubas Regime nicht unterwerfen lässt",
-    "source": "Zeit Online (Politik)",
-    "importance": 4
-   },
-   {
-    "title": "Feuerwerk: Warum manche Händler keine Böller verkaufen",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "importance": 4
-   },
-   {
-    "title": "Climate change is causing more clouds to form at night — amplifying global warming",
-    "source": "Nature",
-    "importance": 4
-   },
-   {
-    "title": "‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme",
-    "source": "Nature",
-    "importance": 4
+    "note": "驗證 Agent 未產出；不確定性清單待下一驗證週期"
    }
   ],
-  "PART_I_executive_summary": "根據提供的信息，以下是對該報道的摘要和分析：\n\n### 报道摘要\n\n#### 主題事件概述：\n- **美國對古巴進行軍事行動**：美國對古巴發動了軍事攻擊，導致與古巴之間出現了外交破裂。\n- **美中關係緊張**：此次行動引發了對美國和中國之間關係的關注。中國表示正在“積極擴展並現代化”核武庫，而美國防務部則做出了相應回應。\n\n#### 具體事件細節：\n1. **古巴軍事攻擊**：美國對古巴發動了軍事行動，導致與古巴之間出現了外交破裂。\n2. **美中雙方言論**：中國表示正在“積極擴展並現代化”核武庫；而美國則警告不要採取任何可能引發另一場攻擊的行動。\n3. **韓國與日本對話**：韓國文化部長官宣布將成立一個任務小組，用於促進與中國的文化合作。此外，韓國總統府也表示將會在下個月安排李泰鈺與池田一之之間的會議。\n\n#### 其他重要信息：\n- **美國立法者警告特朗普不要對古巴採取軍事行動**：美國立法者警告特朗普不要對古巴採取軍事行動。\n- **AI作弊事件**：韓國教育部正在尋求一名涉嫌在大學轉學考試中作弊的人士的逮捕令。\n\n#### 其他重要新聞：\n- **南韓淪為中國走私輝達RTX5090轉運站**：首爾擔心會受到美國制裁報復。\n- **古巴的空襲對比**：烏克蘭的飛行員表示，他們已經完全切斷了從克里米亞橋上通行的交通。\n\n#### 覆蓋情況：\n- 各來源國24h報導量及同一事件下各來源國媒體標題樣本比較。\n- 數據顯示，美國、日本、韓國和中國等主要國家均有相關報道。\n\n### 分析\n\n此次報道涉及多個國際關係緊張的領域，包括美古關系、美中關系以及軍事行動等。以下是具體分析：\n\n1. **美古關系**：美國對古巴發動軍事攻擊後導致雙方之間出現了外交破裂，這表明兩國之間的關係已經受到了嚴重影響。\n2. **美中關系**：中國表示正在積極擴展並現代化核武庫，而美國則警告不要採取任何可能引發另一場攻擊行動。這顯示出中美之間存在著較大的分歧和緊張。\n3. **AI作弊事件**：韓國教育部正在尋求一名涉嫌在大學轉學考試中作弊的人士的逮捕令，這表明科技領域內也存在著道德問題。\n4. **其他新聞**：南韓淪為中國走私輝達RTX5090轉運站，首爾擔心會受到美國制裁報復；古巴的空襲對比則顯示烏克蘭的飛行員已經完全切斷了從克里米亞橋上通行的交通。\n\n### 數據分析\n- **覆蓋情況**",
-  "PART_VII_society_culture": "根據 PANOPTES 資料庫中的事實數據，本領域的全球性專題分析主要集中在社會與文化層面。雖然資料中涉及多個國家和地區，但大多數事件都具有較高的重要性和報告確認度，特別是美國流感病例上升、韓國對抗冬季壓力等問題。這些事件反映了當前世界在公共衛生、政治衝突以及文化交流等方面的現狀。\n\n其中，美國流感病例的上升與假期聚集活動相關，引發了社會關注；韓國則面臨著因美國軍事行動導致的公民安全和法律爭議問題，這反映出了國際關係中的緊張局勢。此外，還有關於中國、俄羅斯與 Cuba 之間的政治聯繫及其可能影響的討論。\n\n這些事實數據揭示了當今世界在社會文化領域內存在的多種挑戰，包括公共衛生問題、政治衝突以及文化交流等議題，並強調了全球合作的重要性。",
-  "PART_V_military_security": "根據 PANOPTES 資料庫中的事實數據，全球軍事與安全領域現有多項重要事件和發展。其中，烏克蘭衝突持續引發國際關注，俄羅斯在過去一天內解放了兩個社區，這引起了烏克蘭武裝部隊指揮官的高度重視。此外，伊朗對韓國展開海軍行動的威脅以及美國與伊朗之間的外交僵局也成為當前焦點。\n\n值得注意的是，美中雙方在核武器擴張和現代化的問題上存在分歧，中國繼續強調其核武庫的擴張和現代化。另一方面，美國與多國（包括英國、德國等）之間的緊張關係也在持續加劇，特別是涉及俄羅斯銀行系統的攻擊行動可能對全球經濟產生影響。\n\n此外，一些地區性衝突如南韓與北韓之間的緊張也未見緩解跡象。總體而言，軍事與安全領域的發展趨勢顯示出多種複雜和緊張的局面，需要國際社會高度關注並尋求解決之道。",
-  "PART_X_strategic_analysis": "根據PANOPTES資料庫中的事實數據，美國對古巴軍事目標發動攻擊的消息正在發展中。此消息由多家媒體報告，包括法國24、韓國 Herald等。該事件涉及多個國家，特別是美洲和歐洲國家。這項行動可能影響到古巴與其鄰近國家的關係，尤其是美國與古巴之間的緊張局勢。\n\n從另一個角度來看，此攻擊可能會激化東亞地區的情勢，因為韓國、日本等國家在古巴社區中有著相對較大的影響力。此外，美國和中國之間的經濟競爭也可能受到波及，例如特朗普總統曾表示聯邦準備系統（Fed）比中國和俄羅斯更為敵人。\n\n總體而言，此事件可能引發多邊層面的反應，包括政治、文化以及經濟方面的變化。各方應保持高度關注並進行適度預防措施。",
-  "PART_VI_science_technology": "根據 PANOPTES 資料庫中的事實數據，科技領域在 2026 年呈現出多樣化的發展趨勢。從軍事應用到學術研究、文學創作乃至企業管理，AI 技術的影響無處不在。例如，烏克蘭的 drone 首長對 AI 在戰爭中的使用表示擔憂，而韓國汽車業則因引擎問題面臨罰款調查。在學術領域，有報告指出某些作者可能利用 AI 進行文學創作；而在企業層面，韓國車企因發動機火災事件被罰款。\n\n此外，AI 技術也開始影響到娛樂產業，如色情行業的轉型。同時，在倫理與安全方面，一些研究人員和機構報告稱存在降低技術安全標準的情況，這表明在 AI 系統的安全性和隱私 保護上仍需進一步關注。\n\n總體而言，2026 年科技領域的發展既包括了技術上的創新進步，也伴隨著對倫理問題的討論與挑戰。",
-  "PART_III_politics_diplomacy": "根據 PANOPTES 資料庫中的事實數據，2026年12月的國際政治局勢呈現出多個緊張與發展態勢。美國對古巴採取軍事行動的消息引發了全球關注，同時韓國和伊朗之間的緊張也持續加劇。此外，俄羅斯與烏克蘭、北韓與美國之間的政治互動顯示出了複雜且充滿挑戰的局面。這些事件表明，在當前國際政治格局中，各個國家之間的利益衝突與合作仍處於激烈交鋒之中。",
-  "PART_VIII_historical_context": "根據PANOPTES資料庫中的數據，全球新聞報導中涉及的國家名稱總計約75萬次，其中美國（US）和中國（CN）分別出現了7.5萬次和23.3萬次，顯示中美兩國在國際輿論中的影響力較為突出。這些數據揭示了當今世界新聞報導中中美之間的強烈對比，同時也反映了全球媒體對於這兩個國家關注度的高。\n\n歷史類比方面，可以將此現象與冷戰時期美蘇之間的報道進行比較。當時，美國和蘇聯在國際輿論中的影響力相似，均處於新聞報導的頂峰。然而，在冷戰結束後，中國作為全球第二大經濟體的崛起，以及其在全球問題上的參與度增加，使得中國在國際輿論中的重要性逐漸上升。類比之下，PANOPTES資料庫中的數據顯示，中國與美國之間的輿論關注差距正在縮小，這表明中國正逐步增強其全球影響力。\n\n這種類比提醒我們，在評估當今世界的輿論格局時，不能僅從單一國家的角度來看問題，而應考慮多個國家在全球政治、經濟和社會發展中的相互作用。",
+  "PART_I_executive_summary": "根據提供的JSON數據，以下是相關事件的摘要：\n\n### 主要事件：\n- **普京歸責技術故障**：普京歸咎于技術故障，稱俄羅斯導彈進入芬蘭領空是意外行為。\n- **烏克蘭戰爭**：烏克蘭擔心俄羅斯在停火之間計劃進行大型攻擊行動。\n\n### 相關新聞標題（每國最多三條）：\n1. **美國和古巴在聯合國發生衝突，英國表示不支持此次軍事行動**\n   - 源自國家: 英國\n2. **特朗普宣稱古巴有打擊美國的能力，但聯合國會議上遭到反對**\n   - 源自國家: 美國\n3. **特朗普宣稱古巴有能力打擊美國，聯合國會議上遭古巴反駁**\n   - 準確來源國家: 古巴\n\n### 數據概覽：\n- **24小時內各來源國報道量**：未提供具體數字\n- **事件視角**：同一事件下，不同國家媒體的標題樣本（每國最多3條），用於比較各方框架。敘事比較避免政治標籤。\n- **警報**：無\n- **活躍預測**：60\n\n### 數據缺失的部分：\n- 未提供各來源國24小時內的報道量數據\n- 未列出所有國家媒體對上述事件的標題樣本（每國最多3條）\n\n總體來說，這些信息提供了當前國際局勢的一些視角和背景，但具體的報道量、以及不同國家之間的比較標題還需要進一步的信息來填充。",
+  "PART_VII_society_culture": {
+   "topic": "社會與文化",
+   "_empty": true,
+   "events": [],
+   "articles": []
+  },
+  "PART_V_military_security": {
+   "topic": "軍事與安全",
+   "_empty": true,
+   "events": [],
+   "articles": []
+  },
+  "PART_X_strategic_analysis": "根據PANOPTES資料庫提供的信息，目前並無具體事件或趨勢可供分析。因此，在不臆測的情況下，現有資訊不足以形成完整的戰略分析報告。若假設存在相關事實數據，則可以基於這些數據來探討可能的趨勢、跨區域關聯及風險等問題。例如，如果資料庫中有特定國家之間的貿易往來、外交關係變化或軍事部署等信息，我們可以進一步討論如何根據這些事實進行戰略分析。\n\n目前的情況下，僅有“top_events”為空列表，意味著沒有具體的事件記錄。因此，在缺乏詳細資訊的前提下，無法對美、英、德、法、澳、日、韓及當事國之間的關係進行深入分析或預測未來趨勢與風險。",
+  "PART_VI_science_technology": {
+   "topic": "科技",
+   "_empty": true,
+   "events": [],
+   "articles": []
+  },
+  "PART_III_politics_diplomacy": {
+   "topic": "政治",
+   "_empty": true,
+   "events": [],
+   "articles": []
+  },
+  "PART_VIII_historical_context": "根據PANOPTES資料庫中的數據顯示，在全球範圍內，美國（US）和中國（CN）是被提及最多的兩個國家，分別有101,746次和31,869次的提及。這些數據揭示了國際關注點在某些時期可能更傾向於中美兩國。此外，資料庫中還涵蓋了全球多達36,432個歷史事件，這表明PANOPTES能夠提供豐富且全面的歷史脈絡分析。",
   "PART_II_regional_developments": {
-   "region_af": "根據PANOPTES非洲地區的資料庫，該區域在政治、經濟、社會和安全方面面臨著諸多挑戰與機遇。美國、英國、德國、法國、澳洲、日本、韓國及台灣等國家均關注非洲的發展動態。其中，東非剛果民主共和國（Eastern DRC）的情況引發國際關注，特別是關於責任歸咎和 Rwanda 的問題。Rwanda 認為需要增加對旅遊業投資以促進經濟增長。\n\n德國、法國及日本等國家鼓勵非洲地區建立更具包容性的民主體系，以實現更穩定的發展前景。然而，美國與其盟友在某些事件上持有不同見解，如對Cuba的軍事行動。此外，Nigeria 的政治動態也受到國際關注，包括對Atiku的競選支持。\n\n非洲地區多數國家均強調保護兒童免受戰爭傷害的重要性，並呼籲加強聯合國在處理緊急情況中的作用。然而，對於剛果民主共和國與Rwanda之間的責任歸咎問題，美國、英國和德國等國則持保留態度。\n\n總之，在非洲地區，各主要行為者對該區域的政治穩定性、經濟發展及社會福祉等方面持有不同見解，但普遍都重視保護兒童免受戰爭傷害。",
-   "region_ea": "東亞地區在2026年年末，政治與軍事動態頻繁。美國對古巴的空襲導致外交關係緊張，並引發了多國關注和報道。中國則繼續擴展其核武庫規模，受到美軍高層的高度關注。韓國歌手BTS成員在音樂平台上創下新里程碑，成為當年的一大話題。此外，一項涉及人工智能作弊的案件正在韓國進行調查。\n\n政治方面，古巴空襲後，多個國家對中國文化內容重返市場持保留態度，並呼吁在開放過程中保持謹慎。另一方面，朝鮮則積極宣傳其地區發展計劃，以迎接年底議會會議的召開。\n\n軍事領域，美國聯邦準備系統（Fed）開始減少透明度，而烏克蘭方面對人工智能在戰鬥中的應用表示擔憂。韓國則有一項涉及AI作弊的案件正在調查中。\n\n這些事件展示了東亞地區在2026年年末的政治緊張、軍事發展以及文化交流等方面的複雜情況。各國之間的關係和政策取決於多種因素，包括經濟利益、地緣政治考量以及技術發展等。",
-   "region_eu": "根據提供的信息，目前在國際事態中，美國對古巴軍事目標發動的攻擊是最為突出和發展中的事件。此外，烏克蘭的第二次停火被爆炸聲打亂的情況也在不斷發展之中。其他事件如菲律賓李女士去世、法國一家餐廳的事實介紹以及澳大利亞作家涉嫌大量使用生成式AI創作等，目前尚處於發展階段或尚未形成明確的趨勢。這些信息表明，全球範圍內的政治和軍事動態依然較為活躍。",
+   "region_af": {
+    "_empty": true,
+    "events": [],
+    "region": "非洲",
+    "headlines": []
+   },
+   "region_ea": {
+    "_empty": true,
+    "events": [],
+    "region": "東亞",
+    "headlines": []
+   },
+   "region_eu": {
+    "_empty": true,
+    "events": [],
+    "region": "歐洲",
+    "headlines": []
+   },
    "region_la": {
     "_empty": true,
     "events": [],
     "region": "拉丁美洲",
     "headlines": []
    },
-   "region_me": "中東地區現有複雜的政治、經濟與軍事情勢，美國、英國、德國、法國、澳洲、日本、韓國及台灣等國家均關注該區域的動態。伊朗和阿拉伯聯合酋長國之間的緊張關係持續存在，且涉及伊朗對以色列的威脅。美伊雙方因核問題而產生的矛盾依然沒有得到解決。此外，美國與古巴之間的衝突也是一大焦點。韓國則關注伊朗對韓國的軍事警告和伊朗對美國的支持。\n\n在經濟方面，俄羅斯繼續在烏克蘭進行攻擊行動，並影響當地經濟。古巴與中國和俄羅斯之間的關係亦是重要議題之一。此外，突尼斯共和國監獄內發生了至少69人死亡的事件，引起了國際社會的高度關注。\n\n各國對此事態的看法存在分歧。例如，美國、英國、德國、法國及日本均表示支持古巴，但韓國和台灣則持中立態度。另一方面，伊朗方面聲稱古巴對黑人民權運動的支持是一個“緊急和平安全威脅”。此外，美國還指控古巴支持尼加拉瓜的革命者。\n\n總體而言，中東地區的軍事衝突、經濟問題以及政治動盪使得該區域的安全形勢依然嚴峻。各國需密切關注並積極尋求解決方案以維護地區穩定。",
-   "region_na": "北美地區現今處於多變的政治、軍事與經濟環境之中。美國與英國之間的緊張局勢，以及美國對古巴可能採取軍事行動的警告，顯示出兩國在古巴問題上存在分歧。另一方面，德國、法國和日本等國家則關注著俄羅斯對英國銀行業的攻擊行為及其可能對美國產生的影響。\n\n古巴方面，Fidel Castro的女兒警告美國不要低估古巴的情報與防衛能力，這表明了古巴在軍事與外交上的自信。同時，美國與古巴之間的緊張局勢也反映出了雙方在如何處理與古巴關係上的分歧。\n\n此外，多個事件如美國流感病例上升、美國航空和達美航空取消古巴航班等發展中的情況顯示出美國國內健康問題及對外政策的變動。而德國、法國、日本等國家則關注著俄羅斯對英國銀行業的攻擊行為及其可能對美國產生的影響。\n\n總體而言，北美地區在軍事防衛、經濟聯盟以及與古巴和俄羅斯之間的關係上均存在多種變數。各國需密切關注這些發展動態並適時調整其政策以應對未來的可能性變化。",
-   "region_oc": "大洋洲地區在2026年年末，主要關注點集中在美國、英國、德國、法國、澳洲、日本、韓國以及台灣等國家和組織的外交活動與安全環境。根據PANOPTES資料庫中的事實數據，美國和澳大利亞之間的對話較為活躍，特別是涉及伊朗制裁及美國-古巴關係的議題。\n\n在技術領域，一個高級的黑客工具被發現於澳洲一家媒體網站上，這表明了該地區網絡安全問題的重要性。同時，學校畢業典禮成為一個家庭爭取融入社會的重要里程碑，顯示出當地社會對包容性的關注。\n\n在軍事方面，澳大利亞的礦工報告稱，在致命爆炸發生前安全警告被忽略，以及火災後可能要求失火者承擔滅火費用等事件表明了該地區的安全環境和經濟作為背景下的應對措施。此外，美國與古巴之間的關係也是一個重要議題，因為這涉及到冷戰時期的對峙。\n\n總體而言，2026年年末大洋洲地區的關注點集中在國際外交、技術安全以及軍事問題上。這些事件反映了該地區在全球政治和經濟格局中的位置及其在應對當前挑戰方面的努力。",
-   "region_rc": "俄羅斯與中亞地區的政治、經濟和外交關係呈現出複雜的互動模式。美國、英國、德國、法國、澳洲、日本、韓國以及台灣對此區域的關注點各有不同，但普遍認同中俄在能源領域的合作日益增強，這項合作的重要性不容忽視。\n\n俄羅斯與中國之間的緊密關係在外交層面也得到了體現。中國外長多次表態支持俄羅斯在烏克蘭問題上的立場，並呼籲美國立即停止對古巴的軍事行動，這些表述表明了中俄間在國際舞台上的一致性。\n\n然而，在其他領域，如美、俄之間的關係則存在分歧。例如，有分析人士指出，美國可能考慮對伊朗實施新的軍事行動，這與中國外長的觀點形成鮮明對比，顯示出在某些問題上兩國之間的立場存在較大差距。\n\n此外，美國對古巴的態度也引發了國際關注，俄羅斯和中國均表示支持古巴的自衛權。而俄羅斯則強調其與鄰近國家的安全環境，特別是在北極地區的情況，這表明俄羅斯在維護自身利益方面仍抱有警惕。\n\n總體而言，雖然俄羅斯與中國之間的合作關係得到了廣泛認可，但美國、日本等國對俄羅斯的態度則存在分歧。各國媒體報導顯示，各方對於俄羅斯與中國合作的評估多數為正面，但在某些特定問題上仍存有爭議。",
-   "region_sa": "南亞地區在2026年12月30日的報道中，主要聚焦於美國、印度和北韓之間的緊張關係。美國與古巴的外交爭議持續發展，北韓領導人發言表示將擴大核武庫並譴責美國對古巴空襲行動。此外，南亞地區的軍事衝突也有所報導，包括印度在內多國對美國對古巴的空襲表達關注。\n\n各國媒體普遍認為，美國和古巴之間的緊張關係將影響兩國未來的外交政策走向。北韓與美國之間的核問題仍然是該區域的一個重要議題，但目前尚未有重大突破。此外，中國在南亞地區的影響力也有所提升，尤其是與美國的關係方面。\n\n另一方面，印度對古巴空襲表示關注，並呼籲保持克制。值得注意的是，南亞地區的一些國家如孟加拉國和馬來西亞也在進行內部政治變革，這些變化可能會對該區域的未來形勢產生影響。"
+   "region_me": {
+    "_empty": true,
+    "events": [],
+    "region": "中東",
+    "headlines": []
+   },
+   "region_na": {
+    "_empty": true,
+    "events": [],
+    "region": "北美",
+    "headlines": []
+   },
+   "region_oc": {
+    "_empty": true,
+    "events": [],
+    "region": "大洋洲",
+    "headlines": []
+   },
+   "region_rc": {
+    "_empty": true,
+    "events": [],
+    "region": "俄羅斯與中亞",
+    "headlines": []
+   },
+   "region_sa": {
+    "_empty": true,
+    "events": [],
+    "region": "南亞",
+    "headlines": []
+   }
   },
   "PART_IX_media_narrative_comparison": {
    "note": "coverage_by_country 為各來源國 24h 報導量；event_perspectives 為同一事件下各來源國媒體的標題樣本（每國至多 3 條），用於比較各方框架。敘事比較避免政治標籤。",
-   "_empty": false,
-   "top_titles": [
-    {
-     "title": "Even as policy challenges mount, the Fed is retreating from transparency",
-     "source": "The Japan Times"
-    },
-    {
-     "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
-     "source": "Zeit Online (Politik)"
-    },
-    {
-     "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
-     "source": "The Japan Times"
-    },
-    {
-     "title": "BTS’ Jungkook, V hit new Spotify milestones",
-     "source": "The Korea Herald"
-    },
-    {
-     "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-     "source": "The Japan Times"
-    },
-    {
-     "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-     "source": "The Japan Times"
-    },
-    {
-     "title": "U.S. lawmakers warn Trump against military action in Cuba",
-     "source": "CBS News"
-    },
-    {
-     "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-     "source": "Yonhap News"
-    },
-    {
-     "title": "N. Korea&apos;s Kim says has &apos;good feelings&apos; toward Trump, denounces US strike on Cuba",
-     "source": "The Korea Herald"
-    },
-    {
-     "title": "North Korean leader vows to expand nuclear arsenal and condemns U.S. over Cuba strike",
-     "source": "The Hindu"
-    }
-   ],
-   "coverage_by_source": [
-    {
-     "source": "自由時報",
-     "articles": 166,
-     "avg_importance": 2.0,
-     "unique_stories": 166
-    },
-    {
-     "source": "Daily Mail",
-     "articles": 82,
-     "avg_importance": 1.4,
-     "unique_stories": 82
-    },
-    {
-     "source": "Nature",
-     "articles": 75,
-     "avg_importance": 2.19,
-     "unique_stories": 75
-    },
-    {
-     "source": "Evening Standard",
-     "articles": 53,
-     "avg_importance": 1.11,
-     "unique_stories": 53
-    },
-    {
-     "source": "The Hill",
-     "articles": 37,
-     "avg_importance": 1.68,
-     "unique_stories": 37
-    },
-    {
-     "source": "ABC News (Australia, World)",
-     "articles": 34,
-     "avg_importance": 2.32,
-     "unique_stories": 34
-    },
-    {
-     "source": "Frankfurter Allgemeine Zeitung",
-     "articles": 33,
-     "avg_importance": 2.48,
-     "unique_stories": 33
-    },
-    {
-     "source": "Al Jazeera",
-     "articles": 29,
-     "avg_importance": 2.66,
-     "unique_stories": 29
-    },
-    {
-     "source": "CBS News",
-     "articles": 28,
-     "avg_importance": 2.79,
-     "unique_stories": 28
-    },
-    {
-     "source": "Yonhap News",
-     "articles": 20,
-     "avg_importance": 2.6,
-     "unique_stories": 20
-    },
-    {
-     "source": "France 24 (Français)",
-     "articles": 19,
-     "avg_importance": 2.26,
-     "unique_stories": 19
-    },
-    {
-     "source": "The Hindu",
-     "articles": 19,
-     "avg_importance": 2.68,
-     "unique_stories": 19
-    },
-    {
-     "source": "Libération",
-     "articles": 18,
-     "avg_importance": 2.28,
-     "unique_stories": 18
-    },
-    {
-     "source": "n-tv.de",
-     "articles": 18,
-     "avg_importance": 1.22,
-     "unique_stories": 18
-    },
-    {
-     "source": "NBC News",
-     "articles": 17,
-     "avg_importance": 2.24,
-     "unique_stories": 17
-    }
-   ],
+   "_empty": true,
+   "top_titles": [],
+   "coverage_by_source": [],
    "event_perspectives": [
     {
      "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
@@ -876,24 +466,24 @@
        },
        {
         "lang": "en",
-        "title": "(LEAD) Seoul shares open lower on Cuba strikes, chip curbs",
+        "title": "Seoul shares open lower on Cuba strikes, chip curbs",
         "source": "Yonhap News"
        }
       ],
       "TW": [
        {
         "lang": "zh",
-        "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+        "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
+        "source": "自由時報"
+       },
+       {
+        "lang": "zh",
+        "title": "「台灣坊主」現蹤了！雙低壓恐合體成大型溫帶氣旋 元旦台灣急凍",
         "source": "自由時報"
        },
        {
         "lang": "zh",
         "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
-        "source": "自由時報"
-       },
-       {
-        "lang": "zh",
-        "title": "趁國會休會期間出手？美襲古巴時機引議員質疑",
         "source": "自由時報"
        }
       ]
@@ -984,7 +574,7 @@
       "KR": [
        {
         "lang": "en",
-        "title": "Seoul stocks rise, shrugging off US strikes on Cuba",
+        "title": "How new US chip export curbs could affect China and the world",
         "source": "The Korea Times"
        },
        {
@@ -994,7 +584,7 @@
        },
        {
         "lang": "en",
-        "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
+        "title": "K-pop acts join New Year's countdown shows around world",
         "source": "The Korea Times"
        }
       ],
@@ -1011,7 +601,7 @@
        },
        {
         "lang": "zh",
-        "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+        "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
         "source": "自由時報"
        }
       ]
@@ -1059,7 +649,7 @@
        },
        {
         "lang": "en",
-        "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+        "title": "Sheikh ⁠Hasina arrives at India border as ousted ex-PM vows to return to Bangladesh",
         "source": "The Guardian"
        }
       ]
@@ -1115,251 +705,83 @@
      "importance": 5
     },
     {
-     "title": "SARS outbreak contained worldwide",
-     "event_id": 1679,
-     "by_country": {
-      "CH": [
-       {
-        "lang": "en",
-        "title": "SARS outbreak contained worldwide",
-        "source": "WHO"
-       }
-      ],
-      "DE": [
-       {
-        "lang": "de",
-        "title": "USA und China: Im Schatten seines Kuba-Angriffs verrät Donald Trump Taiwan",
-        "source": "Der Spiegel (Schlagzeilen)"
-       },
-       {
-        "lang": "de",
-        "title": "US-Angriff auf Kuba: Warum China beharrlich zu Kuba hält",
-        "source": "Süddeutsche Zeitung"
-       },
-       {
-        "lang": "de",
-        "title": "Fatales Signal an China?: Warum der Kuba-Angriff Taiwan gefährlich werden könnte",
-        "source": "n-tv.de"
-       }
-      ],
-      "GB": [
-       {
-        "lang": "en",
-        "title": "Taiwan thinks the unthinkable: resisting China without America",
-        "source": "The Economist (International)"
-       },
-       {
-        "lang": "en",
-        "title": "Donald Trump picks the wrong trade fight with China",
-        "source": "The Economist (International)"
-       },
-       {
-        "lang": "en",
-        "title": "Taking Taiwan’s democracy hostage",
-        "source": "The Economist (International)"
-       }
-      ]
-     },
-     "importance": 5
-    },
-    {
-     "title": "Unclear What Comes Next For Cuba’s Leaders",
-     "event_id": 2456,
-     "by_country": {
-      "US": [
-       {
-        "lang": "en",
-        "title": "Security Council LIVE: US attack on Cuba",
-        "source": "UN News"
-       },
-       {
-        "lang": "en",
-        "title": "Lawmakers pressure Trump to prove claim that Cuba posed \"direct threat\" to U.S.",
-        "source": "CBS News"
-       },
-       {
-        "lang": "en",
-        "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
-        "source": "Axios"
-       }
-      ]
-     },
-     "importance": 5
-    },
-    {
-     "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
-     "event_id": 1313,
-     "by_country": {
-      "DE": [
-       {
-        "lang": "en",
-        "title": "Ukraine says fresh strikes on Crimean Bridge have fully cut transport",
-        "source": "Deutsche Welle"
-       },
-       {
-        "lang": "en",
-        "title": "Could Russia-Ukraine Christmas truce lead to a longer ceasefire?",
-        "source": "Deutsche Welle"
-       },
-       {
-        "lang": "en",
-        "title": "Georgia's surrogacy industry is booming but at what cost?",
-        "source": "Deutsche Welle"
-       }
-      ],
-      "FR": [
-       {
-        "lang": "en",
-        "title": "Ukraine warns of 'massive' Russian strikes ahead of New Year truce",
-        "source": "RFI (English)"
-       },
-       {
-        "lang": "en",
-        "title": "Russian strikes kill three in battered southern Ukrainian city",
-        "source": "France 24"
-       },
-       {
-        "lang": "en",
-        "title": "Russian strikes on Ukraine's Zaporizhzhia kill at least 3 ahead of second holiday ceasefire",
-        "source": "France 24"
-       }
-      ],
-      "GB": [
-       {
-        "lang": "en",
-        "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
-        "source": "BBC News (Europe)"
-       },
-       {
-        "lang": "en",
-        "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-        "source": "BBC News (Europe)"
-       },
-       {
-        "lang": "en",
-        "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-        "source": "BBC News (Europe)"
-       }
-      ]
-     },
-     "importance": 5
-    },
-    {
-     "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-     "event_id": 2218,
+     "title": "Even as policy challenges mount, the Fed is retreating from transparency",
+     "event_id": 4804,
      "by_country": {
       "JP": [
        {
         "lang": "en",
-        "title": "Japanese producers to boost exports of microwavable rice packs to U.S.",
+        "title": "Even as policy challenges mount, the Fed is retreating from transparency",
         "source": "The Japan Times"
-       },
-       {
-        "lang": "en",
-        "title": "Japan urges deescalation on Cuba, but avoids singling out U.S. over strikes",
-        "source": "The Japan Times"
-       },
-       {
-        "lang": "en",
-        "title": "Overshadowed by Cuba, Trump’s Taiwan remarks point to shift",
-        "source": "The Japan Times"
-       }
-      ],
-      "KR": [
-       {
-        "lang": "en",
-        "title": "Culture ministry launches task force for cultural cooperation with China",
-        "source": "Yonhap News"
-       },
-       {
-        "lang": "en",
-        "title": "Cheong Wa Dae says is coordinating Lee-Takaichi meeting in Japan next month",
-        "source": "Yonhap News"
-       },
-       {
-        "lang": "en",
-        "title": "World condemns Trump's strikes on Cuba",
-        "source": "The Korea Times"
-       }
-      ],
-      "TW": [
-       {
-        "lang": "en",
-        "title": "MOFA rejects Trump claim Taiwan is China",
-        "source": "Taipei Times"
-       },
-       {
-        "lang": "zh",
-        "title": "南韓淪中國走私輝達RTX5090轉運站  首爾憂遭美國制裁報復",
-        "source": "自由時報"
-       },
-       {
-        "lang": "zh",
-        "title": "美眾議員金映玉：美國對台政策不變　台灣是重要夥伴",
-        "source": "自由時報"
        }
       ]
      },
-     "importance": 5
+     "importance": 4
+    },
+    {
+     "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+     "event_id": 4792,
+     "by_country": {
+      "DE": [
+       {
+        "lang": "de",
+        "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
+        "source": "Zeit Online (Politik)"
+       }
+      ]
+     },
+     "importance": 4
+    },
+    {
+     "title": "Trump can’t bomb Cuba into becoming a democracy",
+     "event_id": 1543,
+     "by_country": {
+      "AU": [
+       {
+        "lang": "en",
+        "title": "US claims Cuba had capability to strike US",
+        "source": "The Sydney Morning Herald"
+       },
+       {
+        "lang": "en",
+        "title": "US and Cuba clash at UN as Britain says it 'can't support' strike",
+        "source": "ABC News (Australia, World)"
+       },
+       {
+        "lang": "en",
+        "title": "Bravado, selfishness and a sidekick’s dream: Why Trump is attacking Cuba",
+        "source": "The Sydney Morning Herald"
+       }
+      ]
+     },
+     "importance": 4
+    },
+    {
+     "title": "Ukraine fears Russia planning large-scale attack between ceasefires",
+     "event_id": 1554,
+     "by_country": {
+      "AU": [
+       {
+        "lang": "en",
+        "title": "Russia and Ukraine to hold prisoner swap as New Year truce approaches",
+        "source": "ABC News (Australia, World)"
+       },
+       {
+        "lang": "en",
+        "title": "Putin admits Russian missile crossed into Finland, says it was ‘unintentional’",
+        "source": "The Age (World)"
+       },
+       {
+        "lang": "en",
+        "title": "Volodymyr Zelenskyy forced to rule out elections as he faces an enemy from within",
+        "source": "SBS News"
+       }
+      ]
+     },
+     "importance": 4
     }
    ],
-   "coverage_by_country": [
-    {
-     "country": "GB",
-     "sources": 7,
-     "articles": 248
-    },
-    {
-     "country": "TW",
-     "sources": 1,
-     "articles": 166
-    },
-    {
-     "country": "US",
-     "sources": 15,
-     "articles": 139
-    },
-    {
-     "country": "DE",
-     "sources": 7,
-     "articles": 89
-    },
-    {
-     "country": "FR",
-     "sources": 6,
-     "articles": 78
-    },
-    {
-     "country": "KR",
-     "sources": 3,
-     "articles": 44
-    },
-    {
-     "country": "AU",
-     "sources": 3,
-     "articles": 41
-    },
-    {
-     "country": "QA",
-     "sources": 1,
-     "articles": 29
-    },
-    {
-     "country": "IN",
-     "sources": 1,
-     "articles": 19
-    },
-    {
-     "country": "JP",
-     "sources": 1,
-     "articles": 9
-    },
-    {
-     "country": "ZA",
-     "sources": 1,
-     "articles": 3
-    }
-   ]
+   "coverage_by_country": []
   }
  },
  "joint": [
