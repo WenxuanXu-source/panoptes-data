@@ -603,43 +603,6 @@
   }
  },
  {
-  "event_id": 4632,
-  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T08:05:50+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "EU",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
   "event_id": 4633,
   "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
   "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
@@ -675,6 +638,43 @@
   "article_count": 1,
   "source_countries": {
    "QA": 1
+  }
+ },
+ {
+  "event_id": 4632,
+  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T08:05:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EU",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
   }
  },
  {
@@ -752,45 +752,6 @@
   }
  },
  {
-  "event_id": 4601,
-  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T07:42:03+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "ME",
-  "countries": [
-   "IR",
-   "KR",
-   "OM"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
-  }
- },
- {
   "event_id": 4623,
   "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
   "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
@@ -864,6 +825,45 @@
   "article_count": 6,
   "source_countries": {
    "QA": 6
+  }
+ },
+ {
+  "event_id": 4601,
+  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T07:42:03+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "ME",
+  "countries": [
+   "IR",
+   "KR",
+   "OM"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
   }
  },
  {
@@ -982,12 +982,12 @@
   }
  },
  {
-  "event_id": 4506,
-  "title": "Cuba warns UN Security Council that US strikes threaten regional security",
-  "description": "Cuba warns UN Security Council that US strikes threaten regional security（來源：France 24，原文語言：en）",
-  "started_at": "2026-12-30T02:50:03+08:00",
+  "event_id": 4505,
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:44:57+08:00",
   "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "EU",
+  "region": "ME",
   "countries": [
    "CU"
   ],
@@ -998,10 +998,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
-    "fact": "Cuba warns UN Security Council that US strikes threaten regional security",
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
     "lang": "en",
-    "source": "France 24",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1015,7 +1015,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "FR": 1
+   "QA": 1
   }
  },
  {
@@ -1053,43 +1053,6 @@
   "article_count": 1,
   "source_countries": {
    "GB": 1
-  }
- },
- {
-  "event_id": 4505,
-  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T05:44:57+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "ME",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
-    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
   }
  },
  {
@@ -1167,43 +1130,6 @@
   }
  },
  {
-  "event_id": 4453,
-  "title": "J&J moves ahead with $5.5 billion talc settlement",
-  "description": "J&J moves ahead with $5.5 billion talc settlement（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T03:05:04+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "SA",
-  "countries": [
-   "IN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/jj-moves-ahead-with-55-billion-talc-settlement/article71870126.ece",
-    "fact": "J&J moves ahead with $5.5 billion talc settlement",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "IN": 1
-  }
- },
- {
   "event_id": 4465,
   "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
   "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
@@ -1238,6 +1164,80 @@
   "article_count": 1,
   "source_countries": {
    "DE": 1
+  }
+ },
+ {
+  "event_id": 4443,
+  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
+  "started_at": "2026-12-30T04:38:08+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "EU",
+  "countries": [
+   "FR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
+    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
+    "lang": "fr",
+    "source": "Le Monde",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
+  }
+ },
+ {
+  "event_id": 4431,
+  "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+  "description": "DoD wants swarms of X-ray drones to detect nuclear bombs（來源：Defense News，原文語言：en）",
+  "started_at": "2026-12-30T04:32:48+08:00",
+  "updated_at": "2026-12-30T05:16:32.196938+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
+    "fact": "DoD wants swarms of X-ray drones to detect nuclear bombs",
+    "lang": "en",
+    "source": "Defense News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
   }
  }
 ]

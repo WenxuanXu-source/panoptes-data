@@ -1060,6 +1060,20 @@
   "approx": true
  },
  {
+  "event_id": 4282,
+  "title": "At least 69 die in Sudan’s RSF-run prison in a week, doctors group says",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "SD"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 15.6,
+  "lon": 32.5,
+  "approx": true
+ },
+ {
   "event_id": 1346,
   "title": "Can Sudan’s war finally end in 2027?",
   "importance": 4,
@@ -1226,20 +1240,6 @@
   "article_count": 1,
   "lat": -35.3,
   "lon": 149.1,
-  "approx": true
- },
- {
-  "event_id": 1992,
-  "title": "Thousands of Cubans march in Havana to oppose US attack",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 38.9,
-  "lon": -77.0,
   "approx": true
  }
 ]
