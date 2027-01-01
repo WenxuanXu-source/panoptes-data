@@ -371,6 +371,48 @@
   }
  },
  {
+  "event_id": 4423,
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T04:28:13+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "SA",
+  "countries": [
+   "CU",
+   "IR",
+   "KR",
+   "US",
+   "VE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 4,
+  "source_countries": {
+   "IN": 3,
+   "KR": 1
+  }
+ },
+ {
   "event_id": 4764,
   "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
   "description": "Ukraine’s drone chief is getting worried about AI use in warfare（來源：The Japan Times，原文語言：en）",
@@ -445,85 +487,6 @@
   }
  },
  {
-  "event_id": 4423,
-  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T04:28:13+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "SA",
-  "countries": [
-   "CU",
-   "IR",
-   "KR",
-   "US",
-   "VE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
-    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 4,
-  "source_countries": {
-   "IN": 3,
-   "KR": 1
-  }
- },
- {
-  "event_id": 4719,
-  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T08:47:00+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
-  "countries": [
-   "CN"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
-    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-    "lang": "en",
-    "source": "The Japan Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "JP": 1
-  }
- },
- {
   "event_id": 1978,
   "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
   "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
@@ -566,6 +529,43 @@
   }
  },
  {
+  "event_id": 4719,
+  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+  "description": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T08:47:00+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/",
+    "fact": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "JP": 1
+  }
+ },
+ {
   "event_id": 4705,
   "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
   "description": "Arrest warrant sought for man suspected of AI cheating on university transfer exam（來源：Yonhap News，原文語言：en）",
@@ -603,14 +603,14 @@
   }
  },
  {
-  "event_id": 4632,
-  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T08:05:50+08:00",
+  "event_id": 4645,
+  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:17:50+08:00",
   "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "EU",
+  "region": "NA",
   "countries": [
-   "US"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -619,10 +619,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "CBS News",
     "status": "reported"
    }
   ],
@@ -636,7 +636,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "US": 1
   }
  },
  {
@@ -678,14 +678,14 @@
   }
  },
  {
-  "event_id": 4645,
-  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:17:50+08:00",
+  "event_id": 4632,
+  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T08:05:50+08:00",
   "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
+  "region": "EU",
   "countries": [
-   "CU"
+   "US"
   ],
   "organizations": [],
   "individuals": [],
@@ -694,10 +694,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
-    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
     "lang": "en",
-    "source": "CBS News",
+    "source": "The Guardian",
     "status": "reported"
    }
   ],
@@ -711,7 +711,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "US": 1
+   "GB": 1
   }
  },
  {
@@ -752,28 +752,26 @@
   }
  },
  {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
+  "event_id": 4623,
+  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T07:00:57+08:00",
   "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "ME",
+  "region": "EU",
   "countries": [
-   "FI",
-   "RU",
-   "UA"
+   "FR"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "economics",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "lang": "en",
-    "source": "Al Jazeera",
+    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
+    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+    "lang": "fr",
+    "source": "RFI (Français)",
     "status": "reported"
    }
   ],
@@ -785,9 +783,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 6,
+  "article_count": 1,
   "source_countries": {
-   "QA": 6
+   "FR": 1
   }
  },
  {
@@ -830,26 +828,28 @@
   }
  },
  {
-  "event_id": 4623,
-  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T07:00:57+08:00",
+  "event_id": 1348,
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:25:55+08:00",
   "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EU",
+  "region": "ME",
   "countries": [
-   "FR"
+   "FI",
+   "RU",
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "economics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
-    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-    "lang": "fr",
-    "source": "RFI (Français)",
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "lang": "en",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -861,9 +861,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 6,
   "source_countries": {
-   "FR": 1
+   "QA": 6
   }
  },
  {
@@ -908,43 +908,6 @@
   }
  },
  {
-  "event_id": 4541,
-  "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
-  "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T07:00:00+08:00",
-  "updated_at": "2026-12-30T07:16:32.152910+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983350",
-    "fact": "[Graphic News] South Korea’s top 10 sports stars of 2026",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
-  }
- },
- {
   "event_id": 4557,
   "title": "Sophisticated hacking tool found on Grazia website",
   "description": "Sophisticated hacking tool found on Grazia website（來源：ABC News (Australia, World)，原文語言：en）",
@@ -982,14 +945,14 @@
   }
  },
  {
-  "event_id": 4503,
-  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T06:09:49+08:00",
-  "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "EU",
+  "event_id": 4541,
+  "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
+  "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-30T07:00:00+08:00",
+  "updated_at": "2026-12-30T07:16:32.152910+08:00",
+  "region": "EA",
   "countries": [
-   "AU"
+   "KR"
   ],
   "organizations": [],
   "individuals": [],
@@ -998,10 +961,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.koreaherald.com/article/10983350",
+    "fact": "[Graphic News] South Korea’s top 10 sports stars of 2026",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -1015,7 +978,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "KR": 1
   }
  },
  {
@@ -1056,6 +1019,43 @@
   }
  },
  {
+  "event_id": 4503,
+  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T06:09:49+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "AU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
+    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
+  }
+ },
+ {
   "event_id": 4473,
   "title": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA",
   "description": "(URGENT) N. Korea's Kim says he has 'good feelings' toward U.S. President Donald Trump: KCNA（來源：Yonhap News，原文語言：en）",
@@ -1093,117 +1093,6 @@
   }
  },
  {
-  "event_id": 4465,
-  "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
-  "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
-  "started_at": "2026-12-30T05:09:20+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-selenskyj-warnt-abermals-vor-russischem-grossangriff-faz-110683325.html",
-    "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
-    "lang": "de",
-    "source": "Frankfurter Allgemeine Zeitung",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4462,
-  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T04:58:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
-    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
-  "event_id": 4433,
-  "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
-  "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T04:43:57+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
-    "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
-    "lang": "fr",
-    "source": "France 24 (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
   "event_id": 4042,
   "title": "CIB warns scams using iMessage are increasing",
   "description": "CIB warns scams using iMessage are increasing（來源：Taipei Times，原文語言：en）",
@@ -1238,6 +1127,117 @@
   "article_count": 1,
   "source_countries": {
    "TW": 1
+  }
+ },
+ {
+  "event_id": 4795,
+  "title": "Hyundai, Kia pay $80 mil. to settle US engine fire probe",
+  "description": "Hyundai, Kia pay $80 mil. to settle US engine fire probe（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-30T09:57:03+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/business/companies/20261230/hyundai-kia-pay-80-mil-to-settle-us-engine-fire-probe?utm_source=rss",
+    "fact": "Hyundai, Kia pay $80 mil. to settle US engine fire probe",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
+  "event_id": 4790,
+  "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+  "description": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T09:34:29+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece",
+    "fact": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 4800,
+  "title": "Angriffe mit Böllern: Warum Retter vor Silvester Alarm schlagen",
+  "description": "Angriffe mit Böllern: Warum Retter vor Silvester Alarm schlagen（來源：n-tv.de，原文語言：de）",
+  "started_at": "2026-12-30T09:40:34+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.n-tv.de/panorama/Warum-Retter-vor-Silvester-Alarm-schlagen-id31687903.html",
+    "fact": "Angriffe mit Böllern: Warum Retter vor Silvester Alarm schlagen",
+    "lang": "de",
+    "source": "n-tv.de",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
   }
  }
 ]
