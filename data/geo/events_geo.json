@@ -20,6 +20,21 @@
   "approx": true
  },
  {
+  "event_id": 2058,
+  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "CU",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 20,
+  "lat": 31.0,
+  "lon": -79.7,
+  "approx": true
+ },
+ {
   "event_id": 1220,
   "title": "China calls on US to immediately cease hostilities against Cuba — Foreign Ministry",
   "importance": 5,
@@ -159,21 +174,6 @@
   "approx": true
  },
  {
-  "event_id": 2058,
-  "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "US"
-  ],
-  "category": "military",
-  "article_count": 20,
-  "lat": 31.0,
-  "lon": -79.7,
-  "approx": true
- },
- {
   "event_id": 2456,
   "title": "Unclear What Comes Next For Cuba’s Leaders",
   "importance": 5,
@@ -210,7 +210,7 @@
   "event_id": 2220,
   "title": "N. Korea touts regional development campaign as year-end parliamentary session nears",
   "importance": 5,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CU",
    "KP",
@@ -228,7 +228,7 @@
   "event_id": 2218,
   "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
   "importance": 5,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CN",
    "CU",
@@ -630,6 +630,20 @@
   "approx": true
  },
  {
+  "event_id": 3835,
+  "title": "Vierschanzentournee der Frauen: Die Öffentlichkeitsarbeit der Skispringerinnen hat gerade erst begonnen",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
   "event_id": 2346,
   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What’s behind it?",
   "importance": 4,
@@ -836,7 +850,7 @@
   "event_id": 2291,
   "title": "Constitutional Court holds 1st preparatory hearing for chief justice's impeachment trial",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "KR"
   ],
@@ -1225,20 +1239,6 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1698,
-  "title": "WHO recommends 29 ways to stop surgical infections and avoid superbugs",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "CH"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 46.9,
-  "lon": 7.4,
   "approx": true
  }
 ]
