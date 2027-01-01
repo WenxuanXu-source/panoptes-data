@@ -417,32 +417,6 @@
   "article_count": 1
  },
  {
-  "event_id": 4805,
-  "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show",
-  "description": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T06:47:00+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "JP"
-  ],
-  "category": "technology",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/openai-anthropic-researchers-safety/",
-    "fact": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show",
-    "lang": "en",
-    "source": "The Japan Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
   "event_id": 4806,
   "title": "漢翔攜手氫谷動能 啟動國產氫巴供應鏈",
   "description": "漢翔攜手氫谷動能 啟動國產氫巴供應鏈（來源：自由時報，原文語言：zh）",
@@ -1323,6 +1297,32 @@
   "article_count": 1
  },
  {
+  "event_id": 4805,
+  "title": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show",
+  "description": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T06:47:00+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "JP"
+  ],
+  "category": "technology",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/business/2026/12/30/tech/openai-anthropic-researchers-safety/",
+    "fact": "Former OpenAI and Anthropic researchers detail effort to lower safety standards, court documents show",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 4565,
   "title": "(LEAD) Industrial output rebounds in Nov.; retail sales, facility investment down",
   "description": "(LEAD) Industrial output rebounds in Nov.; retail sales, facility investment down（來源：Yonhap News，原文語言：en）",
@@ -1468,7 +1468,7 @@
   ],
   "category": "science",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://www.lemonde.fr/pixels/article/2026/12/29/google-victime-d-un-vol-de-secrets-de-fabrication-de-ses-modeles-d-ia-gemini-4_6826351_4408996.html",

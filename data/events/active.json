@@ -371,43 +371,6 @@
   }
  },
  {
-  "event_id": 4743,
-  "title": "BTS’ Jungkook, V hit new Spotify milestones",
-  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T09:21:33+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983810",
-    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
-  }
- },
- {
   "event_id": 4764,
   "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
   "description": "Ukraine’s drone chief is getting worried about AI use in warfare（來源：The Japan Times，原文語言：en）",
@@ -442,6 +405,43 @@
   "article_count": 1,
   "source_countries": {
    "JP": 1
+  }
+ },
+ {
+  "event_id": 4743,
+  "title": "BTS’ Jungkook, V hit new Spotify milestones",
+  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-30T09:21:33+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983810",
+    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
   }
  },
  {
@@ -484,48 +484,6 @@
   "source_countries": {
    "IN": 3,
    "KR": 1
-  }
- },
- {
-  "event_id": 1978,
-  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-  "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T12:51:34+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
-  "countries": [
-   "FI",
-   "PL",
-   "RU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983005",
-    "fact": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 5,
-  "source_countries": {
-   "GB": 1,
-   "JP": 1,
-   "KR": 2,
-   "TW": 1
   }
  },
  {
@@ -603,15 +561,16 @@
   }
  },
  {
-  "event_id": 4633,
-  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T08:00:00+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "ME",
+  "event_id": 1978,
+  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+  "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T12:51:34+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "EA",
   "countries": [
-   "IR",
-   "YE"
+   "FI",
+   "PL",
+   "RU"
   ],
   "organizations": [],
   "individuals": [],
@@ -620,10 +579,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "url": "https://www.koreaherald.com/article/10983005",
+    "fact": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
     "lang": "en",
-    "source": "Al Jazeera",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -635,83 +594,12 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 5,
   "source_countries": {
-   "QA": 1
-  }
- },
- {
-  "event_id": 4645,
-  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:17:50+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
-    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 4644,
-  "title": "U.S. flu cases on the rise amid holiday gatherings",
-  "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:23:21+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
-    "fact": "U.S. flu cases on the rise amid holiday gatherings",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
+   "GB": 1,
+   "JP": 1,
+   "KR": 2,
+   "TW": 1
   }
  },
  {
@@ -752,14 +640,15 @@
   }
  },
  {
-  "event_id": 4623,
-  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T07:00:57+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EU",
+  "event_id": 4633,
+  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T08:00:00+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "ME",
   "countries": [
-   "FR"
+   "IR",
+   "YE"
   ],
   "organizations": [],
   "individuals": [],
@@ -768,47 +657,8 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
-    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-    "lang": "fr",
-    "source": "RFI (Français)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "FR": 1
-  }
- },
- {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "ME",
-  "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "economics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
     "lang": "en",
     "source": "Al Jazeera",
     "status": "reported"
@@ -822,9 +672,83 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 6,
+  "article_count": 1,
   "source_countries": {
-   "QA": 6
+   "QA": 1
+  }
+ },
+ {
+  "event_id": 4644,
+  "title": "U.S. flu cases on the rise amid holiday gatherings",
+  "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:23:21+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/us-flu-cases-on-rise-amid-holiday-gatherings/",
+    "fact": "U.S. flu cases on the rise amid holiday gatherings",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4645,
+  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:17:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
   }
  },
  {
@@ -867,30 +791,28 @@
   }
  },
  {
-  "event_id": 1493,
-  "title": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
-  "description": "India ‘deeply concerned’ over Cuba strike, calls for restraint（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-28T23:53:23+08:00",
-  "updated_at": "2026-12-30T07:46:32.178775+08:00",
-  "region": "SA",
+  "event_id": 1348,
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:25:55+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "ME",
   "countries": [
-   "CU",
-   "FR",
-   "IN",
-   "KP",
-   "US"
+   "FI",
+   "RU",
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "economics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.thehindu.com/news/national/india-deeply-concerned-over-cuba-strike-calls-for-restraint/article71866085.ece",
-    "fact": "India ‘deeply concerned’ over Cuba strike, calls for restraint",
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "lang": "en",
-    "source": "The Hindu",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -902,46 +824,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 7,
+  "article_count": 6,
   "source_countries": {
-   "IN": 7
-  }
- },
- {
-  "event_id": 4541,
-  "title": "[Graphic News] South Korea’s top 10 sports stars of 2026",
-  "description": "[Graphic News] South Korea’s top 10 sports stars of 2026（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T07:00:00+08:00",
-  "updated_at": "2026-12-30T07:16:32.152910+08:00",
-  "region": "EA",
-  "countries": [
-   "KR"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreaherald.com/article/10983350",
-    "fact": "[Graphic News] South Korea’s top 10 sports stars of 2026",
-    "lang": "en",
-    "source": "The Korea Herald",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "KR": 1
+   "QA": 6
   }
  },
  {
@@ -1240,6 +1125,119 @@
   "article_count": 1,
   "source_countries": {
    "US": 1
+  }
+ },
+ {
+  "event_id": 4702,
+  "title": "Russia fires missiles on Kyiv, hours before New Year truce",
+  "description": "Russia fires missiles on Kyiv, hours before New Year truce（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T08:50:29+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "SA",
+  "countries": [
+   "RU",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/russia-fires-missiles-on-kyiv-hours-before-new-year-truce/article71871111.ece",
+    "fact": "Russia fires missiles on Kyiv, hours before New Year truce",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 4703,
+  "title": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
+  "description": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T07:10:57+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/trump-faces-mounting-questions-over-cuba-strikes-as-us-considers-next-moves/article71870434.ece",
+    "fact": "Trump faces mounting questions over Cuba strikes as U.S. considers next moves",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "IN": 1
+  }
+ },
+ {
+  "event_id": 4646,
+  "title": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+  "description": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T08:09:55+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EU",
+  "countries": [
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "society",
+  "importance": 3,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/fr/europe/20261230-kiev-capitale-ukrainienne-attaque-quelques-heures-avant-treve-nouvel-an-volodymyr-zelensky-russie-explosions",
+    "fact": "La capitale ukrainienne attaquée quelques heures avant la trêve du Nouvel an",
+    "lang": "fr",
+    "source": "France 24 (Français)",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
   }
  }
 ]
