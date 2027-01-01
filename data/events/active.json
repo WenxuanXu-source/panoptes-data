@@ -640,6 +640,44 @@
   }
  },
  {
+  "event_id": 4633,
+  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T08:00:00+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "ME",
+  "countries": [
+   "IR",
+   "YE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
+    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "lang": "en",
+    "source": "Al Jazeera",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "QA": 1
+  }
+ },
+ {
   "event_id": 4645,
   "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
   "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
@@ -714,25 +752,26 @@
   }
  },
  {
-  "event_id": 4633,
-  "title": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
-  "description": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T08:00:00+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "event_id": 1348,
+  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-28T22:25:55+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
   "region": "ME",
   "countries": [
-   "IR",
-   "YE"
+   "FI",
+   "RU",
+   "UA"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "economics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss",
-    "fact": "Iran war live: Trump says Tehran ‘desperate’ for deal; Yemen fighting rages",
+    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
     "lang": "en",
     "source": "Al Jazeera",
     "status": "reported"
@@ -746,9 +785,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 6,
   "source_countries": {
-   "QA": 1
+   "QA": 6
   }
  },
  {
@@ -825,45 +864,6 @@
   "article_count": 1,
   "source_countries": {
    "FR": 1
-  }
- },
- {
-  "event_id": 1348,
-  "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-  "description": "‘No joy’: Russia steps up attacks on Ukrainians, economy（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-28T22:25:55+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "ME",
-  "countries": [
-   "FI",
-   "RU",
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "economics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
-    "fact": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 6,
-  "source_countries": {
-   "QA": 6
   }
  },
  {
@@ -1204,26 +1204,26 @@
   }
  },
  {
-  "event_id": 4443,
-  "title": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-  "description": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles（來源：Le Monde，原文語言：fr）",
-  "started_at": "2026-12-30T04:38:08+08:00",
-  "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "EU",
+  "event_id": 4042,
+  "title": "CIB warns scams using iMessage are increasing",
+  "description": "CIB warns scams using iMessage are increasing（來源：Taipei Times，原文語言：en）",
+  "started_at": "2026-12-30T08:00:00+08:00",
+  "updated_at": "2026-12-30T01:16:32.169773+08:00",
+  "region": "EA",
   "countries": [
-   "FR"
+   "TW"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.lemonde.fr/societe/article/2026/12/29/le-navigateur-kevin-escoffier-renonce-a-faire-appel-de-sa-condamnation-pour-agressions-sexuelles_6826295_3224.html",
-    "fact": "Le navigateur Kevin Escoffier renonce à faire appel de sa condamnation pour agressions sexuelles",
-    "lang": "fr",
-    "source": "Le Monde",
+    "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/12/30/2003870327",
+    "fact": "CIB warns scams using iMessage are increasing",
+    "lang": "en",
+    "source": "Taipei Times",
     "status": "reported"
    }
   ],
@@ -1237,7 +1237,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "FR": 1
+   "TW": 1
   }
  }
 ]
