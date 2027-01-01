@@ -30,6 +30,12 @@
    "TW": [
     {
      "source": "自由時報",
+     "title": "「台灣坊主」現蹤了！雙低壓恐合體成大型溫帶氣旋 元旦台灣急凍",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
      "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
      "lang": "zh",
      "verification": "reported"
@@ -37,12 +43,6 @@
     {
      "source": "自由時報",
      "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
-     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
      "lang": "zh",
      "verification": "reported"
     }
@@ -346,7 +346,7 @@
     },
     {
      "source": "France 24",
-     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
+     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
      "lang": "en",
      "verification": "reported"
     }
@@ -366,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "title": "America risks a nuclear-arms race with China",
      "lang": "en",
      "verification": "reported"
     }
@@ -520,13 +520,13 @@
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "How new US chip export curbs could affect China and the world",
+     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Korea Times",
-     "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
+     "title": "How new US chip export curbs could affect China and the world",
      "lang": "en",
      "verification": "reported"
     },
@@ -552,7 +552,7 @@
     },
     {
      "source": "自由時報",
-     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
+     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
      "lang": "zh",
      "verification": "reported"
     }
@@ -595,17 +595,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "How new US chip export curbs could affect China and the world",
+    "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/foreignaffairs/others/20261229/cheong-wa-dae-coordinating-lee-takaichi-meeting-in-japan-next-month?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Cheong Wa Dae coordinating Lee-Takaichi meeting in Japan next month",
+    "title": "How new US chip export curbs could affect China and the world",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/foreignaffairs/others/20261229/cheong-wa-dae-coordinating-lee-takaichi-meeting-in-japan-next-month?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/world/20261229/how-new-us-chip-export-curbs-could-affect-china-and-the-world?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
@@ -619,17 +619,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "NCT Wish caps breakout year with sold-out Gocheok Dome shows",
+    "title": "K-pop acts join New Year's countdown shows around world",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/nct-wish-caps-breakout-year-with-sold-out-gocheok-dome-shows?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "K-pop acts join New Year's countdown shows around world",
+    "title": "NCT Wish caps breakout year with sold-out Gocheok Dome shows",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/nct-wish-caps-breakout-year-with-sold-out-gocheok-dome-shows?utm_source=rss"
    },
    {
     "t": "2026-12-30T08:05:24+08:00",
@@ -914,34 +914,6 @@
   ]
  },
  {
-  "event_id": 4719,
-  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-  "importance": 4,
-  "status": "developing",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "article_count": 1,
-  "by_country": {
-   "JP": [
-    {
-     "source": "The Japan Times",
-     "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  },
-  "timeline": [
-   {
-    "t": "2026-12-30T08:47:00+08:00",
-    "source": "The Japan Times",
-    "country": "JP",
-    "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-    "verification": "reported",
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/"
-   }
-  ]
- },
- {
   "event_id": 1978,
   "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
   "importance": 4,
@@ -1028,6 +1000,34 @@
     "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
     "verification": "reported",
     "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/"
+   }
+  ]
+ },
+ {
+  "event_id": 4719,
+  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+  "importance": 4,
+  "status": "developing",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "article_count": 1,
+  "by_country": {
+   "JP": [
+    {
+     "source": "The Japan Times",
+     "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  },
+  "timeline": [
+   {
+    "t": "2026-12-30T08:47:00+08:00",
+    "source": "The Japan Times",
+    "country": "JP",
+    "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "verification": "reported",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/"
    }
   ]
  }

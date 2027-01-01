@@ -371,6 +371,80 @@
   }
  },
  {
+  "event_id": 4764,
+  "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
+  "description": "Ukraine’s drone chief is getting worried about AI use in warfare（來源：The Japan Times，原文語言：en）",
+  "started_at": "2026-12-30T09:29:00+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "EA",
+  "countries": [
+   "UA"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/",
+    "fact": "Ukraine’s drone chief is getting worried about AI use in warfare",
+    "lang": "en",
+    "source": "The Japan Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "JP": 1
+  }
+ },
+ {
+  "event_id": 4743,
+  "title": "BTS’ Jungkook, V hit new Spotify milestones",
+  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-30T09:21:33+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "EA",
+  "countries": [
+   "KR"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreaherald.com/article/10983810",
+    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
+    "lang": "en",
+    "source": "The Korea Herald",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "KR": 1
+  }
+ },
+ {
   "event_id": 4423,
   "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
   "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
@@ -413,24 +487,26 @@
   }
  },
  {
-  "event_id": 4743,
-  "title": "BTS’ Jungkook, V hit new Spotify milestones",
-  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T09:21:33+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "event_id": 1978,
+  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+  "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-29T12:51:34+08:00",
+  "updated_at": "2026-12-30T09:16:32.147448+08:00",
   "region": "EA",
   "countries": [
-   "KR"
+   "FI",
+   "PL",
+   "RU"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983810",
-    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
+    "url": "https://www.koreaherald.com/article/10983005",
+    "fact": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
     "lang": "en",
     "source": "The Korea Herald",
     "status": "reported"
@@ -444,46 +520,12 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 5,
   "source_countries": {
-   "KR": 1
-  }
- },
- {
-  "event_id": 4764,
-  "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
-  "description": "Ukraine’s drone chief is getting worried about AI use in warfare（來源：The Japan Times，原文語言：en）",
-  "started_at": "2026-12-30T09:29:00+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "EA",
-  "countries": [
-   "UA"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/",
-    "fact": "Ukraine’s drone chief is getting worried about AI use in warfare",
-    "lang": "en",
-    "source": "The Japan Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "JP": 1
+   "GB": 1,
+   "JP": 1,
+   "KR": 2,
+   "TW": 1
   }
  },
  {
@@ -561,16 +603,14 @@
   }
  },
  {
-  "event_id": 1978,
-  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-  "description": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-29T12:51:34+08:00",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "region": "EA",
+  "event_id": 4645,
+  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
+  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-30T08:17:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "NA",
   "countries": [
-   "FI",
-   "PL",
-   "RU"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -579,10 +619,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983005",
-    "fact": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
+    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
+    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "CBS News",
     "status": "reported"
    }
   ],
@@ -594,12 +634,46 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 5,
+  "article_count": 1,
   "source_countries": {
-   "GB": 1,
-   "JP": 1,
-   "KR": 2,
-   "TW": 1
+   "US": 1
+  }
+ },
+ {
+  "event_id": 4632,
+  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
+  "started_at": "2026-12-30T08:05:50+08:00",
+  "updated_at": "2026-12-30T08:46:32.149508+08:00",
+  "region": "EU",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
+    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
+    "lang": "en",
+    "source": "The Guardian",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "GB": 1
   }
  },
  {
@@ -641,43 +715,6 @@
   }
  },
  {
-  "event_id": 4632,
-  "title": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-  "description": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T08:05:50+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "EU",
-  "countries": [
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-    "fact": "Philomena Lee, whose search for her son inspired Oscar-nominated film, dies aged 93",
-    "lang": "en",
-    "source": "The Guardian",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "GB": 1
-  }
- },
- {
   "event_id": 4644,
   "title": "U.S. flu cases on the rise amid holiday gatherings",
   "description": "U.S. flu cases on the rise amid holiday gatherings（來源：CBS News，原文語言：en）",
@@ -715,51 +752,16 @@
   }
  },
  {
-  "event_id": 4645,
-  "title": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-  "description": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-30T08:17:50+08:00",
-  "updated_at": "2026-12-30T08:46:32.149508+08:00",
-  "region": "NA",
-  "countries": [
-   "CU"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/video/fidel-castros-estranged-daughter-warns-us-not-underestimate-cuba/",
-    "fact": "Fidel Castro's estranged daughter warns U.S. not to underestimate Cuba",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "US": 1
-  }
- },
- {
-  "event_id": 4623,
-  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
-  "started_at": "2026-12-30T07:00:57+08:00",
+  "event_id": 4601,
+  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T07:42:03+08:00",
   "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "EU",
+  "region": "ME",
   "countries": [
-   "FR"
+   "IR",
+   "KR",
+   "OM"
   ],
   "organizations": [],
   "individuals": [],
@@ -768,10 +770,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
-    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
-    "lang": "fr",
-    "source": "RFI (Français)",
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+    "lang": "en",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -785,7 +787,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "FR": 1
+   "QA": 1
   }
  },
  {
@@ -828,16 +830,14 @@
   }
  },
  {
-  "event_id": 4601,
-  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T07:42:03+08:00",
+  "event_id": 4623,
+  "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+  "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T07:00:57+08:00",
   "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "ME",
+  "region": "EU",
   "countries": [
-   "IR",
-   "KR",
-   "OM"
+   "FR"
   ],
   "organizations": [],
   "individuals": [],
@@ -846,10 +846,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-    "lang": "en",
-    "source": "Al Jazeera",
+    "url": "https://www.rfi.fr/fr/podcasts/les-s%C3%A9ries-des-m%C3%A9dias-francophones-publics/20261229-des-lieux-des-vies-france-la-belle-cantini%C3%A8re-un-restaurant-routier-o%C3%B9-r%C3%A8gne-la-convivialit%C3%A9",
+    "fact": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
+    "lang": "fr",
+    "source": "RFI (Français)",
     "status": "reported"
    }
   ],
@@ -863,7 +863,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "QA": 1
+   "FR": 1
   }
  },
  {
@@ -1093,43 +1093,6 @@
   }
  },
  {
-  "event_id": 4462,
-  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
-  "started_at": "2026-12-30T04:58:00+08:00",
-  "updated_at": "2026-12-30T05:46:32.154679+08:00",
-  "region": "EU",
-  "countries": [
-   "DE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
-    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
-    "lang": "de",
-    "source": "Der Spiegel (Schlagzeilen)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "DE": 1
-  }
- },
- {
   "event_id": 4465,
   "title": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
   "description": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff（來源：Frankfurter Allgemeine Zeitung，原文語言：de）",
@@ -1150,6 +1113,43 @@
     "fact": "Liveblog Ukrainekrieg: Selenskyj warnt abermals vor russischem Großangriff",
     "lang": "de",
     "source": "Frankfurter Allgemeine Zeitung",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "DE": 1
+  }
+ },
+ {
+  "event_id": 4462,
+  "title": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+  "description": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors（來源：Der Spiegel (Schlagzeilen)，原文語言：de）",
+  "started_at": "2026-12-30T04:58:00+08:00",
+  "updated_at": "2026-12-30T05:46:32.154679+08:00",
+  "region": "EU",
+  "countries": [
+   "DE"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.spiegel.de/sport/basketball/nba-anthony-davis-vor-mega-deal-mit-den-golden-state-warriors-a-d84ff509-9b07-4480-91e0-0960b2f63579#ref=rss",
+    "fact": "NBA: Anthony Davis vor Mega-Deal mit den Golden State Warriors",
+    "lang": "de",
+    "source": "Der Spiegel (Schlagzeilen)",
     "status": "reported"
    }
   ],
@@ -1204,26 +1204,26 @@
   }
  },
  {
-  "event_id": 4431,
-  "title": "DoD wants swarms of X-ray drones to detect nuclear bombs",
-  "description": "DoD wants swarms of X-ray drones to detect nuclear bombs（來源：Defense News，原文語言：en）",
-  "started_at": "2026-12-30T04:32:48+08:00",
+  "event_id": 4433,
+  "title": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+  "description": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump（來源：France 24 (Français)，原文語言：fr）",
+  "started_at": "2026-12-30T04:43:57+08:00",
   "updated_at": "2026-12-30T05:16:32.196938+08:00",
-  "region": "NA",
+  "region": "EU",
   "countries": [
-   "US"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/",
-    "fact": "DoD wants swarms of X-ray drones to detect nuclear bombs",
-    "lang": "en",
-    "source": "Defense News",
+    "url": "https://www.france24.com/fr/am%C3%A9riques/20261229-menace-r%C3%A9elle-coup-bluff-montrent-images-drones-cubains-partag%C3%A9es-trump",
+    "fact": "Menace réelle ou coup de bluff ? Ce que montrent les images de drones cubains partagées par Trump",
+    "lang": "fr",
+    "source": "France 24 (Français)",
     "status": "reported"
    }
   ],
@@ -1237,7 +1237,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "US": 1
+   "FR": 1
   }
  }
 ]
