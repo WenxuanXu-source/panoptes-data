@@ -433,6 +433,20 @@
   "approx": true
  },
  {
+  "event_id": 3836,
+  "title": "Biologie: Wenn man Hund und Katz vor eine unlösbare Aufgabe stellt",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
   "event_id": 4804,
   "title": "Even as policy challenges mount, the Fed is retreating from transparency",
   "importance": 4,
@@ -592,7 +606,7 @@
   "event_id": 1234,
   "title": "US attack on Cuba could be precursor to new strikes against Iran, expert says",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "CU",
    "IR",
@@ -636,7 +650,7 @@
   "event_id": 2353,
   "title": "Cristiano Ronaldo urges world leaders to ‘stop the wars’",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "QA"
   ],
@@ -1132,7 +1146,7 @@
   "event_id": 2052,
   "title": "British couple jailed in Iran plead for release in letter",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "GB",
    "IR"
@@ -1225,20 +1239,6 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 1762,
-  "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "US"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 38.9,
-  "lon": -77.0,
   "approx": true
  }
 ]

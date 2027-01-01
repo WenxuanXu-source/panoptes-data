@@ -524,6 +524,108 @@
   }
  },
  {
+  "event_id": 2055,
+  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
+  "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
+  "started_at": "2026-12-29T15:25:23+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "NA",
+  "countries": [
+   "CU",
+   "GB",
+   "MD",
+   "PL",
+   "RU",
+   "UA",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+    "fact": "Russia targeting U.K. banks could impact Americans, experts warn",
+    "lang": "en",
+    "source": "CBS News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {
+   "note": null,
+   "model": "qwen2.5:3b",
+   "analysis": "### ①綜合研判：\n此事件涉及俄罗斯对英国银行的攻击可能影响到美国民众，专家警告。CBS News報導了这一消息，并指出该事件与俄乌战争有关。\n\n### ②各方共識：\n所有报道均表明，俄罗斯对英国银行的攻击可能会对美国人产生影响，且有专家对此表示担忧。\n\n### ③各方分歧：\n目前没有发现关于此事件的不同观点或立场。CBS News報導了这一消息，并未提及任何不同意见。\n\n### ④缺席觀點：\n其他国家媒体（如日本、韓國等）未對此事件進行報道，因此無法得知其立場和觀點。",
+   "llm_used": true,
+   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
+   "article_count": 11,
+   "source_countries": {
+    "US": 11
+   }
+  },
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 11,
+  "source_countries": {
+   "US": 11
+  }
+ },
+ {
+  "event_id": 2218,
+  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
+  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
+  "started_at": "2026-12-29T22:22:03+08:00",
+  "updated_at": "2026-12-29T22:35:25.337180+08:00",
+  "region": "EA",
+  "countries": [
+   "CN",
+   "CU",
+   "FR",
+   "HK",
+   "JP",
+   "KP",
+   "KR",
+   "NL",
+   "RU",
+   "TW",
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "politics",
+  "importance": 5,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
+    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
+    "lang": "en",
+    "source": "The Korea Times",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 20,
+  "source_countries": {
+   "JP": 3,
+   "KR": 13,
+   "TW": 4
+  }
+ },
+ {
   "event_id": 2058,
   "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
   "description": "American Airlines, Delta cancel Cuba flights after U.S. strikes（來源：CBS News，原文語言：en）",
@@ -612,108 +714,6 @@
    "JP": 1,
    "KR": 17,
    "TW": 3
-  }
- },
- {
-  "event_id": 2218,
-  "title": "US strikes Cuba in major escalation leading to diplomatic rupture",
-  "description": "US strikes Cuba in major escalation leading to diplomatic rupture（來源：The Korea Times，原文語言：en）",
-  "started_at": "2026-12-29T22:22:03+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "EA",
-  "countries": [
-   "CN",
-   "CU",
-   "FR",
-   "HK",
-   "JP",
-   "KP",
-   "KR",
-   "NL",
-   "RU",
-   "TW",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.koreatimes.co.kr/world/20261229/us-strikes-cuba-in-major-escalation-leading-to-diplomatic-rupture?utm_source=rss",
-    "fact": "US strikes Cuba in major escalation leading to diplomatic rupture",
-    "lang": "en",
-    "source": "The Korea Times",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 20,
-  "source_countries": {
-   "JP": 3,
-   "KR": 13,
-   "TW": 4
-  }
- },
- {
-  "event_id": 2055,
-  "title": "Russia targeting U.K. banks could impact Americans, experts warn",
-  "description": "Russia targeting U.K. banks could impact Americans, experts warn（來源：CBS News，原文語言：en）",
-  "started_at": "2026-12-29T15:25:23+08:00",
-  "updated_at": "2026-12-29T22:35:25.337180+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "GB",
-   "MD",
-   "PL",
-   "RU",
-   "UA",
-   "US"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "military",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
-    "fact": "Russia targeting U.K. banks could impact Americans, experts warn",
-    "lang": "en",
-    "source": "CBS News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n此事件涉及俄罗斯对英国银行的攻击可能影响到美国民众，专家警告。CBS News報導了这一消息，并指出该事件与俄乌战争有关。\n\n### ②各方共識：\n所有报道均表明，俄罗斯对英国银行的攻击可能会对美国人产生影响，且有专家对此表示担忧。\n\n### ③各方分歧：\n目前没有发现关于此事件的不同观点或立场。CBS News報導了这一消息，并未提及任何不同意见。\n\n### ④缺席觀點：\n其他国家媒体（如日本、韓國等）未對此事件進行報道，因此無法得知其立場和觀點。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T14:35:44.632506+00:00",
-   "article_count": 11,
-   "source_countries": {
-    "US": 11
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 11,
-  "source_countries": {
-   "US": 11
   }
  },
  {
