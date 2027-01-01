@@ -947,6 +947,20 @@
   "approx": true
  },
  {
+  "event_id": 3890,
+  "title": "Norwegen: König Haakons Reisen in die USA und nach Japan kosteten rund eine halbe Millionen Euro",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "JP"
+  ],
+  "category": "politics",
+  "article_count": 1,
+  "lat": 35.7,
+  "lon": 139.7,
+  "approx": true
+ },
+ {
   "event_id": 1549,
   "title": "US needs up to a decade to rearm for any war against China, secret report warns",
   "importance": 4,
@@ -1226,20 +1240,6 @@
   "article_count": 1,
   "lat": 46.9,
   "lon": 7.4,
-  "approx": true
- },
- {
-  "event_id": 2377,
-  "title": "S. Korea vows to 'swiftly' draw up agreement with U.S. over importing fuel for nuclear-powered subs",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "KR"
-  ],
-  "category": "diplomacy",
-  "article_count": 1,
-  "lat": 37.6,
-  "lon": 127.0,
   "approx": true
  }
 ]
