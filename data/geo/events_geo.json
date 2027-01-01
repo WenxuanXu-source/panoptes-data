@@ -121,6 +121,22 @@
   "approx": true
  },
  {
+  "event_id": 2456,
+  "title": "Unclear What Comes Next For Cuba’s Leaders",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "CU",
+   "US",
+   "VE"
+  ],
+  "category": "politics",
+  "article_count": 9,
+  "lat": 24.2,
+  "lon": -75.4,
+  "approx": true
+ },
+ {
   "event_id": 1227,
   "title": "Russian lawmakers condemn US strikes on Cuba — Duma speaker",
   "importance": 5,
@@ -171,22 +187,6 @@
   "article_count": 24,
   "lat": 48.1,
   "lon": 32.5,
-  "approx": true
- },
- {
-  "event_id": 2456,
-  "title": "Unclear What Comes Next For Cuba’s Leaders",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CU",
-   "US",
-   "VE"
-  ],
-  "category": "politics",
-  "article_count": 9,
-  "lat": 24.2,
-  "lon": -75.4,
   "approx": true
  },
  {
@@ -832,6 +832,22 @@
   "approx": true
  },
  {
+  "event_id": 2749,
+  "title": "How America and Israel built vast military targeting machines",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "IL",
+   "UA",
+   "US"
+  ],
+  "category": "military",
+  "article_count": 3,
+  "lat": 40.4,
+  "lon": -3.8,
+  "approx": true
+ },
+ {
   "event_id": 1531,
   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
   "importance": 4,
@@ -858,6 +874,34 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 3898,
+  "title": "Elternkolumne „Schlaflos“: Die ADS-Diagnose unserer Tochter ist für uns eine Erleichterung",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
+  "approx": true
+ },
+ {
+  "event_id": 3899,
+  "title": "Reise zum Polarkreis: Die Frau, die in die Kälte will",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "DE"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 52.5,
+  "lon": 13.4,
   "approx": true
  },
  {
@@ -1196,49 +1240,6 @@
   "article_count": 1,
   "lat": 37.6,
   "lon": 127.0,
-  "approx": true
- },
- {
-  "event_id": 1360,
-  "title": "Seen and heard in Havana after US strikes on Cuba",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 23.1,
-  "lon": -82.4,
-  "approx": true
- },
- {
-  "event_id": 2052,
-  "title": "British couple jailed in Iran plead for release in letter",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "GB",
-   "IR"
-  ],
-  "category": "politics",
-  "article_count": 1,
-  "lat": 43.6,
-  "lon": 25.6,
-  "approx": true
- },
- {
-  "event_id": 1546,
-  "title": "Fears of Middle East escalation",
-  "importance": 4,
-  "status": "stale",
-  "countries": [
-   "IL"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 31.8,
-  "lon": 35.2,
   "approx": true
  }
 ]

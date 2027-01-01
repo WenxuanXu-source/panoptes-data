@@ -30,19 +30,19 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
      "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+     "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
      "lang": "zh",
      "verification": "reported"
     }
@@ -346,7 +346,7 @@
     },
     {
      "source": "France 24",
-     "title": "'A war in search of justification': Trump offers shifting explanations for Cuba strikes",
+     "title": "Democrats vow to quickly restrain Trump on Cuba once they take power in Congress",
      "lang": "en",
      "verification": "reported"
     }
@@ -366,7 +366,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "A dangerous blind spot in Donald Trump’s Iran war strategy",
+     "title": "Cold war deterrence doesn’t work any more",
      "lang": "en",
      "verification": "reported"
     }
@@ -540,19 +540,19 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "資安前段班也失守！業者揭金融案量Q4暴增15倍  破口竟在「這盲區」",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
      "title": "高市「台灣有事」拒讓步！矢板明夫揭「李登輝訪日秘辛」：日本更強大了",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "中國經濟前景低迷！投資人悲觀情緒蔓延 重擊股市信心",
+     "title": "資安前段班也失守！業者揭金融案量Q4暴增15倍  破口竟在「這盲區」",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "王毅譴責空襲古巴卻稱美中關係改善 路透：北京挺古巴程度有限",
      "lang": "zh",
      "verification": "reported"
     }
@@ -619,17 +619,17 @@
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "NCT Wish caps breakout year with sold-out Gocheok Dome shows",
+    "title": "K-pop acts join New Year's countdown shows around world",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/nct-wish-caps-breakout-year-with-sold-out-gocheok-dome-shows?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world?utm_source=rss"
    },
    {
     "t": "2026-12-29T22:22:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "K-pop acts join New Year's countdown shows around world",
+    "title": "NCT Wish caps breakout year with sold-out Gocheok Dome shows",
     "verification": "reported",
-    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/k-pop-acts-join-new-years-countdown-shows-around-world?utm_source=rss"
+    "url": "https://www.koreatimes.co.kr/entertainment/k-pop/20261229/nct-wish-caps-breakout-year-with-sold-out-gocheok-dome-shows?utm_source=rss"
    },
    {
     "t": "2026-12-30T08:05:24+08:00",
@@ -660,13 +660,13 @@
    "GB": [
     {
      "source": "The Guardian",
-     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
      "lang": "en",
      "verification": "reported"
     },
     {
      "source": "The Guardian",
-     "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
+     "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
      "lang": "en",
      "verification": "reported"
     },
@@ -840,7 +840,7 @@
     },
     {
      "source": "BBC News (Europe)",
-     "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
      "lang": "en",
      "verification": "reported"
     }
@@ -982,7 +982,7 @@
     },
     {
      "source": "The Economist (International)",
-     "title": "China’s stunning new campaign to turn the world against Taiwan",
+     "title": "Australia prepares for a lonelier, harsher world",
      "lang": "en",
      "verification": "reported"
     },
@@ -1090,110 +1090,6 @@
     "title": "USA und China: Im Schatten seines Kuba-Angriffs verrät Donald Trump Taiwan",
     "verification": "reported",
     "url": "https://www.spiegel.de/ausland/usa-und-china-im-schatten-seines-kuba-angriffs-verraet-donald-trump-taiwan-a-f403dbf4-8061-4950-975d-eae94acac28a#ref=rss"
-   }
-  ]
- },
- {
-  "event_id": 2456,
-  "title": "Unclear What Comes Next For Cuba’s Leaders",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "article_count": 9,
-  "by_country": {
-   "US": [
-    {
-     "source": "The Washington Post (World)",
-     "title": "Cuba could be the next Venezuela, Trump warns. But it’s a vastly different foe.",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "UN News",
-     "title": "Security Council LIVE: US attack on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "CBS News",
-     "title": "Lawmakers pressure Trump to prove claim that Cuba posed \"direct threat\" to U.S.",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  },
-  "timeline": [
-   {
-    "t": "2026-12-28T03:21:15+08:00",
-    "source": "The Atlantic",
-    "country": "US",
-    "title": "The Questions Trump Needs to Ask Before Invading Cuba",
-    "verification": "reported",
-    "url": "https://www.theatlantic.com/ideas/2026/12/trump-cuba/689981/?utm_source=feed"
-   },
-   {
-    "t": "2026-12-28T22:47:52+08:00",
-    "source": "Axios",
-    "country": "US",
-    "title": "Cuba severs diplomatic ties with U.S. after \"completely unjustified\" attack",
-    "verification": "reported",
-    "url": "https://www.axios.com/2026/12/28/cuba-us-airstrikes-havana-president-response"
-   },
-   {
-    "t": "2026-12-29T03:30:56+08:00",
-    "source": "The New York Times (World)",
-    "country": "US",
-    "title": "Cuba Strike Is Trump’s Latest Western Hemisphere Power Play",
-    "verification": "reported",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-trump-western-hemisphere.html"
-   },
-   {
-    "t": "2026-12-29T05:02:41+08:00",
-    "source": "The New York Times (World)",
-    "country": "US",
-    "title": "Unclear What Comes Next For Cuba’s Leaders",
-    "verification": "reported",
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html"
-   },
-   {
-    "t": "2026-12-29T08:18:30+08:00",
-    "source": "The Washington Post (World)",
-    "country": "US",
-    "title": "Cuba could be the next Venezuela, Trump warns. But it’s a vastly different foe.",
-    "verification": "reported",
-    "url": "https://www.washingtonpost.com/world/2026/12/28/cuba-could-be-next-venezuela-trump-warns-its-vastly-different-foe/"
-   },
-   {
-    "t": "2026-12-29T18:30:07+08:00",
-    "source": "Axios",
-    "country": "US",
-    "title": "\"He got a taste for blood\": Inside Trump's Cuba attack plans",
-    "verification": "reported",
-    "url": "https://www.axios.com/2026/12/29/trump-cuba-attack-regime-change"
-   },
-   {
-    "t": "2026-12-29T20:00:00+08:00",
-    "source": "UN News",
-    "country": "US",
-    "title": "Security Council LIVE: US attack on Cuba",
-    "verification": "reported",
-    "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
-   },
-   {
-    "t": "2026-12-29T21:12:52+08:00",
-    "source": "NBC News",
-    "country": "US",
-    "title": "Bipartisan lawmakers question justification for strike on Cuba",
-    "verification": "reported",
-    "url": "https://www.today.com/video/bipartisan-lawmakers-question-justification-for-strike-on-cuba-276019269998"
-   },
-   {
-    "t": "2026-12-29T23:32:00+08:00",
-    "source": "CBS News",
-    "country": "US",
-    "title": "Lawmakers pressure Trump to prove claim that Cuba posed \"direct threat\" to U.S.",
-    "verification": "reported",
-    "url": "https://www.cbsnews.com/video/lawmakers-pressure-trump-to-prove-claim-that-cuba-posed-direct-threat-to-us/"
    }
   ]
  },
@@ -1410,6 +1306,34 @@
     "title": "US claims Cuba had capability to strike US",
     "verification": "verified",
     "url": "https://www.smh.com.au/world/us-claims-cuba-had-capability-to-strike-us-20261230-p61pco.html?ref=rss&utm_medium=rss&utm_source=rss_world"
+   }
+  ]
+ },
+ {
+  "event_id": 4764,
+  "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
+  "importance": 4,
+  "status": "developing",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "article_count": 1,
+  "by_country": {
+   "JP": [
+    {
+     "source": "The Japan Times",
+     "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  },
+  "timeline": [
+   {
+    "t": "2026-12-30T09:29:00+08:00",
+    "source": "The Japan Times",
+    "country": "JP",
+    "title": "Ukraine’s drone chief is getting worried about AI use in warfare",
+    "verification": "reported",
+    "url": "https://www.japantimes.co.jp/news/2026/12/30/world/ukraine-drone-chief-ai-warfare/"
    }
   ]
  }

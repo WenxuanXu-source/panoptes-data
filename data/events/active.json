@@ -418,55 +418,6 @@
   }
  },
  {
-  "event_id": 2456,
-  "title": "Unclear What Comes Next For Cuba’s Leaders",
-  "description": "Unclear What Comes Next For Cuba’s Leaders（來源：The New York Times (World)，原文語言：en）",
-  "started_at": "2026-12-29T05:02:41+08:00",
-  "updated_at": "2026-12-30T00:16:32.150168+08:00",
-  "region": "NA",
-  "countries": [
-   "CU",
-   "US",
-   "VE"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 5,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
-    "fact": "Unclear What Comes Next For Cuba’s Leaders",
-    "lang": "en",
-    "source": "The New York Times (World)",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {
-   "note": null,
-   "model": "qwen2.5:3b",
-   "analysis": "### ①綜合研判：\n目前對於Cuba領導人未來走向的問題，各方意見仍處於模糊不清狀態。美國媒體報道指出，特朗普總統警告稱Cuba可能會成為下一個Venezuela，但同時也強調這兩國之間存在著顯著差異。\n\n### ②各方共識：\n美國媒體普遍認為，Cuba領導人未來的走向仍然不明確，且有報導指出其可能成為下一個Venezuela。此外，美國立法者們質疑特朗普總統關於Cuba對美國構成“直接威脅”的論點。\n\n### ③各方分歧：\n英國、德國、法國、澳洲、日本、韓國等國家的媒體並未發表相關報道或意見。因此無法得知其對於Cuba領導人未來走向的看法和立場。\n\n### ④缺席觀點：\n由於缺乏其他國家媒體的報導，無法得知英國、德國、法國、澳洲、日本、韓國以及台灣地區對此事件的看法和立場。",
-   "llm_used": true,
-   "analyzed_at": "2026-12-29T16:31:32.222141+00:00",
-   "article_count": 9,
-   "source_countries": {
-    "US": 9
-   }
-  },
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 9,
-  "source_countries": {
-   "US": 9
-  }
- },
- {
   "event_id": 4792,
   "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
   "description": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe（來源：Zeit Online (Politik)，原文語言：de）",
@@ -619,30 +570,26 @@
   }
  },
  {
-  "event_id": 4423,
-  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
-  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T04:28:13+08:00",
+  "event_id": 4743,
+  "title": "BTS’ Jungkook, V hit new Spotify milestones",
+  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
+  "started_at": "2026-12-30T09:21:33+08:00",
   "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "SA",
+  "region": "EA",
   "countries": [
-   "CU",
-   "IR",
-   "KR",
-   "US",
-   "VE"
+   "KR"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "politics",
+  "category": "military",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
-    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+    "url": "https://www.koreaherald.com/article/10983810",
+    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
     "lang": "en",
-    "source": "The Hindu",
+    "source": "The Korea Herald",
     "status": "reported"
    }
   ],
@@ -654,9 +601,8 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 4,
+  "article_count": 1,
   "source_countries": {
-   "IN": 3,
    "KR": 1
   }
  },
@@ -698,26 +644,30 @@
   }
  },
  {
-  "event_id": 4743,
-  "title": "BTS’ Jungkook, V hit new Spotify milestones",
-  "description": "BTS’ Jungkook, V hit new Spotify milestones（來源：The Korea Herald，原文語言：en）",
-  "started_at": "2026-12-30T09:21:33+08:00",
+  "event_id": 4423,
+  "title": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
+  "description": "U.S. and Cuban diplomats spar at United Nations over airstrikes（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T04:28:13+08:00",
   "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "EA",
+  "region": "SA",
   "countries": [
-   "KR"
+   "CU",
+   "IR",
+   "KR",
+   "US",
+   "VE"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.koreaherald.com/article/10983810",
-    "fact": "BTS’ Jungkook, V hit new Spotify milestones",
+    "url": "https://www.thehindu.com/news/international/us-and-cuban-diplomats-spar-at-united-nations-over-airstrikes/article71870263.ece",
+    "fact": "U.S. and Cuban diplomats spar at United Nations over airstrikes",
     "lang": "en",
-    "source": "The Korea Herald",
+    "source": "The Hindu",
     "status": "reported"
    }
   ],
@@ -729,8 +679,9 @@
   "agent_analysis": {},
   "forecasts": [],
   "confidence": 0.4,
-  "article_count": 1,
+  "article_count": 4,
   "source_countries": {
+   "IN": 3,
    "KR": 1
   }
  },
@@ -1039,45 +990,6 @@
   }
  },
  {
-  "event_id": 4601,
-  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
-  "started_at": "2026-12-30T07:42:03+08:00",
-  "updated_at": "2026-12-30T08:16:32.167586+08:00",
-  "region": "ME",
-  "countries": [
-   "IR",
-   "KR",
-   "OM"
-  ],
-  "organizations": [],
-  "individuals": [],
-  "category": "politics",
-  "importance": 4,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
-    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-    "lang": "en",
-    "source": "Al Jazeera",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "historical_background": null,
-  "economic_implications": null,
-  "political_implications": null,
-  "security_implications": null,
-  "agent_analysis": {},
-  "forecasts": [],
-  "confidence": 0.4,
-  "article_count": 1,
-  "source_countries": {
-   "QA": 1
-  }
- },
- {
   "event_id": 4623,
   "title": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité",
   "description": "Des lieux, des vies: France, la Belle Cantinière, un restaurant routier où règne la convivialité（來源：RFI (Français)，原文語言：fr）",
@@ -1115,26 +1027,28 @@
   }
  },
  {
-  "event_id": 4568,
-  "title": "WATCH:  Which stars will dominate the Grammys in 2027?",
-  "description": "WATCH:  Which stars will dominate the Grammys in 2027?（來源：ABC News，原文語言：en）",
-  "started_at": "2026-12-29T23:59:00+08:00",
-  "updated_at": "2026-12-30T07:46:32.178775+08:00",
-  "region": "NA",
+  "event_id": 4601,
+  "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
+  "description": "Iran warns Seoul over expanding naval operations near Strait of Hormuz（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T07:42:03+08:00",
+  "updated_at": "2026-12-30T08:16:32.167586+08:00",
+  "region": "ME",
   "countries": [
-   "US"
+   "IR",
+   "KR",
+   "OM"
   ],
   "organizations": [],
   "individuals": [],
-  "category": "military",
+  "category": "politics",
   "importance": 4,
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://abcnews.com/video/139230731/",
-    "fact": "WATCH:  Which stars will dominate the Grammys in 2027?",
+    "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss",
+    "fact": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
     "lang": "en",
-    "source": "ABC News",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1148,7 +1062,7 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "US": 1
+   "QA": 1
   }
  },
  {
@@ -1190,6 +1104,43 @@
   "article_count": 7,
   "source_countries": {
    "IN": 7
+  }
+ },
+ {
+  "event_id": 4568,
+  "title": "WATCH:  Which stars will dominate the Grammys in 2027?",
+  "description": "WATCH:  Which stars will dominate the Grammys in 2027?（來源：ABC News，原文語言：en）",
+  "started_at": "2026-12-29T23:59:00+08:00",
+  "updated_at": "2026-12-30T07:46:32.178775+08:00",
+  "region": "NA",
+  "countries": [
+   "US"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://abcnews.com/video/139230731/",
+    "fact": "WATCH:  Which stars will dominate the Grammys in 2027?",
+    "lang": "en",
+    "source": "ABC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "US": 1
   }
  },
  {
@@ -1267,14 +1218,14 @@
   }
  },
  {
-  "event_id": 4503,
-  "title": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-  "description": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI（來源：The Guardian，原文語言：en）",
-  "started_at": "2026-12-30T06:09:49+08:00",
+  "event_id": 4505,
+  "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+  "description": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?（來源：Al Jazeera，原文語言：en）",
+  "started_at": "2026-12-30T05:44:57+08:00",
   "updated_at": "2026-12-30T06:46:32.151298+08:00",
-  "region": "EU",
+  "region": "ME",
   "countries": [
-   "AU"
+   "CU"
   ],
   "organizations": [],
   "individuals": [],
@@ -1283,10 +1234,10 @@
   "status": "developing",
   "verified_facts": [
    {
-    "url": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
-    "fact": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+    "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+    "fact": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
     "lang": "en",
-    "source": "The Guardian",
+    "source": "Al Jazeera",
     "status": "reported"
    }
   ],
@@ -1300,7 +1251,44 @@
   "confidence": 0.4,
   "article_count": 1,
   "source_countries": {
-   "GB": 1
+   "QA": 1
+  }
+ },
+ {
+  "event_id": 4506,
+  "title": "Cuba warns UN Security Council that US strikes threaten regional security",
+  "description": "Cuba warns UN Security Council that US strikes threaten regional security（來源：France 24，原文語言：en）",
+  "started_at": "2026-12-30T02:50:03+08:00",
+  "updated_at": "2026-12-30T06:46:32.151298+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "organizations": [],
+  "individuals": [],
+  "category": "military",
+  "importance": 4,
+  "status": "developing",
+  "verified_facts": [
+   {
+    "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security",
+    "fact": "Cuba warns UN Security Council that US strikes threaten regional security",
+    "lang": "en",
+    "source": "France 24",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "historical_background": null,
+  "economic_implications": null,
+  "political_implications": null,
+  "security_implications": null,
+  "agent_analysis": {},
+  "forecasts": [],
+  "confidence": 0.4,
+  "article_count": 1,
+  "source_countries": {
+   "FR": 1
   }
  }
 ]
