@@ -1,57 +1,5 @@
 [
  {
-  "event_id": 4789,
-  "title": "Cuba backlash puts distance between US and European allies",
-  "description": "Cuba backlash puts distance between US and European allies（來源：BBC News，原文語言：en）",
-  "started_at": "2026-12-30T09:33:11+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EU",
-  "countries": [
-   "CU"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
-    "fact": "Cuba backlash puts distance between US and European allies",
-    "lang": "en",
-    "source": "BBC News",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4790,
-  "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
-  "description": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist（來源：The Hindu，原文語言：en）",
-  "started_at": "2026-12-30T09:34:29+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "SA",
-  "countries": [
-   "CU"
-  ],
-  "category": "military",
-  "importance": 3,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece",
-    "fact": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
-    "lang": "en",
-    "source": "The Hindu",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
   "event_id": 4791,
   "title": "[Treasures From National Museum of Korea] Portable Hemispherical Sundial",
   "description": "[Treasures From National Museum of Korea] Portable Hemispherical Sundial（來源：The Korea Herald，原文語言：en）",
@@ -115,7 +63,7 @@
   ],
   "category": "society",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://www.france24.com/fr/vid%C3%A9o/20261230-des-canaux-de-discussions-entre-les-%C3%A9tats-unis-et-cuba",
@@ -323,7 +271,7 @@
   ],
   "category": "society",
   "importance": 1,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://www.n-tv.de/panorama/Helfer-bergen-weitere-Leiche-nach-Hauseinsturz-in-Leverkusen-id31688001.html",
@@ -376,7 +324,7 @@
   ],
   "category": "politics",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/politics/bangladesh-india-hasina-return/",
@@ -584,63 +532,11 @@
   ],
   "category": "society",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://ec.ltn.com.tw/article/breakingnews/5687528",
     "fact": "焦點股》合勤控：PQC量產出貨 創逾3年新高",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4813,
-  "title": "中國5架次軍機擾台 於我國空域偵獲1顆空飄氣球",
-  "description": "中國5架次軍機擾台 於我國空域偵獲1顆空飄氣球（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:38:19+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "CN"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/def/breakingnews/5687519",
-    "fact": "中國5架次軍機擾台 於我國空域偵獲1顆空飄氣球",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4814,
-  "title": "頭份男多處刀傷陳屍社區花圃　警封鎖現場調查",
-  "description": "頭份男多處刀傷陳屍社區花圃　警封鎖現場調查（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:36:04+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "science",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/society/breakingnews/5687533",
-    "fact": "頭份男多處刀傷陳屍社區花圃　警封鎖現場調查",
     "lang": "zh",
     "source": "自由時報",
     "status": "reported"
@@ -662,7 +558,7 @@
   ],
   "category": "society",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://sports.ltn.com.tw/news/breakingnews/5687490",
@@ -688,37 +584,11 @@
   ],
   "category": "history",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://news.ltn.com.tw/news/life/breakingnews/5687522",
     "fact": "元旦連假高雄佛陀紀念館、義大世界湧人潮  停車與交通管制一次看",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4817,
-  "title": "喊「一人一百救公司」！智安電子前董總3人「抽籤挪款」先救自己起訴",
-  "description": "喊「一人一百救公司」！智安電子前董總3人「抽籤挪款」先救自己起訴（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:34:56+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/society/breakingnews/5687484",
-    "fact": "喊「一人一百救公司」！智安電子前董總3人「抽籤挪款」先救自己起訴",
     "lang": "zh",
     "source": "自由時報",
     "status": "reported"
@@ -740,63 +610,11 @@
   ],
   "category": "society",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://news.ltn.com.tw/news/life/breakingnews/5687505",
     "fact": "山歌與書香相伴！竹東客家大禾埕有望升級「溪南總圖」",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4819,
-  "title": "2026年倒數第二天  簡沛恩自勉：我走過來了",
-  "description": "2026年倒數第二天  簡沛恩自勉：我走過來了（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:34:28+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://ent.ltn.com.tw/news/breakingnews/5687467",
-    "fact": "2026年倒數第二天  簡沛恩自勉：我走過來了",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4820,
-  "title": "焦點股》達發：下1檔千元股？光通與PQC雙題材發酵",
-  "description": "焦點股》達發：下1檔千元股？光通與PQC雙題材發酵（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:34:01+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://ec.ltn.com.tw/article/breakingnews/5687525",
-    "fact": "焦點股》達發：下1檔千元股？光通與PQC雙題材發酵",
     "lang": "zh",
     "source": "自由時報",
     "status": "reported"
@@ -818,37 +636,11 @@
   ],
   "category": "society",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://news.ltn.com.tw/news/life/breakingnews/5687509",
     "fact": "點亮回家路！鄭朝方指示啟動道安盤點 2027年四大措施護行人",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4822,
-  "title": "連江縣府公布首波小內閣人事　陳明傑出任副縣長",
-  "description": "連江縣府公布首波小內閣人事　陳明傑出任副縣長（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:30:04+08:00",
-  "updated_at": "2026-12-30T10:11:26.073088+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "developing",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/society/breakingnews/5687524",
-    "fact": "連江縣府公布首波小內閣人事　陳明傑出任副縣長",
     "lang": "zh",
     "source": "自由時報",
     "status": "reported"
@@ -1282,7 +1074,7 @@
   ],
   "category": "society",
   "importance": 2,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://sports.ltn.com.tw/news/breakingnews/5687529",
@@ -1323,6 +1115,214 @@
   "article_count": 1
  },
  {
+  "event_id": 4789,
+  "title": "Cuba backlash puts distance between US and European allies",
+  "description": "Cuba backlash puts distance between US and European allies（來源：BBC News，原文語言：en）",
+  "started_at": "2026-12-30T09:33:11+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EU",
+  "countries": [
+   "CU"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss",
+    "fact": "Cuba backlash puts distance between US and European allies",
+    "lang": "en",
+    "source": "BBC News",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4790,
+  "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+  "description": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist（來源：The Hindu，原文語言：en）",
+  "started_at": "2026-12-30T09:34:29+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "SA",
+  "countries": [
+   "CU"
+  ],
+  "category": "military",
+  "importance": 3,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece",
+    "fact": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+    "lang": "en",
+    "source": "The Hindu",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4813,
+  "title": "中國5架次軍機擾台 於我國空域偵獲1顆空飄氣球",
+  "description": "中國5架次軍機擾台 於我國空域偵獲1顆空飄氣球（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:38:19+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "CN"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/def/breakingnews/5687519",
+    "fact": "中國5架次軍機擾台 於我國空域偵獲1顆空飄氣球",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4814,
+  "title": "頭份男多處刀傷陳屍社區花圃　警封鎖現場調查",
+  "description": "頭份男多處刀傷陳屍社區花圃　警封鎖現場調查（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:36:04+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "science",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5687533",
+    "fact": "頭份男多處刀傷陳屍社區花圃　警封鎖現場調查",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4817,
+  "title": "喊「一人一百救公司」！智安電子前董總3人「抽籤挪款」先救自己起訴",
+  "description": "喊「一人一百救公司」！智安電子前董總3人「抽籤挪款」先救自己起訴（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:34:56+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5687484",
+    "fact": "喊「一人一百救公司」！智安電子前董總3人「抽籤挪款」先救自己起訴",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4819,
+  "title": "2026年倒數第二天  簡沛恩自勉：我走過來了",
+  "description": "2026年倒數第二天  簡沛恩自勉：我走過來了（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:34:28+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://ent.ltn.com.tw/news/breakingnews/5687467",
+    "fact": "2026年倒數第二天  簡沛恩自勉：我走過來了",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4820,
+  "title": "焦點股》達發：下1檔千元股？光通與PQC雙題材發酵",
+  "description": "焦點股》達發：下1檔千元股？光通與PQC雙題材發酵（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:34:01+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5687525",
+    "fact": "焦點股》達發：下1檔千元股？光通與PQC雙題材發酵",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4822,
+  "title": "連江縣府公布首波小內閣人事　陳明傑出任副縣長",
+  "description": "連江縣府公布首波小內閣人事　陳明傑出任副縣長（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:30:04+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "politics",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5687524",
+    "fact": "連江縣府公布首波小內閣人事　陳明傑出任副縣長",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 4565,
   "title": "(LEAD) Industrial output rebounds in Nov.; retail sales, facility investment down",
   "description": "(LEAD) Industrial output rebounds in Nov.; retail sales, facility investment down（來源：Yonhap News，原文語言：en）",
@@ -1334,7 +1334,7 @@
   ],
   "category": "society",
   "importance": 3,
-  "status": "developing",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://en.yna.co.kr/view/AEN20261230001351320",
@@ -1362,7 +1362,7 @@
   ],
   "category": "politics",
   "importance": 4,
-  "status": "confirmed",
+  "status": "stale",
   "verified_facts": [
    {
     "url": "https://www.smh.com.au/world/north-america/trump-can-t-bomb-cuba-into-becoming-a-democracy-20261228-p61p3l.html?ref=rss&utm_medium=rss&utm_source=rss_world",
@@ -1484,6 +1484,58 @@
   "article_count": 1
  },
  {
+  "event_id": 4770,
+  "title": "黃仁勳風波未平　路透：輝達對AI市場掌控力鬆動",
+  "description": "黃仁勳風波未平　路透：輝達對AI市場掌控力鬆動（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:21:04+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/life/breakingnews/5687515",
+    "fact": "黃仁勳風波未平　路透：輝達對AI市場掌控力鬆動",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
+  "event_id": 4771,
+  "title": "泰山人倫命案　老翁遭兒子毆傷送醫搶救仍不治",
+  "description": "泰山人倫命案　老翁遭兒子毆傷送醫搶救仍不治（來源：自由時報，原文語言：zh）",
+  "started_at": "2026-12-30T09:21:03+08:00",
+  "updated_at": "2026-12-30T09:46:32.173608+08:00",
+  "region": "EA",
+  "countries": [
+   "TW"
+  ],
+  "category": "society",
+  "importance": 2,
+  "status": "stale",
+  "verified_facts": [
+   {
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5687514",
+    "fact": "泰山人倫命案　老翁遭兒子毆傷送醫搶救仍不治",
+    "lang": "zh",
+    "source": "自由時報",
+    "status": "reported"
+   }
+  ],
+  "disputed_claims": [],
+  "confidence": 0.4,
+  "article_count": 1
+ },
+ {
   "event_id": 4783,
   "title": "財富自由》投資大師選股-收益型選股專家",
   "description": "財富自由》投資大師選股-收益型選股專家（來源：自由時報，原文語言：zh）",
@@ -1526,58 +1578,6 @@
    {
     "url": "https://news.ltn.com.tw/news/society/breakingnews/5687482",
     "fact": "浴室裝針孔偷拍同居人女兒！ 花蓮男拍7片未和解判1年4月",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4785,
-  "title": "提早踏入社會長怎樣？350高雄學生直擊飯店、海關、動畫公司的真實日常",
-  "description": "提早踏入社會長怎樣？350高雄學生直擊飯店、海關、動畫公司的真實日常（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:03:02+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "society",
-  "importance": 2,
-  "status": "stale",
-  "verified_facts": [
-   {
-    "url": "https://news.ltn.com.tw/news/life/breakingnews/5687489",
-    "fact": "提早踏入社會長怎樣？350高雄學生直擊飯店、海關、動畫公司的真實日常",
-    "lang": "zh",
-    "source": "自由時報",
-    "status": "reported"
-   }
-  ],
-  "disputed_claims": [],
-  "confidence": 0.4,
-  "article_count": 1
- },
- {
-  "event_id": 4786,
-  "title": "自由開講》從人肉搜索到AI首都，蔣萬安的用人標準是什麼？",
-  "description": "自由開講》從人肉搜索到AI首都，蔣萬安的用人標準是什麼？（來源：自由時報，原文語言：zh）",
-  "started_at": "2026-12-30T09:00:00+08:00",
-  "updated_at": "2026-12-30T09:46:32.173608+08:00",
-  "region": "EA",
-  "countries": [
-   "TW"
-  ],
-  "category": "politics",
-  "importance": 2,
-  "status": "stale",
-  "verified_facts": [
-   {
-    "url": "https://talk.ltn.com.tw/article/breakingnews/5685073",
-    "fact": "自由開講》從人肉搜索到AI首都，蔣萬安的用人標準是什麼？",
     "lang": "zh",
     "source": "自由時報",
     "status": "reported"

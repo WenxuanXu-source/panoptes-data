@@ -209,6 +209,30 @@
   "approx": true
  },
  {
+  "event_id": 2092,
+  "title": "Trump says Fed a bigger enemy to US than China, Russia",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "HK",
+   "IR",
+   "RU",
+   "TW",
+   "UA",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 26,
+  "lat": 40.5,
+  "lon": 31.1,
+  "approx": true
+ },
+ {
   "event_id": 1313,
   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
   "importance": 5,
@@ -336,30 +360,6 @@
   "article_count": 11,
   "lat": 17.1,
   "lon": 77.5,
-  "approx": true
- },
- {
-  "event_id": 2092,
-  "title": "Trump says Fed a bigger enemy to US than China, Russia",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "HK",
-   "IR",
-   "RU",
-   "TW",
-   "UA",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 26,
-  "lat": 40.5,
-  "lon": 31.1,
   "approx": true
  },
  {
