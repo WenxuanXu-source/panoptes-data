@@ -53,42 +53,6 @@
   "approx": true
  },
  {
-  "event_id": 1949,
-  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "BY",
-   "CN",
-   "CU",
-   "FR",
-   "GB",
-   "IL",
-   "IN",
-   "IR",
-   "JP",
-   "KH",
-   "KP",
-   "KR",
-   "LA",
-   "MX",
-   "MY",
-   "PH",
-   "PK",
-   "RU",
-   "TW",
-   "UA",
-   "US",
-   "VE",
-   "VN"
-  ],
-  "category": "diplomacy",
-  "article_count": 70,
-  "lat": 31.6,
-  "lon": 51.1,
-  "approx": true
- },
- {
   "event_id": 1243,
   "title": "China, Russia developing fruitful cooperation in energy — China’s Foreign Ministry",
   "importance": 5,
@@ -230,6 +194,42 @@
   "article_count": 26,
   "lat": 40.5,
   "lon": 31.1,
+  "approx": true
+ },
+ {
+  "event_id": 1949,
+  "title": "Inside Cuba&apos;s tiny Korean community after US airstrikes",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "BY",
+   "CN",
+   "CU",
+   "FR",
+   "GB",
+   "IL",
+   "IN",
+   "IR",
+   "JP",
+   "KH",
+   "KP",
+   "KR",
+   "LA",
+   "MX",
+   "MY",
+   "PH",
+   "PK",
+   "RU",
+   "TW",
+   "UA",
+   "US",
+   "VE",
+   "VN"
+  ],
+  "category": "diplomacy",
+  "article_count": 70,
+  "lat": 31.6,
+  "lon": 51.1,
   "approx": true
  },
  {
@@ -380,7 +380,7 @@
   "event_id": 4792,
   "title": "Krieg gegen die Ukraine: Explosionen erschüttern Kyjiw vor der zweiten Waffenruhe",
   "importance": 4,
-  "status": "developing",
+  "status": "stale",
   "countries": [
    "UA"
   ],
@@ -458,20 +458,6 @@
   "article_count": 1,
   "lat": 38.9,
   "lon": -77.0,
-  "approx": true
- },
- {
-  "event_id": 4804,
-  "title": "Even as policy challenges mount, the Fed is retreating from transparency",
-  "importance": 4,
-  "status": "developing",
-  "countries": [
-   "JP"
-  ],
-  "category": "military",
-  "article_count": 1,
-  "lat": 35.7,
-  "lon": 139.7,
   "approx": true
  },
  {
@@ -1240,6 +1226,20 @@
   "article_count": 1,
   "lat": 23.1,
   "lon": -82.4,
+  "approx": true
+ },
+ {
+  "event_id": 4393,
+  "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
+  "importance": 4,
+  "status": "stale",
+  "countries": [
+   "CA"
+  ],
+  "category": "military",
+  "article_count": 1,
+  "lat": 45.4,
+  "lon": -75.7,
   "approx": true
  }
 ]
