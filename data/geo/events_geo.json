@@ -185,6 +185,30 @@
   "approx": true
  },
  {
+  "event_id": 1955,
+  "title": "Culture minister calls for speed and caution in reopening China to K-content",
+  "importance": 5,
+  "status": "stale",
+  "countries": [
+   "CN",
+   "CU",
+   "HK",
+   "JP",
+   "KR",
+   "NL",
+   "PH",
+   "SG",
+   "TH",
+   "TW",
+   "US"
+  ],
+  "category": "politics",
+  "article_count": 11,
+  "lat": 27.7,
+  "lon": 71.8,
+  "approx": true
+ },
+ {
   "event_id": 1313,
   "title": "Burnham vows to speed up efforts to hand frozen Russian assets to Kyiv",
   "importance": 5,
@@ -312,30 +336,6 @@
   "article_count": 11,
   "lat": 17.1,
   "lon": 77.5,
-  "approx": true
- },
- {
-  "event_id": 1955,
-  "title": "Culture minister calls for speed and caution in reopening China to K-content",
-  "importance": 5,
-  "status": "developing",
-  "countries": [
-   "CN",
-   "CU",
-   "HK",
-   "JP",
-   "KR",
-   "NL",
-   "PH",
-   "SG",
-   "TH",
-   "TW",
-   "US"
-  ],
-  "category": "politics",
-  "article_count": 11,
-  "lat": 27.7,
-  "lon": 71.8,
   "approx": true
  },
  {
