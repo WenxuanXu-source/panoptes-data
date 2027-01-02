@@ -30,19 +30,19 @@
    "TW": [
     {
      "source": "自由時報",
-     "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
-     "lang": "zh",
-     "verification": "reported"
-    },
-    {
-     "source": "自由時報",
      "title": "川普玩什麼把戲？吃台灣豆腐、對中國管制晶片 謝金河：他扮白臉",
      "lang": "zh",
      "verification": "reported"
     },
     {
      "source": "自由時報",
-     "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
+     "title": "美空襲古巴引發國際譴責 英法罕見與華府立場分歧",
+     "lang": "zh",
+     "verification": "reported"
+    },
+    {
+     "source": "自由時報",
+     "title": "金映玉：美國會一再展現對台支持　台灣不需擔心政策改變",
      "lang": "zh",
      "verification": "reported"
     }
@@ -324,192 +324,6 @@
   ]
  },
  {
-  "event_id": 1371,
-  "title": "US launches long-threatened attack on Cuban military targets",
-  "importance": 5,
-  "status": "developing",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "article_count": 88,
-  "by_country": {
-   "FR": [
-    {
-     "source": "France 24",
-     "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Libération",
-     "title": "Frappes américaines : «Trump peut difficilement présenter Cuba comme une menace aussi grande que l’Iran»",
-     "lang": "fr",
-     "verification": "reported"
-    },
-    {
-     "source": "France 24",
-     "title": "US strikes Cuba: The most significant military escalation since the 1960s?",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "GB": [
-    {
-     "source": "The Guardian",
-     "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Financial Times",
-     "title": "Trump’s reckless trifecta of wars of choice",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "The Economist (International)",
-     "title": "America risks a nuclear-arms race with China",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "DE": [
-    {
-     "source": "Deutsche Welle",
-     "title": "World leaders condemn US strike on Cuba",
-     "lang": "en",
-     "verification": "reported"
-    },
-    {
-     "source": "Deutsche Welle",
-     "title": "An 11-year-old takes Mongolia's highest Buddhist throne",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ]
-  },
-  "timeline": [
-   {
-    "t": "2026-12-30T01:40:47+08:00",
-    "source": "Daily Mail",
-    "country": "GB",
-    "title": "French & Saunders star Jennifer claims BBC 'doesn't have the will or the money for sketch comedy today'",
-    "verification": "reported",
-    "url": "https://www.dailymail.com/tvshowbiz/article-16399955/French-Saunders-star-Jennifer-BBC-doesnt-money-sketch-comedy.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-   },
-   {
-    "t": "2026-12-30T02:55:49+08:00",
-    "source": "The Guardian",
-    "country": "GB",
-    "title": "Top conservative personalities criticize ‘lack of clarity’ in Trump’s Cuba strikes",
-    "verification": "reported",
-    "url": "https://www.theguardian.com/us-news/2026/dec/29/us-cuba-strikes-conservative-media-response"
-   },
-   {
-    "t": "2026-12-30T03:06:27+08:00",
-    "source": "The Guardian",
-    "country": "GB",
-    "title": "US isolated as UN security council members condemn attack on Cuba",
-    "verification": "reported",
-    "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-   },
-   {
-    "t": "2026-12-30T03:08:03+08:00",
-    "source": "Daily Mail",
-    "country": "GB",
-    "title": "Russia's 'Doomsday Radio' blasts new message sparking claims of impending 'mega strike'",
-    "verification": "reported",
-    "url": "https://www.dailymail.com/sciencetech/article-16400091/russia-doomsday-radio-message-moscow.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-   },
-   {
-    "t": "2026-12-30T03:49:09+08:00",
-    "source": "Daily Mail",
-    "country": "GB",
-    "title": "Russian banker who claimed he left Britain 14 years ago is caught out in £2million court battle after his Porsche and Aston Martin are spotted in Surrey",
-    "verification": "reported",
-    "url": "https://www.dailymail.com/news/article-16389387/Russian-banker-left-Britain-setback-court-battle-Surrey.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-   },
-   {
-    "t": "2026-12-30T03:53:33+08:00",
-    "source": "BBC News",
-    "country": "GB",
-    "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-    "verification": "reported",
-    "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
-   },
-   {
-    "t": "2026-12-30T05:03:34+08:00",
-    "source": "The Guardian",
-    "country": "GB",
-    "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
-    "verification": "reported",
-    "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
-   },
-   {
-    "t": "2026-12-30T05:44:47+08:00",
-    "source": "France 24",
-    "country": "FR",
-    "title": "Trump plans to ban money transfers from the US to Somalia",
-    "verification": "reported",
-    "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"
-   },
-   {
-    "t": "2026-12-30T06:53:18+08:00",
-    "source": "Financial Times",
-    "country": "GB",
-    "title": "Canadian miner with Trump-linked investor seeks to restart operations in Cuba",
-    "verification": "reported",
-    "url": "https://www.ft.com/content/c4c3cae5-9b4b-4a4f-88e0-4d55421353e8?syn-25a6b1a6=1"
-   },
-   {
-    "t": "2026-12-30T07:49:46+08:00",
-    "source": "Daily Mail",
-    "country": "GB",
-    "title": "I left Britain for Cuba 10 years ago - life is getting harder over here, but coming home is Plan D",
-    "verification": "reported",
-    "url": "https://www.dailymail.com/news/article-16400241/Britain-Cuba-blackouts-Havana-US-Strikes-Donald-Trump.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-   },
-   {
-    "t": "2026-12-30T08:01:57+08:00",
-    "source": "Evening Standard",
-    "country": "GB",
-    "title": "Rival protesters clash during demonstrations over Cuba after Trump airstrikes",
-    "verification": "reported",
-    "url": "https://www.standard.co.uk/news/politics/cuba-andy-burnham-trump-edinburgh-london-b1310579.html"
-   },
-   {
-    "t": "2026-12-30T08:25:02+08:00",
-    "source": "Daily Mail",
-    "country": "GB",
-    "title": "What it's like to be a British inmate in one of America's toughest jails: How a man locked up for the cold-blooded murder of his wife's lover survives a supermax...from gangs and beatings to rules of the prison yard",
-    "verification": "reported",
-    "url": "https://www.dailymail.com/crime-desk/article-16280553/What-like-British-inmate-one-Americas-toughest-jails-man-locked-cold-blooded-murder-wifes-lover-survives-supermax-gangs-beatings-rules-prison-yard.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-   },
-   {
-    "t": "2026-12-30T08:25:14+08:00",
-    "source": "Daily Mail",
-    "country": "GB",
-    "title": "The 'Made in Britain' fish finger... after a 30,000-mile round trip: How cod caught off Scotland is sent to CHINA before they're shipped back to UK and sold in supermarkets",
-    "verification": "reported",
-    "url": "https://www.dailymail.com/news/article-16344653/Britain-fish-finger-30-000-mile-round-trip.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-   },
-   {
-    "t": "2026-12-30T08:35:06+08:00",
-    "source": "Daily Mail",
-    "country": "GB",
-    "title": "US says it was 'damn right' to attack Cuba: As usual suspects at the UN round on America, defiant envoy calls Cuba the 'Houthis of the Caribbean'",
-    "verification": "reported",
-    "url": "https://www.dailymail.com/news/article-16400627/US-damn-right-attack-Cuba.html?ns_mchannel=rss&ns_campaign=1490&ito=1490"
-   },
-   {
-    "t": "2026-12-30T08:59:52+08:00",
-    "source": "France 24",
-    "country": "FR",
-    "title": "Russian missile attack hits Kyiv hours before New Year ceasefire",
-    "verification": "reported",
-    "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
-   }
-  ]
- },
- {
   "event_id": 4804,
   "title": "Even as policy challenges mount, the Fed is retreating from transparency",
   "importance": 4,
@@ -774,75 +588,45 @@
   ]
  },
  {
-  "event_id": 4719,
-  "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-  "importance": 4,
+  "event_id": 4800,
+  "title": "Angriffe mit Böllern: Warum Retter vor Silvester Alarm schlagen",
+  "importance": 3,
   "status": "developing",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
   "article_count": 1,
   "by_country": {
-   "JP": [
+   "DE": [
     {
-     "source": "The Japan Times",
-     "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
-     "lang": "en",
+     "source": "n-tv.de",
+     "title": "Angriffe mit Böllern: Warum Retter vor Silvester Alarm schlagen",
+     "lang": "de",
      "verification": "reported"
     }
    ]
   },
   "timeline": [
    {
-    "t": "2026-12-30T08:47:00+08:00",
-    "source": "The Japan Times",
-    "country": "JP",
-    "title": "China continuing to ‘aggressively expand and modernize’ nuclear arsenal, Pentagon says",
+    "t": "2026-12-30T09:40:34+08:00",
+    "source": "n-tv.de",
+    "country": "DE",
+    "title": "Angriffe mit Böllern: Warum Retter vor Silvester Alarm schlagen",
     "verification": "reported",
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/asia-pacific/pentagon-china-military-power-2026/"
+    "url": "https://www.n-tv.de/panorama/Warum-Retter-vor-Silvester-Alarm-schlagen-id31687903.html"
    }
   ]
  },
  {
-  "event_id": 1978,
-  "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-  "importance": 4,
+  "event_id": 4795,
+  "title": "Hyundai, Kia pay $80 mil. to settle US engine fire probe",
+  "importance": 3,
   "status": "developing",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
-  "article_count": 5,
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "article_count": 1,
   "by_country": {
-   "JP": [
-    {
-     "source": "The Japan Times",
-     "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "TW": [
-    {
-     "source": "Taipei Times",
-     "title": "Finland to buy radar after Russian missile incursion",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
    "KR": [
     {
      "source": "The Korea Times",
-     "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
-     "lang": "en",
-     "verification": "verified"
-    },
-    {
-     "source": "The Korea Herald",
-     "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-     "lang": "en",
-     "verification": "reported"
-    }
-   ],
-   "GB": [
-    {
-     "source": "Sky News (World)",
-     "title": "Putin admits Russian missile crossed into Finland",
+     "title": "Hyundai, Kia pay $80 mil. to settle US engine fire probe",
      "lang": "en",
      "verification": "reported"
     }
@@ -850,72 +634,96 @@
   },
   "timeline": [
    {
-    "t": "2026-12-29T02:39:00+08:00",
-    "source": "Sky News (World)",
-    "country": "GB",
-    "title": "Putin admits Russian missile crossed into Finland",
-    "verification": "reported",
-    "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
-   },
-   {
-    "t": "2026-12-29T12:51:34+08:00",
-    "source": "The Korea Herald",
-    "country": "KR",
-    "title": "Putin admits Russian missile crossed into Finland in ‘unintentional’ incident",
-    "verification": "reported",
-    "url": "https://www.koreaherald.com/article/10983005"
-   },
-   {
-    "t": "2026-12-29T22:22:03+08:00",
+    "t": "2026-12-30T09:57:03+08:00",
     "source": "The Korea Times",
     "country": "KR",
-    "title": "Putin confirms Russian missile crossed into Finland last week in 'unintentional' incident",
-    "verification": "verified",
-    "url": "https://www.koreatimes.co.kr/world/20261229/putin-confirms-russian-missile-crossed-into-finland-last-week-in-unintentional-incident?utm_source=rss"
-   },
-   {
-    "t": "2026-12-30T08:00:00+08:00",
-    "source": "Taipei Times",
-    "country": "TW",
-    "title": "Finland to buy radar after Russian missile incursion",
+    "title": "Hyundai, Kia pay $80 mil. to settle US engine fire probe",
     "verification": "reported",
-    "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870341"
-   },
-   {
-    "t": "2026-12-30T08:50:00+08:00",
-    "source": "The Japan Times",
-    "country": "JP",
-    "title": "Poland warns of Russian attempts to divide NATO over airspace incursions",
-    "verification": "reported",
-    "url": "https://www.japantimes.co.jp/news/2026/12/30/world/politics/poland-russia-nato-airspace/"
+    "url": "https://www.koreatimes.co.kr/business/companies/20261230/hyundai-kia-pay-80-mil-to-settle-us-engine-fire-probe?utm_source=rss"
    }
   ]
  },
  {
-  "event_id": 4705,
-  "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-  "importance": 4,
+  "event_id": 4790,
+  "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+  "importance": 3,
   "status": "developing",
-  "updated_at": "2026-12-30T09:16:32.147448+08:00",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
   "article_count": 1,
   "by_country": {
-   "KR": [
+   "IN": [
     {
-     "source": "Yonhap News",
-     "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
+     "source": "The Hindu",
+     "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
      "lang": "en",
-     "verification": "verified"
+     "verification": "reported"
     }
    ]
   },
   "timeline": [
    {
-    "t": "2026-12-30T08:39:51+08:00",
+    "t": "2026-12-30T09:34:29+08:00",
+    "source": "The Hindu",
+    "country": "IN",
+    "title": "U.S. eases some restrictions on flights over Cuba but flight disruptions persist",
+    "verification": "reported",
+    "url": "https://www.thehindu.com/news/international/us-eases-some-restrictions-on-flights-over-cuba-but-flight-disruptions-persist/article71871125.ece"
+   }
+  ]
+ },
+ {
+  "event_id": 4565,
+  "title": "(LEAD) Industrial output rebounds in Nov.; retail sales, facility investment down",
+  "importance": 3,
+  "status": "developing",
+  "updated_at": "2026-12-30T10:11:26.073088+08:00",
+  "article_count": 3,
+  "by_country": {
+   "KR": [
+    {
+     "source": "The Korea Herald",
+     "title": "Industrial output rebounds in Nov.; retail sales, facility investment down",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "(2nd LD) Industrial output rebounds in Nov.; retail sales, facility investment down",
+     "lang": "en",
+     "verification": "reported"
+    },
+    {
+     "source": "Yonhap News",
+     "title": "(LEAD) Industrial output rebounds in Nov.; retail sales, facility investment down",
+     "lang": "en",
+     "verification": "reported"
+    }
+   ]
+  },
+  "timeline": [
+   {
+    "t": "2026-12-30T07:10:54+08:00",
     "source": "Yonhap News",
     "country": "KR",
-    "title": "Arrest warrant sought for man suspected of AI cheating on university transfer exam",
-    "verification": "verified",
-    "url": "https://en.yna.co.kr/view/AEN20261230002200315"
+    "title": "(LEAD) Industrial output rebounds in Nov.; retail sales, facility investment down",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261230001351320"
+   },
+   {
+    "t": "2026-12-30T08:27:20+08:00",
+    "source": "Yonhap News",
+    "country": "KR",
+    "title": "(2nd LD) Industrial output rebounds in Nov.; retail sales, facility investment down",
+    "verification": "reported",
+    "url": "https://en.yna.co.kr/view/AEN20261230001352320"
+   },
+   {
+    "t": "2026-12-30T09:33:17+08:00",
+    "source": "The Korea Herald",
+    "country": "KR",
+    "title": "Industrial output rebounds in Nov.; retail sales, facility investment down",
+    "verification": "reported",
+    "url": "https://www.koreaherald.com/article/10983838"
    }
   ]
  }
